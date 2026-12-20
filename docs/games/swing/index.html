@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Would You Swing? · Sauce Sports Games</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d1830;--ink:#fff;--muted:#b9c3d8;--gold:#ffc72c;--green:#2fd16b;--red:#e8344a}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.4 Inter,system-ui,sans-serif;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}
+.wrap{max-width:480px;margin:0 auto;min-height:100%;display:flex;flex-direction:column}
+header{display:flex;align-items:center;justify-content:space-between;padding:10px 14px}
+header a{color:var(--muted);text-decoration:none;font-weight:700;font-size:14px}
+.big{font-family:Anton,Impact,sans-serif;letter-spacing:.5px;font-weight:400}
+.stage{position:relative;flex:1 1 auto;min-height:520px}
+canvas{display:block;width:100%;height:100%;touch-action:manipulation}
+.hud{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:10px 12px;pointer-events:none}
+.chip{background:#ffffffee;color:#0d1830;border-radius:999px;padding:4px 10px;font-weight:800;font-size:13px}
+.title{position:absolute;left:0;right:0;top:44px;text-align:center;font-size:34px;text-shadow:0 2px 0 #0008;pointer-events:none}
+.caption{position:absolute;left:12px;right:12px;bottom:118px;text-align:center;font-weight:800;font-size:17px;text-shadow:0 2px 4px #000;pointer-events:none}
+.caption b{color:var(--gold)}
+.controls{position:absolute;left:0;right:0;bottom:0;padding:12px 14px 18px;display:flex;gap:10px}
+button{font:inherit;cursor:pointer;border:0;border-radius:14px;padding:16px 10px;font-weight:800;font-size:18px;flex:1}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.swing{background:var(--green);color:#06210f}
+.take{background:#fff;color:#0d1830}
+.ghost{background:#ffffff18;color:#fff}
+.gold{background:var(--gold);color:#1a1200}
+button:disabled{opacity:.35;cursor:default}
+.panel{position:absolute;inset:0;background:#0d1830f2;display:flex;flex-direction:column;justify-content:center;padding:22px;gap:12px;overflow:auto}
+.panel h1{margin:0;font-size:42px;line-height:1}
+.panel p{margin:0;color:var(--muted)}
+.levels{display:flex;flex-direction:column;gap:8px}
+.levels button{text-align:left;padding:14px 16px;font-size:16px}
+.levels small{display:block;font-weight:500;opacity:.75;font-size:13px}
+.grid{font-size:22px;letter-spacing:2px}
+.score{font-size:56px;color:var(--gold);line-height:1}
+.hidden{display:none}
+.row{display:flex;gap:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><a href="../">‹ All games</a><span class="big" style="font-size:20px">WOULD YOU SWING?</span><span id="best" style="font-size:13px;color:var(--muted)"></span></header>
+  <div class="stage" id="stage">
+    <canvas id="c" aria-label="Pitch animation"></canvas>
+    <div class="hud"><span class="chip">⭐ WOULD YOU SWING?</span><span class="chip" id="count">0-0</span></div>
+    <div class="title big" id="title"></div>
+    <div class="caption" id="caption" aria-live="polite"></div>
+    <div class="controls" id="controls">
+      <button class="take" id="takeBtn">TAKE</button>
+      <button class="swing" id="swingBtn">SWING</button>
+    </div>
+    <div class="panel" id="start">
+      <h1 class="big">WOULD YOU<br>SWING?</h1>
+      <p>Read the pitch out of the hand. Swing at strikes, lay off the junk. Breaking balls look like fastballs until the last second, just like real life.</p>
+      <p style="color:#fff"><b>Tap SWING</b> when the ball gets to the plate. Tap TAKE (or do nothing) to let it go.</p>
+      <div class="levels">
+        <button class="ghost" data-level="rookie">ROOKIE · slowed down<small>Big zone, slow pitches. Learn the shapes.</small></button>
+        <button class="ghost" data-level="pro">PRO · real hitter<small>Faster pitches, more tunneling, smarter pitcher.</small></button>
+        <button class="ghost" data-level="ace">ACE · big league stuff<small>Full speed. Only the best eyes survive.</small></button>
+      </div>
+      <p style="font-size:13px">Today's game: 3 at-bats, same pitches for everyone today. Share your score.</p>
+    </div>
+    <div class="panel hidden" id="end"></div>
+  </div>
+</div>
+<script>
+(() => {
+const $ = id => document.getElementById(id);
+const cv = $("c"), ctx = cv.getContext("2d");
+let W = 0, H = 0, DPR = 1;
+function resize() {
+  const r = $("stage").getBoundingClientRect();
+  DPR = Math.min(2, window.devicePixelRatio || 1);
+  W = r.width; H = r.height;
+  cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR);
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+}
+addEventListener("resize", resize);
+
+// ---------- daily seeded random (same pitches for everyone today)
+const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+let seed = 0; for (const ch of today) seed = (seed * 31 + ch.charCodeAt(0)) >>> 0;
+function rng() { seed = (seed + 0x6D2B79F5) >>> 0; let t = seed; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }
+const pick = (arr) => arr[Math.floor(rng() * arr.length)];
+
+const store = {
+  get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+};
+
+// ---------- levels and pitches
+const LEVELS = {
+  rookie: { name: "Rookie", slow: 2.6, zonePad: 0.12, smart: 0.3, mix: ["FB", "FB", "CB", "CH"] },
+  pro:    { name: "Pro",    slow: 1.7, zonePad: 0.05, smart: 0.7, mix: ["FB", "FB", "SL", "CB", "CH"] },
+  ace:    { name: "Ace",    slow: 1.15, zonePad: 0.0, smart: 1.0, mix: ["FB", "SL", "CB", "CH", "SL"] },
+};
+// brk = how far the pitch moves late (zone units: x width-halves, z zone-heights); speed multiplier vs fastball
+const PITCHES = {
+  FB: { name: "FASTBALL",  color: "#2fd16b", mult: 1.0,  mph: [93, 98], brk: [0, 0.12] },
+  SL: { name: "SLIDER",    color: "#4aa3ff", mult: 1.12, mph: [84, 89], brk: [0.9, -0.35] },
+  CB: { name: "CURVEBALL", color: "#e8344a", mult: 1.3,  mph: [76, 81], brk: [0.25, -1.1] },
+  CH: { name: "CHANGEUP",  color: "#ffc72c", mult: 1.18, mph: [83, 88], brk: [-0.3, -0.6] },
+};
+const BASE_FLIGHT = 0.42; // seconds for a 95 mph fastball, real speed
+
+// ---------- game state
+let L = null, state = "idle", pitch = null, t0 = 0, swingAt = null, abs = [], ab = null, score = 0, grid = [];
+const AT_BATS = 3;
+
+function newAtBat() { ab = { b: 0, s: 0, pitches: 0, done: false, result: "" }; updateCount(); }
+function updateCount() { $("count").textContent = `${ab.b}-${ab.s}`; }
+
+function choosePitch() {
+  const { b, s } = ab;
+  // smart pitcher: ahead in the count -> chase pitches; behind -> strikes
+  let zoneChance = 0.55;
+  if (s === 2 && b < 3) zoneChance = 0.55 - 0.3 * L.smart;
+  if (b === 3) zoneChance = 0.8;
+  if (b >= 2 && s === 0) zoneChance = 0.72;
+  let type = pick(L.mix);
+  if (b === 3 || (b >= 2 && s === 0)) type = rng() < 0.7 ? "FB" : type;
+  if (s === 2 && rng() < 0.4 * L.smart) type = pick(["SL", "CB", "CH"]);
+  const P = PITCHES[type];
+  const inZone = rng() < zoneChance;
+  let x, z; // final location: x -1..1 is zone width, z 0..1 is zone height
+  if (inZone) { x = (rng() * 2 - 1) * 0.85; z = 0.1 + rng() * 0.8; }
+  else {
+    const side = rng();
+    if (side < 0.35) { x = (rng() * 2 - 1) * 0.9; z = -0.18 - rng() * 0.45; }          // in the dirt / low
+    else if (side < 0.55) { x = (rng() * 2 - 1) * 0.9; z = 1.15 + rng() * 0.3; }        // up
+    else { x = (rng() < 0.5 ? -1 : 1) * (1.18 + rng() * 0.45); z = 0.1 + rng() * 0.8; } // off the plate
+  }
+  const mph = Math.round(P.mph[0] + rng() * (P.mph[1] - P.mph[0]));
+  const flight = BASE_FLIGHT * (95 / mph) * L.slow;
+  const pad = L.zonePad;
+  const strike = Math.abs(x) <= 1 + pad && z >= -pad && z <= 1 + pad;
+  return { type, P, x, z, mph, flight, strike, brk: P.brk };
+}
+
+// ---------- drawing
+function geom() {
+  const plateY = H * 0.80, rel = { x: W * 0.53, y: H * 0.36 };
+  const zw = Math.min(W * 0.32, 150), zh = zw * 1.15;
+  const zone = { x: W / 2 - zw / 2, y: plateY - zh - H * 0.06, w: zw, h: zh };
+  return { plateY, rel, zone };
+}
+function zoneToScreen(g, x, z) { return { x: g.zone.x + (x + 1) / 2 * g.zone.w, y: g.zone.y + (1 - z) * g.zone.h }; }
+
+function drawField(g) {
+  ctx.fillStyle = "#0d1830"; ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = "#1f5f4f"; ctx.fillRect(0, H * 0.27, W, H * 0.14);           // outfield wall band
+  ctx.fillStyle = "#c98a5c"; ctx.fillRect(0, H * 0.41, W, H);                    // dirt
+  ctx.fillStyle = "#b67a4f"; ctx.beginPath(); ctx.ellipse(g.rel.x - W * 0.03, H * 0.405, W * 0.36, H * 0.035, 0, 0, Math.PI * 2); ctx.fill(); // mound
+  // batter's boxes and plate
+  ctx.strokeStyle = "#f4efe6"; ctx.lineWidth = 4;
+  ctx.beginPath(); ctx.moveTo(W * 0.05, H * 0.88); ctx.lineTo(W * 0.16, H * 0.74); ctx.lineTo(W * 0.2, H * 0.74); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(W * 0.95, H * 0.88); ctx.lineTo(W * 0.84, H * 0.74); ctx.lineTo(W * 0.8, H * 0.74); ctx.stroke();
+  ctx.fillStyle = "#f4efe6"; ctx.beginPath();
+  ctx.moveTo(W / 2 - W * 0.12, g.plateY + 6); ctx.lineTo(W / 2 + W * 0.12, g.plateY + 6); ctx.lineTo(W / 2 + W * 0.1, g.plateY + 18); ctx.lineTo(W / 2, g.plateY + 26); ctx.lineTo(W / 2 - W * 0.1, g.plateY + 18); ctx.closePath(); ctx.fill();
+  // zone
+  ctx.strokeStyle = "#ffffffd0"; ctx.lineWidth = 2; ctx.strokeRect(g.zone.x, g.zone.y, g.zone.w, g.zone.h);
+}
+
+function drawPitcher(g, phase) {
+  // phase: 0 = set, 0..1 = windup, >=1 = follow-through
+  const x = g.rel.x, base = H * 0.40, s = H / 700;
+  ctx.save(); ctx.translate(x, base); ctx.scale(s, s);
+  ctx.fillStyle = "#f4f1ea"; ctx.strokeStyle = "#1b2440"; ctx.lineWidth = 3;
+  ctx.fillRect(-9, -62, 18, 30);                                                  // torso
+  ctx.fillStyle = "#e8344a"; ctx.fillRect(-9, -36, 18, 4);                       // belt
+  ctx.strokeStyle = "#f4f1ea"; ctx.lineWidth = 7; ctx.lineCap = "round";
+  const kick = phase > 0 && phase < 1 ? Math.sin(phase * Math.PI) : 0;
+  ctx.beginPath(); ctx.moveTo(-4, -32); ctx.lineTo(-10 - kick * 6, -12 - kick * 16); ctx.lineTo(-12 - kick * 10, 0 - kick * 20); ctx.stroke(); // lead leg
+  ctx.beginPath(); ctx.moveTo(4, -32); ctx.lineTo(8, -14); ctx.lineTo(10, 0); ctx.stroke();
+  ctx.strokeStyle = "#e8344a"; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(-12 - kick * 10, 0 - kick * 20); ctx.lineTo(-6 - kick * 10, 0 - kick * 20); ctx.stroke();
+  // throwing arm swings over the top
+  const a = phase <= 0 ? -0.3 : phase < 1 ? -0.3 - phase * 3.6 : -3.9;
+  ctx.strokeStyle = "#f4f1ea"; ctx.lineWidth = 6;
+  ctx.beginPath(); ctx.moveTo(6, -58); ctx.lineTo(6 + Math.cos(a) * 26, -58 + Math.sin(a) * 26); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(-6, -58); ctx.lineTo(-20, -44); ctx.stroke();
+  ctx.fillStyle = "#6b4a2b"; ctx.beginPath(); ctx.arc(-21, -43, 5, 0, Math.PI * 2); ctx.fill(); // glove
+  ctx.fillStyle = "#d9a57b"; ctx.beginPath(); ctx.arc(0, -72, 9, 0, Math.PI * 2); ctx.fill();  // head
+  ctx.fillStyle = "#1f4fd1"; ctx.beginPath(); ctx.arc(0, -75, 9, Math.PI, 0); ctx.fill(); ctx.fillRect(0, -76, 13, 3); // cap
+  ctx.restore();
+}
+
+// ball position along the flight: looks like a fastball first (tunnel), breaks late
+function ballAt(g, p, t) {
+  const end = zoneToScreen(g, p.x, p.z);
+  const fake = zoneToScreen(g, p.x - p.brk[0] * 0.75, p.z - p.brk[1] * 0.75); // where it "looked" like it was going
+  const late = t ** 3.2;
+  const lin = { x: g.rel.x + (fake.x - g.rel.x) * t, y: g.rel.y + (fake.y - g.rel.y) * t };
+  return { x: lin.x + (end.x - fake.x) * late, y: lin.y + (end.y - fake.y) * late, r: 2.5 + 9 * t ** 1.7 };
+}
+function drawBall(b) {
+  ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2); ctx.fill();
+  ctx.strokeStyle = "#d9343c"; ctx.lineWidth = Math.max(1, b.r / 5);
+  ctx.beginPath(); ctx.arc(b.x - b.r * 0.9, b.y, b.r * 0.7, -0.9, 0.9); ctx.stroke();
+  ctx.beginPath(); ctx.arc(b.x + b.r * 0.9, b.y, b.r * 0.7, Math.PI - 0.9, Math.PI + 0.9); ctx.stroke();
+}
+function drawPath(g, p, color, upto = 1, dash = false) {
+  ctx.strokeStyle = color; ctx.lineWidth = 3; ctx.setLineDash(dash ? [6, 6] : []);
+  ctx.beginPath();
+  for (let i = 0; i <= 40; i++) { const b = ballAt(g, p, upto * i / 40); i ? ctx.lineTo(b.x, b.y) : ctx.moveTo(b.x, b.y); }
+  ctx.stroke(); ctx.setLineDash([]);
+}
+
+// ---------- flow
+const WINDUP = 0.7;
+let replay = null;
+function throwPitch() {
+  pitch = choosePitch(); swingAt = null; state = "windup"; t0 = performance.now();
+  $("title").textContent = ab.b === 3 && ab.s === 2 ? "FULL COUNT" : ab.s === 2 ? "PROTECT" : ab.b === 3 ? "HE NEEDS A STRIKE" : "SWING OR TAKE?";
+  $("caption").innerHTML = L.slow > 2 ? "<b>Slowed down.</b> Watch the hand." : "";
+  setButtons(true);
+}
+function setButtons(on) { $("swingBtn").disabled = !on; $("takeBtn").disabled = !on; }
+
+function decide(swing) {
+  if (state !== "flight") return;
+  if (!swing) { swingAt = -1; setButtons(false); return; }
+  const now = performance.now();
+  swingAt = (now - t0) / 1000 - WINDUP; // seconds into the flight
+  setButtons(false);
+}
+
+function finishPitch() {
+  const p = pitch, T = p.flight;
+  let swing = swingAt !== null && swingAt !== -1 && swingAt > -0.05;
+  let call = "", good = false, pts = 0, timing = "";
+  if (swing) {
+    const d = (swingAt - T) / T;                  // negative = early
+    timing = Math.abs(d) < 0.07 ? "PERFECT" : Math.abs(d) < 0.16 ? "GOOD" : d < 0 ? "EARLY" : "LATE";
+    if (!p.strike) {
+      const edge = Math.max(Math.abs(p.x) - 1, -p.z, p.z - 1);
+      if (edge < 0.2 && (timing === "PERFECT" || timing === "GOOD") && rng() < 0.6) call = "FOUL";
+      else call = "SWINGING STRIKE";
+      good = false;
+    } else {
+      good = true; pts += 10;
+      const r = rng();
+      if (timing === "PERFECT") { pts += 10; call = r < 0.35 ? "HOME RUN" : r < 0.65 ? "DOUBLE" : "SINGLE"; }
+      else if (timing === "GOOD") call = r < 0.5 ? "SINGLE" : r < 0.8 ? "FOUL" : "LINEOUT";
+      else call = r < 0.6 ? "FOUL" : "SWINGING STRIKE";
+    }
+  } else {
+    call = p.strike ? "CALLED STRIKE" : "BALL";
+    good = !p.strike; if (good) pts += 10;
+  }
+  // count
+  ab.pitches++;
+  if (call === "BALL") ab.b++;
+  else if (call === "CALLED STRIKE" || call === "SWINGING STRIKE") ab.s++;
+  else if (call === "FOUL") { if (ab.s < 2) ab.s++; }
+  if (["HOME RUN", "DOUBLE", "SINGLE", "LINEOUT"].includes(call)) { ab.done = true; ab.result = call; pts += call === "HOME RUN" ? 50 : call === "DOUBLE" ? 35 : call === "SINGLE" ? 25 : 0; }
+  if (ab.b >= 4) { ab.done = true; ab.result = "WALK"; pts += 15; }
+  if (ab.s >= 3) { ab.done = true; ab.result = "STRIKEOUT"; }
+  score += pts; grid.push(good ? "🟩" : "🟥");
+  updateCount();
+
+  const P = p.P, loc = p.strike ? "a strike" : "a ball";
+  const lesson = {
+    FB: p.strike ? "Straight and fast. If it's in the zone, you have to be on time." : "Fastball out of the zone. Hard to lay off when it's this quick.",
+    SL: "Looked like a fastball, then broke sideways late. Watch for the spin dot.",
+    CB: "It looks hittable out of the hand, then drops. Slower than the fastball.",
+    CH: "Same arm speed as the fastball, but slower, and it fades down. That's what fools you.",
+  }[p.type];
+  $("title").textContent = P.name;
+  $("caption").innerHTML = `${p.mph} mph, <b>${loc}</b>. ${swing ? (timing ? `Your timing: <b>${timing}</b>. ` : "") : "You took it. "}${call}${ab.done ? ` · <b>${ab.result}</b>` : ""}<br><span style="font-weight:600;font-size:14px;opacity:.9">${lesson}</span>`;
+  replay = { p, good };
+  state = "replay"; t0 = performance.now();
+  setTimeout(next, 3600);
+}
+
+function next() {
+  if (state !== "replay") return;
+  if (ab.done) {
+    abs.push(ab.result);
+    if (abs.length >= AT_BATS) return endGame();
+    newAtBat();
+  }
+  throwPitch();
+}
+
+function endGame() {
+  state = "idle"; setButtons(false);
+  const key = `swing-best-${L.name}`, best = Math.max(score, store.get(key) || 0);
+  store.set(key, best); store.set(`swing-done-${L.name}`, today);
+  const share = `Would You Swing? ${L.name} · ${today}\n${score} pts · ${abs.join(", ")}\n${grid.join("")}\n${location.href.split("#")[0]}`;
+  $("end").innerHTML = `<h1 class="big">GAME OVER</h1>
+    <div class="score big">${score}</div><p>points · best ${best}</p>
+    <p style="color:#fff">At-bats: ${abs.join(" · ")}</p>
+    <div class="grid">${grid.join("")}</div>
+    <p style="font-size:13px">🟩 right call · 🟥 wrong call. Same pitches for everyone today.</p>
+    <div class="row"><button class="gold" id="shareBtn">SHARE SCORE</button><button class="ghost" id="againBtn">PLAY AGAIN</button></div>`;
+  $("end").classList.remove("hidden");
+  $("shareBtn").onclick = async () => {
+    try { if (navigator.share) await navigator.share({ text: share }); else { await navigator.clipboard.writeText(share); $("shareBtn").textContent = "COPIED!"; } } catch (e) {}
+  };
+  $("againBtn").onclick = () => { $("end").classList.add("hidden"); $("start").classList.remove("hidden"); };
+  $("best").textContent = `Best: ${best}`;
+}
+
+function start(level) {
+  L = LEVELS[level];
+  seed = 0; for (const ch of today + level) seed = (seed * 31 + ch.charCodeAt(0)) >>> 0; // same pitches for everyone, per level
+  abs = []; score = 0; grid = [];
+  $("start").classList.add("hidden"); $("end").classList.add("hidden");
+  newAtBat(); throwPitch();
+}
+
+// ---------- loop
+function frame(now) {
+  if (!W) resize();
+  const g = geom();
+  drawField(g);
+  if (state === "idle" || !pitch) { drawPitcher(g, 0); requestAnimationFrame(frame); return; }
+  const el = (now - t0) / 1000;
+  if (state === "windup") {
+    drawPitcher(g, el / WINDUP);
+    if (el >= WINDUP) state = "flight";
+  }
+  if (state === "flight") {
+    drawPitcher(g, 1.2);
+    const t = (el - WINDUP) / pitch.flight;
+    const b = ballAt(g, pitch, Math.min(1, t));
+    if (t <= 1) drawBall(b);
+    if (swingAt !== null && swingAt !== -1) { ctx.fillStyle = "#2fd16b"; ctx.font = "800 22px Inter"; ctx.fillText("SWING!", W * 0.08, H * 0.62); }
+    if (t >= 1.12) finishPitch();
+  }
+  if (state === "replay" && replay) {
+    drawPitcher(g, 1.2);
+    const k = Math.min(1, el / 1.2);
+    if (replay.p.type !== "FB") drawPath(g, { ...replay.p, brk: [0, 0] }, "#2fd16b88", k, true); // the fastball it pretended to be
+    drawPath(g, replay.p, replay.p.P.color, k);
+    drawBall(ballAt(g, replay.p, k));
+    // legend
+    ctx.font = "800 12px Inter"; let y = H * 0.55;
+    const items = replay.p.type === "FB" ? [["FASTBALL", "#2fd16b"]] : [["FASTBALL LOOK", "#2fd16b"], [replay.p.P.name, replay.p.P.color]];
+    for (const [txt, col] of items) { ctx.fillStyle = "#0d1830cc"; ctx.fillRect(10, y - 13, 118, 18); ctx.fillStyle = col; ctx.fillRect(14, y - 8, 10, 8); ctx.fillStyle = "#fff"; ctx.fillText(txt, 30, y); y += 22; }
+  }
+  requestAnimationFrame(frame);
+}
+
+$("swingBtn").onclick = () => decide(true);
+$("takeBtn").onclick = () => decide(false);
+addEventListener("keydown", e => { if (e.code === "Space") { e.preventDefault(); decide(true); } });
+document.querySelectorAll("[data-level]").forEach(b => b.onclick = () => start(b.dataset.level));
+const bestAny = Math.max(...["Rookie", "Pro", "Ace"].map(n => store.get(`swing-best-${n}`) || 0));
+if (bestAny) $("best").textContent = `Best: ${bestAny}`;
+resize(); requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
