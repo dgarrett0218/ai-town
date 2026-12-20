@@ -213,8 +213,7 @@ def main():
             g = p.get("guide") or {}
             text += (f"## {p.get('problem', '')}\nWho: {p.get('who', '')} | Pain {p.get('pain')}/10 | Would pay {p.get('pay')}/10\n\n"
                      f"**Guide to sell:** {g.get('title', '')}\n" + "".join(f"- {ch}\n" for ch in g.get("chapters", []) if isinstance(ch, str)) +
-                     f"\n**Upgrade to pitch:** {p.get('upgrade', '')}\n\n**Invention idea:** {p.get('invention', '')}\n"
-                     f"Check for existing patents first: https://patents.google.com/?q={'+'.join(str(p.get('patent_search', '')).split())}\n\n"
+                     f"\n**Upgrade to pitch:** {p.get('upgrade', '')}\n\n**Better version:** {p.get('invention', '')}\n"
                      f"**Video hook:** {p.get('video', '')}\n\nWhere people said it:\n" + "".join(f"- {u}\n" for u in p.get("sources", [])) + "\n")
         (run_dir / f"{run_name}-problems.md").write_text(text)
 

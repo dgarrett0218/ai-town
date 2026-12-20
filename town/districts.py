@@ -443,9 +443,12 @@ Reply as {{"questions": [{{"question": "...", "options": ["...", "...", "...", "
 # -------------------------------------------------------------- Problem Hunter
 def problem_hunter(brain, cfg, memory):
     d = cfg["districts"]["problem_hunter"]
-    topics = random.sample(d["topics"], min(4, len(d["topics"])))
+    niches = d.get("niches") or d["topics"]
+    day = dt.date.today().toordinal()
+    niche = niches[day % len(niches)]
+    topics = [niche]
     phrases = d["complaint_phrases"]
-    posts = news.headlines([news.reddit_search(f'"{random.choice(phrases)}" {t}') for t in topics], per_feed=6)
+    posts = news.headlines([news.reddit_search(f'{niche} {w}') for w in ("complaints", "worst", "broke", random.choice(phrases))], per_feed=8)
     source_note = "Reddit posts"
     if len(posts) < 5:  # Reddit sometimes blocks cloud servers; fall back to the news
         posts += news.headlines([news.google_news(f"{t} complaints customers", days=30) for t in topics], per_feed=4)
@@ -455,6 +458,7 @@ def problem_hunter(brain, cfg, memory):
     n = d["problems_per_run"]
     prompt = f"""You are {d['agent']}, the Problem Hunter. You read what real people complain about and turn the
 biggest, most painful problems into money ideas for an Ohio content creator with $0 to start.
+Today's niche (stay inside it): {niche}.
 {source_note} from this week (numbered):
 {news.as_text(posts)}
 
@@ -466,16 +470,16 @@ For each, give:
 - problem: one sentence in plain words; who: who has it; pain: 1-10 how frustrated people sound; pay: 1-10 how likely they'd pay to fix it
 - guide: a digital guide or checklist the creator could make for $0 and sell for $5-$15 (title + 3 chapter names)
 - upgrade: how an existing product or company could fix it (an idea to pitch, no company secrets)
-- invention: a simple new product idea that solves it, and patent_search: 3 to 5 search words to check Google Patents for prior art
+- invention: the better version of this product: what to change so people stop complaining (no patents needed)
 - video: a hook for a short video about this problem
 Reply as {{"problems": [{{"problem": "...", "who": "...", "pain": 1-10, "pay": 1-10, "post_ids": [numbers],
-  "guide": {{"title": "...", "chapters": ["...", "...", "..."]}}, "upgrade": "...", "invention": "...", "patent_search": "...", "video": "..."}}]}}"""
+  "guide": {{"title": "...", "chapters": ["...", "...", "..."]}}, "upgrade": "...", "invention": "...", "video": "..."}}]}}"""
     out = brain.ask(prompt, HOUSE_RULES, label="Problem Hunter", practice_answer={"problems": [
         {"problem": "PRACTICE: new puppy owners can't stop their puppy biting.", "who": "New puppy owners", "pain": 8, "pay": 7, "post_ids": [1],
          "guide": {"title": "Stop the Bite: 14 Days to a Calmer Puppy", "chapters": ["Why puppies bite", "The 5-minute daily routine", "What to do when it gets worse"]},
          "upgrade": "Chew-toy makers could add a cooling insert for teething puppies.",
          "invention": "A clip-on leash handle with a built-in treat dispenser for training on walks.",
-         "patent_search": "leash treat dispenser handle", "video": "Every new puppy owner complains about this one thing..."},
+         "video": "Every new puppy owner complains about this one thing..."},
     ]})
     probs = []
     for p in (out.get("problems") or [])[:n]:

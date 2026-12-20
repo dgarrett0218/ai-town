@@ -106,7 +106,7 @@ Your warning came from showing NFL broadcasts on LIVE. **Never show or play a ga
 ## Sample ads, problems and the Bank
 
 - **Sample ads**: never post them publicly. Send the video privately with the message in its notes.
-- **Problem Hunter ideas**: click "Check patents" before chasing an invention. Real patents need a patent attorney or agent and cost money, so only go further when an idea is selling or a company is interested. Many big companies refuse outside ideas; smaller brands and Amazon/Kickstarter sellers are more open.
+- **Problem Hunter**: every day it picks ONE niche (like "Temu phone accessories" or "CVS store brand products"), reads what people complain about on Reddit, and gives you the top problems, a guide you could sell, an upgrade to pitch, the better version of the product, and a video hook. Change the niche list in `town/config.json` → `problem_hunter` → `niches`.
 - **Bank**: when you earn money, change `"earned_so_far": 0` in `town/config.json`. Goldie then suggests upgrades within 30% of it. Always check real prices.
 
 ## Do I need any plugins?
