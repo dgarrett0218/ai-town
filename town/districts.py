@@ -1,6 +1,7 @@
 """Every district of the town. Each one asks the brain for work and returns
 what it made plus lines for the town's activity log."""
 import datetime as dt
+import json
 import os
 import random
 import re
@@ -374,20 +375,49 @@ def _clean_episode(e, d, long=False):
 
 
 def kids_studio(brain, cfg, memory):
+    """Fewer, better episodes: on episode days the studio brainstorms 5 ideas, picks the best,
+    writes it, then a tough reviewer checks it against the quality bar and it gets rewritten."""
     d = cfg["districts"]["kids_studio"]
-    n = d["videos_per_run"]
     episodes = memory.get("kids_episodes", [])
-    prompt = f"""You are {d['agent']}, head of the Kids Studio. You make the ORIGINAL kids series "{d['series_name']}".
+    today_name = dt.datetime.now(dt.timezone(dt.timedelta(hours=-5))).strftime("%A")
+    eps, log = [], []
+    episode_day = today_name in d.get("episode_days", ["Tuesday", "Thursday", "Saturday"]) and cfg.get("_run") == "morning"
+    if episode_day or os.environ.get("TOWN_FORCE_KIDS") == "1":
+        # 1. brainstorm and pick
+        pick = brain.ask(f"""You are {d['agent']}, head of the Kids Studio for the ORIGINAL show "{d['series_name']}".
 Series: {d['series_pitch']}
-Topics already made (never repeat): {episodes[-60:]}
-What the creator's real results say: {_lessons(cfg)}
+Already made (never repeat): {episodes[-60:]}
+What real results say: {_lessons(cfg)}
+Brainstorm 5 different episode ideas. Each: a question real 4 to 7 year olds ask, the one true fact that answers it,
+Berry's funny wrong guess, and the moment kids will love. Then pick the ONE most likely to be watched twice and remembered.
+Reply as {{"ideas": [{{"question": "...", "fact": "...", "berry_guess": "...", "best_moment": "..."}}], "pick": 1, "why": "one sentence"}}""",
+                         HOUSE_RULES, label="Kids Studio", practice_answer={"ideas": [{"question": "Why do cats purr?", "fact": "Practice.",
+                                                                                      "berry_guess": "A tiny motorcycle!", "best_moment": "Purr chant."}], "pick": 1, "why": "Practice."})
+        ideas = [i for i in (pick.get("ideas") or []) if isinstance(i, dict)]
+        idx = max(1, min(len(ideas), _int(pick.get("pick"), 1))) - 1 if ideas else 0
+        chosen = ideas[idx] if ideas else {}
+        # 2. write it
+        draft = brain.ask(f"""You are {d['agent']}. Write ONE new SHORT episode of "{d['series_name']}", 45 to 60 seconds (8 to 11 scenes), for YouTube Shorts and TikTok.
+Series: {d['series_pitch']}
+Today's idea: {json.dumps(chosen)}
 {KIDS_RULES}
-
-Write {n} new SHORT episode(s), 35 to 55 seconds each (8 to 11 scenes), for YouTube Shorts and TikTok.
-Reply as {{"episodes": [ {EPISODE_SHAPE} ]}}"""
-    out = brain.ask(prompt, HOUSE_RULES, label="Kids Studio", practice_answer={"episodes": [PRACTICE_EPISODE]})
-    eps = [x for x in (_clean_episode(e, d) for e in (out.get("episodes") or [])[:n]) if x]
-    log = [f"Nana made an episode: {e['title']}" for e in eps]
+Reply as {EPISODE_SHAPE}""", HOUSE_RULES, label="Kids Studio", practice_answer=PRACTICE_EPISODE)
+        # 3. tough review, then rewrite
+        final = draft
+        if isinstance(draft, dict) and draft.get("scenes"):
+            final = brain.ask(f"""You are the toughest kids-TV editor there is. Review this "{d['series_name']}" script and return an IMPROVED version.
+Check: Is the fact 100% true and simple? Is Berry's guess actually funny to a 5 year old? Does it use the catchphrases ("Let's find out!", "Berry interesting!")?
+Is every line short enough for a little kid? Is there a moment kids will want to see again? Is the chant bouncy and easy to shout?
+Does it feel different from a template? Fix every problem. Keep the same shape.
+Script: {json.dumps(draft)}
+{KIDS_RULES}
+Reply as {EPISODE_SHAPE}""", HOUSE_RULES, label="Kids Studio", practice_answer=draft)
+        ep = _clean_episode(final, d) or _clean_episode(draft, d)
+        if ep:
+            eps.append(ep)
+            log.append(f"Nana made a new episode (brainstormed, written, reviewed and rewritten): {ep['title']}")
+    else:
+        log.append(f"Kids Studio: no new short today. Episodes come out on {', '.join(d.get('episode_days', []))} so each one gets real time.")
 
     long_ep = None
     long_day = dt.datetime.now(dt.timezone(dt.timedelta(hours=-5))).strftime("%A") == d.get("long_video_day", "Sunday")

@@ -223,7 +223,13 @@
       "videos_per_run": 1,
       "series_name": "Nana and Berry",
       "series_pitch": "Nana, a cheerful, curious banana who loves facts, and Berry, a giggly little strawberry who makes funny guesses, explore one amazing true fact about the world in every episode. Warm, silly, never scary. Ages 4 to 8.",
-      "long_video_day": "Sunday"
+      "long_video_day": "Sunday",
+      "episode_days": [
+        "Tuesday",
+        "Thursday",
+        "Saturday"
+      ],
+      "how_it_works": "3 short episodes a week (each brainstormed, written, reviewed and rewritten) plus a long episode and a compilation every Sunday."
     },
     "ad_studio": {
       "name": "Ad Studio",
@@ -380,7 +386,6 @@
       "trend_scout",
       "ohio_sports",
       "national_sports",
-      "kids_studio",
       "game_studio",
       "problem_hunter",
       "shirt_studio",
