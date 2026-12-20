@@ -1,4 +1,4 @@
-"""Sports stories from ONLY these sources: ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com.
+"""Sports stories from ONLY these sources: ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com, theScore.
 
 - ESPN and MLB.com are read straight from their own RSS feeds.
 - Bleacher Report, NFL.com and NBA.com have no public feed, so they are read through
@@ -20,6 +20,7 @@ ALLOWED = {
     "nfl.com": "NFL.com",
     "nba.com": "NBA.com",
     "mlb.com": "MLB.com",
+    "thescore.com": "theScore",
 }
 ESPN_FEEDS = {
     "nfl": "https://www.espn.com/espn/rss/nfl/news",
@@ -41,7 +42,7 @@ MLB_FEEDS = {
     "guardians": "https://www.mlb.com/guardians/feeds/news/rss.xml",
     "reds": "https://www.mlb.com/reds/feeds/news/rss.xml",
 }
-SITE_SEARCH = ["bleacherreport.com", "nfl.com", "nba.com", "espn.com"]
+SITE_SEARCH = ["bleacherreport.com", "nfl.com", "nba.com", "espn.com", "thescore.com"]
 
 
 def allowed_source(url):

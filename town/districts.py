@@ -260,7 +260,7 @@ def _sports_videos(brain, cfg, memory, key, formats):
     who = (f"You are {d['agent']}, the Ohio sports voice of {cfg.get('creator_name', 'the creator')}: a real Ohio fan, sharp, funny, never generic."
            if ohio else f"You are {d['agent']}, the national sports voice: sharp and original, with an Ohio point of view when it fits.")
     prompt = f"""{who}
-Recent stories, ONLY from ESPN, Bleacher Report, NFL.com, NBA.com and MLB.com (ESPN scoreboard games first, then teams in season, with how many hours ago):
+Recent stories, ONLY from ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com and theScore (ESPN scoreboard games first, then teams in season, with how many hours ago):
 {sports.as_text(items)}
 {("WHAT FANS ARE ARGUING ABOUT TODAY on Reddit (use ONLY for the angle and the question at the end, never as facts):" + chr(10) + chr(10).join(f"- r/{p['sub']}: {p['title']}" for p in pulse[:12])) if pulse else ""}
 {game_note}
@@ -495,7 +495,7 @@ def game_studio(brain, cfg, memory):
     level_lines = "\n".join(f"- {k}: {v}" for k, v in LEVELS.items())
     prompt = f"""You are {d['agent']}, who writes the Daily Sports Quiz for a free sports games website. Players say the old questions were too easy:
 make Medium genuinely tricky and Hard tough.
-Fresh stories, ONLY from ESPN, Bleacher Report, NFL.com, NBA.com and MLB.com (numbered):
+Fresh stories, ONLY from ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com and theScore (numbered):
 {sports.as_text(pool)}
 
 Write {per} questions for EACH level ({per * 3} total):
@@ -807,7 +807,7 @@ def game_day(brain, cfg, memory, games, record_line=""):
     prompt = f"""You are Coach Sauce's game-day producer for Dev (Ohio sports TikTok, 24K followers).
 Ohio games today, from ESPN's scoreboard:
 {glines}
-Recent stories (ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com only):
+Recent stories (ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com, theScore only):
 {sports.as_text(stories_) or "(none)"}
 {record_line}
 

@@ -54,13 +54,14 @@ def main():
         pick = next((p for p in state.get("picks", []) if p.get("game_id") == g["id"]), None)
         prompt = f"""You are Scarlet, Dev's Ohio sports writer. An Ohio game JUST ended. Be first with the reaction.
 Final from ESPN's scoreboard (fact): {g['line']}
-Fresh stories (ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com only):
+Fresh stories (ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com, theScore only):
 {sports.as_text(stories_) or "(none yet: stick to the final score and record)"}
 {f"Dev picked {pick['pick_team']} ({pick['pick_score']}) before the game. That pick was {'RIGHT' if pick.get('result') == 'W' else 'WRONG'}. Mention it: own it if wrong, flex if right." if pick and pick.get('result') else ""}
 {rec}
 Write a 60 to 75 second postgame reaction Dev reads to camera: first line is his gut reaction to the result, then the one stat or moment that decided it,
 then what it means for the season, then a question for the comments. 150 to 190 words, his voice, facts only from above.
-Reply as {{"title": "video title", "film_script": "...", "cards": [{{"type": "card | count | vs | list", "when": "3 to 6 exact words from film_script", "text": "...", "label": ""}}],
+Reply as {{"title": "video title", "film_script": "...", "cards": [{{"type": "card | count | vs | list", "when": "3 to 6 exact words from film_script", "text": "card: short text. count: ONE number like 112. vs: 'NUMBER, NAME ; NUMBER, NAME' like '21, GIANTS ; 13, BROWNS'. list: 'a ; b ; c'", "label": "1-2 words"}}],
+Write more opinion than play-by-play: one or two key moments, then what YOU think it means.
 "captions": {{"tiktok": "caption + 3 to 5 hashtags", "youtube_title": "Shorts title under 70 characters", "instagram": "caption + hashtags", "facebook": "caption"}}}}"""
         out = brain.ask(prompt, districts.HOUSE_RULES, label="Postgame", practice_answer={
             "title": "PRACTICE postgame", "film_script": " ".join(["PRACTICE postgame script, not real."] * 20),

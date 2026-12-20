@@ -125,7 +125,7 @@
       "agent": "Scarlet",
       "videos_per_run": 2,
       "max_age_hours": 30,
-      "sources": "ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com only",
+      "sources": "ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com, theScore only",
       "teams": {
         "buckeyes": {
           "name": "Ohio State Buckeyes",
@@ -215,7 +215,7 @@
       "agent": "Dash",
       "videos_per_run": 1,
       "max_age_hours": 24,
-      "sources": "ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com only"
+      "sources": "ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com, theScore only"
     },
     "kids_studio": {
       "name": "Kids Studio",
