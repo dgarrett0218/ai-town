@@ -71,8 +71,16 @@ def main():
     budget_state = state.get("budget", {})
     allowance, used_before = run_allowance(budget_state, today, afternoon, b["daily_ai_requests"],
                                            b["morning_share"], b["max_requests_per_run"])
-    brain = Brain(os.environ.get("GEMINI_API_KEY", "").strip(), b["models"], b["seconds_between_calls"], allowance, practice)
-    mayor_reserve = 1 if brain.allowance > 1 else 0   # the Mayor always gets the last word
+    lite_budget = {"date": budget_state.get("date"), "used": budget_state.get("used_lite", 0)}
+    lite_allowance, lite_used_before = run_allowance(lite_budget, today, afternoon, b.get("lite_daily_ai_requests", 0),
+                                                     b["morning_share"], b.get("lite_max_requests_per_run", 0))
+    top = b.get("top_models", [])
+    if (state.get("memory", {}).get("top_model_off_until") or "") > today:
+        top = []   # Google said no to the top model recently; don't waste requests asking every run
+    brain = Brain(os.environ.get("GEMINI_API_KEY", "").strip(), b["models"], b["seconds_between_calls"], allowance, practice,
+                  lite_models=b.get("lite_models", []), lite_allowance=lite_allowance, lite_labels=b.get("lite_jobs", []),
+                  top_models=top, top_labels=b.get("top_jobs", []))
+    mayor_reserve = min(2 if top else 1, max(0, brain.allowance - 1))   # the Mayor always gets the last word (2 if trying the top model)
     brain.allowance -= mayor_reserve
     print(f"{run_name.title()} run. AI budget today: {b['daily_ai_requests']}, used before this run: {used_before}, this run may use: {allowance}.")
 
@@ -94,6 +102,7 @@ def main():
     bank_advice = None
     game_plan = None
     quiz = None
+    shirts = []
 
     def step(key, fn, *args):
         name = cfg["districts"][key]["name"]
@@ -144,6 +153,21 @@ def main():
             todays = [{"title": v["title"], "format": v.get("format", ""), "district": v["district"]} for v in videos] + \
                      [{"title": e["title"], "district": "kids_studio"} for e in episodes]
             game_plan = step(key, districts.manager, memory, todays, len(results)) or None
+        elif key == "shirt_studio":
+            shirts = step(key, districts.shirt_studio, memory).get("shirts", [])
+            shirt_dir = ROOT / "docs" / "shirts"
+            for i, sh in enumerate(shirts):
+                try:
+                    from . import shirts as shirt_files
+                    sh["files"] = shirt_files.make_files(sh, shirt_dir, f"{today}-{slug(sh['slogan'])[:40]}")
+                    sh["date"] = today
+                except Exception as e:
+                    log.append(f"Shirt Studio couldn't make the print file for one shirt: {str(e)[:80]}")
+            # keep the last 30 days of print files so the website stays small
+            cutoff = (dt.date.fromisoformat(today) - dt.timedelta(days=30)).isoformat()
+            for f in shirt_dir.glob("*.png") if shirt_dir.exists() else []:
+                if f.name[:10] < cutoff:
+                    f.unlink()
         elif key == "bank":
             report_so_far = {"status": status, "videos": len(videos), "episodes": len(episodes), "practice": practice}
             try:
@@ -241,6 +265,7 @@ def main():
         D["manager"]["name"]: [x for x in [(game_plan or {}).get("tough_love")] + list((game_plan or {}).get("do_today") or []) if isinstance(x, str) and x][:3],
         D["bank"]["name"]: [x for x in [(bank_advice or {}).get("verdict")] + [b.get("item", "") for b in (bank_advice or {}).get("buy_first", []) if isinstance(b, dict)] if x][:3],
         D["game_studio"]["name"]: (["Today's quiz is ready on the games site"] if quiz else []),
+        D.get("shirt_studio", {}).get("name", "Shirt Studio"): [f"Shirt: \"{x['slogan']}\" for {x.get('buyer', 'fans')}" for x in shirts[:3]],
     }
     to_mayor = {k: v for k, v in to_mayor.items() if v}
     state["pitches_to_mayor"] = to_mayor
@@ -275,7 +300,10 @@ def main():
     memory["problems"] = memory["problems"][-80:]
 
     used_today = used_before + brain.requests
-    state["budget"] = {"date": today, "used": used_today, "daily": b["daily_ai_requests"]}
+    state["budget"] = {"date": today, "used": used_today, "daily": b["daily_ai_requests"],
+                       "used_lite": lite_used_before + brain.lite_requests, "daily_lite": b.get("lite_daily_ai_requests", 0)}
+    if brain.top_failed:
+        memory["top_model_off_until"] = (dt.date.fromisoformat(today) + dt.timedelta(days=7)).isoformat()
     totals = state.setdefault("totals", {})
     for k, n in (("videos", len(made)), ("ideas", len(ideas)), ("trends", len(trends)), ("runs", 1),
                  ("ai_calls", brain.requests), ("tokens", brain.tokens)):
@@ -295,6 +323,8 @@ def main():
         state["problems"] = (problems + state.get("problems", []))[:12]
     if bank_advice:
         state["bank"] = bank_advice
+    if shirts:
+        state["shirts"] = (shirts + state.get("shirts", []))[:15]
     if game_plan:
         state["game_plan"] = dict(game_plan, date=today)
     da = cfg.get("doitall", {})
@@ -328,6 +358,7 @@ def main():
     notes += f"\nCaptions, sources and checklists: outputs/{today}/\nAI budget: {used_today} of {b['daily_ai_requests']} used today."
     (OUT / "release_notes.md").write_text(notes)
     print("\n".join(log))
+    print(f"Lite brain: {brain.lite_requests} requests this run. Top brain for the Mayor: {'used' if top and not brain.top_failed else 'not available, used the normal brain'}.")
     print(f"Done: {len(made)} videos, {brain.requests} AI requests this run ({used_today}/{b['daily_ai_requests']} today), $0 spent.")
 
 

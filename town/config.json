@@ -10,7 +10,26 @@
     "morning_share": 0.5,
     "max_requests_per_run": 10,
     "seconds_between_calls": 20,
-    "explain": "daily_ai_requests is the most requests sent to Google per day (Eastern time). The morning run may use only morning_share of it, so the afternoon run always has its half. Every request counts, retries too."
+    "explain": "daily_ai_requests is the most requests sent to Google per day (Eastern time). The morning run may use only morning_share of it, so the afternoon run always has its half. Every request counts, retries too.",
+    "lite_models": [
+      "gemini-flash-lite-latest"
+    ],
+    "lite_jobs": [
+      "Trend Scout",
+      "Ad Studio",
+      "Bank",
+      "Game Studio",
+      "Shirt Studio"
+    ],
+    "lite_daily_ai_requests": 20,
+    "lite_max_requests_per_run": 10,
+    "top_models": [
+      "gemini-pro-latest"
+    ],
+    "top_jobs": [
+      "Mayor"
+    ],
+    "note_levels": "lite = cheap model for simple jobs (own daily budget). main = most districts. top = strongest model for the Mayor; if Google's free tier says no, the Mayor uses the main model and the town stops asking for 7 days."
   },
   "kids_voices": {
     "Nana": {
@@ -260,6 +279,12 @@
     "mayor": {
       "name": "Town Hall",
       "agent": "Mayor"
+    },
+    "shirt_studio": {
+      "name": "Shirt Studio",
+      "agent": "Stitch",
+      "how_it_works": "Designs 3 shirts a day and makes print-ready files. You list them on Etsy through Printify or Printful (free): they print and ship only when someone orders, so it costs $0 up front.",
+      "blocked_words_note": "Designs that mention a team, player, league, school or brand are thrown out automatically (trademark risk)."
     }
   },
   "creator_name": "Dev (DevGot2MuchSauce)",
@@ -281,6 +306,7 @@
       "kids_studio",
       "game_studio",
       "problem_hunter",
+      "shirt_studio",
       "mayor"
     ],
     "explain": "Districts run in this order; if the AI budget runs out, the ones at the end rest until the next run. The Mayor always gets a briefing (without AI if needed)."

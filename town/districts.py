@@ -3,6 +3,7 @@ what it made plus lines for the town's activity log."""
 import datetime as dt
 import os
 import random
+import re
 
 from . import news, sports
 
@@ -608,3 +609,50 @@ Reply as {{"headline": "one line", "picks": [{{"district": "district name", "pit
              "do_today": [x for x in (out.get("do_today") or []) if isinstance(x, str)][:3],
              "next_level": _str(out.get("next_level")), "note": _str(out.get("note"))}
     return clean, [f"Mayor: {clean['headline']}"] + [f"Mayor's pick #{i + 1} ({p['district']}): {p['pitch']}" for i, p in enumerate(picks)]
+
+
+# ---------------------------------------------------------------- Shirt Studio
+SHIRT_BLOCKED = ["buckeye", "ohio state", "osu", "browns", "cavs", "cavaliers", "bengals", "guardians", "reds",
+                 "blue jackets", "crew sc", "dawg pound", "who dey", "nfl", "nba", "mlb", "nhl", "ncaa", "big ten",
+                 "michigan", "wolverine", "the ohio", "lebron", "burrow", "mahomes", "kelce", "swift", "disney", "marvel", "nike"]
+
+
+def _shirt_ok(design):
+    text = " ".join(str(design.get(k, "")) for k in ("slogan", "title", "art", "tags")).lower()
+    return not any(re.search(r"\b" + re.escape(w) + r"\b", text) for w in SHIRT_BLOCKED)
+
+
+def shirt_studio(brain, cfg, memory):
+    """Designs print-on-demand shirts (Etsy + Printify/Printful: no money up front)."""
+    d = cfg["districts"]["shirt_studio"]
+    month = dt.date.today().strftime("%B")
+    prompt = f"""You are {d['agent']}, head of the Shirt Studio. Design 3 print-on-demand shirts to sell on Etsy.
+Buyers: Ohio sports fans, Ohio people, and parents. Month: {month} (think about the season, holidays and what fans are feeling).
+Shirts that sell: short, funny or proud sayings in big bold text; 2 to 7 words; something people say out loud.
+HARD RULES (trademarks, or Etsy removes the shirt and can close the shop):
+- NO team names, nicknames, logos, mascots, colors-as-a-team-reference, chants, players, leagues or schools.
+- Use only general Ohio and general sports words (Ohio, Columbus, Cleveland, Cincinnati, football Saturdays, tailgate, sports dad...).
+- Nothing about real people. Nothing copied from songs, movies or brands.
+Already designed (don't repeat): {', '.join(memory.get('shirts_done', [])[-40:]) or 'none yet'}
+Reply as {{"shirts": [{{"slogan": "the exact words on the shirt", "line2": "optional small second line or empty", "style": "bold | retro | handwritten",
+"art": "a simple graphic idea (no logos)", "buyer": "who buys it", "title": "Etsy title, under 140 characters",
+"tags": ["13 Etsy tags, each under 20 characters"], "price": "suggested price like $24.99", "why": "one sentence on why it sells"}}]}}"""
+    out = brain.ask(prompt, HOUSE_RULES, label="Shirt Studio", practice_answer={"shirts": [
+        {"slogan": "PRACTICE: Sundays Are For Yelling At The TV", "line2": "Ohio", "style": "bold", "art": "a small TV with lightning bolts",
+         "buyer": "Ohio sports dads", "title": "PRACTICE shirt title", "tags": ["ohio shirt", "sports dad"], "price": "$24.99", "why": "Practice sample."}]})
+    shirts, dropped = [], 0
+    for sh in out.get("shirts", []):
+        if not isinstance(sh, dict) or not _str(sh.get("slogan")):
+            continue
+        if not _shirt_ok(sh):
+            dropped += 1
+            continue
+        sh["tags"] = [str(t)[:20] for t in (sh.get("tags") or []) if isinstance(t, str)][:13]
+        shirts.append({k: sh.get(k) for k in ("slogan", "line2", "style", "art", "buyer", "title", "tags", "price", "why")})
+    shirts = shirts[:3]
+    memory.setdefault("shirts_done", []).extend(s_["slogan"] for s_ in shirts)
+    memory["shirts_done"] = memory["shirts_done"][-80:]
+    lines = [f"Shirt Studio designed: {s_['slogan']}" for s_ in shirts]
+    if dropped:
+        lines.append(f"Shirt Studio threw out {dropped} design(s) that used a team, player or brand name (trademark risk).")
+    return {"shirts": shirts}, lines

@@ -62,6 +62,22 @@ At **https://dgarrett0218.github.io/ai-town/games/**:
 
 Each district does only its own job and hands the Mayor its **best 3 finds**. The Mayor walks the town, compares everything and picks the **top 3 that matter most today** (most likely to make money soon, for the least cost). You see his picks at the top of the Today tab.
 
+## Shirt Studio (Etsy shirts, $0 up front)
+
+Every afternoon the Shirt Studio designs 3 shirts for Ohio sports fans and makes print-ready files (4500 x 5400, transparent), one for light shirts and one for dark shirts. Find them in the **Shirts** tab of your town.
+
+1. Make a free **Printify** (or Printful) account and connect it to a free **Etsy** shop (Etsy charges about $0.20 per listing).
+2. In Printify, pick a shirt, upload the print file, paste the Etsy title and tags from the Shirts tab, and publish.
+3. Printify prints and ships only when someone buys, so you never pay up front.
+
+**Trademark rule:** designs that mention a team, player, league, school or brand are thrown out automatically. Never add a logo yourself.
+
+## Three brains
+
+- **Lite** (gemini-flash-lite) does the simple jobs: Trend Scout, Ad Studio, Bank, Game Studio and Shirt Studio. It has its own daily budget, so it doesn't eat the main one.
+- **Main** (gemini-flash) does everything else.
+- **Top** (gemini-pro) is tried for the Mayor's final picks. If Google's free tier says no, the Mayor uses the main brain and the town waits 7 days before trying again.
+
 ## Mr. Do-It-All (your middleman business)
 
 **Customers:** they call or text your business number, or scan the QR code on your card. It opens **https://dgarrett0218.github.io/ai-town/doitall/**, where they describe the job and send it to you.

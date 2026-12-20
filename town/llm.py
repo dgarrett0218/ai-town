@@ -24,8 +24,20 @@ class OutOfRequests(Exception):
 
 
 class Brain:
-    def __init__(self, key, models, seconds_between_calls, allowance, practice=False):
+    """Three levels of brain:
+      - lite: the cheap, fast model for simple jobs (its own daily budget, so it never eats the main one)
+      - main: the normal model for most districts
+      - top:  the strongest model, for the Mayor's final decision (falls back to main if Google says no)"""
+    def __init__(self, key, models, seconds_between_calls, allowance, practice=False,
+                 lite_models=None, lite_allowance=0, lite_labels=(), top_models=None, top_labels=()):
         self.key = key
+        self.lite_models = list(lite_models or [])
+        self.lite_allowance = max(0, int(lite_allowance))
+        self.lite_requests = 0
+        self.lite_labels = set(lite_labels)
+        self.top_models = list(top_models or [])
+        self.top_labels = set(top_labels)
+        self.top_failed = False
         self.practice = practice or not key
         self.models = list(models)
         self.gap = seconds_between_calls
@@ -39,21 +51,30 @@ class Brain:
     def left(self):
         return self.allowance - self.requests
 
-    def _spend(self):
+    def _spend(self, lite=False):
+        if lite:
+            if self.lite_requests >= self.lite_allowance:
+                raise OutOfRequests("this run's share of today's lite AI budget is used up")
+            self.lite_requests += 1
+            return
         if self.requests >= self.allowance:
             raise OutOfRequests("this run's share of today's AI budget is used up")
         self.requests += 1
 
     def ask(self, prompt, system="", practice_answer=None, label=""):
         """Ask for a JSON answer. Returns a dict."""
-        if self.quota_hit:
+        lite = label in self.lite_labels and self.lite_models and self.lite_requests < self.lite_allowance
+        top = label in self.top_labels and self.top_models and not self.top_failed
+        if self.quota_hit and not lite:
             raise OutOfRequests("Google's free limit was reached earlier this run")
         if self.practice:
-            self._spend()
+            self._spend(lite)
             self.calls += 1
             self.tokens += 1500
-            print(f"  AI request {self.requests}/{self.allowance} (practice) {label}", flush=True)
+            tag = f"lite {self.lite_requests}/{self.lite_allowance}" if lite else f"{self.requests}/{self.allowance}"
+            print(f"  AI request {tag} (practice{', top model' if top else ''}) {label}", flush=True)
             return practice_answer
+        models = self.lite_models if lite else (self.top_models + self.models if top else self.models)
 
         body = {
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
@@ -63,20 +84,26 @@ class Brain:
             body["systemInstruction"] = {"parts": [{"text": system}]}
 
         last_error = "no models configured"
-        for model in self.models:
+        for model in models:
             for attempt in range(2):
                 wait = self.gap - (time.time() - self._last)
                 if wait > 0:
                     time.sleep(wait)
-                self._spend()
+                self._spend(lite)
                 self._last = time.time()
-                print(f"  AI request {self.requests}/{self.allowance} {label} ({model})", flush=True)
+                tag = f"lite {self.lite_requests}/{self.lite_allowance}" if lite else f"{self.requests}/{self.allowance}"
+                print(f"  AI request {tag} {label} ({model})", flush=True)
                 try:
                     r = requests.post(API.format(model=model), json=body, timeout=90,
                                       headers={"x-goog-api-key": self.key, "Content-Type": "application/json"})
                 except requests.RequestException as e:
                     last_error = f"network problem: {e}"
                     continue
+                if model in self.top_models and r.status_code != 200:
+                    self.top_failed = True
+                    last_error = f"{model}: top model not available on the free tier ({r.status_code})"
+                    print(f"  {last_error}; using the normal model", flush=True)
+                    break
                 if r.status_code == 429:
                     last_error = f"{model}: Google's free limit reached"
                     if "PerMinute" in r.text and attempt == 0:
@@ -102,7 +129,7 @@ class Brain:
                 except (KeyError, IndexError, ValueError) as e:
                     last_error = f"{model}: unreadable answer ({e})"
                     continue
-        if "free limit" in last_error:
+        if "free limit" in last_error and not lite:
             self.quota_hit = True
             raise OutOfRequests(last_error)
         raise RuntimeError(last_error)
