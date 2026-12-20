@@ -90,7 +90,11 @@ def trend_scout(brain, cfg, memory):
     if platform:
         lines += ["", "THIS WEEK'S TIKTOK / YOUTUBE PLATFORM NEWS (P#):"]
         lines += [f"P{i+1}. {x['title']} ({x['source'] or 'news'})" for i, x in enumerate(platform)]
+    now = dt.datetime.now(dt.timezone.utc).astimezone(dt.timezone(dt.timedelta(hours=-5)))
+    finals = [g["line"] for g in (cfg.get("_games") or []) if g.get("status") in ("final", "live", "today")]
     prompt = f"""You are {d['agent']}, the Trend Scout. Your ONLY job: find what's hot right now that Dev can post about TODAY.
+Right now it is {now:%A %B %d, %I:%M %p} Eastern. Never suggest posting "before" something that already happened.
+{("Ohio games from ESPN (already played or today): " + "; ".join(finals)) if finals else ""}
 Dev: Ohio sports content creator (Browns, Bengals, Cavs, Guardians, Reds, Blue Jackets, Buckeyes), dad of 3, TikTok @devgot2muchsauce.
 {chr(10).join(lines)}
 
