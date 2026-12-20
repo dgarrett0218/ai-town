@@ -552,14 +552,14 @@ What happened in the town this run: {report}
 Recent activity: {log[-15:]}
 What the creator's real results say: {_lessons(cfg)}
 
-Look for real bottlenecks: districts that were 'resting' (out of AI budget), placeholder footage (no Pexels key),
+Look for real bottlenecks: districts that were 'resting' (out of AI budget), placeholder footage (no Pixabay or Pexels key),
 videos that can't be monetized, things the creator keeps doing by hand. Be honest and frugal; never invent prices beyond the catalog,
 and say "check the current price". Don't suggest anything that isn't clearly worth it.
 Reply as {{"free_now": ["up to 3 free upgrades to do right now"],
 "buy_first": [{{"item": "...", "cost": "...", "why": "the specific problem it solves in this town", "pays_off_when": "what has to be true for it to be worth it"}}],
 "verdict": "one sentence: spend now or keep saving, and why"}}"""
     out = brain.ask(prompt, HOUSE_RULES, label="Bank", practice_answer={
-        "free_now": ["Add your free Pexels key so kids episodes get real footage.", "Record one voiceover yourself to test how it feels.", "Add YouTube Audio Library music to the AI Editor's music folder."],
+        "free_now": ["Add your free Pixabay key so videos get real background footage.", "Record one voiceover yourself to test how it feels.", "Add YouTube Audio Library music to the AI Editor's music folder."],
         "buy_first": [
             {"item": "Gemini API paid tier", "cost": "pay per use (check the current price)", "why": "If districts keep resting from the free limit, this keeps the town making videos.", "pays_off_when": "The town hits the free limit most days."},
             {"item": "Suno Pro", "cost": "about $10/month (check the current price)", "why": "Lets Nana and Berry have songs you're allowed to monetize.", "pays_off_when": "The kids channel is getting steady views."}],
@@ -581,7 +581,7 @@ Reply as {{"headline": "one line", "do_today": ["up to 3 specific things the cre
 "next_level": "one concrete way to beat the best result so far next time", "note": "one sentence on what the town will try next"}}"""
     out = brain.ask(prompt, HOUSE_RULES, label="Mayor", practice_answer={
         "headline": "Practice run finished: every district works.",
-        "do_today": ["Add your Gemini key on GitHub so the town can make real videos.", "Add your free Pexels key so kids episodes get real footage.", "Press Run workflow to wake the town up."],
+        "do_today": ["Add your Gemini key on GitHub so the town can make real videos.", "Add your free Pixabay key so videos get real background footage.", "Press Run workflow to wake the town up."],
         "next_level": "Post your first videos and record their views in results.csv so the town can learn what works.",
         "note": "On a real run, this briefing tells you which videos to post first.",
     })
