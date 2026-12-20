@@ -42,13 +42,13 @@
   "kids_voices": {
     "Nana": {
       "voice": "en-US-AnaNeural",
-      "rate": "+5%",
+      "rate": "+0%",
       "pitch": "+0Hz"
     },
     "Berry": {
-      "voice": "en-US-JennyNeural",
+      "voice": "en-US-AnaNeural",
       "rate": "+12%",
-      "pitch": "+30Hz"
+      "pitch": "+25Hz"
     },
     "Narrator": {
       "voice": "en-US-AriaNeural",
