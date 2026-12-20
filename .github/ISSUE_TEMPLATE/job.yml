@@ -1,0 +1,38 @@
+name: New Do-It-All job
+description: Mr. Do-It-All finds 3 options (Budget, Best Value, Premium). No customer names, phone numbers or street addresses.
+title: "Job: "
+labels: ["job"]
+body:
+  - type: markdown
+    attributes:
+      value: "**Privacy:** this page is public. Only the service, neighborhood and job details. Never the customer's name, phone number or street address."
+  - type: dropdown
+    id: service
+    attributes:
+      label: Service needed
+      options: [Plumbing, Lawn mowing, Leaf raking, Snow removal, Roofing, Gutters, Handyman, Electrical, Painting, Moving help, Cleaning, Other]
+    validations:
+      required: true
+  - type: input
+    id: hood
+    attributes:
+      label: Neighborhood
+      placeholder: "e.g. Clintonville"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What needs doing?
+    validations:
+      required: true
+  - type: dropdown
+    id: when
+    attributes:
+      label: When?
+      options: [As soon as possible, This week, Next week or later, Just getting prices]
+  - type: dropdown
+    id: budget
+    attributes:
+      label: Customer's budget feel
+      options: [Not sure, Cheapest that works, Best value, Wants the best]
