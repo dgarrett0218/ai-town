@@ -54,38 +54,93 @@
   ],
   "kids_episodes": [
    "otters",
-   "honey"
-  ]
+   "honey",
+   "flamingos",
+   "cows"
+  ],
+  "covered_links": [
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYnNHVjB6VS04bUtxQVVRVUlFOVltQXlLd2RWbzRfdklIcWhPbk1SMlNCb29RQjJmbHpxdmNBbHp1ek9tSEJCUjZjU245eXNVRUZPTjlFT1hNUDA?oc=5",
+   "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWmRuWG1ET2Jva0tKcUVUWWRUdW1DV1NJb3M4VWZaeW9ZQXNJdW1HYmpsNjZXbnZrTzR1NFhfTWRRZWFUdk1jYjFENDF3aFdlQUU2cWVnVFlEYWdRLXN6NXFuakdFVmlhdXZTeVR6QlZkMTEzWXoxb0ZUR0g2QTZZbG5lVWFhNU4tTGVpdUFhSzRIUFE?oc=5",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbTlaa0lmaFV2WWhFUXBBU0Zya3FXTk1BY3lhSlNXdDN4V0pkNVZVWFpMZ0UtOGV1UHBiNFpiTVNnWmJFN0FyTHFRQXhrem5pU1JPcjIweUk1S1lZdUMzLUs0WjB3N19kWkJsWmNwUXBBM1pEX1RaRHZKT2dJcFFfSWtIa3liLVZtMUI5WQ?oc=5",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRjdYaWRuRzltaVBxVFB5bWVnOTdVT1QwaTJFLWxVUlllZ0o4WHA5Mm5CaUs0R1VGRnIzNWNWYzBEaHM2Tk1fUEZ6Q2RjdmpvbExacFNERmxHSE5FNVdiMU5acjM5UGNTaFdpU19QRWdNdW43M2haSUI1QUFnWlVoSlhRY2xxMVJxTVpNYWFn?oc=5",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxORVhCOGpVSzkzcVVUaVkyelk5b1R0T0huUkVUWF93ZmZIb1k0X1NVSnZ6c1QtOTlUWGJ2Y25GdS15ZkdvWXlhU3lUQUJ3QkZpTlBaeUZsYjlrc2t1LU9wVjF5TmlmMnIxSEhPM195dWZad0FYS1pWb0RtRl9qRWJTekJRcUdOVjBPMTZyQ1RpMFBzVV9N?oc=5",
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xMks3NTdBYXpTdjlYOWFoaU9BZmFXTzVUSXBLTTEwejRpTmNXa2ZSeWt4TmhIbzhrV2ZKd0c4b2RjTldvRVlDYUNQellaSmppd0s4b0M0Z2h2MHpFdjc3cUx3?oc=5",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdVZtSFRBd1diRWd1bFg3cHkwT09oa2lKVmY5ekpuTkNVLWpINEs4cWwwS3lPbUZFRUY1UVZ6a3N3SG9jTlNRRUJWaVN0VHJkZmNTMm9zREdPQktkLWFKbkVaMDNjYlB1d2pkM2tkVEdXcXJ2bXh4NGU3amw2RlBlWEppVzNPVV9WUW9sN0lQbHVMR1Rn?oc=5"
+  ],
+  "manager_last": {
+   "must_do": [
+    "Record and post the Cavs hot take video using your own voice and game stats written on a handheld whiteboard.",
+    "Clear out and review your 11 unposted drafts: delete what is stale, polish the best one, and log the status.",
+    "Schedule a 30-minute safe watch-along LIVE for tonight with your camera front-facing only, zero TV or game audio in the room, and chat on screen."
+   ],
+   "results_count": 0,
+   "days_quiet": 1
+  },
+  "covered_titles": [
+   "The Columbus Blue Jackets Just Won a 6-5 Wild One",
+   "The Cavs Giving Up 118 to Detroit Should Sound Alarms",
+   "The Lions' Secret Deciding Factor on Sunday Night"
+  ],
+  "recent_formats": [
+   "by_the_numbers",
+   "hot_take",
+   "nobody_talking"
+  ],
+  "pitched": [
+   "The State House Restaurant",
+   "Westside Pancake Company"
+  ],
+  "problems": []
  },
  "totals": {
-  "videos": 5,
+  "videos": 12,
   "ideas": 5,
   "trends": 3,
-  "runs": 1,
-  "ai_calls": 7,
-  "tokens": 13183
+  "runs": 2,
+  "ai_calls": 17,
+  "tokens": 34595
  },
  "last_run": {
-  "at": "2026-12-20T04:24:00+00:00",
-  "calls": 7,
-  "tokens": 13183,
+  "at": "2026-12-20T12:51:39+00:00",
+  "run": "morning",
+  "requests": 10,
+  "allowance": 10,
+  "used_today": 10,
+  "tokens": 21412,
   "practice": false,
   "status": {
-   "trend_scout": "worked",
-   "idea_lab": "worked",
    "ohio_sports": "worked",
+   "kids_studio": "worked",
    "national_sports": "worked",
-   "kids_studio": "worked"
+   "manager": "worked",
+   "ad_studio": "worked",
+   "trend_scout": "resting",
+   "idea_lab": "resting",
+   "bank": "resting"
   }
  },
  "briefing": {
-  "headline": "AI Town had a massive run across all five districts!",
-  "do_today": [
-   "Post the Bucknuts Put Up a Fight Against Kansas! video first",
-   "Launch the Ohio Sports Substack Newsletter",
-   "Draft a pitch for Direct Ohio Small Business Video Sponsorships"
+  "headline": "7 new videos this morning.",
+  "do_today": [],
+  "picks": [
+   {
+    "district": "Ohio Sports Arena",
+    "pitch": "The Columbus Blue Jackets Just Won a 6-5 Wild One",
+    "why": "Top find from this district (picked without AI to save budget)."
+   },
+   {
+    "district": "National Sports Desk",
+    "pitch": "The Lions' Secret Deciding Factor on Sunday Night",
+    "why": "Top find from this district (picked without AI to save budget)."
+   },
+   {
+    "district": "Kids Studio",
+    "pitch": "Nana and Berry: Why Are Flamingos Pink?",
+    "why": "Top find from this district (picked without AI to save budget)."
+   }
   ],
-  "note": "The town will try focusing even deeper on YouTube Shorts originality and higher monetization strategies next."
+  "next_level": "",
+  "note": "The Mayor rested to save AI budget; this briefing was written without AI."
  },
  "ideas": [
   {
@@ -153,6 +208,190 @@
   }
  ],
  "videos": [
+  {
+   "title": "The Columbus Blue Jackets Just Won a 6-5 Wild One",
+   "district": "ohio_sports",
+   "format": "by_the_numbers",
+   "team": "blue_jackets",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-3/2026-12-20-morning-the-columbus-blue-jackets-just-won-a-6-5-wild-one.mp4",
+   "seconds": 29.0,
+   "caption": "The Blue Jackets hold on for a wild 6-5 victory against the Kings behind goals from Mateychuk and Coyle. Are high-scoring shootouts like this sustainable for Columbus?",
+   "hashtags": [
+    "CBJ",
+    "BlueJackets",
+    "NHL",
+    "ColumbusBlueJackets",
+    "HockeyTwitter",
+    "OhioSports"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYnNHVjB6VS04bUtxQVVRVUlFOVltQXlLd2RWbzRfdklIcWhPbk1SMlNCb29RQjJmbHpxdmNBbHp1ek9tSEJCUjZjU245eXNVRUZPTjlFT1hNUDA?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWmRuWG1ET2Jva0tKcUVUWWRUdW1DV1NJb3M4VWZaeW9ZQXNJdW1HYmpsNjZXbnZrTzR1NFhfTWRRZWFUdk1jYjFENDF3aFdlQUU2cWVnVFlEYWdRLXN6NXFuakdFVmlhdXZTeVR6QlZkMTEzWXoxb0ZUR0g2QTZZbG5lVWFhNU4tTGVpdUFhSzRIUFE?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbTlaa0lmaFV2WWhFUXBBU0Zya3FXTk1BY3lhSlNXdDN4V0pkNVZVWFpMZ0UtOGV1UHBiNFpiTVNnWmJFN0FyTHFRQXhrem5pU1JPcjIweUk1S1lZdUMzLUs0WjB3N19kWkJsWmNwUXBBM1pEX1RaRHZKT2dJcFFfSWtIa3liLVZtMUI5WQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRjdYaWRuRzltaVBxVFB5bWVnOTdVT1QwaTJFLWxVUlllZ0o4WHA5Mm5CaUs0R1VGRnIzNWNWYzBEaHM2Tk1fUEZ6Q2RjdmpvbExacFNERmxHSE5FNVdiMU5acjM5UGNTaFdpU19QRWdNdW43M2haSUI1QUFnWlVoSlhRY2xxMVJxTVpNYWFn?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxORVhCOGpVSzkzcVVUaVkyelk5b1R0T0huUkVUWF93ZmZIb1k0X1NVSnZ6c1QtOTlUWGJ2Y25GdS15ZkdvWXlhU3lUQUJ3QkZpTlBaeUZsYjlrc2t1LU9wVjF5TmlmMnIxSEhPM195dWZad0FYS1pWb0RtRl9qRWJTekJRcUdOVjBPMTZyQ1RpMFBzVV9N?oc=5"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-20",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "The Cavs Giving Up 118 to Detroit Should Sound Alarms",
+   "district": "ohio_sports",
+   "format": "hot_take",
+   "team": "cavaliers",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-3/2026-12-20-morning-the-cavs-giving-up-118-to-detroit-should-sound-ala.mp4",
+   "seconds": 32.5,
+   "caption": "Detroit took down Cleveland 118 to 109. Are you brushing this off as just an off night, or is there real reason to worry about the Cavs?",
+   "hashtags": [
+    "Cavs",
+    "ClevelandCavaliers",
+    "NBA",
+    "LetEmKnow",
+    "DetroitPistons",
+    "CavsNation"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xMks3NTdBYXpTdjlYOWFoaU9BZmFXTzVUSXBLTTEwejRpTmNXa2ZSeWt4TmhIbzhrV2ZKd0c4b2RjTldvRVlDYUNQellaSmppd0s4b0M0Z2h2MHpFdjc3cUx3?oc=5"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-20",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "The Lions' Secret Deciding Factor on Sunday Night",
+   "district": "national_sports",
+   "format": "nobody_talking",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-3/2026-12-20-morning-the-lions-secret-deciding-factor-on-sunday-night.mp4",
+   "seconds": 32.5,
+   "caption": "Detroit is expected to start Chris Hubbard at left tackle against Minnesota on Sunday Night Football. Can the line hold up under the lights?",
+   "hashtags": [
+    "NFL",
+    "Lions",
+    "Vikings",
+    "SundayNightFootball",
+    "DetroitLions",
+    "NFLFootball"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdVZtSFRBd1diRWd1bFg3cHkwT09oa2lKVmY5ekpuTkNVLWpINEs4cWwwS3lPbUZFRUY1UVZ6a3N3SG9jTlNRRUJWaVN0VHJkZmNTMm9zREdPQktkLWFKbkVaMDNjYlB1d2pkM2tkVEdXcXJ2bXh4NGU3amw2RlBlWEppVzNPVV9WUW9sN0lQbHVMR1Rn?oc=5"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-20",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Downtown Columbus Gets Elevated Ohio Food",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-3/2026-12-20-morning-sample-ad-downtown-columbus-gets-elevated-ohio-food.mp4",
+   "seconds": 24.0,
+   "caption": "Downtown Columbus just welcomed The State House Restaurant, featuring elevated Ohio dining. Who are you taking with you for dinner?",
+   "hashtags": [
+    "ColumbusFood",
+    "DowntownColumbus",
+    "OhioEats",
+    "ColumbusDining",
+    "OhioFoodie",
+    "CbusFoodscene"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX0EtZlRBSE8tcWxVV0Q4aFdmdEd5ZFZoOTJVdjJUZ0ticm91NC0zMFZZZkRVeUJ6dlhYcC1MTVdRU2hIdmVLUExxYjBpMU5JRU53ZUkzSk9EUTY4dndpY0h5YzJpd0drWHJxUTVoQWlSN1JIbUdGY2NvYXpVNXVUeUx4Rno2anZhNDNfYkdyZ21vd0F6TWNPRlo3Tl9rVHpJYmNxMWdLcEMxYjRsQjA5aUtPclFNRTAyM3FYRGV3?oc=5"
+   ],
+   "source_names": [
+    "The Columbus Dispatch"
+   ],
+   "date": "2026-12-20",
+   "run": "morning",
+   "business": "The State House Restaurant",
+   "pitch": "Hi there! Loved seeing the news about The State House Restaurant bringing elevated Ohio food to Downtown Columbus. I put together a quick sample vertical video ad for your page to celebrate the launch. I help Ohio spots reach local customers on Instagram and TikTok\u2014my starter package is 3 videos for $150, or $400 for 8 monthly videos. Would love to send the free clip over if you're interested!"
+  },
+  {
+   "title": "Sandusky Breakfast Tradition Lands in Avon",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-3/2026-12-20-morning-sample-ad-sandusky-breakfast-tradition-lands-in-avon.mp4",
+   "seconds": 25.0,
+   "caption": "Westside Pancake Company brings decades of Sandusky breakfast tradition straight to Avon in Lorain County. Are you planning a pancake run this weekend?",
+   "hashtags": [
+    "AvonOhio",
+    "LorainCounty",
+    "OhioBreakfast",
+    "ClevelandFood",
+    "PancakeLovers",
+    "OhioEats"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRm52X0NsX1pjUHVtMlR3ZHlEcE9tVFFsb3BOU05lWVFNN25FWkdWU01aU1ZSU2pNNV92OW5GaHBEYWpQNVY5enZleHlqbl9BU01MeDFYV2F6VEtPSjJFcW53bmttWWNxSHYwLTVFbEYtRldfRWduaEc1RWY5LXRGOURDZWFaSUhvRmNmVUVQaGxyaHdFREtMWFJyUHdPbHZVYkhhdWkxQVUtYUxrRDdQdFVwZHRQQ0FLQjFkNGtzMjRBYzFYaTBraUMwdUdiV3AyWFpRUFJQb0RIbUJMLURkbDdaZ0pQUFpT?oc=5"
+   ],
+   "source_names": [
+    "Cleveland.com"
+   ],
+   "date": "2026-12-20",
+   "run": "morning",
+   "business": "Westside Pancake Company",
+   "pitch": "Hi! Huge congratulations on opening Westside Pancake Company in Avon and bringing that classic Sandusky breakfast tradition to Lorain County. I made a free sample vertical video ad to help welcome you to the community. I create short-form videos for local Ohio businesses\u2014starter packages are $150 for 3 videos, or $400 for 8 monthly ads. Let me know if you would like me to send the sample video your way!"
+  },
+  {
+   "title": "Nana and Berry: Why Are Flamingos Pink?",
+   "district": "kids_studio",
+   "format": "kids_short",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-3/2026-12-20-morning-nana-and-berry-why-are-flamingos-pink-short.mp4",
+   "seconds": 48.0,
+   "caption": "Nana and Berry discover why baby flamingos are gray and how flamingos get their famous pink feathers!",
+   "hashtags": [
+    "nanaandberry",
+    "kidslearning",
+    "animalfacts",
+    "flamingos",
+    "preschoollearning",
+    "funfactsforstudy"
+   ],
+   "sources": [],
+   "fact_check": "Flamingos are born with gray or white feathers. They turn pink over time because their diet contains natural carotenoid pigments from eating algae and small crustaceans like brine shrimp.",
+   "date": "2026-12-20",
+   "run": "morning",
+   "footage": [
+    "Pixabay"
+   ]
+  },
+  {
+   "title": "Nana and Berry: Cows Have Best Friends! (full episode)",
+   "district": "kids_studio",
+   "format": "kids_long",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-3/2026-12-20-morning-nana-and-berry-cows-have-best-friends-full-episode.mp4",
+   "seconds": 179.6,
+   "caption": "Join Nana and Berry on a heartwarming farm adventure to discover that cows have best friends.",
+   "hashtags": [
+    "kids",
+    "cows",
+    "nature",
+    "animals",
+    "learning"
+   ],
+   "sources": [],
+   "fact_check": "Cows have best friends and get stressed when they are separated from them, which is a proven scientific fact about farm animal behavior.",
+   "date": "2026-12-20",
+   "run": "morning",
+   "footage": [
+    "Pixabay"
+   ]
+  },
   {
    "title": "Bucknuts Put Up a Fight Against Kansas!",
    "district": "ohio_sports",
@@ -251,6 +490,54 @@
  ],
  "log": [
   {
+   "at": "2026-12-20T12:51:39+00:00",
+   "text": "Scarlet wrote (by the numbers): The Columbus Blue Jackets Just Won a 6-5 Wild One"
+  },
+  {
+   "at": "2026-12-20T12:51:39+00:00",
+   "text": "Scarlet wrote (hot take): The Cavs Giving Up 118 to Detroit Should Sound Alarms"
+  },
+  {
+   "at": "2026-12-20T12:51:39+00:00",
+   "text": "Nana made an episode: Nana and Berry: Why Are Flamingos Pink?"
+  },
+  {
+   "at": "2026-12-20T12:51:39+00:00",
+   "text": "Nana made this week's long episode: Nana and Berry: Cows Have Best Friends!"
+  },
+  {
+   "at": "2026-12-20T12:51:39+00:00",
+   "text": "Dash wrote (nobody talking): The Lions' Secret Deciding Factor on Sunday Night"
+  },
+  {
+   "at": "2026-12-20T12:51:39+00:00",
+   "text": "Coach Sauce: You have 11 drafts sitting in the vault and zero logged numbers yesterday\u2014talent does not cash out until you hit publish."
+  },
+  {
+   "at": "2026-12-20T12:51:39+00:00",
+   "text": "Maddie made a sample ad for The State House Restaurant"
+  },
+  {
+   "at": "2026-12-20T12:51:39+00:00",
+   "text": "Maddie made a sample ad for Westside Pancake Company"
+  },
+  {
+   "at": "2026-12-20T12:51:39+00:00",
+   "text": "Trend Scout is resting: this run's share of today's AI budget is used up. Back next run."
+  },
+  {
+   "at": "2026-12-20T12:51:39+00:00",
+   "text": "Idea Lab is resting: this run's share of today's AI budget is used up. Back next run."
+  },
+  {
+   "at": "2026-12-20T12:51:39+00:00",
+   "text": "Bank is resting: this run's share of today's AI budget is used up."
+  },
+  {
+   "at": "2026-12-20T12:51:39+00:00",
+   "text": "Mayor: 7 new videos this morning. (written without AI to save budget)"
+  },
+  {
    "at": "2026-12-20T04:24:00+00:00",
    "text": "Scout spotted: YouTube Shorts Originality Focus"
   },
@@ -291,5 +578,93 @@
    "text": "Mayor: AI Town had a massive run across all five districts!"
   }
  ],
- "spent_dollars": 0
+ "spent_dollars": 0,
+ "pitches_to_mayor": {
+  "Ohio Sports Arena": [
+   "The Columbus Blue Jackets Just Won a 6-5 Wild One",
+   "The Cavs Giving Up 118 to Detroit Should Sound Alarms"
+  ],
+  "National Sports Desk": [
+   "The Lions' Secret Deciding Factor on Sunday Night"
+  ],
+  "Kids Studio": [
+   "Nana and Berry: Why Are Flamingos Pink?",
+   "Nana and Berry: Cows Have Best Friends! (full episode)"
+  ],
+  "Ad Studio": [
+   "The State House Restaurant",
+   "Westside Pancake Company"
+  ],
+  "Manager": [
+   "You have 11 drafts sitting in the vault and zero logged numbers yesterday\u2014talent does not cash out until you hit publish."
+  ]
+ },
+ "budget": {
+  "date": "2026-12-20",
+  "used": 10,
+  "daily": 20
+ },
+ "coach": {
+  "lessons": "No results recorded yet: try strong, original angles. The creator will record views in results.csv.",
+  "best": null,
+  "results_recorded": 0,
+  "matched": 0,
+  "format_avg": {}
+ },
+ "game_plan": {
+  "tough_love": "You have 11 drafts sitting in the vault and zero logged numbers yesterday\u2014talent does not cash out until you hit publish.",
+  "post_today": [
+   {
+    "what": "The Cavs Giving Up 118 to Detroit Should Sound Alarms (hot take reaction)",
+    "when": "12:30 PM Eastern",
+    "hook": "If you watched the Cavs give up 118 to Detroit and thought everything was fine, we need to have a serious talk right now."
+   },
+   {
+    "what": "The Columbus Blue Jackets Just Won a 6-5 Wild One (by the numbers breakdown)",
+    "when": "5:30 PM Eastern",
+    "hook": "Six to five in Columbus\u2014here are the exact numbers behind the craziest game on the ice this week."
+   }
+  ],
+  "must_do": [
+   "Record and post the Cavs hot take video using your own voice and game stats written on a handheld whiteboard.",
+   "Clear out and review your 11 unposted drafts: delete what is stale, polish the best one, and log the status.",
+   "Schedule a 30-minute safe watch-along LIVE for tonight with your camera front-facing only, zero TV or game audio in the room, and chat on screen."
+  ],
+  "experiment": "Run a 45-minute NBA 2K stream playing with an all-time Cavs roster while talking Ohio hoops in the chat, and track whether it brings in at least 50 new followers without triggering any copyright flags.",
+  "avoid": "Having any television screen, monitor, or broadcast audio running in your room while filming or going LIVE\u2014keep the camera strictly on your face and your whiteboard.",
+  "days_quiet": 1,
+  "date": "2026-12-20"
+ },
+ "doitall": {
+  "name": "Mr. Do-It-All",
+  "area": "Columbus, Ohio",
+  "phone": "",
+  "email": "",
+  "services": [
+   "Plumbing",
+   "Lawn mowing",
+   "Leaf raking",
+   "Snow removal",
+   "Roofing",
+   "Gutters",
+   "Handyman",
+   "Electrical",
+   "Painting",
+   "Moving help",
+   "Cleaning",
+   "Anything else"
+  ]
+ },
+ "games": {
+  "site_name": "Sauce Sports Games",
+  "sponsor": {
+   "active": false,
+   "name": "",
+   "message": "",
+   "link": ""
+  },
+  "advertise_contact": "https://beacons.ai/devgot2muchsauce",
+  "advertise_offer": "Starter sponsorship: 'Presented by' spot on the daily games for one week, plus a shout-out in one TikTok. Set your own price; lower it for your first sponsors to get testimonials."
+ },
+ "archive": []
 }
