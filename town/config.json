@@ -374,5 +374,23 @@
       "Anything else"
     ],
     "explain": "Add your business phone (Google Voice or TextNow) here when you have it. Never put customer names, phones or addresses in GitHub jobs."
+  },
+  "hook_lab": {
+    "note": "Big sports YouTube channels to study. Add or remove @handles any time. The town finds their videos that got 2x+ their normal views and learns from the openings.",
+    "channels": [
+      "@espn",
+      "@BleacherReport",
+      "@houseofhighlights",
+      "@NFL",
+      "@NBA",
+      "@MLB",
+      "@NHL",
+      "@ufc",
+      "@ThePatMcAfeeShow",
+      "@FirstTake",
+      "@undisputed",
+      "@NightCapShow"
+    ],
+    "min_ratio": 2.0
   }
 }

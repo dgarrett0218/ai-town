@@ -72,6 +72,14 @@ Every afternoon the Shirt Studio designs 3 shirts for Ohio sports fans and makes
 
 **Trademark rule:** designs that mention a team, player, league, school or brand are thrown out automatically. Never add a logo yourself.
 
+## Hook Lab (what openings are blowing up)
+
+Every morning, with no AI request, the town checks the latest videos on big sports YouTube channels (list in `town/config.json` → `hook_lab`) and finds the outliers: videos with 2x or more of that channel's normal views. The sports desks study how those videos open, and you see them in the **Ideas** tab.
+
+## Film This + the AI Editor
+
+Each run, the sports desk writes a 60 to 75 second script for you to read to camera, with the source of every fact and 3 to 5 graphics (CARD, COUNT, VS, LIST). Download the FILM-THIS file from `outputs/`, save it next to your clip with the same name, and the AI Editor on your PC adds the graphics.
+
 ## Skills (each district's instructions, in plain English)
 
 Every district reads its own small file in `town/skills/`: its goal, its quality bar (what a good result must have) and how much freedom it gets. `_voice.md` describes how you talk, and the sports desks, Coach Sauce, Ad Studio and Shirt Studio read it before writing.

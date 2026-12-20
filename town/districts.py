@@ -29,7 +29,7 @@ VIDEO_SHAPE = """{
   "hashtags": ["5 to 8 hashtags without the # sign"],
   "story_ids": [numbers of the stories you used],
   "film_script": "ONLY for the first video (empty for the rest): a 60 to 75 second version Dev reads to camera himself, 150 to 190 words, in his voice. Line 1 is the hook (the take itself). Short lines, one thought per line. Every fact from the stories. Ends with a question for the comments.",
-  "cards": "ONLY for the first video: up to 4 on-screen cards as [{\"when\": \"3 to 6 exact words from film_script where the card should pop\", \"text\": \"short card text, like 6-5 FINAL or 3 GOALS IN THE 3RD\"}], facts only from the stories"
+  "cards": "ONLY for the first video: 3 to 5 on-screen graphics as [{\"type\": \"card | count | vs | list\", \"when\": \"3 to 6 exact words from film_script where it pops\", \"text\": \"see below\", \"label\": \"optional 1-2 word label\"}]. card: short text like 6-5 FINAL. count: a number that counts up, like 41 or 1,250+. vs: two numbers to compare as 'NUMBER, NAME ; NUMBER, NAME' like '3, BROWNS ; 27, RAVENS'. list: 2 to 4 short items split by ';'. Use a list whenever the script lists things. Facts only from the stories"
 }"""
 
 FORMATS = {
@@ -146,6 +146,8 @@ Recent stories, ONLY from ESPN, Bleacher Report, NFL.com, NBA.com and MLB.com (n
 
 Already covered (never repeat these stories): {memory.get('covered_titles', [])[-20:]}
 What the creator's real results say: {_lessons(cfg)}
+Openings blowing up this week on big sports channels (outliers vs their normal views). Learn the SHAPE of these openings (question, number, conflict, promise); never copy their words:
+{cfg.get('_hooks') or '(no data this run)'}
 
 Make {n} video(s). Pick the freshest stories fans will care about most; prefer stories from the last 12 hours. Each video uses its own story (or three, for rapid_three).
 {fmt_lines}
@@ -157,7 +159,7 @@ Reply as {{"videos": [ {shape} ]}}"""
          "narration": "This is a practice video, not real news. When your town runs for real, this holds a fresh story from ESPN, Bleacher Report, NFL.com, NBA.com or MLB.com, told in this show format with a real take and a question for the comments.",
          "caption": "Practice video: not for posting. What do you think?", "hashtags": ["practice"], "story_ids": [1],
          "film_script": " ".join(["PRACTICE script, not real news. Read this to camera to test the editor."] * 12),
-         "cards": [{"when": "Read this to camera", "text": "PRACTICE CARD"}]} for f in formats[:n]]}
+         "cards": [{"type": "card", "when": "Read this to camera", "text": "PRACTICE CARD"}, {"type": "count", "when": "test the editor", "text": "24,400+", "label": "FOLLOWERS"}]} for f in formats[:n]]}
     out = brain.ask(prompt, HOUSE_RULES, label=d["name"], practice_answer=practice)
     vids, dropped = [], []
     for i, raw in enumerate((out.get("videos") or [])[:n]):
@@ -175,7 +177,8 @@ Reply as {{"videos": [ {shape} ]}}"""
             if len(fs.split()) >= 80:
                 v["film_script"] = fs
                 low = re.sub(r"[^a-z0-9 ]", " ", fs.lower())
-                v["cards"] = [{"when": _str(c.get("when")), "text": _str(c.get("text"))[:40]} for c in (raw.get("cards") or [])
+                v["cards"] = [{"type": (_str(c.get("type")).lower() if _str(c.get("type")).lower() in ("card", "count", "vs", "list") else "card"),
+                               "when": _str(c.get("when")), "text": _str(c.get("text"))[:60], "label": _str(c.get("label"))[:24]} for c in (raw.get("cards") or [])
                               if isinstance(c, dict) and _str(c.get("text")) and _str(c.get("when"))
                               and " ".join(re.sub(r"[^a-z0-9 ]", " ", c["when"].lower()).split()) in " ".join(low.split())][:4]
         vids.append(v)

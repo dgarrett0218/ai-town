@@ -184,13 +184,18 @@ function renderBody(){
   }
   if (tab === "today") b.innerHTML = today();
   if (tab === "videos") b.innerHTML = (list = S.videos || []).length ? '<p class="note">Videos are drafts: watch each one, check its sources or fact check, and turn on the AI-content label when you post.</p>' + list.map(videoCard).join("") : '<p class="empty">No videos yet.</p>';
-  if (tab === "ideas") b.innerHTML = (list = S.ideas || []).length ? list.map(ideaCard).join("") : '<p class="empty">No ideas yet.</p>';
+  if (tab === "ideas") b.innerHTML = hooksCard() + ((list = S.ideas || []).length ? list.map(ideaCard).join("") : '<p class="empty">No ideas yet.</p>');
   if (tab === "problems") b.innerHTML = (list = S.problems || []).length ? '<p class="note">What people are complaining about, and ways to make money fixing it.</p>' + list.map(problemCard).join("") : '<p class="empty">No problems found yet.</p>';
   if (tab === "bank") b.innerHTML = bankCard();
   if (tab === "shirts") b.innerHTML = shirtsHtml();
   if (tab === "log") b.innerHTML = (S.log || []).map(logRow).join("") || '<p class="empty">Quiet so far.</p>';
 }
 const SHIRT_BASE = `https://github.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1] || "ai-town"}/raw/main/outputs/shirts/`;
+const hooksCard = () => {
+  const h = S.hooks; if (!h || !(h.outliers || []).length) return "";
+  return `<div class="card"><h3>🔥 Openings blowing up this week</h3><p class="note">Videos on big sports channels that got way more views than normal. Study how they start. Your scripts learn from these.</p>
+  ${h.outliers.slice(0, 8).map(v => `<p><span class="chip">${esc(v.ratio)}x</span> <a href="${esc(v.link)}" target="_blank" rel="noopener">${esc(v.title)}</a> <span style="opacity:.7">· ${esc(v.channel)}</span></p>`).join("")}</div>`;
+};
 const shirtCard = sh => `<div class="card"><h3>"${esc(sh.slogan)}"${sh.line2 ? ` <span class="chip">${esc(sh.line2)}</span>` : ""}</h3>
   <p>${esc(sh.why || "")}</p><p><b style="color:#fff">For:</b> ${esc(sh.buyer || "")} · <b style="color:#fff">Price:</b> ${esc(sh.price || "")}</p>
   ${sh.art ? `<p><b style="color:#fff">Graphic idea:</b> ${esc(sh.art)}</p>` : ""}

@@ -100,6 +100,22 @@ def main():
     analysis = coach.analyse(results, state.get("videos", []) + state.get("archive", []))
     cfg["_lessons"] = coach.lessons_text(analysis)
     cfg["_run"] = run_name
+
+    # ------------------------------------------------------------ Hook Lab (no AI needed)
+    hl = state.get("hooks", {})
+    if hl.get("date") != today and not practice and cfg.get("hook_lab"):
+        try:
+            from . import hooks as hook_lab
+            cache = memory.setdefault("channel_ids", {})
+            outs, checked = hook_lab.find_outliers(cfg["hook_lab"]["channels"], cache, cfg["hook_lab"].get("min_ratio", 2.0))
+            hl = {"date": today, "outliers": outs, "channels_checked": len(checked)}
+            print(f"Hook Lab: {len(outs)} outlier videos from {len(checked)} channels.", flush=True)
+        except Exception as e:
+            print(f"Hook Lab couldn't check YouTube this run: {e}", flush=True)
+    if hl.get("outliers"):
+        state["hooks"] = hl
+        from . import hooks as hook_lab
+        cfg["_hooks"] = hook_lab.as_text(hl["outliers"][:8])
     recent_formats = memory.get("recent_formats", [])
 
     repo = os.environ.get("GITHUB_REPOSITORY", "")
@@ -367,7 +383,7 @@ def main():
         notes += f"\n**Avoid:** {game_plan['avoid']}\n\n---\n\n"
     films = [v for v in videos if v.get("film_script")]
     for fv in films[:2]:
-        card_lines = "".join(f"CARD: {c['when']} | {c['text']}\n" for c in fv.get("cards", []))
+        card_lines = "".join(f"{c.get('type', 'card').upper()}: {c['when']} | {c['text']}" + (f" | {c['label']}" if c.get("label") else "") + "\n" for c in fv.get("cards", []))
         receipts = "".join(f"- {u}\n" for u in fv.get("sources", []))
         text = (f"FILM THIS YOURSELF (60-75 seconds, talk to the camera)\n{fv['title']}\n\n{fv['film_script']}\n\n"
                 f"Facts come from these stories (check one before you post):\n{receipts}\n"
