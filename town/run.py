@@ -72,6 +72,8 @@ def main():
     allowance, used_before = run_allowance(budget_state, today, afternoon, b["daily_ai_requests"],
                                            b["morning_share"], b["max_requests_per_run"])
     brain = Brain(os.environ.get("GEMINI_API_KEY", "").strip(), b["models"], b["seconds_between_calls"], allowance, practice)
+    mayor_reserve = 1 if brain.allowance > 1 else 0   # the Mayor always gets the last word
+    brain.allowance -= mayor_reserve
     print(f"{run_name.title()} run. AI budget today: {b['daily_ai_requests']}, used before this run: {used_before}, this run may use: {allowance}.")
 
     # ------------------------------------------------------------ the Coach
@@ -243,6 +245,8 @@ def main():
     to_mayor = {k: v for k, v in to_mayor.items() if v}
     state["pitches_to_mayor"] = to_mayor
     try:
+        brain.allowance += mayor_reserve
+        mayor_reserve = 0
         briefing, lines = districts.mayor(brain, cfg, report, to_mayor)
         log.extend(lines)
     except Exception as e:
