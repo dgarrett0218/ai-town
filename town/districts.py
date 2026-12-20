@@ -329,9 +329,12 @@ EPISODE_SHAPE = """{
   "fact_check": "the main fact(s), stated plainly, and why they are true",
   "caption": "1 sentence description for parents",
   "hashtags": ["5 to 8 hashtags without the # sign"],
+  "set": "where Nana and Berry are today: kitchen, garden or night (night for sky, space, sleep and moon topics)",
+  "chant": "a 3 to 6 word chant about today's fact that kids shout along with at the end, bouncy and fun to say, like 'Purr purr, cozy kitty!'",
   "scenes": [
-    {"speaker": "Nana or Berry or Narrator",
+    {"speaker": "Nana or Berry (Narrator almost never)",
      "line": "what they say: 1 or 2 short sentences, under 25 words",
+     "mood": "happy, surprised or silly (Berry's wrong guesses are silly; big discoveries are surprised)",
      "footage": "2 to 5 words to search a stock video site for REAL footage of exactly what is being talked about, e.g. 'kitten sleeping close up', 'humpback whale jumping', 'rain on leaves'"}
   ]
 }"""
@@ -342,7 +345,10 @@ KIDS_RULES = """Kids video rules:
 - Never ask kids to like, comment, subscribe or go online.
 - Every fact must be true and simple. If you're not sure a fact is true, pick a different one.
 - Footage searches must describe calm, real, kid-safe things: animals, nature, space, weather, food, machines, kids' everyday things. No people's faces in close-up, no brands, no predators hunting.
-- Nana is a cheerful banana who loves facts. Berry is a giggly little strawberry who guesses wrong in funny ways. Use the Narrator rarely."""
+- Nana is a calm, clever banana who loves facts and always says "Let's find out!" when there's a question. Berry is a giggly little strawberry who guesses wrong in funny ways and says "Berry interesting!" when she learns something. Use those catchphrases every episode.
+- The show already opens with "It's Nana and Berry time!" and ends with a chant and a goodbye, so don't write an intro or a goodbye: start right in the story.
+- They watch real footage on their TV, so they can say "Look!" and react to what's on it.
+- Use the Narrator rarely."""
 
 
 def _clean_episode(e, d, long=False):
@@ -352,11 +358,16 @@ def _clean_episode(e, d, long=False):
     for sc in e.get("scenes") or []:
         if isinstance(sc, dict) and _str(sc.get("line")):
             who = _str(sc.get("speaker"), "Narrator").title()
+            mood = _str(sc.get("mood"), "happy").lower()
             scenes.append({"speaker": who if who in ("Nana", "Berry", "Narrator") else "Narrator",
-                           "line": _str(sc.get("line")), "footage": _str(sc.get("footage"))})
+                           "line": _str(sc.get("line")), "footage": _str(sc.get("footage")),
+                           "mood": mood if mood in ("happy", "surprised", "silly") else "happy"})
     if len(scenes) < 4 or not _str(e.get("title")):
         return None
     out = {k: _str(e.get(k)) for k in ("title", "topic", "fact_check", "caption")}
+    st = _str(e.get("set"), "kitchen").lower()
+    out["set"] = st if st in ("kitchen", "garden", "night") else "kitchen"
+    out["chant"] = " ".join(_str(e.get("chant")).split()[:8])
     out.update(scenes=scenes, hashtags=[h for h in (e.get("hashtags") or []) if isinstance(h, str)][:8],
                district="kids_studio", series=d["series_name"], long=long)
     return out
@@ -399,9 +410,10 @@ PRACTICE_EPISODE = {
     "fact_check": "Cats purr by quickly twitching muscles in their voice box, roughly 25 to 150 times a second; they often purr when relaxed.",
     "caption": "Nana and Berry find out how cats make their cozy purring sound.",
     "hashtags": ["kidslearning", "funfacts", "cats", "kidsvideos", "nanaandberry"],
+    "set": "kitchen", "chant": "Purr purr, cozy kitty!",
     "scenes": [
         {"speaker": "Nana", "line": "Berry! Listen to this kitty. Do you hear that rumbly sound?", "footage": "cat purring close up"},
-        {"speaker": "Berry", "line": "Uh oh! Is the kitty... broken? Is it a tiny motorcycle?", "footage": "kitten looking at camera"},
+        {"speaker": "Berry", "line": "Uh oh! Is the kitty... broken? Is it a tiny motorcycle?", "footage": "kitten looking at camera", "mood": "silly"},
         {"speaker": "Nana", "line": "Not broken, silly! That sound is called a purr.", "footage": "cat sleeping on blanket"},
         {"speaker": "Nana", "line": "Tiny muscles in a cat's throat wiggle super fast, like a buzzing bee!", "footage": "bee on flower slow motion"},
         {"speaker": "Berry", "line": "Faster than I can roll?", "footage": "strawberries close up"},

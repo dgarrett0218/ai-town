@@ -265,7 +265,12 @@ def main():
         fname = f"{today}-{run_name}-{slug(ep['title'])}{'-full-episode' if long else '-short'}.mp4"
         try:
             print("Rendering", fname, flush=True)
-            secs, sites = video.render_episode(ep, OUT / "videos" / fname, cfg["kids_voices"], landscape=long)
+            try:
+                from . import kids_show   # the cartoon show (needs the cairo drawing library)
+                secs, sites = kids_show.render_show(ep, OUT / "videos" / fname, cfg["kids_voices"], landscape=long)
+            except (ImportError, OSError) as e:
+                print(f"  Cartoon library missing ({e}); using the simple kids style.", flush=True)
+                secs, sites = video.render_episode(ep, OUT / "videos" / fname, cfg["kids_voices"], landscape=long)
         except Exception as e:
             traceback.print_exc()
             log.append(f"Couldn't render '{ep['title']}': {str(e)[:100]}")
@@ -281,6 +286,25 @@ def main():
         made.append({"title": ep["title"] + (" (full episode)" if long else ""), "district": "kids_studio", "format": "kids_long" if long else "kids_short",
                      "url": url, "seconds": secs, "caption": ep.get("caption", ""), "hashtags": ep.get("hashtags", []),
                      "sources": [], "fact_check": ep.get("fact_check", ""), "date": today, "run": run_name, "footage": sites})
+
+    # Sunday morning: this week's Nana and Berry shorts stitched into one long video for YouTube (kids leave these on)
+    is_sunday = dt.datetime.now(dt.timezone(dt.timedelta(hours=-5))).strftime("%A") == cfg["districts"]["kids_studio"].get("long_video_day", "Sunday")
+    if (is_sunday and run_name == "morning" and repo and not practice) or os.environ.get("TOWN_FORCE_COMPILATION") == "1":
+        try:
+            from . import compilation
+            fname = f"{today}-nana-and-berry-weekly-compilation.mp4"
+            res = compilation.build(repo, OUT / "videos" / fname, days=7)
+            if res:
+                secs, n = res
+                url = f"https://github.com/{repo}/releases/download/{tag}/{fname}"
+                (run_dir / f"{run_name}-nana-and-berry-compilation.md").write_text(
+                    f"# Nana and Berry: {n} episodes in one!\n\nVideo: {url}\nLength: {secs / 60:.1f} minutes\nPost to: YouTube (a regular video, not a Short)\n\n"
+                    f"## Description\nA week of Nana and Berry adventures in one video: {n} fun facts with a silly strawberry and a clever banana.\n\n{KIDS_CHECKLIST}")
+                made.append({"title": f"Nana and Berry: {n} episodes in one (weekly compilation)", "district": "kids_studio", "format": "kids_compilation",
+                             "url": url, "seconds": secs, "caption": "", "hashtags": [], "sources": [], "date": today, "run": run_name})
+                log.append(f"Nana stitched {n} episodes into this week's {secs / 60:.0f}-minute compilation.")
+        except Exception as e:
+            log.append(f"Couldn't build the weekly compilation: {str(e)[:100]}")
 
     if problems:
         text = "# Problems people are complaining about\n\n"
