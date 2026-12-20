@@ -368,7 +368,9 @@ def main():
     films = [v for v in videos if v.get("film_script")]
     for fv in films[:2]:
         card_lines = "".join(f"CARD: {c['when']} | {c['text']}\n" for c in fv.get("cards", []))
+        receipts = "".join(f"- {u}\n" for u in fv.get("sources", []))
         text = (f"FILM THIS YOURSELF (60-75 seconds, talk to the camera)\n{fv['title']}\n\n{fv['film_script']}\n\n"
+                f"Facts come from these stories (check one before you post):\n{receipts}\n"
                 f"--- For the AI Editor: save this file next to your clip with the same name (or as script.txt) ---\n{card_lines}")
         (run_dir / f"{run_name}-FILM-THIS-{slug(fv['title'])[:40]}.txt").write_text(text, encoding="utf-8")
         notes += f"## 🎥 Film this yourself: {fv['title']}\n\n{fv['film_script']}\n\n" + (f"Cards: " + " · ".join(c['text'] for c in fv.get('cards', [])) + "\n\n" if fv.get("cards") else "") + "---\n\n"
