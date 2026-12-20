@@ -155,7 +155,7 @@ def main():
             game_plan = step(key, districts.manager, memory, todays, len(results)) or None
         elif key == "shirt_studio":
             shirts = step(key, districts.shirt_studio, memory).get("shirts", [])
-            shirt_dir = ROOT / "docs" / "shirts"
+            shirt_dir = ROOT / "outputs" / "shirts"   # outputs/ is saved to GitHub after every run
             for i, sh in enumerate(shirts):
                 try:
                     from . import shirts as shirt_files

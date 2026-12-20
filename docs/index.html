@@ -190,12 +190,13 @@ function renderBody(){
   if (tab === "shirts") b.innerHTML = shirtsHtml();
   if (tab === "log") b.innerHTML = (S.log || []).map(logRow).join("") || '<p class="empty">Quiet so far.</p>';
 }
+const SHIRT_BASE = `https://github.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1] || "ai-town"}/raw/main/outputs/shirts/`;
 const shirtCard = sh => `<div class="card"><h3>"${esc(sh.slogan)}"${sh.line2 ? ` <span class="chip">${esc(sh.line2)}</span>` : ""}</h3>
   <p>${esc(sh.why || "")}</p><p><b style="color:#fff">For:</b> ${esc(sh.buyer || "")} · <b style="color:#fff">Price:</b> ${esc(sh.price || "")}</p>
   ${sh.art ? `<p><b style="color:#fff">Graphic idea:</b> ${esc(sh.art)}</p>` : ""}
   <p><b style="color:#fff">Etsy title:</b> ${esc(sh.title || "")} <button class="btn ghost" data-copy="${esc(sh.title || "")}">Copy</button></p>
   ${(sh.tags || []).length ? `<p><b style="color:#fff">Tags:</b> ${esc(sh.tags.join(", "))} <button class="btn ghost" data-copy="${esc(sh.tags.join(", "))}">Copy</button></p>` : ""}
-  ${sh.files ? `<p><b style="color:#fff">Print files:</b> <a href="shirts/${esc(sh.files["dark-ink"])}" download>for light shirts</a> · <a href="shirts/${esc(sh.files["white-ink"])}" download>for dark shirts</a></p>` : ""}</div>`;
+  ${sh.files ? `<p><b style="color:#fff">Print files:</b> <a href="${SHIRT_BASE}${esc(sh.files["dark-ink"])}" target="_blank" rel="noopener">for light shirts</a> · <a href="${SHIRT_BASE}${esc(sh.files["white-ink"])}" target="_blank" rel="noopener">for dark shirts</a></p>` : ""}</div>`;
 const shirtsHtml = () => (S.shirts || []).length
   ? '<p class="note">List these on Etsy through Printify or Printful (both free): they print and ship only when someone orders. Never add team names, logos or players: that gets shirts pulled.</p>' + S.shirts.map(shirtCard).join("")
   : '<p class="empty">No shirts yet. The Shirt Studio designs 3 every afternoon.</p>';
