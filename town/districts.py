@@ -209,7 +209,38 @@ def _sports_videos(brain, cfg, memory, key, formats):
     keywords = [k for team in d["teams"].values() for k in team["keywords"]] if ohio else None
     items = sports.stories(keywords=keywords, max_age_hours=d.get("max_age_hours", 36),
                            skip_links=memory.get("covered_links", [])[-200:],
-                           skip_titles=memory.get("covered_titles", [])[-200:], limit=20)
+                           skip_titles=memory.get("covered_titles", [])[-200:], limit=30 if ohio else 20)
+    games, pulse, game_note = [], [], ""
+    if ohio:
+        # game mode: last night's finals and upcoming games, straight from ESPN's scoreboard
+        try:
+            from . import games_espn
+            games = games_espn.ohio_games()
+        except Exception as e:
+            print("  games not available:", e, flush=True)
+        busy = {g["team"].replace("_hoops", "") for g in games}
+        def team_of(st):
+            text = (st["title"] + " " + st.get("summary", "")).lower()
+            for tk, team in d["teams"].items():
+                if any(re.search(r"\b" + re.escape(k.lower()) + r"\b", text) for k in team["keywords"]):
+                    return tk
+            return ""
+        for st in items:
+            st["team"] = team_of(st)
+        # in-season teams (a game in the last day or next 3 days) come first; the rest only for big news
+        items.sort(key=lambda st: (0 if st["team"] in busy else 1, st.get("hours_ago", 99)))
+        pulse = news.reddit_hot(d.get("fan_subs", []), per_sub=4)
+        pulse.sort(key=lambda p: (p["comments"] or 0), reverse=True)
+        # games become stories too, so a postgame video can point to ESPN's box score as its source
+        game_items = [{"title": g["line"], "summary": "", "link": g["link"], "source": "ESPN", "sport": "Scoreboard",
+                       "hours_ago": 0.0, "team": g["team"].replace("_hoops", "")} for g in games[:6] if g.get("link")]
+        items = game_items + [st for st in items if st["link"] not in {g["link"] for g in game_items}]
+        finals = [g for g in games if g["status"] in ("final", "live")]
+        today_g = [g for g in games if g["status"] == "today"]
+        if finals:
+            game_note = "GAME MODE: an Ohio team just played. Video 1 MUST be the postgame reaction to that game, using the final score and record above."
+        elif today_g:
+            game_note = "GAME MODE: an Ohio team plays today. Video 1 MUST be a game-day video: what to watch, the matchup and your prediction (clearly an opinion)."
     if not items:
         return [], items, [f"{d['agent']} found no new stories from ESPN, Bleacher Report, NFL.com, NBA.com or MLB.com in the last {d.get('max_age_hours', 36)} hours, so no video this run."]
     n = min(len(formats), d["videos_per_run"])
@@ -219,8 +250,10 @@ def _sports_videos(brain, cfg, memory, key, formats):
     who = (f"You are {d['agent']}, the Ohio sports voice of {cfg.get('creator_name', 'the creator')}: a real Ohio fan, sharp, funny, never generic."
            if ohio else f"You are {d['agent']}, the national sports voice: sharp and original, with an Ohio point of view when it fits.")
     prompt = f"""{who}
-Recent stories, ONLY from ESPN, Bleacher Report, NFL.com, NBA.com and MLB.com (newest first, with how many hours ago):
+Recent stories, ONLY from ESPN, Bleacher Report, NFL.com, NBA.com and MLB.com (ESPN scoreboard games first, then teams in season, with how many hours ago):
 {sports.as_text(items)}
+{("WHAT FANS ARE ARGUING ABOUT TODAY on Reddit (use ONLY for the angle and the question at the end, never as facts):" + chr(10) + chr(10).join(f"- r/{p['sub']}: {p['title']}" for p in pulse[:12])) if pulse else ""}
+{game_note}
 
 Already covered (never repeat these stories): {memory.get('covered_titles', [])[-20:]}
 What the creator's real results say: {_lessons(cfg)}

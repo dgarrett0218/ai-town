@@ -108,10 +108,10 @@ def stories(keywords=None, max_age_hours=36, skip_links=(), skip_titles=(), limi
     for f in MLB_FEEDS.values():
         found += _entries(f, sport="MLB")
     if keywords:
-        groups = [keywords[i:i + 6] for i in range(0, len(keywords), 6)]
+        # one search per team name per site, so smaller teams don't get crowded out
         for site in SITE_SEARCH:
-            for g in groups:
-                found += _entries(_google_site("(" + " OR ".join(f'"{k}"' for k in g) + ")", site, 2), via_google=True)
+            for k in keywords:
+                found += _entries(_google_site(f'"{k}"', site, 2), via_google=True)
     else:
         for site in SITE_SEARCH[:3]:
             found += _entries(_google_site("", site, 1), via_google=True)

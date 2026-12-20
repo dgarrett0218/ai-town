@@ -123,7 +123,7 @@
       "name": "Ohio Sports Arena",
       "agent": "Scarlet",
       "videos_per_run": 2,
-      "max_age_hours": 36,
+      "max_age_hours": 30,
       "sources": "ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com only",
       "teams": {
         "buckeyes": {
@@ -188,7 +188,16 @@
             "Bearcats"
           ]
         }
-      }
+      },
+      "fan_subs": [
+        "Browns",
+        "bengals",
+        "OhioStateFootball",
+        "clevelandcavs",
+        "BlueJackets",
+        "ClevelandGuardians",
+        "Reds"
+      ]
     },
     "national_sports": {
       "name": "National Sports Desk",

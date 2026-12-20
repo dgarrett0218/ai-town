@@ -371,9 +371,14 @@ def main():
     state["log"] = ([{"at": stamp, "text": line} for line in log] + state.get("log", []))[:200]
     state["spent_dollars"] = 0
     STATE.parent.mkdir(parents=True, exist_ok=True)
-    film = next((v for v in videos if v.get("film_script")), None)
-    if film:
-        state["film_this"] = {"date": today, "title": film["title"], "script": film["film_script"], "cards": film.get("cards", [])}
+    # Film This is the main event: every script for you to film today (Ohio first), newest run on top
+    new_films = [{"date": today, "run": run_name, "title": v["title"], "script": v["film_script"], "cards": v.get("cards", []),
+                  "desk": v["district"], "sources": v.get("sources", [])} for v in videos if v.get("film_script")]
+    new_films.sort(key=lambda f: f["desk"] != "ohio_sports")
+    kept = [f for f in state.get("film_today", []) if f.get("date") == today and f.get("run") != run_name]
+    if new_films or kept:
+        state["film_today"] = (new_films + kept)[:4]
+        state["film_this"] = state["film_today"][0]
     STATE.write_text(json.dumps(state, indent=1))
 
     notes = ""

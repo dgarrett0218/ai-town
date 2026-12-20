@@ -216,12 +216,14 @@ const shirtsHtml = () => (S.shirts || []).length
   ? '<p class="note">List these on Etsy through Printify or Printful (both free): they print and ship only when someone orders. Never add team names, logos or players: that gets shirts pulled.</p>' + S.shirts.map(shirtCard).join("")
   : '<p class="empty">No shirts yet. The Shirt Studio designs 3 every afternoon.</p>';
 const filmCard = () => {
-  const f = S.film_this; if (!f || !f.script) return "";
-  return `<div class="card" style="border-color:#ff5fa2"><h3 style="color:#ff5fa2">🎥 Film this yourself (60+ sec)</h3><p><b style="color:#fff">${esc(f.title)}</b></p>
+  const list = (S.film_today && S.film_today.length) ? S.film_today : (S.film_this ? [S.film_this] : []);
+  if (!list.length) return "";
+  return list.map((f, n) => `<div class="card" style="border-color:#ff5fa2"><h3 style="color:#ff5fa2">🎥 ${n === 0 ? "Film this first" : "Also film"} (60+ sec)${f.run ? ` <span class="chip">${esc(f.run)}</span>` : ""}</h3><p><b style="color:#fff">${esc(f.title)}</b></p>
   <p style="white-space:pre-line">${esc(f.script)}</p>
-  ${(f.cards || []).length ? `<p><b style="color:#fff">On-screen cards:</b> ${f.cards.map(c => `<span class="chip">${esc(c.text)}</span>`).join(" ")}</p>` : ""}
+  ${(f.cards || []).length ? `<p><b style="color:#fff">On-screen graphics:</b> ${f.cards.map(c => `<span class="chip">${esc((c.type || "card").toUpperCase())}: ${esc(c.text)}</span>`).join(" ")}</p>` : ""}
+  ${(f.sources || []).length ? `<p><b style="color:#fff">Facts from:</b> ${f.sources.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener">source ${i + 1}</a>`).join(" · ")}</p>` : ""}
   <button class="btn ghost" data-copy="${esc(f.script)}">Copy script</button>
-  <p class="note">Film it, then drop the clip in your AI Editor's inbox with the matching FILM-THIS file from GitHub (outputs folder) to get the cards added.</p></div>`;
+  ${n === 0 ? `<p class="note">Film it, then put the clip in your AI Editor's inbox with the matching FILM-THIS file from GitHub (outputs folder) to get the graphics.</p>` : ""}</div>`).join("");
 };
 const planCard = () => {
   const g = S.game_plan; if (!g) return "";

@@ -14,3 +14,8 @@ What Dev's favorite videos do (copy the moves, not the content):
 - Key words and numbers pop on screen as cards while he says them.
 - Fast: a new thing on screen every 2 to 3 seconds, no dead air.
 - End on a question that makes people comment.
+
+Game mode (Ohio desk):
+- Day after an Ohio game: video 1 is the postgame reaction. Lead with the result and your feeling about it, then the one stat that explains it.
+- Game day: what to watch, the matchup, and your prediction (say it's your prediction).
+- Fan arguments from Reddit are for the angle and the closing question only. Facts come from ESPN and the other approved sources.
