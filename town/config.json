@@ -88,7 +88,36 @@
     "idea_lab": {
       "name": "Idea Lab",
       "agent": "Sparky",
-      "rules": "Ideas must cost $0 to start, be legal, and fit an Ohio-based content creator. No gambling, no crypto trading, no get-rich-quick schemes."
+      "job": "New ways to make money ONLINE, every day, each backed by proof.",
+      "rules": "Online only. Must be legal and honest. No gambling, crypto or stock trading, MLM, paid courses about making money, or get-rich-quick schemes. Nothing that needs Dev to buy stock up front.",
+      "reddit_subs": [
+        "sidehustle",
+        "passive_income",
+        "WorkOnline",
+        "juststart",
+        "Entrepreneur",
+        "EtsySellers",
+        "digitalproducts",
+        "AItools",
+        "NewTubers",
+        "Affiliatemarketing"
+      ],
+      "reddit_window": "week",
+      "posts_per_sub": 4,
+      "news_searches": [
+        "new way to make money online",
+        "AI side hustle",
+        "creator monetization new",
+        "digital products selling"
+      ],
+      "youtube_channels": [
+        "@JulianGoldieSEO",
+        "@AliAbdaal",
+        "@MarkTilbury",
+        "@SideHustleNation",
+        "@DuncanRogoff",
+        "@JoshuaMayo"
+      ]
     },
     "ohio_sports": {
       "name": "Ohio Sports Arena",

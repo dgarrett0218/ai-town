@@ -125,34 +125,81 @@ Reply as {{"trends": [{{"name": "short name", "kind": "search | ohio_fans | plat
 
 
 # ------------------------------------------------------------------- Idea Lab
-def idea_lab(brain, cfg, memory, trends):
-    d = cfg["districts"]["idea_lab"]
-    prompt = f"""You are {d['agent']}, head of the Idea Lab. Come up with bright, realistic ways to make money.
-The creator: based in Ohio; channels for Ohio sports, national sports and kids videos; starting with $0.
-{d['rules']}
-Current top ideas (improve or replace them, never just repeat them): {memory.get('ideas', [])[:5]}
-What the creator's real results say: {_lessons(cfg)}
+IDEA_KEYS = ("easy", "speed", "buyers", "competition", "long_term")
 
-Give the 5 best ideas right now. Score each one like a side-hustle scorecard, 1 to 5 on each:
-easy (easy to start), speed (speed to first dollar), buyers (how many people will pay), competition (5 = little competition), long_term (long-term potential).
-Be honest and harsh: crowded ideas get low competition scores.
-Reply as
-{{"ideas": [{{"name": "short name", "how": "2 sentences on exactly how", "first_step": "one thing the creator can do today", "money_in": "when money could first arrive, e.g. '2 weeks'", "effort": "low|medium|high", "scores": {{"easy": 1-5, "speed": 1-5, "buyers": 1-5, "competition": 1-5, "long_term": 1-5}}}}]}}"""
+
+def idea_lab(brain, cfg, memory, trends=None):
+    """New ONLINE money ideas every day, each backed by proof that real people are making money with it."""
+    d = cfg["districts"]["idea_lab"]
+    posts = news.reddit_hot(d.get("reddit_subs", []), per_sub=d.get("posts_per_sub", 5), window=d.get("reddit_window", "day"))
+    posts.sort(key=lambda p: (p["score"] or 0), reverse=True)
+    heads = news.headlines([news.google_news(q, days=2) for q in d.get("news_searches", [])], per_feed=4)
+    vids = []
+    if d.get("youtube_channels") and os.environ.get("TOWN_PRACTICE") != "1":
+        try:
+            from . import hooks
+            vids, _ = hooks.find_outliers(d["youtube_channels"], memory.setdefault("channel_ids", {}), min_ratio=1.5, keep=10)
+        except Exception:
+            vids = []
+    lines = ["MONEY POSTS FROM REDDIT (R#), people sharing what works:"]
+    lines += [f"R{i+1}. r/{x['sub']}: {x['title']}" + (f" ({x['score']} upvotes)" if x["score"] is not None else "") for i, x in enumerate(posts[:30])]
+    lines += ["", "NEWS FROM THE LAST 2 DAYS (N#):"] + [f"N{i+1}. {x['title']} ({x['source'] or 'news'})" for i, x in enumerate(heads)]
+    if vids:
+        lines += ["", "MAKE-MONEY YOUTUBE VIDEOS GETTING WAY MORE VIEWS THAN NORMAL (Y#):"]
+        lines += [f"Y{i+1}. {x['ratio']}x normal views: {x['title']} ({x['channel']})" for i, x in enumerate(vids)]
+    seen = memory.get("ideas_seen", [])[-80:]
+    board = memory.get("idea_board", [])
+    prompt = f"""You are {d['agent']}, head of the Idea Lab. Your ONLY job: find NEW ways to make money ONLINE, every single day.
+Dev: TikTok creator (24K followers, Ohio sports), dad of 3, uses free AI tools, has a Windows PC, starts with $0.
+{chr(10).join(lines)}
+
+Ideas you already found (never repeat these, find different ones): {', '.join(seen) or 'none yet'}
+The town ALREADY does these, so don't pitch them: sports and kids videos, Etsy shirts, sample ads for businesses, sports games and quizzes, a home-services middleman, complaint research.
+{d['rules']}
+
+Find the 3 best NEW online money ideas in the lists above. Each one must be backed by a post, article or video above that shows real people doing it.
+Prefer things that are new this week or this month, that cost $0 to start, and that AI can do most of the work for.
+Score honestly 1 to 5: easy (to start), speed (to first dollar), buyers (how many will pay), competition (5 = few people doing it), long_term.
+Reply as {{"ideas": [{{"name": "short name", "how": "2 to 3 sentences: what it is and how the money comes in",
+"proof": "what the source shows (numbers only if the source gives them)", "ref": "R3, N2 or Y1",
+"cost_to_start": "$0 or the real cost", "steps": ["step 1 he can do today", "step 2", "step 3: first dollar"],
+"town_can_do": "what AI Town could automate for him", "risk": "the honest catch", "money_in": "when money could first arrive",
+"effort": "low|medium|high", "scores": {{"easy": 1-5, "speed": 1-5, "buyers": 1-5, "competition": 1-5, "long_term": 1-5}}}}]}}"""
     out = brain.ask(prompt, HOUSE_RULES, label="Idea Lab", practice_answer={"ideas": [
-        {"name": "Short ads for Ohio businesses", "how": "Make 15-second vertical ads for local bars, gyms and shops. Sell them in small monthly packages.", "first_step": "Send the Ad Studio's sample ads to the businesses they were made for.", "money_in": "1 to 2 weeks", "effort": "medium", "scores": {"easy": 4, "speed": 4, "buyers": 5, "competition": 3, "long_term": 4}},
-        {"name": "TikTok Creator Rewards", "how": "Post sports breakdowns over one minute. Qualify by reaching the follower and view thresholds.", "first_step": "Post your best sports video and pin it.", "money_in": "1 to 3 months", "effort": "medium", "scores": {"easy": 4, "speed": 2, "buyers": 3, "competition": 2, "long_term": 3}},
-        {"name": "Nana and Berry coloring pages", "how": "Turn the kids characters into printable coloring pages. Sell them as a $3 download.", "first_step": "Sketch Nana and Berry once.", "money_in": "2 to 4 weeks", "effort": "medium", "scores": {"easy": 4, "speed": 3, "buyers": 2, "competition": 2, "long_term": 2}},
-    ]})
-    ideas = []
+        {"name": "PRACTICE idea", "how": "Practice: real runs read money Reddits, news and YouTube.", "proof": "Practice post.", "ref": "R1",
+         "cost_to_start": "$0", "steps": ["Step 1", "Step 2", "Step 3"], "town_can_do": "Practice.", "risk": "Practice.",
+         "money_in": "2 weeks", "effort": "low", "scores": {"easy": 4, "speed": 3, "buyers": 3, "competition": 3, "long_term": 3}}]})
+    refs = {f"R{i+1}": x for i, x in enumerate(posts[:30])}
+    refs.update({f"N{i+1}": x for i, x in enumerate(heads)})
+    refs.update({f"Y{i+1}": x for i, x in enumerate(vids)})
+    ideas, dropped = [], 0
+    today = dt.date.today().isoformat()
     for i in out.get("ideas", []):
         if not isinstance(i, dict) or not _str(i.get("name")):
             continue
+        src = refs.get(_str(i.get("ref")).upper())
+        if not src and os.environ.get("TOWN_PRACTICE") != "1":
+            dropped += 1          # no proof, no idea
+            continue
         sc = i.get("scores") if isinstance(i.get("scores"), dict) else {}
-        i["scores"] = {k: max(0, min(5, _int(sc.get(k)))) for k in ("easy", "speed", "buyers", "competition", "long_term")}
-        i["score"] = sum(i["scores"].values())
-        ideas.append(i)
-    ideas.sort(key=lambda i: -i["score"])
-    return {"ideas": ideas[:5]}, ([f"Idea Lab's new #1: {ideas[0]['name']} ({ideas[0]['score']}/25)"] if ideas else [])
+        idea = {k: _str(i.get(k)) for k in ("name", "how", "proof", "cost_to_start", "town_can_do", "risk", "money_in", "effort")}
+        idea["steps"] = [_str(x) for x in (i.get("steps") or []) if _str(x)][:4]
+        idea["first_step"] = idea["steps"][0] if idea["steps"] else ""
+        idea["scores"] = {k: max(0, min(5, _int(sc.get(k)))) for k in IDEA_KEYS}
+        idea["score"] = sum(idea["scores"].values())
+        idea["source"] = (src or {}).get("link", "")
+        idea["date"] = today
+        ideas.append(idea)
+    ideas = ideas[:3]
+    # the Idea Board keeps the 5 best ideas found so far; a new idea has to beat one to get on it
+    names = {x["name"].lower() for x in board}
+    board = sorted(board + [x for x in ideas if x["name"].lower() not in names], key=lambda x: -x.get("score", 0))[:5]
+    memory["idea_board"] = board
+    memory["ideas_seen"] = (seen + [x["name"] for x in ideas])[-120:]
+    log = [f"Idea Lab found: {x['name']} ({x['score']}/25)" for x in ideas]
+    if dropped:
+        log.append(f"Idea Lab threw out {dropped} idea(s) with no proof behind them.")
+    return {"ideas": ideas, "board": board}, log
 
 
 # --------------------------------------------------------------------- Sports

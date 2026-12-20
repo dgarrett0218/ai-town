@@ -57,7 +57,7 @@ def google_trends(geo="US", limit=25):
     return [x for x in out if x["title"]]
 
 
-def reddit_hot(subs, per_sub=5):
+def reddit_hot(subs, per_sub=5, window="day"):
     """Today's top posts in each subreddit, with upvotes and comments when Reddit allows it."""
     if os.environ.get("TOWN_PRACTICE") == "1":
         return [{"title": "PRACTICE Reddit post: not real", "score": 900, "comments": 300, "sub": subs[0] if subs else "", "link": ""}]
@@ -66,7 +66,7 @@ def reddit_hot(subs, per_sub=5):
     for sub in subs:
         got = False
         try:
-            r = requests.get(f"https://www.reddit.com/r/{sub}/top.json?t=day&limit={per_sub + 2}",
+            r = requests.get(f"https://www.reddit.com/r/{sub}/top.json?t={window}&limit={per_sub + 2}",
                              headers={"User-Agent": "ai-town/1.0 (trend research)"}, timeout=20)
             if r.ok:
                 for c in r.json().get("data", {}).get("children", []):
@@ -80,7 +80,7 @@ def reddit_hot(subs, per_sub=5):
             pass
         if not got:   # Reddit sometimes blocks cloud computers from the JSON; the RSS feed often still works
             try:
-                feed = feedparser.parse(f"https://www.reddit.com/r/{sub}/top/.rss?t=day", agent="Mozilla/5.0 AI-Town")
+                feed = feedparser.parse(f"https://www.reddit.com/r/{sub}/top/.rss?t={window}", agent="Mozilla/5.0 AI-Town")
                 for e in feed.entries[:per_sub]:
                     out.append({"title": (e.get("title") or "").strip(), "score": None, "comments": None, "sub": sub, "link": e.get("link", "")})
             except Exception:

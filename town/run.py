@@ -126,6 +126,7 @@ def main():
 
     log, status = [], {}
     trends, ideas, problems, pitches, videos, episodes = [], [], [], [], [], []
+    idea_board = None
     bank_advice = None
     game_plan = None
     quiz = None
@@ -171,7 +172,8 @@ def main():
         elif key == "trend_scout":
             trends = step(key, districts.trend_scout, memory).get("trends", [])
         elif key == "idea_lab":
-            ideas = step(key, districts.idea_lab, memory, trends).get("ideas", [])
+            lab = step(key, districts.idea_lab, memory, trends)
+            ideas, idea_board = lab.get("ideas", []), lab.get("board")
         elif key == "game_studio":
             quiz = step(key, districts.game_studio, memory).get("quiz")
         elif key == "problem_hunter":
@@ -315,8 +317,6 @@ def main():
     memory["covered_titles"] = memory["covered_titles"][-200:]
     memory["covered_links"] = memory["covered_links"][-300:]
     memory["recent_formats"] = (recent_formats + [m["format"] for m in made if m["format"] in districts.FORMATS])[-30:]
-    if ideas:
-        memory["ideas"] = ideas
     memory.setdefault("kids_episodes", []).extend(e.get("topic") or e["title"] for e in episodes)
     memory["kids_episodes"] = memory["kids_episodes"][-120:]
     memory.setdefault("pitched", []).extend(p["business"] for p in pitches)
@@ -341,7 +341,9 @@ def main():
     state["coach"] = {"lessons": cfg["_lessons"], "best": analysis.get("best"), "results_recorded": len(results),
                       "matched": analysis.get("matched", 0), "format_avg": analysis.get("format_avg", {})}
     if ideas:
-        state["ideas"] = ideas[:8]
+        state["ideas_new"] = ideas
+    if idea_board:
+        state["ideas"] = idea_board
     if trends:
         state["trends"] = (trends + state.get("trends", []))[:8]
     if problems:
