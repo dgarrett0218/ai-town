@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Town</title>
+<meta name="claude:search" content="A live 3D dashboard for a town of AI agents that try to make money for a content creator. Low-poly island with districts for a trend scout, an idea lab, Ohio sports, national sports and a kids video studio, with agents walking between buildings. Panels list the latest videos, ranked money ideas, the mayor's briefing and an activity log. Like a cozy city-builder game used as a control room.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sky:#8fd3ff;--panel:#13203d;--panel2:#1c2d52;--ink:#fff;--muted:#b9c6e4;--gold:#ffcc3d;--line:#2d4272}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--sky);font:16px/1.45 Nunito,system-ui,sans-serif;color:var(--ink)}
+h1,h2,.num,.tab,.chip{font-family:"Lilita One",system-ui,sans-serif;font-weight:400}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#scene{position:fixed;inset:0;z-index:0}
+#labels{position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+#hud{position:fixed;top:0;left:0;right:0;padding:10px;display:grid;gap:8px;pointer-events:none;z-index:2;max-width:760px;margin:0 auto}
+#hud>*{pointer-events:auto}
+.bar{display:flex;align-items:center;gap:8px;background:var(--panel);border:3px solid #0a1328;border-radius:14px;padding:8px 12px;box-shadow:0 4px 0 #0a1328}
+.bar h1{margin:0;font-size:24px;color:var(--gold);flex:1;letter-spacing:.5px}
+.pill{font-size:13px;font-weight:800;padding:4px 10px;border-radius:99px;background:#24375f;white-space:nowrap}
+.pill.live{background:#1e8f4e}.pill.sample{background:#b5651d}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.stat{background:var(--panel);border:3px solid #0a1328;border-radius:12px;padding:6px 8px;box-shadow:0 3px 0 #0a1328}
+.stat .num{font-size:22px;line-height:1.1;color:var(--gold)}
+.stat small{display:block;font-size:12px;color:var(--muted);font-weight:800}
+.mission{background:#0f1a33e6;border:3px solid #0a1328;border-radius:12px;padding:8px 12px;font-size:14px}
+.mission b{color:var(--gold);font-family:"Lilita One";font-weight:400;font-size:15px;margin-right:6px}
+</style>
+<canvas id="scene" aria-label="3D view of AI Town"></canvas>
+<div id="hud">
+  <div class="bar"><h1>AI Town</h1><span id="mode" class="pill">Loading…</span></div>
+  <div class="stats">
+    <div class="stat"><div class="num" id="sVideos">0</div><small>videos made</small></div>
+    <div class="stat"><div class="num" id="sIdeas">0</div><small>money ideas</small></div>
+    <div class="stat"><div class="num" id="sCalls">0</div><small>AI calls</small></div>
+    <div class="stat"><div class="num" id="sSpent">$0</div><small>spent</small></div>
+  </div>
+  <div class="mission"><b>Mayor</b><span id="headline">Waking up the town…</span></div>
+</div>
+
+<style>
+.label{position:fixed;left:0;top:0;transform:translate(-50%,-100%);pointer-events:none;white-space:nowrap;font-weight:800;font-size:12px;padding:2px 8px;border-radius:99px;background:#13203dd9;border:2px solid #0a1328}
+.label.place{background:#fff;color:#13203d;font-family:"Lilita One";font-weight:400;font-size:13px;border-color:#13203d}
+.bubble{position:fixed;left:0;top:0;transform:translate(-50%,-100%);max-width:220px;white-space:normal;background:#fff;color:#13203d;font-weight:800;font-size:13px;line-height:1.3;padding:7px 10px;border-radius:12px;border:2px solid #13203d;pointer-events:none;transition:opacity .3s}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-8px;margin-left:-6px;border:6px solid transparent;border-top-color:#13203d}
+</style>
+<div id="labels"></div>
+
+<style>
+#sheet{position:fixed;left:0;right:0;bottom:0;max-width:760px;margin:0 auto;background:var(--panel);border:3px solid #0a1328;border-bottom:0;border-radius:18px 18px 0 0;box-shadow:0 -4px 0 #0a1328;display:flex;flex-direction:column;max-height:34vh;z-index:3;transition:max-height .25s}
+#sheet.small{max-height:58px}
+.tabs{display:flex;gap:4px;padding:8px 8px 0;overflow-x:auto}
+.tab{flex:1;background:none;border:0;border-radius:10px;padding:10px 8px;min-height:44px;font-size:16px;color:var(--muted);white-space:nowrap}
+.tab[aria-selected=true]{background:var(--panel2);color:var(--gold)}
+#body{overflow-y:auto;padding:10px 12px 18px}
+.card{background:var(--panel2);border:2px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.card h3{margin:0 0 4px;font-size:16px;line-height:1.3}
+.card p{margin:4px 0;font-size:14px;color:var(--muted)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:6px}
+.chip{font-size:12px;padding:3px 9px;border-radius:99px;background:#0a1328}
+.btn{background:var(--gold);color:#13203d;border:0;border-radius:10px;padding:10px 14px;min-height:44px;font-weight:800;font-size:14px;text-decoration:none;display:inline-flex;align-items:center}
+.btn.ghost{background:#0a1328;color:#fff}
+.score{height:8px;border-radius:99px;background:#0a1328;margin-top:6px;overflow:hidden}
+.score i{display:block;height:100%;background:var(--gold)}
+.empty{color:var(--muted);font-size:14px;padding:8px 2px}
+.log{font-size:14px;padding:6px 0;border-bottom:1px solid var(--line)}
+.log time{color:var(--muted);font-size:12px;display:block}
+ol.todo{margin:6px 0 0;padding-left:20px;font-size:14px}
+ol.todo li{margin:4px 0}
+.note{font-size:12px;color:var(--muted);margin:2px 0 8px}
+</style>
+<section id="sheet" aria-label="Town details">
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" data-tab="today" aria-selected="true">Today</button>
+    <button class="tab" role="tab" data-tab="videos" aria-selected="false">Videos</button>
+    <button class="tab" role="tab" data-tab="ideas" aria-selected="false">Ideas</button>
+    <button class="tab" role="tab" data-tab="log" aria-selected="false">Log</button>
+    <button class="tab" role="tab" data-tab="hide" aria-selected="false" aria-label="Hide panel">▾</button>
+  </div>
+  <div id="body" role="tabpanel"></div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+// --------------------------------------------------------------- sample data
+const SAMPLE = {"sample":true,"totals":{"videos":4,"ideas":3,"trends":1,"runs":1,"ai_calls":7,"tokens":10500},
+"last_run":{"at":"2026-12-19T22:27:00+00:00","practice":true,"status":{}},
+"briefing":{"headline":"Practice run finished: every district works.","do_today":["Add your Gemini key on GitHub so the town can make real videos.","Add your free Pexels key so kids episodes get real footage.","Press Run workflow to wake the town up."],"note":"On a real run, this briefing tells you which videos to post first."},
+"ideas":[{"name":"Sponsored spots from Ohio sports bars","how":"Offer local bars a 20-second mention in game-day videos. Charge a small flat fee per video.","first_step":"Make a list of 10 sports bars near you and DM two of them.","money_in":"1 to 2 weeks","effort":"low","score":88},{"name":"TikTok Creator Rewards","how":"Post sports breakdowns over one minute. Qualify by reaching the follower and view thresholds.","first_step":"Post your best sports video and pin it.","money_in":"1 to 3 months","effort":"medium","score":74},{"name":"Pip and Pickle coloring pages","how":"Turn the kids characters into printable coloring pages sold as a $3 download.","first_step":"Sketch Pip and Pickle once.","money_in":"2 to 4 weeks","effort":"medium","score":66}],
+"trends":[{"name":"Practice trend","what_changed":"Placeholder: real runs read this week's news."}],
+"videos":[{"title":"Pip and Pickle: Why do cats purr? (full episode)","district":"kids_studio","url":"","seconds":45,"caption":"Pip and Pickle find out how cats make their cozy purring sound.","hashtags":["kidslearning","funfacts"]},{"title":"Pip and Pickle: Why do cats purr?","district":"kids_studio","url":"","seconds":45,"caption":"Pip and Pickle find out how cats make their cozy purring sound.","hashtags":["kidslearning","funfacts"]},{"title":"PRACTICE: Ohio sports video","district":"ohio_sports","url":"","seconds":16,"caption":"Practice video: not for posting.","hashtags":["practice"]},{"title":"PRACTICE: National sports video","district":"national_sports","url":"","seconds":12,"caption":"Practice video: not for posting.","hashtags":["practice"]}],
+"log":[{"at":"2026-12-19T22:27:00+00:00","text":"Mayor: Practice run finished: every district works."},{"at":"2026-12-19T22:26:00+00:00","text":"Pip made an episode: Pip and Pickle: Why do cats purr?"},{"at":"2026-12-19T22:25:00+00:00","text":"Dash wrote: PRACTICE: National sports video"},{"at":"2026-12-19T22:24:00+00:00","text":"Scarlet wrote: PRACTICE: Ohio sports video"},{"at":"2026-12-19T22:23:00+00:00","text":"Idea Lab's new #1: Sponsored spots from Ohio sports bars"},{"at":"2026-12-19T22:22:00+00:00","text":"Scout spotted: Practice trend"}]};
+
+const DISTRICTS = {
+  mayor:{name:"Town Hall",agent:"Mayor",color:0xf2f2f2},
+  trend_scout:{name:"Trend Scout",agent:"Scout",color:0x47c1ff},
+  idea_lab:{name:"Idea Lab",agent:"Sparky",color:0xa66bff},
+  ohio_sports:{name:"Ohio Sports",agent:"Scarlet",color:0xbb0000},
+  national_sports:{name:"National Sports",agent:"Dash",color:0x2459c9},
+  kids_studio:{name:"Kids Studio",agent:"Pip",color:0x6cc644}
+};
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ago = iso => { const m = Math.round((Date.now() - new Date(iso)) / 60000); return isNaN(m) ? "" : m < 60 ? m + " min ago" : m < 1440 ? Math.round(m / 60) + " h ago" : Math.round(m / 1440) + " d ago"; };
+let S = SAMPLE, tab = "today", focus = null;
+
+// --------------------------------------------------------------------- panel
+const $ = id => document.getElementById(id);
+function renderHud(){
+  const t = S.totals || {};
+  $("sVideos").textContent = t.videos || 0;
+  $("sIdeas").textContent = (S.ideas || []).length;
+  $("sCalls").textContent = t.ai_calls || 0;
+  $("sSpent").textContent = "$" + (S.spent_dollars || 0);
+  $("headline").textContent = S.briefing?.headline || "No runs yet. Press Run workflow on GitHub.";
+  const m = $("mode");
+  if (S.sample){ m.textContent = "Sample data"; m.className = "pill sample"; }
+  else if (S.last_run?.practice){ m.textContent = "Practice · " + ago(S.last_run.at); m.className = "pill"; }
+  else { m.textContent = "Live · " + ago(S.last_run?.at); m.className = "pill live"; }
+}
+const distName = k => DISTRICTS[k]?.name || k;
+function videoCard(v){
+  const tags = (v.hashtags || []).map(h => "#" + h).join(" ");
+  return `<div class="card"><h3>${esc(v.title)}</h3><p>${esc(v.caption)} ${esc(tags)}</p>
+  <div class="row"><span class="chip">${esc(distName(v.district))}</span><span class="chip">${esc(v.seconds)}s</span>
+  ${v.url && /^https:/.test(v.url) ? `<a class="btn" href="${esc(v.url)}" target="_blank" rel="noopener">Open video</a>` : ""}
+  <button class="btn ghost" data-copy="${esc(v.caption + " " + tags)}">Copy caption</button></div></div>`;
+}
+function renderBody(){
+  const b = $("body");
+  let list;
+  if (focus){
+    const d = DISTRICTS[focus];
+    const vids = (S.videos || []).filter(v => v.district === focus);
+    const logs = (S.log || []).filter(l => l.text.startsWith(d.agent) || l.text.startsWith(d.name));
+    let extra = "";
+    if (focus === "idea_lab") extra = (S.ideas || []).slice(0, 3).map(ideaCard).join("");
+    if (focus === "trend_scout") extra = (S.trends || []).map(t => `<div class="card"><h3>${esc(t.name)}</h3><p>${esc(t.what_changed)}</p></div>`).join("");
+    if (focus === "mayor") extra = today();
+    b.innerHTML = `<div class="row" style="margin:0 0 8px"><h2 style="margin:0;flex:1;font-size:20px;color:var(--gold)">${esc(d.name)} · ${esc(d.agent)}</h2><button class="btn ghost" id="unfocus">Back</button></div>`
+      + extra + vids.slice(0, 6).map(videoCard).join("")
+      + logs.slice(0, 8).map(logRow).join("") || '<p class="empty">Nothing here yet.</p>';
+    return;
+  }
+  if (tab === "today") b.innerHTML = today();
+  if (tab === "videos") b.innerHTML = (list = S.videos || []).length ? '<p class="note">Videos are drafts: watch each one and check its sources or fact check before you post.</p>' + list.map(videoCard).join("") : '<p class="empty">No videos yet.</p>';
+  if (tab === "ideas") b.innerHTML = (list = S.ideas || []).length ? list.map(ideaCard).join("") : '<p class="empty">No ideas yet.</p>';
+  if (tab === "log") b.innerHTML = (S.log || []).map(logRow).join("") || '<p class="empty">Quiet so far.</p>';
+}
+const today = () => {
+  const br = S.briefing || {};
+  return `${S.sample ? '<p class="note">Sample data from a practice run. Your real town shows here once it runs on GitHub.</p>' : ""}
+  <div class="card"><h3>${esc(br.headline || "No briefing yet")}</h3>
+  ${(br.do_today || []).length ? `<ol class="todo">${br.do_today.map(x => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}
+  ${br.note ? `<p>${esc(br.note)}</p>` : ""}</div>
+  <p class="note">Tap any building to see what that district made.</p>`;
+};
+const ideaCard = (i, n) => `<div class="card"><h3>${typeof n === "number" ? n + 1 + ". " : ""}${esc(i.name)}</h3><p>${esc(i.how)}</p>
+  <p><b style="color:#fff">First step:</b> ${esc(i.first_step)}</p>
+  <div class="row"><span class="chip">Money in ${esc(i.money_in)}</span><span class="chip">${esc(i.effort)} effort</span></div>
+  <div class="score"><i style="width:${Math.max(0, Math.min(100, +i.score || 0))}%"></i></div></div>`;
+const logRow = l => `<div class="log"><time>${esc(ago(l.at))}</time>${esc(l.text)}</div>`;
+
+document.querySelector(".tabs").addEventListener("click", e => {
+  const t = e.target.closest(".tab"); if (!t) return;
+  if (t.dataset.tab === "hide"){ $("sheet").classList.toggle("small"); setTimeout(resize, 300); return; }
+  $("sheet").classList.remove("small");
+  tab = t.dataset.tab; focus = null;
+  document.querySelectorAll(".tab").forEach(x => x.setAttribute("aria-selected", x === t));
+  renderBody();
+});
+$("body").addEventListener("click", e => {
+  if (e.target.id === "unfocus"){ focus = null; renderBody(); return; }
+  const c = e.target.closest("[data-copy]");
+  if (c) navigator.clipboard?.writeText(c.dataset.copy).then(() => { c.textContent = "Copied"; }, () => { c.textContent = "Copy failed"; });
+});
+
+// ---------------------------------------------------------------- the town
+const canvas = $("scene");
+const renderer = new THREE.WebGLRenderer({canvas, antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x8fd3ff);
+scene.fog = new THREE.Fog(0x8fd3ff, 170, 330);
+const camera = new THREE.PerspectiveCamera(45, 1, 0.5, 600);
+
+scene.add(new THREE.HemisphereLight(0xffffff, 0x6aa84f, 0.75));
+const sun = new THREE.DirectionalLight(0xffffff, 0.85);
+sun.position.set(40, 70, 30); sun.castShadow = true;
+sun.shadow.mapSize.set(1024, 1024);
+Object.assign(sun.shadow.camera, {left:-45, right:45, top:45, bottom:-45, far:200});
+scene.add(sun);
+
+const mat = c => new THREE.MeshStandardMaterial({color:c, roughness:0.85, flatShading:true});
+const edgeMat = new THREE.LineBasicMaterial({color:0x1a1a2a});
+function mesh(geo, color, x=0, y=0, z=0, edges=false){
+  const m = new THREE.Mesh(geo, mat(color));
+  m.position.set(x, y, z); m.castShadow = m.receiveShadow = true;
+  if (edges) m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo), edgeMat));
+  return m;
+}
+function house(w, d, h, wall, roof){
+  const g = new THREE.Group();
+  g.add(mesh(new THREE.BoxGeometry(w, h, d), wall, 0, h/2, 0, true));
+  const r = mesh(new THREE.ConeGeometry(Math.max(w, d) * 0.78, h * 0.7, 4), roof, 0, h + h * 0.35, 0, true);
+  r.rotation.y = Math.PI / 4; r.scale.set(w / Math.max(w, d), 1, d / Math.max(w, d));
+  g.add(r);
+  g.add(mesh(new THREE.BoxGeometry(w * 0.22, h * 0.45, 0.2), 0x9a5b2e, 0, h * 0.22, d/2 + 0.05));
+  return g;
+}
+
+// sea, island, plaza
+const sea = mesh(new THREE.CircleGeometry(260, 48), 0x3aa7e0); sea.rotation.x = -Math.PI/2; sea.position.y = -1.6; sea.receiveShadow = true; scene.add(sea);
+scene.add(mesh(new THREE.CylinderGeometry(39, 41, 2.6, 40), 0xf2dc94, 0, -1.4, 0));
+scene.add(mesh(new THREE.CylinderGeometry(36, 37.5, 2.6, 40), 0x6cc644, 0, -1.2, 0));
+const plaza = mesh(new THREE.CylinderGeometry(8, 8, 0.2, 32), 0xf4e3a4, 0, 0.1, 0); scene.add(plaza);
+
+const R = 21, spots = {};
+const order = ["ohio_sports", "national_sports", "trend_scout", "idea_lab", "kids_studio"];
+order.forEach((k, i) => { const a = i / order.length * Math.PI * 2 + 0.3; spots[k] = new THREE.Vector3(Math.cos(a) * R, 0, Math.sin(a) * R); });
+spots.mayor = new THREE.Vector3(0, 0, 0);
+
+// sandy paths
+order.forEach(k => {
+  const p = spots[k], len = p.length();
+  const path = mesh(new THREE.BoxGeometry(3, 0.12, len), 0xf4e3a4, p.x / 2, 0.06, p.z / 2);
+  path.lookAt(p.x, 0.06, p.z); scene.add(path);
+});
+
+const pickables = [], anims = [];
+function place(key, group){
+  const p = spots[key]; group.position.copy(p);
+  if (key !== "mayor") group.lookAt(0, 0, 0);
+  group.traverse(o => { if (o.isMesh) o.userData.key = key; });
+  pickables.push(group); scene.add(group);
+}
+
+// Town Hall
+{ const g = house(9, 7, 5, 0xf4efe0, 0x2f6fe0);
+  g.add(mesh(new THREE.BoxGeometry(2.6, 6, 2.6), 0xf4efe0, 0, 8, 0, true));
+  g.add(mesh(new THREE.ConeGeometry(2.3, 3, 4), 0xe03a3a, 0, 12.5, 0, true));
+  g.add(mesh(new THREE.CylinderGeometry(0.1, 0.1, 3, 6), 0x555555, 0, 15.5, 0));
+  const flag = mesh(new THREE.BoxGeometry(1.6, 1, 0.08), 0xffcc3d, 0.8, 16.4, 0); g.add(flag);
+  anims.push(t => flag.rotation.y = Math.sin(t * 3) * 0.3);
+  g.position.z = -1; place("mayor", g); }
+// Ohio Sports arena: scarlet and gray
+{ const g = new THREE.Group();
+  g.add(mesh(new THREE.CylinderGeometry(6.5, 7, 3.2, 24, 1, true), 0xbb0000, 0, 1.6, 0, false));
+  g.add(mesh(new THREE.TorusGeometry(6.9, 0.45, 6, 24), 0x9a9da3, 0, 3.3, 0)); g.children[g.children.length-1].rotation.x = Math.PI/2;
+  const field = mesh(new THREE.CylinderGeometry(6.2, 6.2, 0.3, 24), 0x3f9b3a, 0, 0.2, 0); g.add(field);
+  g.add(mesh(new THREE.BoxGeometry(6, 0.32, 0.25), 0xffffff, 0, 0.4, 0));
+  for (const s of [-1, 1]) g.add(mesh(new THREE.BoxGeometry(0.3, 5, 0.3), 0x9a9da3, s * 5.5, 5, 0));
+  g.add(mesh(new THREE.BoxGeometry(5, 2, 0.4), 0x13203d, 0, 7.5, 0, true));
+  place("ohio_sports", g); }
+// National Sports desk with satellite dish
+{ const g = house(6, 6, 6, 0x2459c9, 0x13203d);
+  const dish = mesh(new THREE.SphereGeometry(2, 12, 6, 0, Math.PI * 2, 0, 1.1), 0xe8e8e8, 2.2, 7, 0);
+  dish.material.side = THREE.DoubleSide; g.add(dish);
+  anims.push(t => dish.rotation.y = t * 0.6);
+  place("national_sports", g); }
+// Trend Scout lighthouse
+{ const g = new THREE.Group();
+  for (let i = 0; i < 5; i++) g.add(mesh(new THREE.CylinderGeometry(2.1 - i * 0.18, 2.3 - i * 0.18, 2.4, 14), i % 2 ? 0xffffff : 0xe03a3a, 0, 1.2 + i * 2.4, 0, true));
+  g.add(mesh(new THREE.CylinderGeometry(1.5, 1.5, 1.6, 10), 0xfff3a0, 0, 13, 0));
+  g.add(mesh(new THREE.ConeGeometry(1.9, 1.8, 10), 0xe03a3a, 0, 14.7, 0, true));
+  const beam = new THREE.Mesh(new THREE.ConeGeometry(2, 14, 12, 1, true), new THREE.MeshBasicMaterial({color:0xfff6b0, transparent:true, opacity:0.25, side:THREE.DoubleSide, depthWrite:false}));
+  beam.rotation.z = Math.PI / 2; beam.position.x = 7;
+  const pivot = new THREE.Group(); pivot.position.y = 13; pivot.add(beam); g.add(pivot);
+  anims.push(t => pivot.rotation.y = t * 1.2);
+  place("trend_scout", g); }
+// Idea Lab with glowing bulb
+{ const g = house(7, 6, 4.5, 0xa66bff, 0x5b2fb3);
+  const bulb = new THREE.Mesh(new THREE.SphereGeometry(1.4, 16, 12), new THREE.MeshStandardMaterial({color:0xffe066, emissive:0xffcc00, emissiveIntensity:0.6}));
+  bulb.position.y = 10; g.add(bulb); g.add(mesh(new THREE.CylinderGeometry(0.7, 0.7, 0.8, 10), 0x888888, 0, 8.5, 0));
+  anims.push(t => { bulb.material.emissiveIntensity = 0.4 + Math.abs(Math.sin(t * 2)) * 0.9; });
+  place("idea_lab", g); }
+// Kids Studio with rainbow and balloon
+{ const g = house(7, 6, 4.5, 0xffe066, 0xff7eb6);
+  [0xe03a3a, 0xff9a3d, 0xffe066, 0x6cc644, 0x47c1ff].forEach((c, i) => {
+    const arc = mesh(new THREE.TorusGeometry(5.6 - i * 0.5, 0.25, 6, 24, Math.PI), c, 0, 0.2, -4.5); g.add(arc); });
+  const balloon = mesh(new THREE.SphereGeometry(1.1, 12, 10), 0xff5a8a, 4.5, 9, 2); g.add(balloon);
+  anims.push(t => balloon.position.y = 9 + Math.sin(t * 1.5) * 0.6);
+  place("kids_studio", g); }
+
+// trees and a windmill
+for (let i = 0; i < 46; i++){
+  const a = Math.random() * Math.PI * 2, r = 12 + Math.random() * 22;
+  const x = Math.cos(a) * r, z = Math.sin(a) * r;
+  if (Object.values(spots).some(p => Math.hypot(p.x - x, p.z - z) < 7.5)) continue;
+  const s = 0.7 + Math.random() * 0.7;
+  scene.add(mesh(new THREE.CylinderGeometry(0.25 * s, 0.3 * s, 1.2 * s, 6), 0x8a5a2b, x, 0.6 * s, z));
+  scene.add(mesh(new THREE.ConeGeometry(1.3 * s, 3 * s, 7), 0x2f9e44, x, 2.6 * s, z));
+}
+{ const g = new THREE.Group(); g.position.set(-27, 0, 16);
+  g.add(mesh(new THREE.CylinderGeometry(1, 1.6, 6, 8), 0xf4efe0, 0, 3, 0, true));
+  const blades = new THREE.Group(); blades.position.set(0, 6, 1.4);
+  for (let i = 0; i < 4; i++){ const b = mesh(new THREE.BoxGeometry(0.6, 4, 0.1), 0xffffff, 0, 2, 0); const h = new THREE.Group(); h.rotation.z = i * Math.PI / 2; h.add(b); blades.add(h); }
+  g.add(blades); anims.push(t => blades.rotation.z = t); scene.add(g); }
+
+// ------------------------------------------------------------------ agents
+const labelsEl = $("labels");
+function makeLabel(text, cls){ const d = document.createElement("div"); d.className = cls; d.textContent = text; labelsEl.appendChild(d); return d; }
+Object.entries(DISTRICTS).forEach(([k, d]) => { d.label = makeLabel(d.name, "label place"); });
+
+const agents = Object.entries(DISTRICTS).map(([k, d], i) => {
+  const g = new THREE.Group();
+  g.add(mesh(new THREE.BoxGeometry(0.9, 1.1, 0.6), d.color, 0, 1.3, 0, true));
+  g.add(mesh(new THREE.BoxGeometry(0.8, 0.8, 0.8), 0xf1c27d, 0, 2.3, 0, true));
+  g.add(mesh(new THREE.BoxGeometry(0.85, 0.25, 0.85), 0x3b2a1a, 0, 2.75, 0));
+  const legs = [-0.22, 0.22].map(x => { const l = mesh(new THREE.BoxGeometry(0.3, 0.8, 0.3), 0x13203d, x, 0.4, 0); g.add(l); return l; });
+  const home = spots[k].clone().multiplyScalar(k === "mayor" ? 1 : 0.72);
+  if (k === "mayor") home.set(0, 0, 4.5);
+  g.position.copy(home); scene.add(g);
+  return {key:k, d, g, legs, home, target:home.clone(), wait:Math.random() * 3, label:makeLabel(d.agent, "label"), bubble:null, bubbleUntil:0};
+});
+
+// beams between districts
+const beams = [];
+function beam(from, to){
+  const a = from.clone().setY(3), b = to.clone().setY(3), mid = a.clone().add(b).multiplyScalar(0.5).setY(14);
+  const curve = new THREE.QuadraticBezierCurve3(a, mid, b);
+  const m = new THREE.Mesh(new THREE.TubeGeometry(curve, 30, 0.18, 6), new THREE.MeshBasicMaterial({color:0xbff6ff, transparent:true, opacity:0.9}));
+  scene.add(m); beams.push({m, born:clock.getElapsedTime()});
+}
+
+function speak(text){
+  const who = agents.find(a => text.startsWith(a.d.agent) || text.startsWith(a.d.name)) || agents[0];
+  if (who.bubble) who.bubble.remove();
+  who.bubble = makeLabel(text.replace(/^[^:]+:\s*/, ""), "bubble");
+  who.bubbleUntil = clock.getElapsedTime() + 4.5;
+}
+
+// ------------------------------------------------------------------ camera
+let yaw = 0.6, pitch = 0.82, dist = 78, auto = true, lastTouch = 0;
+const ptrs = new Map(); let pinch0 = 0, dist0 = dist, moved = 0;
+canvas.addEventListener("pointerdown", e => { ptrs.set(e.pointerId, {x:e.clientX, y:e.clientY}); canvas.setPointerCapture(e.pointerId); moved = 0; auto = false; lastTouch = performance.now();
+  if (ptrs.size === 2){ const [p, q] = [...ptrs.values()]; pinch0 = Math.hypot(p.x - q.x, p.y - q.y); dist0 = dist; } });
+canvas.addEventListener("pointermove", e => { const p = ptrs.get(e.pointerId); if (!p) return; lastTouch = performance.now();
+  if (ptrs.size === 1){ const dx = e.clientX - p.x, dy = e.clientY - p.y; moved += Math.abs(dx) + Math.abs(dy);
+    yaw -= dx * 0.006; pitch = Math.min(1.35, Math.max(0.35, pitch - dy * 0.005)); }
+  p.x = e.clientX; p.y = e.clientY;
+  if (ptrs.size === 2){ const [a, b] = [...ptrs.values()]; const d = Math.hypot(a.x - b.x, a.y - b.y); moved += 99; dist = Math.min(190, Math.max(30, dist0 * pinch0 / d)); } });
+const up = e => { const tap = ptrs.size === 1 && moved < 8; ptrs.delete(e.pointerId); if (tap) pick(e); };
+canvas.addEventListener("pointerup", up); canvas.addEventListener("pointercancel", e => ptrs.delete(e.pointerId));
+canvas.addEventListener("wheel", e => { e.preventDefault(); auto = false; lastTouch = performance.now(); dist = Math.min(190, Math.max(30, dist * (1 + e.deltaY * 0.001))); }, {passive:false});
+
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
+function pick(e){
+  ndc.set(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
+  ray.setFromCamera(ndc, camera);
+  const hit = ray.intersectObjects(pickables, true).find(h => h.object.userData.key);
+  if (!hit) return;
+  focus = hit.object.userData.key; $("sheet").classList.remove("small"); renderBody();
+}
+
+function resize(){
+  renderer.setSize(innerWidth, innerHeight, false);
+  camera.aspect = innerWidth / innerHeight;
+  // keep the island in the clear band between the stats and the panel
+  const top = $("hud").getBoundingClientRect().bottom, bottom = innerHeight - $("sheet").getBoundingClientRect().top;
+  camera.setViewOffset(innerWidth, innerHeight, 0, (top - bottom) / 2, innerWidth, innerHeight);
+  camera.updateProjectionMatrix();
+  dist = Math.min(190, 82 / Math.min(1, camera.aspect * 1.1));
+}
+addEventListener("resize", resize); resize();
+
+// ------------------------------------------------------------------- loop
+const clock = new THREE.Clock(), v3 = new THREE.Vector3();
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let logI = 0, nextSpeak = 1.5;
+function project(obj, y, el){
+  v3.copy(obj).setY(y).project(camera);
+  const vis = v3.z < 1 && Math.abs(v3.x) < 1.1 && Math.abs(v3.y) < 1.1;
+  el.style.display = vis ? "" : "none";
+  if (vis) el.style.transform = `translate(${(v3.x + 1) / 2 * innerWidth}px,${(1 - v3.y) / 2 * innerHeight}px) translate(-50%,-100%)`;
+}
+function frame(){
+  const dt = Math.min(clock.getDelta(), 0.05), t = clock.getElapsedTime();
+  if (auto || performance.now() - lastTouch > 8000){ auto = true; if (!still) yaw += dt * 0.05; }
+  camera.position.set(Math.sin(yaw) * Math.cos(pitch) * dist, Math.sin(pitch) * dist, Math.cos(yaw) * Math.cos(pitch) * dist);
+  camera.lookAt(0, 2, 0);
+  if (!still) anims.forEach(f => f(t));
+
+  for (const a of agents){
+    const to = a.target, p = a.g.position, dx = to.x - p.x, dz = to.z - p.z, dd = Math.hypot(dx, dz);
+    if (dd > 0.2){
+      const sp = 4.2 * dt; p.x += dx / dd * Math.min(sp, dd); p.z += dz / dd * Math.min(sp, dd);
+      a.g.rotation.y = Math.atan2(dx, dz);
+      a.legs[0].rotation.x = Math.sin(t * 10) * 0.6; a.legs[1].rotation.x = -Math.sin(t * 10) * 0.6;
+    } else {
+      a.legs.forEach(l => l.rotation.x = 0);
+      if ((a.wait -= dt) <= 0){
+        const atHome = a.target.distanceTo(a.home) < 0.5;
+        if (atHome){ // go visit another district and send a beam
+          const other = agents[(agents.indexOf(a) + 1 + Math.floor(Math.random() * 5)) % agents.length];
+          a.visit = other; a.target = other.home.clone().add(new THREE.Vector3((Math.random() - 0.5) * 3, 0, (Math.random() - 0.5) * 3));
+        } else {
+          if (a.visit) beam(a.g.position, spots[a.key]);
+          a.target = a.home.clone();
+        }
+        a.wait = 2 + Math.random() * 4;
+      }
+    }
+    project(p, 3.9, a.label);
+    if (a.bubble){ if (t > a.bubbleUntil){ a.bubble.remove(); a.bubble = null; } else project(p, 5.2, a.bubble); }
+  }
+  Object.entries(DISTRICTS).forEach(([k, d]) => project(spots[k], k === "mayor" ? 18 : 12, d.label));
+  for (let i = beams.length - 1; i >= 0; i--){
+    const b = beams[i], age = t - b.born;
+    b.m.material.opacity = Math.max(0, 0.9 - age / 2.5);
+    if (age > 2.5){ scene.remove(b.m); b.m.geometry.dispose(); b.m.material.dispose(); beams.splice(i, 1); }
+  }
+  if (t > nextSpeak && (S.log || []).length){ speak(S.log[logI++ % Math.min(S.log.length, 12)].text); nextSpeak = t + 3.2; }
+  renderer.render(scene, camera);
+  requestAnimationFrame(frame);
+}
+renderHud(); renderBody(); frame();
+
+// ----------------------------------------------------------- live data
+fetch("state.json", {cache:"no-store"}).then(r => r.ok ? r.json() : Promise.reject()).then(d => {
+  if (d && d.totals){ S = d; renderHud(); renderBody(); }
+}).catch(() => { renderHud(); });
+setInterval(() => fetch("state.json", {cache:"no-store"}).then(r => r.ok ? r.json() : null).then(d => { if (d && d.totals){ S = d; renderHud(); if (!focus) renderBody(); } }).catch(() => {}), 120000);
+}
+</script>
+</body>
+</html>

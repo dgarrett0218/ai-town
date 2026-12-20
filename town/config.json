@@ -1,0 +1,79 @@
+{
+  "town_name": "AI Town",
+  "owner": "Ohio content creator",
+  "timezone_note": "The schedule in .github/workflows/town.yml runs at 7 AM and 4 PM Eastern.",
+
+  "brain": {
+    "models": ["gemini-flash-latest", "gemini-flash-lite-latest"],
+    "seconds_between_calls": 13,
+    "max_calls_per_run": 12
+  },
+
+  "kids_voices": {
+    "Pip": {"voice": "en-US-AnaNeural", "rate": "+5%", "pitch": "+0Hz"},
+    "Pickle": {"voice": "en-US-AndrewNeural", "rate": "+12%", "pitch": "+25Hz"},
+    "Narrator": {"voice": "en-US-JennyNeural", "rate": "+0%", "pitch": "+0Hz"}
+  },
+
+  "voice": {
+    "kids": "en-US-AnaNeural",
+    "sports": "en-US-GuyNeural",
+    "default": "en-US-AriaNeural"
+  },
+
+  "districts": {
+    "trend_scout": {
+      "name": "Trend Scout",
+      "agent": "Scout",
+      "searches": [
+        "new ways to make money online",
+        "creator economy new monetization",
+        "TikTok creator rewards program changes",
+        "YouTube Shorts monetization update"
+      ]
+    },
+    "idea_lab": {
+      "name": "Idea Lab",
+      "agent": "Sparky",
+      "rules": "Ideas must cost $0 to start, be legal, and fit an Ohio-based content creator. No gambling, no crypto trading, no get-rich-quick schemes."
+    },
+    "ohio_sports": {
+      "name": "Ohio Sports Arena",
+      "agent": "Scarlet",
+      "videos_per_run": 2,
+      "teams": [
+        "Ohio State Buckeyes",
+        "Cleveland Browns",
+        "Cincinnati Bengals",
+        "Cleveland Guardians",
+        "Cincinnati Reds",
+        "Cleveland Cavaliers",
+        "Columbus Blue Jackets",
+        "Columbus Crew",
+        "FC Cincinnati",
+        "Cincinnati Bearcats"
+      ]
+    },
+    "national_sports": {
+      "name": "National Sports Desk",
+      "agent": "Dash",
+      "videos_per_run": 1,
+      "feeds": [
+        "https://www.espn.com/espn/rss/news",
+        "https://news.google.com/rss/search?q=NFL+OR+NBA+OR+MLB+when:1d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    "kids_studio": {
+      "name": "Kids Studio",
+      "agent": "Pip",
+      "videos_per_run": 1,
+      "series_name": "Pip and Pickle",
+      "series_pitch": "Pip, a curious little robot, and Pickle, a goofy green frog, explore one amazing true fact about the world in every episode. Warm, silly, never scary. Ages 4 to 8.",
+      "long_video_day": "Sunday"
+    },
+    "mayor": {
+      "name": "Town Hall",
+      "agent": "Mayor"
+    }
+  }
+}
