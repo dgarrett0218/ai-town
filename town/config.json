@@ -1,26 +1,39 @@
 {
   "town_name": "AI Town",
   "owner": "Ohio content creator",
-  "timezone_note": "The schedule in .github/workflows/town.yml runs at 7 AM and 4 PM Eastern.",
-
   "brain": {
-    "models": ["gemini-flash-latest", "gemini-flash-lite-latest"],
-    "seconds_between_calls": 13,
-    "max_calls_per_run": 12
+    "models": [
+      "gemini-flash-latest",
+      "gemini-flash-lite-latest"
+    ],
+    "daily_ai_requests": 20,
+    "morning_share": 0.5,
+    "max_requests_per_run": 10,
+    "seconds_between_calls": 20,
+    "explain": "daily_ai_requests is the most requests sent to Google per day (Eastern time). The morning run may use only morning_share of it, so the afternoon run always has its half. Every request counts, retries too."
   },
-
   "kids_voices": {
-    "Pip": {"voice": "en-US-AnaNeural", "rate": "+5%", "pitch": "+0Hz"},
-    "Pickle": {"voice": "en-US-AndrewNeural", "rate": "+12%", "pitch": "+25Hz"},
-    "Narrator": {"voice": "en-US-JennyNeural", "rate": "+0%", "pitch": "+0Hz"}
+    "Nana": {
+      "voice": "en-US-AnaNeural",
+      "rate": "+5%",
+      "pitch": "+0Hz"
+    },
+    "Berry": {
+      "voice": "en-US-JennyNeural",
+      "rate": "+12%",
+      "pitch": "+30Hz"
+    },
+    "Narrator": {
+      "voice": "en-US-AriaNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz"
+    }
   },
-
   "voice": {
     "kids": "en-US-AnaNeural",
     "sports": "en-US-GuyNeural",
     "default": "en-US-AriaNeural"
   },
-
   "districts": {
     "trend_scout": {
       "name": "Trend Scout",
@@ -41,39 +54,259 @@
       "name": "Ohio Sports Arena",
       "agent": "Scarlet",
       "videos_per_run": 2,
-      "teams": [
-        "Ohio State Buckeyes",
-        "Cleveland Browns",
-        "Cincinnati Bengals",
-        "Cleveland Guardians",
-        "Cincinnati Reds",
-        "Cleveland Cavaliers",
-        "Columbus Blue Jackets",
-        "Columbus Crew",
-        "FC Cincinnati",
-        "Cincinnati Bearcats"
-      ]
+      "max_age_hours": 36,
+      "sources": "ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com only",
+      "teams": {
+        "buckeyes": {
+          "name": "Ohio State Buckeyes",
+          "keywords": [
+            "Ohio State",
+            "Buckeyes"
+          ]
+        },
+        "browns": {
+          "name": "Cleveland Browns",
+          "keywords": [
+            "Browns"
+          ]
+        },
+        "bengals": {
+          "name": "Cincinnati Bengals",
+          "keywords": [
+            "Bengals"
+          ]
+        },
+        "guardians": {
+          "name": "Cleveland Guardians",
+          "keywords": [
+            "Guardians"
+          ]
+        },
+        "reds": {
+          "name": "Cincinnati Reds",
+          "keywords": [
+            "Reds"
+          ]
+        },
+        "cavaliers": {
+          "name": "Cleveland Cavaliers",
+          "keywords": [
+            "Cavaliers",
+            "Cavs"
+          ]
+        },
+        "blue_jackets": {
+          "name": "Columbus Blue Jackets",
+          "keywords": [
+            "Blue Jackets"
+          ]
+        },
+        "crew": {
+          "name": "Columbus Crew",
+          "keywords": [
+            "Columbus Crew"
+          ]
+        },
+        "fc_cincinnati": {
+          "name": "FC Cincinnati",
+          "keywords": [
+            "FC Cincinnati"
+          ]
+        },
+        "bearcats": {
+          "name": "Cincinnati Bearcats",
+          "keywords": [
+            "Bearcats"
+          ]
+        }
+      }
     },
     "national_sports": {
       "name": "National Sports Desk",
       "agent": "Dash",
       "videos_per_run": 1,
-      "feeds": [
-        "https://www.espn.com/espn/rss/news",
-        "https://news.google.com/rss/search?q=NFL+OR+NBA+OR+MLB+when:1d&hl=en-US&gl=US&ceid=US:en"
-      ]
+      "max_age_hours": 24,
+      "sources": "ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com only"
     },
     "kids_studio": {
       "name": "Kids Studio",
-      "agent": "Pip",
+      "agent": "Nana",
       "videos_per_run": 1,
-      "series_name": "Pip and Pickle",
-      "series_pitch": "Pip, a curious little robot, and Pickle, a goofy green frog, explore one amazing true fact about the world in every episode. Warm, silly, never scary. Ages 4 to 8.",
+      "series_name": "Nana and Berry",
+      "series_pitch": "Nana, a cheerful, curious banana who loves facts, and Berry, a giggly little strawberry who makes funny guesses, explore one amazing true fact about the world in every episode. Warm, silly, never scary. Ages 4 to 8.",
       "long_video_day": "Sunday"
+    },
+    "ad_studio": {
+      "name": "Ad Studio",
+      "agent": "Maddie",
+      "pitches_per_run": 2,
+      "searches": [
+        "new restaurant opening Columbus Ohio",
+        "new business opening Cleveland Ohio",
+        "new bar opening Cincinnati Ohio",
+        "grand opening Ohio small business",
+        "Ohio gym opening"
+      ],
+      "offer": "Starter offer: 3 short vertical ads for $150, or a monthly package of 8 ads for $400. Lower it for your first 2 or 3 clients to get testimonials. Extra option: a 'Presented by' sponsor spot on the daily Ohio sports games site."
+    },
+    "game_studio": {
+      "name": "Game Studio",
+      "agent": "Trivia Tim",
+      "explain": "Writes the Daily Sports Quiz in four levels (Easy, Medium, Hard, Extreme). Easy to Hard come from that day's ESPN/BR/NFL.com/NBA.com/MLB.com stories; Extreme deep cuts are checked with Google Search and every answer must have a confirmed source.",
+      "questions_per_level": 5
+    },
+    "problem_hunter": {
+      "name": "Problem Hunter",
+      "agent": "Hunter",
+      "problems_per_run": 3,
+      "topics": [
+        "new puppy",
+        "new parents toddler",
+        "youth sports parents",
+        "sports fans tickets",
+        "phone accessories",
+        "kitchen gadget",
+        "gaming headset",
+        "home workout",
+        "car accessories",
+        "kids toys"
+      ],
+      "complaint_phrases": [
+        "I wish there was",
+        "so frustrating",
+        "why is there no",
+        "waste of money",
+        "broke after"
+      ],
+      "rules": "Only legal, safe ideas. No medical devices, no supplements, no weapons, no copying a company's patented design."
+    },
+    "manager": {
+      "name": "Manager",
+      "agent": "Coach Sauce",
+      "style": "Tough love. Direct, specific, no fluff, like a coach who believes in him. Never mean, never shaming."
+    },
+    "bank": {
+      "name": "Bank",
+      "agent": "Goldie",
+      "earned_so_far": 0,
+      "spend_rule": "Never suggest spending more than 30% of the money earned so far. While earnings are $0, suggest only free upgrades, plus a ranked list of what to buy first once money comes in.",
+      "catalog": [
+        {
+          "item": "Suno Pro",
+          "approx_cost": "about $10/month",
+          "unlocks": "AI-made songs you're allowed to monetize (free Suno songs can't be monetized)"
+        },
+        {
+          "item": "ElevenLabs Starter",
+          "approx_cost": "about $6/month",
+          "unlocks": "downloadable AI music and more natural voices with commercial use"
+        },
+        {
+          "item": "Gemini API paid tier",
+          "approx_cost": "pay per use, usually a few dollars a month at this size",
+          "unlocks": "more AI calls per day so the town never 'rests' and can make more videos"
+        },
+        {
+          "item": "Canva Pro",
+          "approx_cost": "check current price",
+          "unlocks": "more AI image-to-video animations, brand kit, more templates"
+        },
+        {
+          "item": "A microphone",
+          "approx_cost": "about $30-$60 one time",
+          "unlocks": "clean voiceovers in your own voice, which helps monetization"
+        },
+        {
+          "item": "Own website domain",
+          "approx_cost": "about $12/year",
+          "unlocks": "a professional link for pitching businesses and selling guides"
+        }
+      ],
+      "note": "Prices change: always check the real price before buying. Update earned_so_far whenever money comes in."
     },
     "mayor": {
       "name": "Town Hall",
       "agent": "Mayor"
     }
+  },
+  "creator_name": "Dev (DevGot2MuchSauce)",
+  "schedule": {
+    "morning": [
+      "ohio_sports",
+      "kids_studio",
+      "national_sports",
+      "manager",
+      "ad_studio",
+      "trend_scout",
+      "idea_lab",
+      "bank",
+      "mayor"
+    ],
+    "afternoon": [
+      "ohio_sports",
+      "national_sports",
+      "kids_studio",
+      "game_studio",
+      "problem_hunter",
+      "mayor"
+    ],
+    "explain": "Districts run in this order; if the AI budget runs out, the ones at the end rest until the next run. The Mayor always gets a briefing (without AI if needed)."
+  },
+  "tiktok": {
+    "handle": "@devgot2muchsauce",
+    "name": "DevGot2MuchSauce",
+    "followers": 24400,
+    "likes": 1100000,
+    "bio": "Sauce - Ohio sports reactions | Dad of 3",
+    "account_status": "First warning. It came from going LIVE while showing NFL game broadcasts (copyright). He stopped to protect the account.",
+    "what_worked": [
+      "Going LIVE during NFL games grew about 500 followers a day (the growth came from being live with fans during games; the broadcast itself caused the warning)",
+      "NBA 2K gameplay clip: 508.9K views (pinned)",
+      "NBA 2K clip 'was this on me': 88.5K views (pinned)"
+    ],
+    "drafts_unposted": 11,
+    "goals": "Grow followers, qualify for TikTok Creator Rewards, and make money from Ohio sports and the AI town.",
+    "update_me": "Update followers, likes and drafts here every week or two so the Manager's advice stays sharp.",
+    "safe_live_ideas": [
+      "Game-day watch-along LIVE with only his face, reactions and chat: no game video or audio on screen",
+      "Show a live score/stat graphic or a whiteboard instead of the broadcast",
+      "Pre-game and post-game Ohio sports talk LIVE with predictions and grades",
+      "NBA 2K LIVE with Ohio-team builds while games are on"
+    ]
+  },
+  "games": {
+    "site_name": "Sauce Sports Games",
+    "sponsor": {
+      "active": false,
+      "name": "",
+      "message": "",
+      "link": ""
+    },
+    "advertise_contact": "https://beacons.ai/devgot2muchsauce",
+    "advertise_offer": "Starter sponsorship: 'Presented by' spot on the daily games for one week, plus a shout-out in one TikTok. Set your own price; lower it for your first sponsors to get testimonials.",
+    "explain": "To show a sponsor: set active to true and fill in name, message and link (the sponsor's website)."
+  },
+  "doitall": {
+    "name": "Mr. Do-It-All",
+    "area": "Columbus, Ohio",
+    "phone": "",
+    "email": "",
+    "referral_fee": "10% of the job, paid by the contractor when the job books",
+    "max_jobs_per_day": 5,
+    "services": [
+      "Plumbing",
+      "Lawn mowing",
+      "Leaf raking",
+      "Snow removal",
+      "Roofing",
+      "Gutters",
+      "Handyman",
+      "Electrical",
+      "Painting",
+      "Moving help",
+      "Cleaning",
+      "Anything else"
+    ],
+    "explain": "Add your business phone (Google Voice or TextNow) here when you have it. Never put customer names, phones or addresses in GitHub jobs."
   }
 }

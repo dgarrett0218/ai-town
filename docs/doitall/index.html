@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mr. Do-It-All</title>
+<meta name="claude:search" content="Mr. Do-It-All is a home-services middleman in Columbus, Ohio. Customers describe a job such as plumbing, lawn mowing, snow removal or roofing, and get three options: budget, best value and premium. Clean white page with navy and one blue accent, a short request form and a text-or-call button, like a local concierge or handyman referral service.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#0f1b33;--muted:#55607a;--blue:#1f6feb;--line:#dfe4ee;--bg:#fff;--soft:#f4f6fa}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-weight:900;line-height:1.05;margin:0}
+a{color:var(--blue)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{border-bottom:1px solid var(--line)}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px}
+.top{display:flex;align-items:center;gap:12px;padding:22px 0 8px}
+.mark{width:46px;height:46px;border-radius:12px;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:900;font-size:20px}
+.top b{font-size:22px}
+.top small{display:block;color:var(--muted);font-weight:700}
+.hero h1{font-size:clamp(34px,8vw,50px);margin:18px 0 10px}
+.hero h1 span{color:var(--blue)}
+.lede{color:var(--muted);margin:0 0 22px;max-width:56ch}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:26px}
+.tier{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--soft)}
+.tier b{display:block;font-size:17px}
+.tier span{font-size:14px;color:var(--muted)}
+.tier.mid{border:2px solid var(--blue);background:#fff}
+@media(max-width:520px){.tiers{grid-template-columns:1fr}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div class="top"><div class="mark">DI</div><div><b>Mr. Do-It-All</b><small id="area">Columbus, Ohio</small></div></div>
+    <h1>One call. <span>Three options.</span> Done.</h1>
+    <p class="lede">Tell me what needs doing around the house. I find the right local pros and give you three choices, then set it up for you.</p>
+    <div class="tiers">
+      <div class="tier"><b>Budget</b><span>Lowest price that still gets it done right</span></div>
+      <div class="tier mid"><b>Best Value</b><span>The one I'd pick for my own house</span></div>
+      <div class="tier"><b>Premium</b><span>Top crew, faster, longer warranty</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+main{padding:26px 0 50px}
+form{display:grid;gap:14px}
+label{font-weight:700;font-size:15px}
+input,select,textarea{width:100%;margin-top:6px;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:16px}
+textarea{min-height:110px;resize:vertical}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:520px){.row2{grid-template-columns:1fr}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 20px;border-radius:12px;border:0;font-weight:900;cursor:pointer;text-decoration:none}
+.primary{background:var(--ink);color:#fff}
+.ghost{background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+.out{display:none;margin-top:8px;padding:16px;border-radius:14px;background:var(--soft);border:1px solid var(--line)}
+.out pre{white-space:pre-wrap;margin:0 0 12px;font:15px/1.5 Archivo,sans-serif}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.services{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.services li{font-size:14px;font-weight:700;padding:6px 12px;border-radius:99px;background:var(--soft);border:1px solid var(--line)}
+.fine{color:var(--muted);font-size:13px;margin-top:22px}
+</style>
+<main class="wrap">
+  <h2 style="font-size:26px;margin-bottom:12px">What can I help with?</h2>
+  <ul class="services" id="services"></ul>
+  <form id="req" novalidate>
+    <div class="row2">
+      <label for="service">Service<select id="service" name="service"></select></label>
+      <label for="hood">Neighborhood or suburb<input id="hood" name="hood" placeholder="e.g. Clintonville, Hilliard" autocomplete="address-level3"></label>
+    </div>
+    <label for="details">What needs doing?<textarea id="details" name="details" placeholder="e.g. Kitchen sink drains slowly, started last week."></textarea></label>
+    <div class="row2">
+      <label for="when">When?<select id="when" name="when"><option>As soon as possible</option><option>This week</option><option>Next week or later</option><option>Just getting prices</option></select></label>
+      <label for="name">Your first name<input id="name" name="name" autocomplete="given-name"></label>
+    </div>
+    <button class="btn primary" type="submit">Get my 3 options</button>
+  </form>
+  <div class="out" id="out" aria-live="polite">
+    <pre id="msg"></pre>
+    <div class="actions" id="actions"></div>
+  </div>
+  <p class="fine">Mr. Do-It-All connects you with independent local pros and may receive a referral fee from the pro you choose. You always see the price before anything is booked. Prices are estimates until the pro gives a written quote.</p>
+</main>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let D = {name: "Mr. Do-It-All", area: "Columbus, Ohio", phone: "", email: "",
+  services: ["Plumbing","Lawn mowing","Leaf raking","Snow removal","Roofing","Gutters","Handyman","Electrical","Painting","Moving help","Cleaning","Anything else"]};
+
+function apply(){
+  $("area").textContent = D.area || "Columbus, Ohio";
+  $("services").innerHTML = (D.services || []).map(s => `<li>${esc(s)}</li>`).join("");
+  $("service").innerHTML = (D.services || []).map(s => `<option>${esc(s)}</option>`).join("");
+}
+function digits(p){ return String(p || "").replace(/[^\d+]/g, ""); }
+
+$("req").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = Object.fromEntries(new FormData(e.target).entries());
+  if (!f.details.trim()) { $("details").focus(); $("details").placeholder = "Please tell me a little about the job."; return; }
+  const text = `Hi Mr. Do-It-All! ${f.name ? "This is " + f.name + ". " : ""}I need help with: ${f.service}${f.hood ? " in " + f.hood : ""}.\n${f.details.trim()}\nWhen: ${f.when}`;
+  $("msg").textContent = text;
+  const tel = digits(D.phone), acts = [];
+  if (tel) {
+    acts.push(`<a class="btn primary" href="sms:${tel}?&body=${encodeURIComponent(text)}">Text this to Mr. Do-It-All</a>`);
+    acts.push(`<a class="btn ghost" href="tel:${tel}">Call ${esc(D.phone)}</a>`);
+  }
+  if (D.email) acts.push(`<a class="btn ghost" href="mailto:${esc(D.email)}?subject=${encodeURIComponent("Job request: " + f.service)}&body=${encodeURIComponent(text)}">Email instead</a>`);
+  acts.push(`<button class="btn ghost" type="button" id="copy">Copy my request</button>`);
+  $("actions").innerHTML = acts.join("") + (tel ? "" : `<p class="fine" style="width:100%">Send this to the number on your Mr. Do-It-All card.</p>`);
+  $("out").style.display = "block";
+  $("copy").addEventListener("click", ev => navigator.clipboard?.writeText(text).then(() => ev.target.textContent = "Copied!", () => ev.target.textContent = "Couldn't copy: select the text above"));
+  $("out").scrollIntoView({behavior: "smooth", block: "nearest"});
+});
+
+apply();
+fetch("../state.json", {cache: "no-store"}).then(r => r.ok ? r.json() : null).then(s => {
+  if (s && s.doitall) { D = Object.assign(D, Object.fromEntries(Object.entries(s.doitall).filter(([, v]) => v))); apply(); }
+}).catch(() => {});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sauce Sports Games</title>
+<meta name="claude:search" content="Free daily sports games for Ohio fans: a daily sports news quiz and a football play-calling game where you read the defense and pick the play. Scores can be shared and a sponsor spot sits at the top. Night-stadium look with turf green, scarlet and gold, like a Wordle-style daily sports puzzle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07140d;--turf:#0f3d22;--turf2:#145c31;--line:#2b6b45;--ink:#fff;--muted:#b7cdbf;--red:#d4142f;--gold:#ffc72c;--card:#0c2416}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.5px;line-height:1.05;margin:0}
+a{color:var(--gold)}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:linear-gradient(180deg,#0a2a17,var(--bg));border-bottom:4px solid var(--red)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.brand{display:flex;align-items:center;gap:12px;padding:16px 0 10px}
+.brand h1{font-size:clamp(32px,8vw,46px);color:var(--gold)}
+.brand small{display:block;color:var(--muted);font-weight:700}
+.sponsor{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding:10px 14px;border-radius:12px;background:#0f2e1b;border:1px dashed var(--line);font-size:14px;color:var(--muted);text-decoration:none}
+.sponsor b{color:var(--ink)}
+.sponsor.on{border-style:solid;border-color:var(--gold);background:#1d2a10}
+.sponsor .tag{font-size:11px;font-weight:800;color:var(--bg);background:var(--gold);border-radius:6px;padding:2px 6px}
+</style>
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><div><h1 id="siteName">Sauce Sports Games</h1><small>Free daily sports games, made in Ohio</small></div></div>
+    <a id="sponsor" class="sponsor" href="#advertise">Your business could be here. <b>Advertise on these games →</b></a>
+  </div>
+</header>
+
+<style>
+main{padding:18px 0 40px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.game{display:block;text-decoration:none;color:inherit;border-radius:18px;padding:18px;background:var(--card);border:2px solid var(--line);position:relative;overflow:hidden}
+.game:hover{border-color:var(--gold)}
+.game h2{font-size:32px;margin-bottom:6px}
+.game p{margin:0;color:var(--muted)}
+.game .pill{display:inline-block;margin-top:12px;font-weight:800;font-size:13px;padding:6px 12px;border-radius:99px;background:var(--red)}
+.game.field{background:repeating-linear-gradient(90deg,var(--turf) 0 46px,var(--turf2) 46px 92px)}
+.game.field h2{color:var(--gold)}
+.howto{margin-top:18px;color:var(--muted);font-size:14px}
+.view{display:none}
+.view.on{display:block}
+.back{background:none;border:0;color:var(--gold);font-weight:800;padding:10px 0;min-height:44px}
+.panel{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:18px}
+.meta{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-weight:700;font-size:14px;margin-bottom:10px}
+.q{font-size:21px;font-weight:800;line-height:1.3;margin:4px 0 14px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;background:#123320;border:2px solid var(--line);border-radius:12px;padding:14px;min-height:52px;font-weight:700}
+.opt:hover:not(:disabled){border-color:var(--gold)}
+.opt.right{background:#15602f;border-color:#3fd16f}
+.opt.wrong{background:#5c1420;border-color:var(--red)}
+.opt:disabled{cursor:default}
+.explain{margin-top:12px;color:var(--muted);font-size:15px}
+.next{margin-top:14px;background:var(--gold);color:#111;border:0;border-radius:12px;padding:14px 18px;font-weight:800;min-height:48px;width:100%}
+.result{text-align:center}
+.result .big{font-size:64px;color:var(--gold)}
+.grid{font-size:26px;letter-spacing:3px;margin:8px 0}
+.note{color:var(--muted);font-size:13px}
+</style>
+<main class="wrap">
+  <section id="home" class="view on">
+    <div class="games">
+      <a class="game" href="#quiz">
+        <h2>DAILY SPORTS QUIZ</h2>
+        <p>Four levels every day, from Easy to Extreme. NFL, NBA, MLB, NHL, college, UFC, boxing, golf and fantasy. Ohio always on the menu.</p>
+        <span class="pill" id="quizPill">Play today's quiz</span>
+      </a>
+      <a class="game field" href="#playcall">
+        <h2>4TH &amp; OHIO</h2>
+        <p>Read the defense, call the play. Five snaps, new every day.</p>
+        <span class="pill" id="playPill">Call today's plays</span>
+      </a>
+    </div>
+    <p class="howto">New quiz every afternoon. New plays every midnight. Share your score and challenge your friends. More games are on the way.</p>
+  </section>
+
+  <section id="quiz" class="view">
+    <button class="back" data-go="">← All games</button>
+    <div class="panel" id="quizBox"></div>
+  </section>
+
+  <section id="playcall" class="view">
+    <button class="back" data-go="">← All games</button>
+    <div class="panel" id="playBox"></div>
+  </section>
+
+<style>
+.situation{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.situation div{background:#08190f;border-radius:10px;padding:8px;text-align:center}
+.situation b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:22px;color:var(--gold)}
+.situation span{font-size:12px;color:var(--muted);font-weight:700}
+.fieldbar{position:relative;height:46px;border-radius:10px;background:repeating-linear-gradient(90deg,var(--turf) 0 10%,var(--turf2) 10% 20%);margin:8px 0 14px;overflow:hidden}
+.fieldbar .ball{position:absolute;top:50%;width:18px;height:12px;margin:-6px 0 0 -9px;border-radius:50%;background:#8a4b22;border:2px solid #fff}
+.fieldbar .ltg{position:absolute;top:0;bottom:0;width:3px;background:var(--gold)}
+.fieldbar .ez{position:absolute;right:0;top:0;bottom:0;width:8%;background:var(--red);opacity:.85}
+.read h3{font-size:18px;margin:10px 0 6px}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:96px minmax(0,1fr) 44px;gap:8px;align-items:center;font-size:14px;font-weight:700}
+.bar i{display:block;height:12px;border-radius:99px;background:var(--gold)}
+.bar.blitz i{background:var(--red)}
+.bar .track{background:#08190f;border-radius:99px}
+.plays{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:8px;margin-top:14px}
+.play{background:#123320;border:2px solid var(--line);border-radius:12px;padding:12px;min-height:56px;font-weight:800;text-align:left}
+.play small{display:block;color:var(--muted);font-weight:600;font-size:12px}
+.play:hover:not(:disabled){border-color:var(--gold)}
+.play.picked{border-color:var(--gold);background:#2a2a10}
+.play.best{border-color:#3fd16f}
+.outcome{margin-top:12px;padding:12px;border-radius:12px;background:#08190f}
+.outcome b{color:var(--gold)}
+details{margin-top:12px;color:var(--muted);font-size:14px}
+summary{cursor:pointer;font-weight:800;color:var(--ink);min-height:44px;display:flex;align-items:center}
+</style>
+
+<style>
+.adv h2{font-size:34px;color:var(--gold);margin-bottom:8px}
+.adv ul{padding-left:20px;color:var(--muted)}
+.adv .cta{display:inline-block;margin-top:10px;background:var(--red);color:#fff;text-decoration:none;font-weight:800;padding:14px 18px;border-radius:12px}
+</style>
+  <section id="advertise" class="view">
+    <button class="back" data-go="">← All games</button>
+    <div class="panel adv">
+      <h2>ADVERTISE HERE</h2>
+      <p>Put your business in front of Ohio sports fans every day. Your name sits at the top of every game as "Presented by", with a link to your site.</p>
+      <ul>
+        <li>Seen every time someone plays or shares a score</li>
+        <li>Built for local Ohio businesses: sports bars, restaurants, gyms, shops</li>
+        <li>Sponsor one game or all of them</li>
+        <li id="offer">Ask about a starter week.</li>
+      </ul>
+      <a class="cta" id="contact" href="https://beacons.ai/devgot2muchsauce" target="_blank" rel="noopener">Get in touch</a>
+      <p class="note">Sponsored spots are always labelled "Sponsor".</p>
+    </div>
+  </section>
+</main>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store = {get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const localDate = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const TODAY = localDate();
+const URL_HERE = location.href.split("#")[0];
+
+const SAMPLE = {site_name:"Sauce Sports Games", sponsor:{active:false}, advertise_contact:"https://beacons.ai/devgot2muchsauce",
+  advertise_offer:"Starter week: 'Presented by' spot on every game plus a TikTok shout-out.",
+  quiz:{date:TODAY, sample:true, levels:{
+    easy:[{sport:"NFL", q:"Sample: which NFL team plays its home games in Cincinnati?", options:["Bengals","Browns","Steelers","Colts"], answer:0, explain:"The Bengals play in Cincinnati.", source:"Sample", link:""},
+          {sport:"NBA", q:"Sample: which Ohio NBA team wears wine and gold?", options:["Cavaliers","Pacers","Pistons","Bulls"], answer:0, explain:"The Cleveland Cavaliers wear wine and gold.", source:"Sample", link:""}],
+    medium:[{sport:"MLB", q:"Sample: before 2022, what were the Cleveland Guardians called?", options:["Indians","Spiders","Naps","Blues"], answer:0, explain:"Cleveland's MLB team changed its name from the Indians to the Guardians for the 2022 season.", source:"Sample", link:""},
+          {sport:"NHL", q:"Sample: which NHL team plays in Columbus?", options:["Blue Jackets","Penguins","Red Wings","Sabres"], answer:0, explain:"The Columbus Blue Jackets.", source:"Sample", link:""}],
+    hard:[{sport:"MLB", q:"Sample: the Cincinnati Red Stockings of 1869 are known as baseball's first fully what?", options:["Professional team","Integrated team","Night-game team","Uniformed team"], answer:0, explain:"The 1869 Red Stockings were the first openly all-professional baseball team.", source:"Sample", link:""},
+          {sport:"NFL", q:"Sample: the Pro Football Hall of Fame is in which Ohio city?", options:["Canton","Akron","Dayton","Toledo"], answer:0, explain:"The Pro Football Hall of Fame is in Canton, Ohio.", source:"Sample", link:""}],
+    extreme:[{sport:"College", q:"Sample: who is the only player to win the Heisman Trophy twice?", options:["Archie Griffin","Tim Tebow","Herschel Walker","Barry Sanders"], answer:0, explain:"Ohio State's Archie Griffin won it in 1974 and 1975, the only two-time winner.", source:"Sample", link:""},
+          {sport:"NFL", q:"Sample: the NFL was founded in 1920 at a car dealership in which Ohio city?", options:["Canton","Columbus","Akron","Dayton"], answer:0, explain:"The league (then the APFA) was formed at Ralph Hay's Hupmobile dealership in Canton.", source:"Sample", link:""}]}}};
+let G = SAMPLE;
+
+// ------------------------------------------------------------ routing
+const views = ["home","quiz","playcall","advertise"];
+function route(){
+  const h = location.hash.slice(1);
+  const v = views.includes(h) ? h : "home";
+  views.forEach(x => $(x).classList.toggle("on", x === v));
+  if (v === "quiz") renderQuiz();
+  if (v === "playcall") renderPlay();
+  window.scrollTo(0, 0);
+}
+addEventListener("hashchange", route);
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-go]");
+  if (b) { location.hash = b.dataset.go; if (!b.dataset.go) route(); }
+});
+
+function applySite(){
+  $("siteName").textContent = G.site_name || "Sauce Sports Games";
+  document.title = G.site_name || "Sauce Sports Games";
+  const sp = G.sponsor || {}, a = $("sponsor");
+  if (sp.active && sp.name) {
+    a.className = "sponsor on";
+    a.href = /^https?:\/\//.test(sp.link || "") ? sp.link : "#advertise";
+    a.target = a.href.startsWith("http") ? "_blank" : "";
+    a.rel = "sponsored noopener";
+    a.innerHTML = `<span class="tag">SPONSOR</span> Presented by <b>${esc(sp.name)}</b>${sp.message ? ` · ${esc(sp.message)}` : ""}`;
+  }
+  if (G.advertise_offer) $("offer").textContent = G.advertise_offer;
+  if (/^https?:\/\//.test(G.advertise_contact || "")) $("contact").href = G.advertise_contact;
+  const doneLv = ["easy","medium","hard","extreme"].filter(k => { const d = store.get("quiz-done-" + k); return d && G.quiz && d.date === G.quiz.date; }).length;
+  $("quizPill").textContent = doneLv ? `${doneLv} of 4 levels done today` : "Play today's quiz";
+  const pd = store.get("play-done");
+  $("playPill").textContent = pd && pd.date === TODAY ? `Done today: ${pd.points} pts` : "Call today's plays";
+}
+
+async function copyText(text, btn){
+  try { await navigator.clipboard.writeText(text); btn.textContent = "Copied! Paste it anywhere"; }
+  catch (e) { btn.textContent = "Couldn't copy. Long-press the text above."; }
+}
+function streak(key, date){
+  const s = store.get(key) || {last:null, n:0};
+  if (s.last === date) return s.n;
+  const y = new Date(date + "T12:00:00"); y.setDate(y.getDate() - 1);
+  s.n = s.last === localDate(y) ? s.n + 1 : 1; s.last = date; store.set(key, s); return s.n;
+}
+
+// ------------------------------------------------------------ daily quiz (four levels)
+const LEVELS = [
+  {key:"easy", name:"Easy", note:"Today's big headlines"},
+  {key:"medium", name:"Medium", note:"Names, teams and results"},
+  {key:"hard", name:"Hard", note:"The small details"},
+  {key:"extreme", name:"Extreme", note:"Deep cuts for the top 3% of fans"},
+];
+let qLevel = null, qi = 0, qScore = 0, qMarks = [];
+const quizLevels = () => { const q = G.quiz || {}; return q.levels || (q.questions ? {medium: q.questions} : {}); };
+function renderQuiz(){
+  const quiz = G.quiz, box = $("quizBox"), lv = quizLevels();
+  if (!quiz || !Object.keys(lv).length) { box.innerHTML = `<p>Today's quiz isn't ready yet. Check back this afternoon.</p>`; return; }
+  box.innerHTML = `<div class="meta"><span>Daily Sports Quiz · ${esc(quiz.date)}</span></div>
+    ${quiz.sample ? `<p class="note">Sample questions: the real quiz appears once the town runs.</p>` : ""}
+    <p class="q">Pick your level</p>
+    <div class="opts">${LEVELS.filter(l => (lv[l.key] || []).length).map(l => {
+      const d = store.get("quiz-done-" + l.key);
+      const done = d && d.date === quiz.date;
+      return `<button class="opt lvl" data-l="${l.key}"><span style="display:flex;justify-content:space-between;gap:8px"><span>${l.key === "extreme" ? "🔥 " : ""}${l.name}</span><span class="note">${done ? `Done: ${d.score}/${d.total}` : `${lv[l.key].length} questions`}</span></span><small class="note" style="display:block">${l.note}</small></button>`;
+    }).join("")}</div>`;
+  box.querySelectorAll(".lvl").forEach(b => b.addEventListener("click", () => startLevel(b.dataset.l)));
+}
+function startLevel(key){
+  qLevel = key;
+  const d = store.get("quiz-done-" + key);
+  if (d && d.date === G.quiz.date) return quizResult(d.score, d.total, d.marks, true);
+  qi = 0; qScore = 0; qMarks = []; showQ();
+}
+const levelName = k => (LEVELS.find(l => l.key === k) || {name: k}).name;
+function showQ(){
+  const qs = quizLevels()[qLevel], q = qs[qi], box = $("quizBox");
+  box.innerHTML = `<div class="meta"><span>${levelName(qLevel)} · ${qi + 1} of ${qs.length}${q.sport ? ` · ${esc(q.sport)}` : ""}</span><span>Score ${qScore}</span></div>
+    <p class="q">${esc(q.q)}</p>
+    <div class="opts">${q.options.map((o, i) => `<button class="opt" data-i="${i}">${esc(o)}</button>`).join("")}</div>
+    <div id="after"></div>`;
+  box.querySelectorAll(".opt").forEach(b => b.addEventListener("click", () => answer(+b.dataset.i)));
+}
+function answer(i){
+  const qs = quizLevels()[qLevel], q = qs[qi], box = $("quizBox");
+  const right = i === q.answer;
+  if (right) qScore++;
+  qMarks.push(right ? 1 : 0);
+  box.querySelectorAll(".opt").forEach((b, k) => { b.disabled = true; if (k === q.answer) b.classList.add("right"); else if (k === i) b.classList.add("wrong"); });
+  const last = qi === qs.length - 1;
+  $("after").innerHTML = `<p class="explain"><b>${right ? "Correct!" : "Not quite."}</b> ${esc(q.explain)}
+    ${/^https:\/\//.test(q.link || "") ? `<br><a href="${esc(q.link)}" target="_blank" rel="noopener">Source: ${esc(q.source)}</a>` : ""}</p>
+    <button class="next" id="nextQ">${last ? "See my score" : "Next question"}</button>`;
+  $("nextQ").addEventListener("click", () => {
+    if (last) { const d = {date: G.quiz.date, score: qScore, total: qs.length, marks: qMarks}; store.set("quiz-done-" + qLevel, d); quizResult(qScore, d.total, qMarks, false); applySite(); }
+    else { qi++; showQ(); }
+  });
+}
+function quizResult(score, total, marks, again){
+  const quiz = G.quiz, skey = "quiz-streak-" + qLevel;
+  const st = again ? (store.get(skey) || {n:1}).n : streak(skey, quiz.date);
+  const grid = marks.map(m => m ? "🟩" : "🟥").join("");
+  const share = `${G.site_name || "Sauce Sports Games"} Daily Sports Quiz (${levelName(qLevel)}) ${quiz.date}\n${score}/${total} ${grid}\nStreak: ${st}\n${URL_HERE}#quiz`;
+  const msg = score === total ? (qLevel === "extreme" ? "Perfect on Extreme. You're in the top 3%." : "Perfect. Try the next level up.")
+    : score >= total / 2 ? "Solid. Come back tomorrow for a new one." : "Tough one today. New quiz tomorrow.";
+  $("quizBox").innerHTML = `<div class="result"><p class="meta" style="justify-content:center">Daily Sports Quiz · ${levelName(qLevel)} · ${esc(quiz.date)}</p>
+    <div class="big">${score}/${total}</div><div class="grid">${grid}</div>
+    <p>${msg}</p><p class="note">${levelName(qLevel)} streak: ${st} day${st === 1 ? "" : "s"}</p>
+    <pre style="white-space:pre-wrap;text-align:left;background:#08190f;padding:12px;border-radius:12px">${esc(share)}</pre>
+    <button class="next" id="shareQ">Copy my score to share</button>
+    <button class="next" id="otherLvl" style="background:#123320;color:#fff;border:2px solid var(--line)">Try another level</button></div>`;
+  $("shareQ").addEventListener("click", e => copyText(share, e.currentTarget));
+  $("otherLvl").addEventListener("click", renderQuiz);
+}
+
+// ------------------------------------------------------------ 4th & Ohio
+// Original play-calling game. Same five snaps for everyone each day (seeded by the date).
+function rng(seedStr){
+  let h = 1779033703 ^ seedStr.length;
+  for (let i = 0; i < seedStr.length; i++) { h = Math.imul(h ^ seedStr.charCodeAt(i), 3432918353); h = h << 13 | h >>> 19; }
+  let a = h >>> 0;
+  return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+}
+const COVERAGES = ["Cover 0", "Cover 1", "Cover 2", "Cover 3", "Quarters"];
+const COV_HELP = {"Cover 0":"All-out man, no deep safety. Usually a blitz.", "Cover 1":"Man coverage with one deep safety.",
+  "Cover 2":"Two deep safeties split the field; soft spots in the middle.", "Cover 3":"Three deep zones; the flats and seams can open.",
+  "Quarters":"Four deep defenders; stops deep shots, gives up short stuff."};
+const PLAYS = [
+  {key:"slant", name:"Quick Slant", tip:"Fast throw over the middle"},
+  {key:"screen", name:"RB Screen", tip:"Let the rush come, dump it off"},
+  {key:"post", name:"Deep Post", tip:"Take a shot down the middle"},
+  {key:"run", name:"Inside Run", tip:"Hand it off up the gut"},
+  {key:"flood", name:"Flood", tip:"Three receivers, one side, three levels"},
+];
+// average yards for each play against each coverage (no blitz)
+const TABLE = {slant:[10,8,4,4,3], screen:[7,3,2,2,4], post:[15,15,16,4,1], run:[0,3,7,4,6], flood:[3,5,7,15,6]};
+const BLITZ = {slant:3, screen:7, post:-12, run:-4, flood:-6};
+function why(play, cov, blitz){
+  if (blitz && (play === "slant" || play === "screen")) return "Quick answer: the ball is out before the blitz gets home.";
+  if (blitz && play === "post") return "Too slow: the blitz got home before the deep route opened.";
+  if (blitz && play === "run") return "Extra rushers filled the gaps; nowhere to run.";
+  if (play === "post" && cov === "Cover 2") return "The post splits the two deep safeties.";
+  if (play === "post" && (cov === "Cover 1" || cov === "Cover 0")) return "One-on-one deep with no help: big shot.";
+  if (play === "flood" && cov === "Cover 3") return "Three levels on one side overload the Cover 3.";
+  if (play === "run" && (cov === "Cover 2" || cov === "Quarters")) return "Deep safeties leave a light box: room to run.";
+  if (play === "slant" && (cov === "Cover 1" || cov === "Cover 0")) return "Slant wins inside leverage against man coverage.";
+  if (play === "post" && cov === "Quarters") return "Quarters takes away deep shots.";
+  return `${PLAYS.find(p => p.key === play).name} into ${cov}: not the best matchup.`;
+}
+function buildDay(date){
+  const r = rng("4th-and-ohio:" + date), snaps = [];
+  for (let s = 0; s < 5; s++) {
+    const down = r() < 0.55 ? 3 : (r() < 0.5 ? 4 : (r() < 0.5 ? 2 : 1));
+    const dist = down >= 3 ? 1 + Math.floor(r() * 14) : 3 + Math.floor(r() * 8);
+    const toGoal = Math.max(dist + 1, 8 + Math.floor(r() * 70));
+    const quarter = 1 + Math.floor(r() * 4), clock = `${Math.floor(r() * 15)}:${String(Math.floor(r() * 60)).padStart(2, "0")}`;
+    const diff = Math.round((r() - 0.5) * 16);
+    const longYd = dist >= 8, short = dist <= 2;
+    // the defense has a favourite look for this situation; the tendencies show it
+    const likely = short ? [0, 1, 1, 3] : longYd ? [2, 4, 2, 3, 1] : [1, 2, 3, 4, 3];
+    const main = likely[Math.floor(r() * likely.length)];
+    let w = [0, 1, 2, 3, 4].map(i => i === main ? 4.5 + r() * 2 : 0.25 + r() * 0.6);
+    const sum = w.reduce((a, b) => a + b, 0); w = w.map(x => x / sum);
+    const blitzP = Math.min(0.75, Math.max(0.08, (short ? 0.45 : longYd ? 0.18 : 0.3) + (r() - 0.5) * 0.2 + w[0] * 0.5));
+    let pick = r(), cov = 0; for (let i = 0; i < 5; i++) { pick -= w[i]; if (pick <= 0) { cov = i; break; } }
+    const blitz = COVERAGES[cov] === "Cover 0" ? true : r() < blitzP;
+    const noise = PLAYS.map(() => Math.round((r() - 0.5) * 4));
+    snaps.push({down, dist, toGoal, quarter, clock, diff, w, blitzP, cov, blitz, noise});
+  }
+  return snaps;
+}
+function yardsFor(sn, pi){
+  const p = PLAYS[pi].key;
+  let y = TABLE[p][sn.cov] + (sn.blitz ? BLITZ[p] : 0) + sn.noise[pi] + (p === "run" && sn.dist <= 2 && !sn.blitz ? 2 : 0);
+  return Math.min(sn.toGoal, Math.max(-9, y));
+}
+function pointsFor(sn, y){
+  let pts = Math.max(-30, y * 3);
+  if (y >= sn.toGoal) pts += 250; else if (y >= sn.dist) pts += 100;
+  if (y < 0) pts -= 40;
+  return Math.round(pts);
+}
+let day, si, pts, log;
+function renderPlay(){
+  day = buildDay(TODAY);
+  const done = store.get("play-done");
+  if (done && done.date === TODAY) return playResult(done, true);
+  si = 0; pts = 0; log = []; showSnap();
+}
+const ord = n => ["", "1st", "2nd", "3rd", "4th"][n];
+const field = sn => { const ball = 100 - sn.toGoal; return `<div class="fieldbar" aria-label="Ball on the ${sn.toGoal > 50 ? "own " + (100 - sn.toGoal) : "opponent " + sn.toGoal} yard line"><div class="ez"></div><div class="ltg" style="left:${Math.min(98, ball + sn.dist)}%"></div><div class="ball" style="left:${ball}%"></div></div>`; };
+function showSnap(){
+  const sn = day[si], box = $("playBox");
+  const spot = sn.toGoal > 50 ? `Own ${100 - sn.toGoal}` : `Opp ${sn.toGoal}`;
+  box.innerHTML = `<div class="meta"><span>Snap ${si + 1} of 5</span><span>${pts} pts</span></div>
+    <div class="situation"><div><b>${ord(sn.down)} &amp; ${sn.toGoal <= sn.dist ? "Goal" : sn.dist}</b><span>down</span></div><div><b>${spot}</b><span>ball on</span></div>
+    <div><b>Q${sn.quarter}</b><span>${sn.clock} left</span></div><div><b>${sn.diff > 0 ? "+" + sn.diff : sn.diff === 0 ? "TIED" : sn.diff}</b><span>score</span></div></div>
+    ${field(sn)}
+    <div class="read"><h3>THE DEFENSE'S TENDENCIES HERE</h3><div class="bars">
+      ${COVERAGES.map((c, i) => `<div class="bar"><span>${c}</span><span class="track"><i style="width:${Math.round(sn.w[i] * 100)}%"></i></span><span>${Math.round(sn.w[i] * 100)}%</span></div>`).join("")}
+      <div class="bar blitz"><span>Blitz</span><span class="track"><i style="width:${Math.round(sn.blitzP * 100)}%"></i></span><span>${Math.round(sn.blitzP * 100)}%</span></div></div></div>
+    <div class="plays">${PLAYS.map((p, i) => `<button class="play" data-i="${i}">${p.name}<small>${p.tip}</small></button>`).join("")}</div>
+    <div id="out"></div>
+    <details><summary>How to read the defense</summary>${COVERAGES.map(c => `<p><b>${c}:</b> ${COV_HELP[c]}</p>`).join("")}<p><b>Blitz:</b> extra rushers. Quick throws and screens beat it; deep shots get sacked.</p></details>`;
+  box.querySelectorAll(".play").forEach(b => b.addEventListener("click", () => call(+b.dataset.i)));
+}
+function call(pi){
+  const sn = day[si], box = $("playBox");
+  const y = yardsFor(sn, pi), p = pointsFor(sn, y);
+  const best = PLAYS.map((_, i) => pointsFor(sn, yardsFor(sn, i)));
+  const bestI = best.indexOf(Math.max(...best));
+  pts += p; log.push({y, p, conv: y >= sn.dist, td: y >= sn.toGoal, best: best[bestI]});
+  box.querySelectorAll(".play").forEach((b, i) => { b.disabled = true; if (i === pi) b.classList.add("picked"); if (i === bestI) b.classList.add("best"); });
+  const res = y >= sn.toGoal ? "TOUCHDOWN!" : y >= sn.dist ? "First down!" : y < 0 ? `Loss of ${-y}.` : `Gain of ${y}, short of the sticks.`;
+  $("out").innerHTML = `<div class="outcome"><b>${res}</b> ${y >= 0 && y < sn.toGoal ? `(${y} yards)` : ""}<br>
+    They were in <b>${COVERAGES[sn.cov]}</b>${sn.blitz ? " with a <b>blitz</b>" : ", no blitz"}. ${why(PLAYS[pi].key, COVERAGES[sn.cov], sn.blitz)}<br>
+    ${pi === bestI ? "That was the best call." : `Best call: <b>${PLAYS[bestI].name}</b>.`} +${p} pts</div>
+    <button class="next" id="nextS">${si === 4 ? "See my score" : "Next snap"}</button>`;
+  $("nextS").addEventListener("click", () => {
+    if (si === 4) { const maxPts = log.reduce((a, l) => a + l.best, 0); const d = {date: TODAY, points: pts, max: maxPts, log}; store.set("play-done", d); playResult(d, false); applySite(); }
+    else { si++; showSnap(); }
+  });
+}
+function grade(p, max){ const r = max > 0 ? p / max : 0; return r >= .92 ? "A+" : r >= .8 ? "A" : r >= .67 ? "B" : r >= .52 ? "C" : r >= .38 ? "D" : "F"; }
+function playResult(d, again){
+  const st = again ? (store.get("play-streak") || {n:1}).n : streak("play-streak", d.date);
+  const g = grade(d.points, d.max);
+  const grid = d.log.map(l => l.td ? "🏈" : l.conv ? "🟩" : l.y < 0 ? "🟥" : "🟨").join("");
+  const share = `${G.site_name || "Sauce Sports Games"} · 4th & Ohio ${d.date}\nPlay-caller grade: ${g} (${d.points} pts)\n${grid}\n${URL_HERE}#playcall`;
+  $("playBox").innerHTML = `<div class="result"><p class="meta" style="justify-content:center">4th &amp; Ohio · ${esc(d.date)}</p>
+    <div class="big">${g}</div><p><b>${d.points}</b> of ${d.max} possible points</p><div class="grid">${grid}</div>
+    <p class="note">🏈 touchdown · 🟩 first down · 🟨 short · 🟥 loss · Streak: ${st} day${st === 1 ? "" : "s"}</p>
+    <pre style="white-space:pre-wrap;text-align:left;background:#08190f;padding:12px;border-radius:12px">${esc(share)}</pre>
+    <button class="next" id="shareP">Copy my score to share</button><p class="note">New plays at midnight.</p></div>`;
+  $("shareP").addEventListener("click", e => copyText(share, e.currentTarget));
+}
+
+// ------------------------------------------------------------ load
+fetch("../state.json", {cache: "no-store"}).then(r => r.ok ? r.json() : null).then(s => {
+  if (s && s.games) G = Object.assign({}, SAMPLE, s.games, {quiz: s.games.quiz || SAMPLE.quiz});
+}).catch(() => {}).finally(() => { applySite(); route(); });
+}
+</script>
+</body>
+</html>

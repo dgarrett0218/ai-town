@@ -11,6 +11,11 @@ def google_news(query, days=2):
     return f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"
 
 
+def reddit_search(query, days="week"):
+    from urllib.parse import quote_plus as q
+    return f"https://www.reddit.com/search.rss?q={q(query)}&sort=relevance&t={days}"
+
+
 def headlines(urls, per_feed=6):
     if os.environ.get("TOWN_PRACTICE") == "1":
         return PRACTICE_HEADLINES[:per_feed * len(urls)]

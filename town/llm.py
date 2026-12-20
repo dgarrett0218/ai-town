@@ -1,11 +1,16 @@
-"""The town's brain: Google Gemini on its free tier.
+"""The town's brain: Google Gemini on its free tier, used slowly and on a daily budget.
 
-The free tier never charges you as long as the API key comes from a Google AI
-Studio project with NO billing account linked. If Google says you're out of
-free requests, the town simply stops for the day and tries again next run.
+The free tier never charges you as long as the API key comes from a Google AI Studio
+project with NO billing account linked.
+
+Budget rules (set in config.json -> "brain"):
+  - daily_ai_requests: the most requests the town sends to Google in one day (Eastern time).
+  - morning_share: the morning run may use only this part of the day (0.5 = half),
+    so the afternoon run always has its share left.
+  - seconds_between_calls: a pause between requests, so the town never rushes.
+Every request sent to Google counts, including retries, so the budget is never exceeded.
 """
 import json
-import os
 import re
 import time
 
@@ -15,35 +20,40 @@ API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateC
 
 
 class OutOfRequests(Exception):
-    """Raised when the free daily quota or this run's call cap is used up."""
+    """This run's share of the daily budget (or Google's free quota) is used up."""
 
 
 class Brain:
-    def __init__(self, models, seconds_between_calls=13, max_calls=12):
-        self.key = os.environ.get("GEMINI_API_KEY", "").strip()
-        self.practice = os.environ.get("TOWN_PRACTICE") == "1" or not self.key
+    def __init__(self, key, models, seconds_between_calls, allowance, practice=False):
+        self.key = key
+        self.practice = practice or not key
         self.models = list(models)
         self.gap = seconds_between_calls
-        self.max_calls = max_calls
-        self.calls = 0
+        self.allowance = max(0, int(allowance))   # requests this run may send
+        self.requests = 0                         # requests actually sent (all count)
+        self.calls = 0                            # questions answered
         self.tokens = 0
         self._last = 0.0
+        self.quota_hit = False
 
-    def ask(self, prompt, system="", practice_answer=None):
-        """Ask the brain for a JSON answer. Returns a dict or list."""
-        if self.calls >= self.max_calls:
-            raise OutOfRequests(f"Hit this run's cap of {self.max_calls} AI calls")
-        self.calls += 1
+    def left(self):
+        return self.allowance - self.requests
 
+    def _spend(self):
+        if self.requests >= self.allowance:
+            raise OutOfRequests("this run's share of today's AI budget is used up")
+        self.requests += 1
+
+    def ask(self, prompt, system="", practice_answer=None, label=""):
+        """Ask for a JSON answer. Returns a dict."""
+        if self.quota_hit:
+            raise OutOfRequests("Google's free limit was reached earlier this run")
         if self.practice:
-            # Practice mode: no key needed, returns a canned answer so you can
-            # see the whole town work before connecting Gemini.
+            self._spend()
+            self.calls += 1
             self.tokens += 1500
+            print(f"  AI request {self.requests}/{self.allowance} (practice) {label}", flush=True)
             return practice_answer
-
-        wait = self.gap - (time.time() - self._last)
-        if wait > 0:
-            time.sleep(wait)
 
         body = {
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
@@ -54,28 +64,28 @@ class Brain:
 
         last_error = "no models configured"
         for model in self.models:
-            for attempt in range(3):
+            for attempt in range(2):
+                wait = self.gap - (time.time() - self._last)
+                if wait > 0:
+                    time.sleep(wait)
+                self._spend()
                 self._last = time.time()
+                print(f"  AI request {self.requests}/{self.allowance} {label} ({model})", flush=True)
                 try:
-                    r = requests.post(
-                        API.format(model=model),
-                        headers={"x-goog-api-key": self.key, "Content-Type": "application/json"},
-                        json=body,
-                        timeout=120,
-                    )
+                    r = requests.post(API.format(model=model), json=body, timeout=90,
+                                      headers={"x-goog-api-key": self.key, "Content-Type": "application/json"})
                 except requests.RequestException as e:
-                    last_error = str(e)
-                    time.sleep(10)
+                    last_error = f"network problem: {e}"
                     continue
                 if r.status_code == 429:
-                    last_error = f"{model}: free quota reached"
-                    if attempt < 2 and "PerMinute" in r.text:
-                        time.sleep(30)
+                    last_error = f"{model}: Google's free limit reached"
+                    if "PerMinute" in r.text and attempt == 0:
+                        time.sleep(60)
                         continue
-                    break  # daily quota for this model, try the next one
+                    break  # daily limit for this model: try the next model
                 if r.status_code >= 500:
-                    last_error = f"{model}: server error {r.status_code}"
-                    time.sleep(15)
+                    last_error = f"{model}: Google server error {r.status_code}"
+                    time.sleep(20)
                     continue
                 if r.status_code != 200:
                     last_error = f"{model}: {r.status_code} {r.text[:200]}"
@@ -84,13 +94,60 @@ class Brain:
                 self.tokens += data.get("usageMetadata", {}).get("totalTokenCount", 0)
                 try:
                     text = data["candidates"][0]["content"]["parts"][0]["text"]
-                    return parse_json(text)
+                    answer = parse_json(text)
+                    if not isinstance(answer, dict):
+                        raise ValueError("answer was not a JSON object")
+                    self.calls += 1
+                    return answer
                 except (KeyError, IndexError, ValueError) as e:
                     last_error = f"{model}: unreadable answer ({e})"
                     continue
-        if "quota" in last_error:
+        if "free limit" in last_error:
+            self.quota_hit = True
             raise OutOfRequests(last_error)
         raise RuntimeError(last_error)
+
+
+def ask_grounded(brain, prompt, system="", label=""):
+    """One request with Google Search grounding (free on Gemini 2.5 Flash, if available).
+    Returns (answer_dict, [(source_url, source_site)], []) or (None, [], []) if search isn't available."""
+    if brain.practice:
+        brain._spend()
+        print(f"  AI request {brain.requests}/{brain.allowance} (practice, search) {label}", flush=True)
+        return None, [], []
+    if brain.quota_hit:
+        raise OutOfRequests("Google's free limit was reached earlier this run")
+    wait = brain.gap - (time.time() - brain._last)
+    if wait > 0:
+        time.sleep(wait)
+    brain._spend()
+    brain._last = time.time()
+    print(f"  AI request {brain.requests}/{brain.allowance} {label} (gemini-2.5-flash + Google Search)", flush=True)
+    body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "tools": [{"google_search": {}}]}
+    if system:
+        body["systemInstruction"] = {"parts": [{"text": system}]}
+    try:
+        r = requests.post(API.format(model="gemini-2.5-flash"), json=body, timeout=120,
+                          headers={"x-goog-api-key": brain.key, "Content-Type": "application/json"})
+    except requests.RequestException:
+        return None, [], []
+    if r.status_code != 200:
+        print(f"  search not available ({r.status_code})", flush=True)
+        return None, [], []
+    data = r.json()
+    brain.tokens += data.get("usageMetadata", {}).get("totalTokenCount", 0)
+    cand = (data.get("candidates") or [{}])[0]
+    text = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
+    chunks = cand.get("groundingMetadata", {}).get("groundingChunks", [])
+    pairs = [(c["web"].get("uri", ""), c["web"].get("title", "")) for c in chunks if isinstance(c.get("web"), dict) and c["web"].get("uri")]
+    try:
+        ans = parse_json(text)
+        if isinstance(ans, dict) and pairs:
+            brain.calls += 1
+            return ans, pairs, []
+    except ValueError:
+        pass
+    return None, [], []
 
 
 def parse_json(text):
@@ -99,3 +156,13 @@ def parse_json(text):
     if m:
         text = m.group(1)
     return json.loads(text)
+
+
+def run_allowance(budget_state, today, afternoon, daily, morning_share, per_run_cap):
+    """How many requests this run may send. budget_state = {"date": ..., "used": ...}."""
+    used = budget_state.get("used", 0) if budget_state.get("date") == today else 0
+    if afternoon:
+        allowed = daily - used
+    else:
+        allowed = int(daily * morning_share) - used
+    return max(0, min(allowed, per_run_cap)), used

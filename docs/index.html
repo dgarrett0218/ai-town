@@ -41,7 +41,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
   <div class="stats">
     <div class="stat"><div class="num" id="sVideos">0</div><small>videos made</small></div>
     <div class="stat"><div class="num" id="sIdeas">0</div><small>money ideas</small></div>
-    <div class="stat"><div class="num" id="sCalls">0</div><small>AI calls</small></div>
+    <div class="stat"><div class="num" id="sEarned">$0</div><small>earned</small></div>
     <div class="stat"><div class="num" id="sSpent">$0</div><small>spent</small></div>
   </div>
   <div class="mission"><b>Mayor</b><span id="headline">Waking up the town…</span></div>
@@ -59,7 +59,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 #sheet{position:fixed;left:0;right:0;bottom:0;max-width:760px;margin:0 auto;background:var(--panel);border:3px solid #0a1328;border-bottom:0;border-radius:18px 18px 0 0;box-shadow:0 -4px 0 #0a1328;display:flex;flex-direction:column;max-height:34vh;z-index:3;transition:max-height .25s}
 #sheet.small{max-height:58px}
 .tabs{display:flex;gap:4px;padding:8px 8px 0;overflow-x:auto}
-.tab{flex:1;background:none;border:0;border-radius:10px;padding:10px 8px;min-height:44px;font-size:16px;color:var(--muted);white-space:nowrap}
+.tab{flex:0 0 auto;background:none;border:0;border-radius:10px;padding:10px 14px;min-height:44px;font-size:16px;color:var(--muted);white-space:nowrap}
 .tab[aria-selected=true]{background:var(--panel2);color:var(--gold)}
 #body{overflow-y:auto;padding:10px 12px 18px}
 .card{background:var(--panel2);border:2px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
@@ -77,12 +77,16 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 ol.todo{margin:6px 0 0;padding-left:20px;font-size:14px}
 ol.todo li{margin:4px 0}
 .note{font-size:12px;color:var(--muted);margin:2px 0 8px}
+.sc{display:grid;grid-template-columns:auto auto;justify-content:start;gap:2px 14px;margin-top:8px;font-size:13px;color:var(--muted)}
+.stars{color:var(--gold);letter-spacing:2px}.stars b{color:#3a4c78;font-weight:400}
 </style>
 <section id="sheet" aria-label="Town details">
   <div class="tabs" role="tablist">
     <button class="tab" role="tab" data-tab="today" aria-selected="true">Today</button>
     <button class="tab" role="tab" data-tab="videos" aria-selected="false">Videos</button>
     <button class="tab" role="tab" data-tab="ideas" aria-selected="false">Ideas</button>
+    <button class="tab" role="tab" data-tab="problems" aria-selected="false">Problems</button>
+    <button class="tab" role="tab" data-tab="bank" aria-selected="false">Bank</button>
     <button class="tab" role="tab" data-tab="log" aria-selected="false">Log</button>
     <button class="tab" role="tab" data-tab="hide" aria-selected="false" aria-label="Hide panel">▾</button>
   </div>
@@ -95,11 +99,16 @@ ol.todo li{margin:4px 0}
 // --------------------------------------------------------------- sample data
 const SAMPLE = {"sample":true,"totals":{"videos":4,"ideas":3,"trends":1,"runs":1,"ai_calls":7,"tokens":10500},
 "last_run":{"at":"2026-12-19T22:27:00+00:00","practice":true,"status":{}},
-"briefing":{"headline":"Practice run finished: every district works.","do_today":["Add your Gemini key on GitHub so the town can make real videos.","Add your free Pexels key so kids episodes get real footage.","Press Run workflow to wake the town up."],"note":"On a real run, this briefing tells you which videos to post first."},
-"ideas":[{"name":"Sponsored spots from Ohio sports bars","how":"Offer local bars a 20-second mention in game-day videos. Charge a small flat fee per video.","first_step":"Make a list of 10 sports bars near you and DM two of them.","money_in":"1 to 2 weeks","effort":"low","score":88},{"name":"TikTok Creator Rewards","how":"Post sports breakdowns over one minute. Qualify by reaching the follower and view thresholds.","first_step":"Post your best sports video and pin it.","money_in":"1 to 3 months","effort":"medium","score":74},{"name":"Pip and Pickle coloring pages","how":"Turn the kids characters into printable coloring pages sold as a $3 download.","first_step":"Sketch Pip and Pickle once.","money_in":"2 to 4 weeks","effort":"medium","score":66}],
+"budget":{"date":"2026-12-20","used":10,"daily":20},
+"game_plan":{"tough_love":"24.4K people already follow you. Stop sitting on 11 drafts and feed them.","must_do":["Check Account Status in TikTok settings to see what the warning was for.","Post 1 draft today.","Reply to 10 comments on your 508.9K video."],"post_today":[{"what":"Your best unposted draft","when":"around 7 PM (test it)","hook":"Start with your reaction, not the setup."}],"experiment":"Go LIVE during the next Browns or Bengals game with just your face, reactions and chat (no game on screen) and compare new followers to your old game lives.","avoid":"Never show or play the game broadcast on LIVE or in posts. Your face and your takes are the show."},
+"coach":{"lessons":"No results recorded yet: try strong, original angles. The creator will record views in results.csv.","best":null,"results_recorded":0},
+"briefing":{"next_level":"Post your first videos and record their views in results.csv so the town can learn what works.","headline":"Practice run finished: every district works.","do_today":["Add your Gemini key on GitHub so the town can make real videos.","Add your free Pexels key so kids episodes get real footage.","Press Run workflow to wake the town up."],"note":"On a real run, this briefing tells you which videos to post first."},
+"ideas":[{"name":"Short ads for Ohio businesses","how":"Make 15-second vertical ads for local bars, gyms and shops. Sell them in small monthly packages.","first_step":"Send the Ad Studio's sample ads to the businesses they were made for.","money_in":"1 to 2 weeks","effort":"medium","score":20,"scores":{"easy":4,"speed":4,"buyers":5,"competition":3,"long_term":4}},{"name":"TikTok Creator Rewards","how":"Post sports breakdowns over one minute. Qualify by reaching the follower and view thresholds.","first_step":"Post your best sports video and pin it.","money_in":"1 to 3 months","effort":"medium","score":14,"scores":{"easy":4,"speed":2,"buyers":3,"competition":2,"long_term":3}},{"name":"Nana and Berry coloring pages","how":"Turn the kids characters into printable coloring pages sold as a $3 download.","first_step":"Sketch Nana and Berry once.","money_in":"2 to 4 weeks","effort":"medium","score":13,"scores":{"easy":4,"speed":3,"buyers":2,"competition":2,"long_term":2}}],
+"problems":[{"problem":"PRACTICE: new puppy owners can't stop their puppy biting.","who":"New puppy owners","pain":8,"pay":7,"guide":{"title":"Stop the Bite: 14 Days to a Calmer Puppy"},"upgrade":"Chew-toy makers could add a cooling insert for teething puppies.","invention":"A clip-on leash handle with a built-in treat dispenser.","patent_search":"leash treat dispenser handle","video":"Every new puppy owner complains about this one thing...","sources":[]}],
+"bank":{"earned":0,"budget":0,"verdict":"Keep saving: you've earned $0 so far, so stick with the free upgrades.","free_now":["Add your free Pexels key so kids episodes get real footage.","Record one voiceover yourself to test how it feels."],"buy_first":[{"item":"Gemini API paid tier","cost":"pay per use (check the current price)","why":"If districts keep resting from the free limit, this keeps the town making videos.","pays_off_when":"The town hits the free limit most days."},{"item":"Suno Pro","cost":"about $10/month (check the current price)","why":"Lets Nana and Berry have songs you're allowed to monetize.","pays_off_when":"The kids channel is getting steady views."}]},
 "trends":[{"name":"Practice trend","what_changed":"Placeholder: real runs read this week's news."}],
-"videos":[{"title":"Pip and Pickle: Why do cats purr? (full episode)","district":"kids_studio","url":"","seconds":45,"caption":"Pip and Pickle find out how cats make their cozy purring sound.","hashtags":["kidslearning","funfacts"]},{"title":"Pip and Pickle: Why do cats purr?","district":"kids_studio","url":"","seconds":45,"caption":"Pip and Pickle find out how cats make their cozy purring sound.","hashtags":["kidslearning","funfacts"]},{"title":"PRACTICE: Ohio sports video","district":"ohio_sports","url":"","seconds":16,"caption":"Practice video: not for posting.","hashtags":["practice"]},{"title":"PRACTICE: National sports video","district":"national_sports","url":"","seconds":12,"caption":"Practice video: not for posting.","hashtags":["practice"]}],
-"log":[{"at":"2026-12-19T22:27:00+00:00","text":"Mayor: Practice run finished: every district works."},{"at":"2026-12-19T22:26:00+00:00","text":"Pip made an episode: Pip and Pickle: Why do cats purr?"},{"at":"2026-12-19T22:25:00+00:00","text":"Dash wrote: PRACTICE: National sports video"},{"at":"2026-12-19T22:24:00+00:00","text":"Scarlet wrote: PRACTICE: Ohio sports video"},{"at":"2026-12-19T22:23:00+00:00","text":"Idea Lab's new #1: Sponsored spots from Ohio sports bars"},{"at":"2026-12-19T22:22:00+00:00","text":"Scout spotted: Practice trend"}]};
+"videos":[{"title":"Nana and Berry: Why do cats purr? (full episode)","district":"kids_studio","url":"","seconds":45,"caption":"Nana and Berry find out how cats make their cozy purring sound.","hashtags":["kidslearning","funfacts"]},{"title":"Nana and Berry: Why do cats purr?","district":"kids_studio","url":"","seconds":45,"caption":"Nana and Berry find out how cats make their cozy purring sound.","hashtags":["kidslearning","funfacts"]},{"title":"PRACTICE: Ohio sports video","district":"ohio_sports","format":"hot_take","source_names":["ESPN"],"url":"","seconds":16,"caption":"Practice video: not for posting.","hashtags":["practice"]},{"title":"PRACTICE: National sports video","district":"national_sports","url":"","seconds":12,"caption":"Practice video: not for posting.","hashtags":["practice"]}],
+"log":[{"at":"2026-12-19T22:27:00+00:00","text":"Mayor: Practice run finished: every district works."},{"at":"2026-12-19T22:26:00+00:00","text":"Nana made an episode: Nana and Berry: Why do cats purr?"},{"at":"2026-12-19T22:25:00+00:00","text":"Dash wrote: PRACTICE: National sports video"},{"at":"2026-12-19T22:24:00+00:00","text":"Scarlet wrote: PRACTICE: Ohio sports video"},{"at":"2026-12-19T22:23:00+00:00","text":"Idea Lab's new #1: Sponsored spots from Ohio sports bars"},{"at":"2026-12-19T22:22:00+00:00","text":"Scout spotted: Practice trend"}]};
 
 const DISTRICTS = {
   mayor:{name:"Town Hall",agent:"Mayor",color:0xf2f2f2},
@@ -107,7 +116,12 @@ const DISTRICTS = {
   idea_lab:{name:"Idea Lab",agent:"Sparky",color:0xa66bff},
   ohio_sports:{name:"Ohio Sports",agent:"Scarlet",color:0xbb0000},
   national_sports:{name:"National Sports",agent:"Dash",color:0x2459c9},
-  kids_studio:{name:"Kids Studio",agent:"Pip",color:0x6cc644}
+  kids_studio:{name:"Kids Studio",agent:"Nana",color:0xffd23f},
+  ad_studio:{name:"Ad Studio",agent:"Maddie",color:0xff7a30},
+  problem_hunter:{name:"Problem Hunter",agent:"Hunter",color:0x2bb39a},
+  bank:{name:"Bank",agent:"Goldie",color:0xffcc3d},
+  game_studio:{name:"Game Studio",agent:"Trivia Tim",color:0x3fd16f},
+  doitall:{name:"Mr. Do-It-All",agent:"Mr. Do-It-All",color:0x1f6feb}
 };
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ago = iso => { const m = Math.round((Date.now() - new Date(iso)) / 60000); return isNaN(m) ? "" : m < 60 ? m + " min ago" : m < 1440 ? Math.round(m / 60) + " h ago" : Math.round(m / 1440) + " d ago"; };
@@ -119,7 +133,7 @@ function renderHud(){
   const t = S.totals || {};
   $("sVideos").textContent = t.videos || 0;
   $("sIdeas").textContent = (S.ideas || []).length;
-  $("sCalls").textContent = t.ai_calls || 0;
+  $("sEarned").textContent = "$" + (S.bank?.earned || 0);
   $("sSpent").textContent = "$" + (S.spent_dollars || 0);
   $("headline").textContent = S.briefing?.headline || "No runs yet. Press Run workflow on GitHub.";
   const m = $("mode");
@@ -128,10 +142,20 @@ function renderHud(){
   else { m.textContent = "Live · " + ago(S.last_run?.at); m.className = "pill live"; }
 }
 const distName = k => DISTRICTS[k]?.name || k;
+const FORMAT_NAMES = {hot_take:"Hot take", by_the_numbers:"By the numbers", nobody_talking:"Nobody's saying this", report_card:"Report card",
+  overreaction:"Overreaction?", rapid_three:"60-second catch-up", kids_short:"Kids Short", kids_long:"Full episode", sample_ad:"Sample ad"};
 function videoCard(v){
   const tags = (v.hashtags || []).map(h => "#" + h).join(" ");
+  if (v.district === "ad_studio") return `<div class="card"><h3>Sample ad for ${esc(v.business || v.title)}</h3>
+  <p>Don't post this publicly: send it to the business with the message below.</p><p>${esc(v.pitch)}</p>
+  <div class="row"><span class="chip">Ad Studio</span><span class="chip">${esc(v.seconds)}s</span>
+  ${v.url && /^https:/.test(v.url) ? `<a class="btn" href="${esc(v.url)}" target="_blank" rel="noopener">Open ad</a>` : ""}
+  <button class="btn ghost" data-copy="${esc(v.pitch)}">Copy message</button></div></div>`;
+  const fmt = FORMAT_NAMES[v.format] || "";
+  const src = (v.source_names || []).join(", ");
   return `<div class="card"><h3>${esc(v.title)}</h3><p>${esc(v.caption)} ${esc(tags)}</p>
-  <div class="row"><span class="chip">${esc(distName(v.district))}</span><span class="chip">${esc(v.seconds)}s</span>
+  ${src ? `<p>Source: ${esc(src)}</p>` : ""}${v.fact_check ? `<p><b style="color:#fff">Fact check:</b> ${esc(v.fact_check)}</p>` : ""}
+  <div class="row"><span class="chip">${esc(distName(v.district))}</span>${fmt ? `<span class="chip" style="color:var(--gold)">${esc(fmt)}</span>` : ""}<span class="chip">${esc(v.seconds)}s</span>
   ${v.url && /^https:/.test(v.url) ? `<a class="btn" href="${esc(v.url)}" target="_blank" rel="noopener">Open video</a>` : ""}
   <button class="btn ghost" data-copy="${esc(v.caption + " " + tags)}">Copy caption</button></div></div>`;
 }
@@ -146,28 +170,76 @@ function renderBody(){
     if (focus === "idea_lab") extra = (S.ideas || []).slice(0, 3).map(ideaCard).join("");
     if (focus === "trend_scout") extra = (S.trends || []).map(t => `<div class="card"><h3>${esc(t.name)}</h3><p>${esc(t.what_changed)}</p></div>`).join("");
     if (focus === "mayor") extra = today();
+    if (focus === "bank") extra = bankCard();
+    if (focus === "game_studio") extra = gamesCard();
+    if (focus === "doitall") extra = `<div class="card"><h3>Mr. Do-It-All</h3><p>The middleman for any home job in Columbus. Every request gets 3 options: Budget, Best Value and Premium. Setup is finished next session.</p></div>`;
+    if (focus === "problem_hunter") extra = (S.problems || []).map(problemCard).join("") || '<p class="empty">No problems found yet.</p>';
     b.innerHTML = `<div class="row" style="margin:0 0 8px"><h2 style="margin:0;flex:1;font-size:20px;color:var(--gold)">${esc(d.name)} · ${esc(d.agent)}</h2><button class="btn ghost" id="unfocus">Back</button></div>`
       + extra + vids.slice(0, 6).map(videoCard).join("")
       + logs.slice(0, 8).map(logRow).join("") || '<p class="empty">Nothing here yet.</p>';
     return;
   }
   if (tab === "today") b.innerHTML = today();
-  if (tab === "videos") b.innerHTML = (list = S.videos || []).length ? '<p class="note">Videos are drafts: watch each one and check its sources or fact check before you post.</p>' + list.map(videoCard).join("") : '<p class="empty">No videos yet.</p>';
+  if (tab === "videos") b.innerHTML = (list = S.videos || []).length ? '<p class="note">Videos are drafts: watch each one, check its sources or fact check, and turn on the AI-content label when you post.</p>' + list.map(videoCard).join("") : '<p class="empty">No videos yet.</p>';
   if (tab === "ideas") b.innerHTML = (list = S.ideas || []).length ? list.map(ideaCard).join("") : '<p class="empty">No ideas yet.</p>';
+  if (tab === "problems") b.innerHTML = (list = S.problems || []).length ? '<p class="note">What people are complaining about, and ways to make money fixing it.</p>' + list.map(problemCard).join("") : '<p class="empty">No problems found yet.</p>';
+  if (tab === "bank") b.innerHTML = bankCard();
   if (tab === "log") b.innerHTML = (S.log || []).map(logRow).join("") || '<p class="empty">Quiet so far.</p>';
 }
+const planCard = () => {
+  const g = S.game_plan; if (!g) return "";
+  return `<div class="card" style="border-color:var(--gold)"><h3 style="color:var(--gold)">Coach Sauce: ${esc(g.tough_love)}</h3>
+  ${(g.must_do || []).length ? `<p><b style="color:#fff">Must do today:</b></p><ol class="todo">${g.must_do.map(x => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}
+  ${(g.post_today || []).map(p => `<p><b style="color:#fff">Post:</b> ${esc(p.what)} <span class="chip">${esc(p.when)}</span><br>Hook: "${esc(p.hook)}"</p>`).join("")}
+  ${g.experiment ? `<p><b style="color:#fff">This week's experiment:</b> ${esc(g.experiment)}</p>` : ""}
+  ${g.avoid ? `<p><b style="color:#fff">Avoid:</b> ${esc(g.avoid)}</p>` : ""}</div>`;
+};
 const today = () => {
   const br = S.briefing || {};
-  return `${S.sample ? '<p class="note">Sample data from a practice run. Your real town shows here once it runs on GitHub.</p>' : ""}
+  return `${planCard()}${S.sample ? '<p class="note">Sample data from a practice run. Your real town shows here once it runs on GitHub.</p>' : ""}
   <div class="card"><h3>${esc(br.headline || "No briefing yet")}</h3>
   ${(br.do_today || []).length ? `<ol class="todo">${br.do_today.map(x => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}
   ${br.note ? `<p>${esc(br.note)}</p>` : ""}</div>
+  ${br.next_level ? `<div class="card"><h3 style="color:var(--gold)">Next level</h3><p>${esc(br.next_level)}</p></div>` : ""}
+  ${coachCard()}
+  <div class="card"><h3>Sauce Sports Games</h3><p>Your free daily sports games site. Play it on TikTok and LIVE, and sell the sponsor spot.</p><div class="row"><a class="btn" href="games/" target="_blank" rel="noopener">Open the games</a></div></div>
+  ${S.budget ? `<p class="note">AI budget today: ${esc(S.budget.used)} of ${esc(S.budget.daily)} requests used (half is saved for the afternoon run).</p>` : ""}
   <p class="note">Tap any building to see what that district made.</p>`;
+};
+const coachCard = () => {
+  const c = S.coach; if (!c) return "";
+  const best = c.best ? `<p><b style="color:#fff">Best so far:</b> ${esc(c.best.title)}, ${Number(c.best.views || 0).toLocaleString()} views</p>` : "";
+  return `<div class="card"><h3>Coach</h3>${best}<p>${esc(c.lessons)}</p>
+  <p class="note">Add your real views to docs/results.csv on GitHub so the Coach can learn (${esc(c.results_recorded || 0)} recorded so far).</p></div>`;
 };
 const ideaCard = (i, n) => `<div class="card"><h3>${typeof n === "number" ? n + 1 + ". " : ""}${esc(i.name)}</h3><p>${esc(i.how)}</p>
   <p><b style="color:#fff">First step:</b> ${esc(i.first_step)}</p>
-  <div class="row"><span class="chip">Money in ${esc(i.money_in)}</span><span class="chip">${esc(i.effort)} effort</span></div>
-  <div class="score"><i style="width:${Math.max(0, Math.min(100, +i.score || 0))}%"></i></div></div>`;
+  <div class="row"><span class="chip">Money in ${esc(i.money_in)}</span><span class="chip">${esc(i.effort)} effort</span>${i.scores ? `<span class="chip" style="color:var(--gold)">${esc(i.score)}/25</span>` : ""}</div>
+  ${i.scores ? `<div class="sc">${[["easy","Easy to start"],["speed","Speed to money"],["buyers","Buyers"],["competition","Low competition"],["long_term","Long-term"]].map(([k, l]) => `<span>${l}</span><span class="stars">${"★".repeat(Math.max(0, Math.min(5, +i.scores[k] || 0)))}<b>${"★".repeat(5 - Math.max(0, Math.min(5, +i.scores[k] || 0)))}</b></span>`).join("")}</div>`
+  : `<div class="score"><i style="width:${Math.max(0, Math.min(100, +i.score || 0))}%"></i></div>`}</div>`;
+const problemCard = p => `<div class="card"><h3>${esc(p.problem)}</h3>
+  <div class="row"><span class="chip">${esc(p.who)}</span><span class="chip">Pain ${esc(p.pain)}/10</span><span class="chip">Would pay ${esc(p.pay)}/10</span></div>
+  <p><b style="color:#fff">Guide to sell:</b> ${esc(p.guide?.title)}</p>
+  <p><b style="color:#fff">Upgrade to pitch:</b> ${esc(p.upgrade)}</p>
+  <p><b style="color:#fff">Invention idea:</b> ${esc(p.invention)}</p>
+  <p><b style="color:#fff">Video hook:</b> ${esc(p.video)}</p>
+  <div class="row">${p.patent_search ? `<a class="btn ghost" href="https://patents.google.com/?q=${encodeURIComponent(p.patent_search)}" target="_blank" rel="noopener">Check patents</a>` : ""}
+  ${(p.sources || []).filter(u => /^https:/.test(u)).slice(0, 2).map((u, i) => `<a class="btn ghost" href="${esc(u)}" target="_blank" rel="noopener">Source ${i + 1}</a>`).join("")}</div></div>`;
+const gamesCard = () => {
+  const q = S.games?.quiz;
+  return `<div class="card"><h3>Your games site</h3><p>Daily Sports Quiz (new every afternoon) and 4th &amp; Ohio, the play-calling game (new every midnight).</p>
+  ${q ? `<p>Today's quiz: ${esc((q.questions || []).length)} questions (${esc(q.date)})</p>` : ""}
+  <p>Sponsor: ${S.games?.sponsor?.active ? esc(S.games.sponsor.name) : "open: pitch it to local businesses"}</p>
+  <div class="row"><a class="btn" href="games/" target="_blank" rel="noopener">Open the games</a></div></div>`;
+};
+const bankCard = () => {
+  const b = S.bank; if (!b) return '<p class="empty">The Bank hasn\'t given advice yet.</p>';
+  return `<div class="card"><h3>${esc(b.verdict)}</h3><p>Earned so far: $${esc(b.earned ?? 0)} · Safe to spend now: $${esc(b.budget ?? 0)}</p>
+  ${(b.free_now || []).length ? `<p><b style="color:#fff">Free upgrades to do now:</b></p><ol class="todo">${b.free_now.map(x => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}</div>
+  ${(b.buy_first || []).map((x, i) => `<div class="card"><h3>${i + 1}. ${esc(x.item)}</h3><div class="row"><span class="chip">${esc(x.cost)}</span></div>
+  <p>${esc(x.why)}</p><p><b style="color:#fff">Worth it when:</b> ${esc(x.pays_off_when)}</p></div>`).join("")}
+  <p class="note">Prices change: check the real price before buying. Tell the town what you've earned in town/config.json (bank → earned_so_far).</p>`;
+};
 const logRow = l => `<div class="log"><time>${esc(ago(l.at))}</time>${esc(l.text)}</div>`;
 
 document.querySelector(".tabs").addEventListener("click", e => {
@@ -227,9 +299,10 @@ scene.add(mesh(new THREE.CylinderGeometry(36, 37.5, 2.6, 40), 0x6cc644, 0, -1.2,
 const plaza = mesh(new THREE.CylinderGeometry(8, 8, 0.2, 32), 0xf4e3a4, 0, 0.1, 0); scene.add(plaza);
 
 const R = 21, spots = {};
-const order = ["ohio_sports", "national_sports", "trend_scout", "idea_lab", "kids_studio"];
+const order = ["ohio_sports", "national_sports", "trend_scout", "idea_lab", "kids_studio", "ad_studio", "problem_hunter", "bank", "game_studio"];
 order.forEach((k, i) => { const a = i / order.length * Math.PI * 2 + 0.3; spots[k] = new THREE.Vector3(Math.cos(a) * R, 0, Math.sin(a) * R); });
 spots.mayor = new THREE.Vector3(0, 0, 0);
+spots.doitall = new THREE.Vector3(-23, 0, -24);   // his own hut, off by himself near the shore
 
 // sandy paths
 order.forEach(k => {
@@ -292,6 +365,55 @@ function place(key, group){
   const balloon = mesh(new THREE.SphereGeometry(1.1, 12, 10), 0xff5a8a, 4.5, 9, 2); g.add(balloon);
   anims.push(t => balloon.position.y = 9 + Math.sin(t * 1.5) * 0.6);
   place("kids_studio", g); }
+
+// Ad Studio: orange shop with a billboard
+{ const g = house(7, 6, 4.5, 0xff7a30, 0x3c1446);
+  g.add(mesh(new THREE.BoxGeometry(0.3, 5, 0.3), 0x555555, -2.6, 9, -1));
+  g.add(mesh(new THREE.BoxGeometry(0.3, 5, 0.3), 0x555555, 2.6, 9, -1));
+  const board = mesh(new THREE.BoxGeometry(6.5, 3, 0.4), 0xffffff, 0, 11, -1, true); g.add(board);
+  const ad = new THREE.Mesh(new THREE.PlaneGeometry(6, 2.5), new THREE.MeshBasicMaterial({color:0xffcc3d}));
+  ad.position.set(0, 11, -0.78); g.add(ad);
+  anims.push(t => ad.material.color.setHSL((t * 0.05) % 1, 0.85, 0.6));
+  place("ad_studio", g); }
+
+// Problem Hunter: teal house with a giant magnifying glass
+{ const g = house(6, 6, 4.5, 0x2bb39a, 0x13203d);
+  const lens = new THREE.Group(); lens.position.set(0, 10, 0);
+  lens.add(mesh(new THREE.TorusGeometry(2, 0.35, 8, 24), 0x333a4a));
+  const glass = new THREE.Mesh(new THREE.CircleGeometry(1.9, 24), new THREE.MeshStandardMaterial({color:0xbff6ff, transparent:true, opacity:0.45, side:THREE.DoubleSide}));
+  lens.add(glass);
+  const handle = mesh(new THREE.CylinderGeometry(0.3, 0.3, 3, 8), 0x8a5a2b, 0, -3.4, 0); lens.add(handle);
+  g.add(lens);
+  anims.push(t => { lens.rotation.y = Math.sin(t * 0.8) * 0.8; lens.position.y = 10 + Math.sin(t * 1.3) * 0.4; });
+  place("problem_hunter", g); }
+
+// Bank: white columns, gold roof, spinning coin
+{ const g = new THREE.Group();
+  g.add(mesh(new THREE.BoxGeometry(8, 0.8, 6), 0xe8e2d0, 0, 0.4, 0, true));
+  for (let i = 0; i < 4; i++) g.add(mesh(new THREE.CylinderGeometry(0.4, 0.4, 4, 10), 0xf6f2e6, -3 + i * 2, 2.8, 2.4));
+  g.add(mesh(new THREE.BoxGeometry(7.4, 4, 4), 0xf6f2e6, 0, 2.8, -0.6, true));
+  const roof = mesh(new THREE.ConeGeometry(5.6, 2.2, 4), 0xffcc3d, 0, 5.9, 0, true); roof.rotation.y = Math.PI / 4; roof.scale.set(1, 1, 0.7); g.add(roof);
+  const coin = mesh(new THREE.CylinderGeometry(1.6, 1.6, 0.35, 24), 0xffcc3d, 0, 9.6, 0); coin.rotation.x = Math.PI / 2; g.add(coin);
+  anims.push(t => coin.rotation.z = t * 1.5);
+  place("bank", g); }
+
+// Game Studio: a jumbotron on legs, screen flashing
+{ const g = new THREE.Group();
+  for (const x of [-2.6, 2.6]) g.add(mesh(new THREE.BoxGeometry(0.5, 6, 0.5), 0x333a4a, x, 3, 0));
+  g.add(mesh(new THREE.BoxGeometry(7, 4.2, 0.8), 0x13203d, 0, 7.6, 0, true));
+  const screen = new THREE.Mesh(new THREE.PlaneGeometry(6.2, 3.4), new THREE.MeshBasicMaterial({color:0x3fd16f}));
+  screen.position.set(0, 7.6, 0.42); g.add(screen);
+  g.add(mesh(new THREE.BoxGeometry(5, 1.4, 3), 0x3fd16f, 0, 0.7, 0, true));
+  anims.push(t => screen.material.color.setHSL(0.33 + Math.sin(t * 2) * 0.05, 0.7, 0.35 + Math.abs(Math.sin(t * 3)) * 0.2));
+  place("game_studio", g); }
+
+// Mr. Do-It-All's hut: small wooden shack with a toolbox sign
+{ const g = house(4.5, 4, 3.2, 0x9a6b3f, 0x5a3a1f);
+  g.add(mesh(new THREE.BoxGeometry(0.25, 3, 0.25), 0x5a3a1f, 3.2, 1.5, 2));
+  g.add(mesh(new THREE.BoxGeometry(2.4, 1.2, 0.2), 0x1f6feb, 3.2, 3.4, 2, true));
+  const wrench = mesh(new THREE.BoxGeometry(0.3, 1.6, 0.2), 0xd0d4dc, 0, 6.2, 0); g.add(wrench);
+  anims.push(t => wrench.rotation.z = Math.sin(t * 2) * 0.6);
+  place("doitall", g); }
 
 // trees and a windmill
 for (let i = 0; i < 46; i++){

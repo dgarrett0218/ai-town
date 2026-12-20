@@ -1,35 +1,69 @@
 """Every district of the town. Each one asks the brain for work and returns
 what it made plus lines for the town's activity log."""
 import datetime as dt
+import os
+import random
 
-from . import news
+from . import news, sports
 
 HOUSE_RULES = """You work inside AI Town, a team of AI agents helping an Ohio-based content creator earn money.
 Rules you never break:
-- Be truthful. For news or sports, use ONLY facts in the headlines you are given. Never invent scores, stats, quotes, injuries or trades. If a detail isn't in the headline, don't state it.
+- Be truthful. For news or sports, use ONLY facts in the stories you are given (headline and summary). Never invent scores, stats, quotes, injuries, trades or records. If a detail isn't given, don't state it. Opinions are fine; made-up facts are not.
 - No game footage, league logos or copyrighted music: videos are the creator's own takes, graphics and voice.
 - No gambling picks, betting odds, politics, or anything mean about real people.
-- Original work only: no copying other creators.
+- Original work only: no copying other creators. Avoid tired AI phrases like "game-changer", "buckle up", "let's dive in", "in today's video".
 - Answer with JSON only, exactly in the shape asked for."""
 
 VIDEO_SHAPE = """{
-  "title": "upload title, under 70 characters",
+  "format": "the format key you were given",
+  "team": "which team it's about: one of TEAM_KEYS, or national",
+  "title": "upload title, under 70 characters, specific and curious, no clickbait lies",
   "top_title": "1 to 4 punchy words shown big in gold at the top",
-  "stat_big": "optional short number or word for a stat card, like '6 STRAIGHT' (or empty)",
-  "stat_small": "optional label under the stat (or empty)",
-  "narration": "the full voiceover, 70 to 110 words, spoken naturally, strong hook in the first sentence",
-  "caption": "post caption, 1 to 2 sentences",
+  "stat_big": "short number, grade or word for the stat card (only from the facts given), or empty",
+  "stat_small": "label under the stat, or empty",
+  "narration": "the full voiceover, 70 to 110 words, spoken like a real fan talking to a friend; the first sentence must make people stop scrolling",
+  "footage": "2 to 5 words to search a stock video site for a calm background clip, generic with no logos or real players, e.g. 'football stadium lights night', 'basketball hoop slow motion', 'baseball field sunset'",
+  "caption": "post caption, 1 to 2 sentences, ends with a question",
   "hashtags": ["5 to 8 hashtags without the # sign"],
-  "headline_ids": [numbers of the headlines you used]
+  "story_ids": [numbers of the stories you used]
 }"""
 
+FORMATS = {
+    "hot_take": "HOT TAKE: one bold, clear opinion in the first line, two reasons built only on the facts given, then a question that splits fans.",
+    "by_the_numbers": "BY THE NUMBERS: open with the most striking number in the story (only numbers that are given) and explain why it matters in plain words. stat_big must be that number.",
+    "nobody_talking": "WHAT NOBODY'S SAYING: the angle most fans will miss, reasoned only from the facts given. End with 'Am I wrong?'.",
+    "report_card": "REPORT CARD: grade the team or player A to F for this news and explain the grade fast. stat_big is the grade.",
+    "overreaction": "OVERREACTION OR NOT?: say what fans are probably yelling about this news, then rule on it, overreaction or not, and why.",
+    "rapid_three": "60-SECOND CATCH-UP: three different stories in one video, about 30 words each, quick and punchy, with a one-line take on each. Use three story_ids.",
+}
 
-def _video(agent_out, headlines_used, district):
-    v = dict(agent_out)
-    ids = v.pop("headline_ids", []) or []
-    v["sources"] = [headlines_used[i - 1]["link"] for i in ids if isinstance(i, int) and 0 < i <= len(headlines_used)]
+
+def _str(v, default=""):
+    return v.strip() if isinstance(v, str) else default
+
+
+def _int(v, default=0):
+    try:
+        return int(v)
+    except (TypeError, ValueError):
+        return default
+
+
+def _video(agent_out, items, district, id_key="story_ids"):
+    v = dict(agent_out or {})
+    ids = v.pop(id_key, None) or v.pop("headline_ids", None) or []
+    used = [items[i - 1] for i in ids if isinstance(i, int) and 0 < i <= len(items)]
+    v["sources"] = [s["link"] for s in used if s.get("link")]
+    v["source_names"] = sorted({s.get("source", "") for s in used if s.get("source")})
     v["district"] = district
+    for k in ("title", "top_title", "stat_big", "stat_small", "narration", "caption", "footage", "format", "team"):
+        v[k] = _str(v.get(k))
+    v["hashtags"] = [h for h in (v.get("hashtags") or []) if isinstance(h, str)][:8]
     return v
+
+
+def _lessons(cfg):
+    return cfg.get("_lessons") or "No results recorded yet: try strong, original angles and learn from what you post."
 
 
 # ---------------------------------------------------------------- Trend Scout
@@ -44,16 +78,15 @@ Ideas the town already knows about (don't repeat): {', '.join(memory.get('known_
 
 Pick the 3 most useful signals for a small Ohio creator who makes TikToks, YouTube Shorts, kids videos and sports videos.
 Reply as {{"trends": [{{"name": "short name", "what_changed": "one sentence, only facts from the headline", "why_it_matters": "one sentence", "headline_id": number}}]}}"""
-    out = brain.ask(prompt, HOUSE_RULES, practice_answer={"trends": [
+    out = brain.ask(prompt, HOUSE_RULES, label="Trend Scout", practice_answer={"trends": [
         {"name": "Practice trend", "what_changed": "Placeholder: real runs read this week's news.", "why_it_matters": "Shows where the Scout's findings appear.", "headline_id": 1},
     ]})
-    trends = out.get("trends", [])
+    trends = [t for t in out.get("trends", []) if isinstance(t, dict) and _str(t.get("name"))][:3]
     for t in trends:
         hid = t.get("headline_id")
         if isinstance(hid, int) and 0 < hid <= len(items):
             t["source"] = items[hid - 1]["link"]
-    log = [f"Scout spotted: {t['name']}" for t in trends]
-    return {"trends": trends}, log
+    return {"trends": trends}, [f"Scout spotted: {t['name']}" for t in trends]
 
 
 # ------------------------------------------------------------------- Idea Lab
@@ -63,70 +96,98 @@ def idea_lab(brain, cfg, memory, trends):
 The creator: based in Ohio; channels for Ohio sports, national sports and kids videos; starting with $0.
 {d['rules']}
 New trends from the Scout: {trends}
-Current top ideas (improve or replace them): {memory.get('ideas', [])[:5]}
+Current top ideas (improve or replace them, never just repeat them): {memory.get('ideas', [])[:5]}
+What the creator's real results say: {_lessons(cfg)}
 
-Give the 5 best ideas right now, ranked. Reply as
-{{"ideas": [{{"name": "short name", "how": "2 sentences on exactly how", "first_step": "one thing the creator can do today", "money_in": "when money could first arrive, e.g. '2 weeks'", "effort": "low|medium|high", "score": 1-100}}]}}"""
-    out = brain.ask(prompt, HOUSE_RULES, practice_answer={"ideas": [
-        {"name": "Sponsored spots from Ohio sports bars", "how": "Offer local bars a 20-second mention in game-day videos. Charge a small flat fee per video.", "first_step": "Make a list of 10 sports bars near you and DM two of them.", "money_in": "1 to 2 weeks", "effort": "low", "score": 88},
-        {"name": "TikTok Creator Rewards", "how": "Post sports breakdowns over one minute. Qualify by reaching the follower and view thresholds.", "first_step": "Post today's Ohio sports video and pin it.", "money_in": "1 to 3 months", "effort": "medium", "score": 74},
-        {"name": "Pip and Pickle coloring pages", "how": "Turn the kids characters into printable coloring pages. Sell them as a $3 download on Gumroad.", "first_step": "Draw or sketch Pip and Pickle once.", "money_in": "2 to 4 weeks", "effort": "medium", "score": 66},
-        {"name": "YouTube Partner Program", "how": "Grow the kids and sports Shorts channels to the Shorts threshold. Ads pay per view after that.", "first_step": "Set up both channels with clear names and banners.", "money_in": "3 to 6 months", "effort": "high", "score": 58},
-        {"name": "Game-day hype edits for high schools", "how": "Offer Ohio high school teams short hype videos. Families and boosters pay small fees.", "first_step": "Message one local athletic boosters club.", "money_in": "2 weeks", "effort": "medium", "score": 55},
+Give the 5 best ideas right now. Score each one like a side-hustle scorecard, 1 to 5 on each:
+easy (easy to start), speed (speed to first dollar), buyers (how many people will pay), competition (5 = little competition), long_term (long-term potential).
+Be honest and harsh: crowded ideas get low competition scores.
+Reply as
+{{"ideas": [{{"name": "short name", "how": "2 sentences on exactly how", "first_step": "one thing the creator can do today", "money_in": "when money could first arrive, e.g. '2 weeks'", "effort": "low|medium|high", "scores": {{"easy": 1-5, "speed": 1-5, "buyers": 1-5, "competition": 1-5, "long_term": 1-5}}}}]}}"""
+    out = brain.ask(prompt, HOUSE_RULES, label="Idea Lab", practice_answer={"ideas": [
+        {"name": "Short ads for Ohio businesses", "how": "Make 15-second vertical ads for local bars, gyms and shops. Sell them in small monthly packages.", "first_step": "Send the Ad Studio's sample ads to the businesses they were made for.", "money_in": "1 to 2 weeks", "effort": "medium", "scores": {"easy": 4, "speed": 4, "buyers": 5, "competition": 3, "long_term": 4}},
+        {"name": "TikTok Creator Rewards", "how": "Post sports breakdowns over one minute. Qualify by reaching the follower and view thresholds.", "first_step": "Post your best sports video and pin it.", "money_in": "1 to 3 months", "effort": "medium", "scores": {"easy": 4, "speed": 2, "buyers": 3, "competition": 2, "long_term": 3}},
+        {"name": "Nana and Berry coloring pages", "how": "Turn the kids characters into printable coloring pages. Sell them as a $3 download.", "first_step": "Sketch Nana and Berry once.", "money_in": "2 to 4 weeks", "effort": "medium", "scores": {"easy": 4, "speed": 3, "buyers": 2, "competition": 2, "long_term": 2}},
     ]})
-    ideas = sorted(out.get("ideas", []), key=lambda i: -int(i.get("score", 0) or 0))
-    log = [f"Idea Lab's new #1: {ideas[0]['name']}"] if ideas else []
-    return {"ideas": ideas}, log
+    ideas = []
+    for i in out.get("ideas", []):
+        if not isinstance(i, dict) or not _str(i.get("name")):
+            continue
+        sc = i.get("scores") if isinstance(i.get("scores"), dict) else {}
+        i["scores"] = {k: max(0, min(5, _int(sc.get(k)))) for k in ("easy", "speed", "buyers", "competition", "long_term")}
+        i["score"] = sum(i["scores"].values())
+        ideas.append(i)
+    ideas.sort(key=lambda i: -i["score"])
+    return {"ideas": ideas[:5]}, ([f"Idea Lab's new #1: {ideas[0]['name']} ({ideas[0]['score']}/25)"] if ideas else [])
 
 
 # --------------------------------------------------------------------- Sports
-def ohio_sports(brain, cfg, memory):
-    d = cfg["districts"]["ohio_sports"]
-    items = news.headlines([news.google_news(t, days=2) for t in d["teams"]], per_feed=2)
-    n = d["videos_per_run"]
-    prompt = f"""You are {d['agent']}, the Ohio sports reporter. You make short vertical videos for Ohio fans.
-Today's Ohio sports headlines:
-{news.as_text(items)}
+def _sports_videos(brain, cfg, memory, key, formats):
+    d = cfg["districts"][key]
+    ohio = key == "ohio_sports"
+    keywords = [k for team in d["teams"].values() for k in team["keywords"]] if ohio else None
+    items = sports.stories(keywords=keywords, max_age_hours=d.get("max_age_hours", 36),
+                           skip_links=memory.get("covered_links", [])[-200:],
+                           skip_titles=memory.get("covered_titles", [])[-200:], limit=20)
+    if not items:
+        return [], items, [f"{d['agent']} found no new stories from ESPN, Bleacher Report, NFL.com, NBA.com or MLB.com in the last {d.get('max_age_hours', 36)} hours, so no video this run."]
+    n = min(len(formats), d["videos_per_run"])
+    team_keys = ", ".join(cfg["districts"]["ohio_sports"]["teams"].keys())
+    shape = VIDEO_SHAPE.replace("TEAM_KEYS", team_keys)
+    fmt_lines = "\n".join(f"Video {i + 1}: format \"{f}\" = {FORMATS[f]}" for i, f in enumerate(formats[:n]))
+    who = (f"You are {d['agent']}, the Ohio sports voice of {cfg.get('creator_name', 'the creator')}: a real Ohio fan, sharp, funny, never generic."
+           if ohio else f"You are {d['agent']}, the national sports voice: sharp and original, with an Ohio point of view when it fits.")
+    prompt = f"""{who}
+Recent stories, ONLY from ESPN, Bleacher Report, NFL.com, NBA.com and MLB.com (newest first, with how many hours ago):
+{sports.as_text(items)}
 
-Already covered recently (skip these stories): {memory.get('covered', [])[-20:]}
+Already covered (never repeat these stories): {memory.get('covered_titles', [])[-20:]}
+What the creator's real results say: {_lessons(cfg)}
 
-Make {n} videos on the {n} stories Ohio fans will care about most. Give a fun, confident fan take, but every FACT must come from the headline.
-Reply as {{"videos": [ {VIDEO_SHAPE} ]}}"""
-    out = brain.ask(prompt, HOUSE_RULES, practice_answer={"videos": [
-        {"title": "PRACTICE: Ohio sports video", "top_title": "PRACTICE", "stat_big": "SAMPLE", "stat_small": "not real news", "narration": "This is a practice video, not real news. When your town runs for real, this spot holds today's biggest Ohio sports story, written only from real headlines, with a fan take and a question for the comments. Watch it and check the sources before you post.", "caption": "Practice video: not for posting.", "hashtags": ["practice"], "headline_ids": [1]},
-    ]})
-    vids = [_video(v, items, "ohio_sports") for v in out.get("videos", [])[:n]]
-    return {"videos": vids}, [f"Scarlet wrote: {v['title']}" for v in vids]
+Make {n} video(s). Pick the freshest stories fans will care about most; prefer stories from the last 12 hours. Each video uses its own story (or three, for rapid_three).
+{fmt_lines}
+Sound like a person, not an AI: short sentences, real reactions, one surprising line. Every FACT must come from the stories above.
+Reply as {{"videos": [ {shape} ]}}"""
+    practice = {"videos": [
+        {"format": f, "team": "buckeyes" if ohio else "national", "title": f"PRACTICE: {f.replace('_', ' ')} video", "top_title": "PRACTICE",
+         "stat_big": "SAMPLE", "stat_small": "not real news", "footage": "football stadium lights night",
+         "narration": "This is a practice video, not real news. When your town runs for real, this holds a fresh story from ESPN, Bleacher Report, NFL.com, NBA.com or MLB.com, told in this show format with a real take and a question for the comments.",
+         "caption": "Practice video: not for posting. What do you think?", "hashtags": ["practice"], "story_ids": [1]} for f in formats[:n]]}
+    out = brain.ask(prompt, HOUSE_RULES, label=d["name"], practice_answer=practice)
+    vids, dropped = [], []
+    for i, raw in enumerate((out.get("videos") or [])[:n]):
+        v = _video(raw, items, key)
+        if not v["narration"] or not v["title"]:
+            dropped.append(f"{d['agent']} skipped a video with no script.")
+            continue
+        if v["format"] not in FORMATS:
+            v["format"] = formats[i] if i < len(formats) else "hot_take"
+        if not v["sources"]:  # no proof which approved story it came from: don't make it
+            dropped.append(f"{d['agent']} skipped \"{v['title']}\": it didn't say which ESPN/BR/NFL/NBA/MLB story it used.")
+            continue
+        vids.append(v)
+    return vids, items, [f"{d['agent']} wrote ({v['format'].replace('_', ' ')}): {v['title']}" for v in vids] + dropped
 
 
-def national_sports(brain, cfg, memory):
-    d = cfg["districts"]["national_sports"]
-    items = news.headlines(d["feeds"], per_feed=8)
-    n = d["videos_per_run"]
-    prompt = f"""You are {d['agent']}, the national sports reporter, with an Ohio point of view when it fits.
-Today's national sports headlines:
-{news.as_text(items)}
+def ohio_sports(brain, cfg, memory, formats):
+    vids, items, log = _sports_videos(brain, cfg, memory, "ohio_sports", formats)
+    return {"videos": vids, "stories": items}, log
 
-Already covered (skip): {memory.get('covered', [])[-20:]}
 
-Make {n} video(s) on the biggest story. Every FACT must come from the headline.
-Reply as {{"videos": [ {VIDEO_SHAPE} ]}}"""
-    out = brain.ask(prompt, HOUSE_RULES, practice_answer={"videos": [
-        {"title": "PRACTICE: National sports video", "top_title": "PRACTICE", "stat_big": "SAMPLE", "stat_small": "not real news", "narration": "This is a practice video, not real news. On a real run, the National Sports Desk picks the biggest story of the day from real headlines and gives it an Ohio angle when it fits.", "caption": "Practice video: not for posting.", "hashtags": ["practice"], "headline_ids": [1]},
-    ]})
-    vids = [_video(v, items, "national_sports") for v in out.get("videos", [])[:n]]
-    return {"videos": vids}, [f"Dash wrote: {v['title']}" for v in vids]
+def national_sports(brain, cfg, memory, formats):
+    vids, items, log = _sports_videos(brain, cfg, memory, "national_sports", formats)
+    return {"videos": vids, "stories": items}, log
 
 
 # ----------------------------------------------------------------- Kids Studio
 EPISODE_SHAPE = """{
-  "title": "Pip and Pickle: <episode name>, under 70 characters",
+  "title": "Nana and Berry: <episode name>, under 70 characters",
   "topic": "the one-word topic, like 'cats'",
-  "fact_check": "the main fact, stated plainly, and why it is true",
+  "fact_check": "the main fact(s), stated plainly, and why they are true",
   "caption": "1 sentence description for parents",
   "hashtags": ["5 to 8 hashtags without the # sign"],
   "scenes": [
-    {"speaker": "Pip or Pickle or Narrator",
+    {"speaker": "Nana or Berry or Narrator",
      "line": "what they say: 1 or 2 short sentences, under 25 words",
      "footage": "2 to 5 words to search a stock video site for REAL footage of exactly what is being talked about, e.g. 'kitten sleeping close up', 'humpback whale jumping', 'rain on leaves'"}
   ]
@@ -134,10 +195,28 @@ EPISODE_SHAPE = """{
 
 KIDS_RULES = """Kids video rules:
 - Ages 4 to 8. Warm, silly, curious. Never scary, sad, gross-out or violent. No product pushing.
-- Never ask kids to like, comment, subscribe or go online. End with a question kids can answer OUT LOUD at home.
+- Every episode is a tiny STORY: (1) a hook kids can SEE, (2) a problem or a funny wrong guess from Berry, (3) Nana and Berry discover the true fact together, (4) a happy ending where the problem is solved, (5) a question kids can answer OUT LOUD at home.
+- Never ask kids to like, comment, subscribe or go online.
 - Every fact must be true and simple. If you're not sure a fact is true, pick a different one.
 - Footage searches must describe calm, real, kid-safe things: animals, nature, space, weather, food, machines, kids' everyday things. No people's faces in close-up, no brands, no predators hunting.
-- Pip is a curious little robot who loves facts. Pickle is a goofy green frog who guesses wrong in funny ways. Use the Narrator rarely."""
+- Nana is a cheerful banana who loves facts. Berry is a giggly little strawberry who guesses wrong in funny ways. Use the Narrator rarely."""
+
+
+def _clean_episode(e, d, long=False):
+    if not isinstance(e, dict):
+        return None
+    scenes = []
+    for sc in e.get("scenes") or []:
+        if isinstance(sc, dict) and _str(sc.get("line")):
+            who = _str(sc.get("speaker"), "Narrator").title()
+            scenes.append({"speaker": who if who in ("Nana", "Berry", "Narrator") else "Narrator",
+                           "line": _str(sc.get("line")), "footage": _str(sc.get("footage"))})
+    if len(scenes) < 4 or not _str(e.get("title")):
+        return None
+    out = {k: _str(e.get(k)) for k in ("title", "topic", "fact_check", "caption")}
+    out.update(scenes=scenes, hashtags=[h for h in (e.get("hashtags") or []) if isinstance(h, str)][:8],
+               district="kids_studio", series=d["series_name"], long=long)
+    return out
 
 
 def kids_studio(brain, cfg, memory):
@@ -147,58 +226,366 @@ def kids_studio(brain, cfg, memory):
     prompt = f"""You are {d['agent']}, head of the Kids Studio. You make the ORIGINAL kids series "{d['series_name']}".
 Series: {d['series_pitch']}
 Topics already made (never repeat): {episodes[-60:]}
+What the creator's real results say: {_lessons(cfg)}
 {KIDS_RULES}
 
 Write {n} new SHORT episode(s), 35 to 55 seconds each (8 to 11 scenes), for YouTube Shorts and TikTok.
-Start with a hook in the first scene: something surprising kids can SEE.
 Reply as {{"episodes": [ {EPISODE_SHAPE} ]}}"""
-    out = brain.ask(prompt, HOUSE_RULES, practice_answer={"episodes": [PRACTICE_EPISODE]})
-    eps = [dict(e, district="kids_studio") for e in out.get("episodes", [])[:n] if e.get("scenes")]
-    log = [f"Pip made an episode: {e['title']}" for e in eps]
+    out = brain.ask(prompt, HOUSE_RULES, label="Kids Studio", practice_answer={"episodes": [PRACTICE_EPISODE]})
+    eps = [x for x in (_clean_episode(e, d) for e in (out.get("episodes") or [])[:n]) if x]
+    log = [f"Nana made an episode: {e['title']}" for e in eps]
 
     long_ep = None
-    if dt.date.today().strftime("%A") == d.get("long_video_day", "Sunday") or __import__("os").environ.get("TOWN_FORCE_LONG") == "1":
+    long_day = dt.datetime.now(dt.timezone(dt.timedelta(hours=-5))).strftime("%A") == d.get("long_video_day", "Sunday")
+    if (long_day and cfg.get("_run") == "morning") or os.environ.get("TOWN_FORCE_LONG") == "1":
         o = brain.ask(f"""You are {d['agent']}. Write this week's LONG YouTube episode of "{d['series_name']}", about 4 minutes (35 to 45 scenes).
 Series: {d['series_pitch']}
 Topics already made (never repeat): {episodes[-60:]}
 {KIDS_RULES}
-Shape: a fun mini-adventure exploring ONE topic, with 3 or 4 amazing true facts, a silly running joke from Pickle, a short sing-along
-chorus they repeat twice (write it as lines), and a calm goodbye.
-Reply as {EPISODE_SHAPE}""", HOUSE_RULES, practice_answer=PRACTICE_EPISODE)
-        if o and o.get("scenes"):
-            long_ep = dict(o, district="kids_studio", long=True)
-            log.append(f"Pip made this week's long episode: {long_ep['title']}")
+Shape: a mini-adventure with a clear problem at the start, 3 or 4 amazing true facts that help solve it, a silly running joke from Berry,
+a short original sing-along chorus they repeat twice (write it as lines), and a calm, happy goodbye.
+Reply as {EPISODE_SHAPE}""", HOUSE_RULES, label="Kids long episode", practice_answer=PRACTICE_EPISODE)
+        long_ep = _clean_episode(o, d, long=True)
+        if long_ep:
+            log.append(f"Nana made this week's long episode: {long_ep['title']}")
     return {"episodes": eps, "long_episode": long_ep}, log
 
 
 PRACTICE_EPISODE = {
-    "title": "Pip and Pickle: Why do cats purr?", "topic": "cats",
+    "title": "Nana and Berry: Why do cats purr?", "topic": "cats",
     "fact_check": "Cats purr by quickly twitching muscles in their voice box, roughly 25 to 150 times a second; they often purr when relaxed.",
-    "caption": "Pip and Pickle find out how cats make their cozy purring sound.",
-    "hashtags": ["kidslearning", "funfacts", "cats", "kidsvideos", "pipandpickle"],
+    "caption": "Nana and Berry find out how cats make their cozy purring sound.",
+    "hashtags": ["kidslearning", "funfacts", "cats", "kidsvideos", "nanaandberry"],
     "scenes": [
-        {"speaker": "Pip", "line": "Pickle! Listen to this kitty. Do you hear that rumbly sound?", "footage": "cat purring close up"},
-        {"speaker": "Pickle", "line": "Ribbit! Is the cat... a tiny motorcycle?", "footage": "kitten looking at camera"},
-        {"speaker": "Pip", "line": "No, silly! That sound is called a purr.", "footage": "cat sleeping on blanket"},
-        {"speaker": "Pip", "line": "Tiny muscles in a cat's throat wiggle super fast, like a buzzing bee!", "footage": "bee on flower slow motion"},
-        {"speaker": "Pickle", "line": "Faster than I can hop?", "footage": "green frog jumping"},
-        {"speaker": "Pip", "line": "Way faster! Many, many times every second.", "footage": "cat close up face"},
-        {"speaker": "Pip", "line": "Cats often purr when they feel cozy and safe.", "footage": "cat cuddling blanket"},
-        {"speaker": "Pickle", "line": "I feel cozy too! Purrrr... ribbit!", "footage": "frog on lily pad"},
-        {"speaker": "Pip", "line": "Friends, what sound does YOUR favorite animal make? Say it out loud!", "footage": "puppy and kitten together"},
+        {"speaker": "Nana", "line": "Berry! Listen to this kitty. Do you hear that rumbly sound?", "footage": "cat purring close up"},
+        {"speaker": "Berry", "line": "Uh oh! Is the kitty... broken? Is it a tiny motorcycle?", "footage": "kitten looking at camera"},
+        {"speaker": "Nana", "line": "Not broken, silly! That sound is called a purr.", "footage": "cat sleeping on blanket"},
+        {"speaker": "Nana", "line": "Tiny muscles in a cat's throat wiggle super fast, like a buzzing bee!", "footage": "bee on flower slow motion"},
+        {"speaker": "Berry", "line": "Faster than I can roll?", "footage": "strawberries close up"},
+        {"speaker": "Nana", "line": "Way faster! Many, many times every second.", "footage": "cat close up face"},
+        {"speaker": "Nana", "line": "Cats often purr when they feel cozy and safe.", "footage": "cat cuddling blanket"},
+        {"speaker": "Berry", "line": "So the kitty is happy! Phew! I feel cozy too. Purrrr!", "footage": "kitten playing"},
+        {"speaker": "Nana", "line": "Friends, what sound does YOUR favorite animal make? Say it out loud!", "footage": "puppy and kitten together"},
     ],
 }
+
+
+# ------------------------------------------------------------------ Ad Studio
+AD_SHAPE = VIDEO_SHAPE.replace('"format": "the format key you were given",\n  "team": "which team it\'s about: one of TEAM_KEYS, or national",\n  ', "")
+
+
+def ad_studio(brain, cfg, memory):
+    d = cfg["districts"]["ad_studio"]
+    n = d["pitches_per_run"]
+    items = news.headlines([news.google_news(q, days=7) for q in d["searches"]], per_feed=4)
+    prompt = f"""You are {d['agent']}, head of the Ad Studio. You find Ohio businesses that could use short vertical video ads
+(TikTok, Instagram Reels, Facebook) and prepare a pitch the creator can send them, with a SAMPLE ad made just for them.
+This week's Ohio business headlines (numbered):
+{news.as_text(items)}
+
+Businesses already pitched (skip them): {memory.get('pitched', [])[-40:]}
+The creator's offer: {d['offer']}
+
+Pick the {n} best real businesses NAMED in the headlines (new openings and local favourites are best; skip chains, hospitals,
+schools, government and anything with bad news around it). Use only facts from the headline about each business.
+For each, write:
+- a sample 15 to 20 second ad (voiceover 35 to 55 words) that makes people want to visit. Don't invent prices, menu items, hours or deals.
+  top_title: the business name. stat_big: 2 or 3 words like "NOW OPEN". stat_small: the city. footage: a generic clip matching the business type.
+- a short, friendly DM or email the creator can send, under 80 words, saying he made them a free sample ad and offering the starter package. No pressure, no fake claims.
+Reply as {{"pitches": [{{"business": "name", "city": "city", "why": "one sentence on why they're a good fit", "headline_id": number,
+  "message": "the DM or email", "ad": {AD_SHAPE.replace('story_ids', 'headline_ids')}}}]}}"""
+    out = brain.ask(prompt, HOUSE_RULES, label="Ad Studio", practice_answer={"pitches": [
+        {"business": "Practice Bar and Grill", "city": "Columbus", "why": "Placeholder: real runs pick real Ohio businesses from the news.", "headline_id": 1,
+         "message": "Hey! I'm a local Ohio creator and made you a free 15-second sample ad. Want to see it? If you like it, I do 3 ads for $150.",
+         "ad": {"title": "PRACTICE sample ad", "top_title": "PRACTICE", "stat_big": "SAMPLE AD", "stat_small": "Columbus", "footage": "restaurant kitchen cooking",
+                "narration": "This is a practice sample ad. On a real run, the Ad Studio picks a real Ohio business from this week's news and writes a short ad just for them, plus a message you can send to pitch it.",
+                "caption": "Practice only.", "hashtags": ["practice"], "headline_ids": [1]}},
+    ]})
+    pitches = []
+    for p in (out.get("pitches") or [])[:n]:
+        if not isinstance(p, dict) or not _str(p.get("business")):
+            continue
+        hid = p.get("headline_id")
+        src = items[hid - 1]["link"] if isinstance(hid, int) and 0 < hid <= len(items) else ""
+        ad = _video(p.get("ad"), items, "ad_studio", id_key="headline_ids")
+        if not ad["narration"]:
+            continue
+        if src and src not in ad["sources"]:
+            ad["sources"].append(src)
+        ad["business"] = _str(p.get("business"))
+        ad["format"], ad["team"] = "sample_ad", "ad"
+        pitches.append({"business": ad["business"], "city": _str(p.get("city")), "why": _str(p.get("why")),
+                        "message": _str(p.get("message")), "source": src, "ad": ad})
+    return {"pitches": pitches}, [f"Maddie made a sample ad for {p['business']}" for p in pitches]
+
+
+# ---------------------------------------------------------------- Game Studio
+LEVELS = {
+    "easy": "EASY: about the main headline of a story. A casual fan who saw today's sports news gets it.",
+    "medium": "MEDIUM: a name, team, result or score that's in the story but not the headline's main point.",
+    "hard": "HARD: a small, specific detail from the summary: an exact number, a second player, a streak length, a date.",
+}
+
+
+def _check_question(q, n_pool):
+    if not isinstance(q, dict):
+        return None
+    opts = [_str(o) for o in (q.get("options") or []) if _str(o)]
+    ans = _str(q.get("answer"))
+    if len(opts) != 4 or len({o.lower() for o in opts}) != 4 or ans not in opts or not _str(q.get("question")):
+        return None
+    return opts, ans
+
+
+def game_studio(brain, cfg, memory):
+    from .llm import ask_grounded
+    d = cfg["districts"]["game_studio"]
+    per = d.get("questions_per_level", 5)
+    ohio_kw = [k for t in cfg["districts"]["ohio_sports"]["teams"].values() for k in t["keywords"]]
+    items = sports.stories(keywords=ohio_kw, max_age_hours=48, limit=8) + \
+        sports.stories(keywords=None, max_age_hours=48, limit=24)
+    seen, pool = set(), []
+    for it in items:
+        if it["link"] not in seen:
+            seen.add(it["link"])
+            pool.append(it)
+    if len(pool) < 3:
+        return {"quiz": None}, ["Trivia Tim found too few fresh stories for a quiz today; yesterday's quiz stays up."]
+
+    # ---- Easy, Medium, Hard: from today's approved-source stories
+    level_lines = "\n".join(f"- {k}: {v}" for k, v in LEVELS.items())
+    prompt = f"""You are {d['agent']}, who writes the Daily Sports Quiz for a free sports games website. Players say the old questions were too easy:
+make Medium genuinely tricky and Hard tough.
+Fresh stories, ONLY from ESPN, Bleacher Report, NFL.com, NBA.com and MLB.com (numbered):
+{sports.as_text(pool)}
+
+Write {per} questions for EACH level ({per * 3} total):
+{level_lines}
+Mix sports (NFL, NBA, MLB, NHL, college, UFC/MMA, boxing, golf, fantasy) using whichever have stories; include Ohio teams when there are Ohio stories.
+Strict rules:
+- The correct answer MUST be stated in that story's headline or summary. No outside facts.
+- 4 options, all plausible (same type: four players, four numbers, four teams), only one correct.
+- "explain": one sentence shown after answering, using only facts from the story.
+Reply as {{"questions": [{{"level": "easy|medium|hard", "question": "...", "options": ["...", "...", "...", "..."], "answer": "exact text of the correct option",
+  "explain": "...", "story_id": number, "sport": "NFL, NBA, MLB, NHL, College, UFC/MMA, Boxing, Golf or Fantasy"}}]}}"""
+    practice = {"questions": [
+        {"level": lv, "question": f"PRACTICE ({lv}): Which source did practice story {i} come from?", "options": ["ESPN", "NFL.com", "Bleacher Report", "MLB.com"],
+         "answer": ["ESPN", "NFL.com", "Bleacher Report"][i - 1], "explain": "Practice question: real quizzes use real stories.", "story_id": i,
+         "sport": ["NFL", "UFC/MMA", "Fantasy"][i - 1]} for lv in LEVELS for i in (1, 2, 3)]}
+    out = brain.ask(prompt, HOUSE_RULES, label="Game Studio", practice_answer=practice)
+    levels, dropped = {k: [] for k in ("easy", "medium", "hard", "extreme")}, 0
+    for q in out.get("questions") or []:
+        chk = _check_question(q, len(pool))
+        lv, sid = _str(q.get("level")).lower() if isinstance(q, dict) else "", q.get("story_id") if isinstance(q, dict) else None
+        if not chk or lv not in LEVELS or not isinstance(sid, int) or not 0 < sid <= len(pool):
+            dropped += 1
+            continue
+        opts, ans = chk
+        st = pool[sid - 1]
+        random.shuffle(opts)
+        if len(levels[lv]) < per:
+            levels[lv].append({"q": _str(q["question"]), "options": opts, "answer": opts.index(ans), "explain": _str(q.get("explain")),
+                               "source": st["source"], "link": st["link"], "sport": _str(q.get("sport")) or st.get("sport", "")})
+
+    # ---- Extreme: deep cuts, checked with Google Search; each answer needs a real source
+    ext_prompt = f"""Write {per + 2} EXTREME sports trivia questions: the kind only about 3% of fans would know.
+Deep cuts: records, history, obscure stats, unusual rules, Ohio sports history, across NFL, NBA, MLB, NHL, college, UFC, boxing and golf.
+Use Google Search to confirm every answer. Avoid anything that may have changed recently. 4 plausible options, one correct.
+Reply with JSON only: {{"questions": [{{"question": "...", "options": ["...", "...", "...", "..."], "answer": "exact text of the correct option",
+"explain": "one sentence with the fact", "source_url": "the web page that confirms it", "sport": "..."}}]}}"""
+    ans, pairs, _ = ask_grounded(brain, ext_prompt, HOUSE_RULES, label="Game Studio extreme")
+    ext_note = ""
+    if ans:
+        for q in ans.get("questions") or []:
+            chk = _check_question(q, 0)
+            src = _str(q.get("source_url")) if isinstance(q, dict) else ""
+            host = src.split("//")[-1].split("/")[0].lower().replace("www.", "")
+            # the source must be one of the pages Google Search actually returned
+            match = next(((u, t) for u, t in pairs if host and (host in t.lower() or host in u.lower())), None)
+            if not chk or not match:
+                dropped += 1
+                continue
+            opts, a2 = chk
+            random.shuffle(opts)
+            if len(levels["extreme"]) < per:
+                levels["extreme"].append({"q": _str(q["question"]), "options": opts, "answer": opts.index(a2), "explain": _str(q.get("explain")),
+                                          "source": match[1] or host, "link": match[0], "sport": _str(q.get("sport"))})
+    if len(levels["extreme"]) < 3:
+        ext_note = " Extreme used story details today (web search wasn't available)."
+        # fallback: the hardest details from today's stories
+        hard_extra = brain.ask(f"""From these stories ONLY, write {per} EXTREME questions: the most obscure specific detail in each summary (exact numbers,
+secondary names, dates). The answer must be stated in the story.
+{sports.as_text(pool)}
+Reply as {{"questions": [{{"question": "...", "options": ["...", "...", "...", "..."], "answer": "...", "explain": "...", "story_id": number, "sport": "..."}}]}}""",
+            HOUSE_RULES, label="Game Studio extreme (stories)",
+            practice_answer={"questions": [dict(q, level="extreme") for q in practice["questions"][:3]]})
+        for q in hard_extra.get("questions") or []:
+            chk = _check_question(q, len(pool))
+            sid = q.get("story_id") if isinstance(q, dict) else None
+            if not chk or not isinstance(sid, int) or not 0 < sid <= len(pool):
+                dropped += 1
+                continue
+            opts, a2 = chk
+            st = pool[sid - 1]
+            random.shuffle(opts)
+            if len(levels["extreme"]) < per:
+                levels["extreme"].append({"q": _str(q["question"]), "options": opts, "answer": opts.index(a2), "explain": _str(q.get("explain")),
+                                          "source": st["source"], "link": st["link"], "sport": _str(q.get("sport")) or st.get("sport", "")})
+    levels = {k: v for k, v in levels.items() if len(v) >= 2}
+    if not levels:
+        return {"quiz": None}, [f"Trivia Tim's quiz didn't pass the checks ({dropped} bad questions); yesterday's quiz stays up."]
+    total = sum(len(v) for v in levels.values())
+    log = [f"Trivia Tim wrote today's quiz: {total} questions across {', '.join(levels)}" +
+           (f" ({dropped} failed the checks and were thrown out)" if dropped else "") + ext_note]
+    return {"quiz": {"levels": levels}}, log
+
+
+# -------------------------------------------------------------- Problem Hunter
+def problem_hunter(brain, cfg, memory):
+    d = cfg["districts"]["problem_hunter"]
+    topics = random.sample(d["topics"], min(4, len(d["topics"])))
+    phrases = d["complaint_phrases"]
+    posts = news.headlines([news.reddit_search(f'"{random.choice(phrases)}" {t}') for t in topics], per_feed=6)
+    source_note = "Reddit posts"
+    if len(posts) < 5:  # Reddit sometimes blocks cloud servers; fall back to the news
+        posts += news.headlines([news.google_news(f"{t} complaints customers", days=30) for t in topics], per_feed=4)
+        source_note = "Reddit posts and news stories (Reddit returned few results this run)"
+    if not posts:
+        return {"problems": []}, ["Hunter couldn't read Reddit or the news this run."]
+    n = d["problems_per_run"]
+    prompt = f"""You are {d['agent']}, the Problem Hunter. You read what real people complain about and turn the
+biggest, most painful problems into money ideas for an Ohio content creator with $0 to start.
+{source_note} from this week (numbered):
+{news.as_text(posts)}
+
+Problems already covered (skip): {memory.get('problems', [])[-40:]}
+{d['rules']}
+
+Pick the {n} problems that are most painful AND that lots of people share. Use only what the posts say; don't invent quotes or numbers.
+For each, give:
+- problem: one sentence in plain words; who: who has it; pain: 1-10 how frustrated people sound; pay: 1-10 how likely they'd pay to fix it
+- guide: a digital guide or checklist the creator could make for $0 and sell for $5-$15 (title + 3 chapter names)
+- upgrade: how an existing product or company could fix it (an idea to pitch, no company secrets)
+- invention: a simple new product idea that solves it, and patent_search: 3 to 5 search words to check Google Patents for prior art
+- video: a hook for a short video about this problem
+Reply as {{"problems": [{{"problem": "...", "who": "...", "pain": 1-10, "pay": 1-10, "post_ids": [numbers],
+  "guide": {{"title": "...", "chapters": ["...", "...", "..."]}}, "upgrade": "...", "invention": "...", "patent_search": "...", "video": "..."}}]}}"""
+    out = brain.ask(prompt, HOUSE_RULES, label="Problem Hunter", practice_answer={"problems": [
+        {"problem": "PRACTICE: new puppy owners can't stop their puppy biting.", "who": "New puppy owners", "pain": 8, "pay": 7, "post_ids": [1],
+         "guide": {"title": "Stop the Bite: 14 Days to a Calmer Puppy", "chapters": ["Why puppies bite", "The 5-minute daily routine", "What to do when it gets worse"]},
+         "upgrade": "Chew-toy makers could add a cooling insert for teething puppies.",
+         "invention": "A clip-on leash handle with a built-in treat dispenser for training on walks.",
+         "patent_search": "leash treat dispenser handle", "video": "Every new puppy owner complains about this one thing..."},
+    ]})
+    probs = []
+    for p in (out.get("problems") or [])[:n]:
+        if not isinstance(p, dict) or not _str(p.get("problem")):
+            continue
+        ids = [i for i in (p.get("post_ids") or []) if isinstance(i, int) and 0 < i <= len(posts)]
+        p["sources"] = [posts[i - 1]["link"] for i in ids if posts[i - 1].get("link")]
+        p["pain"], p["pay"] = max(0, min(10, _int(p.get("pain")))), max(0, min(10, _int(p.get("pay"))))
+        p["score"] = p["pain"] + p["pay"]
+        if not isinstance(p.get("guide"), dict):
+            p["guide"] = {"title": _str(p.get("guide")), "chapters": []}
+        probs.append(p)
+    probs.sort(key=lambda x: -x["score"])
+    return {"problems": probs}, [f"Hunter found a problem: {p['problem'][:80]}" for p in probs]
+
+
+# -------------------------------------------------------------------- Manager
+def manager(brain, cfg, memory, todays_videos, results_count):
+    d, tt = cfg["districts"]["manager"], cfg["tiktok"]
+    last = memory.get("manager_last", {})
+    logged_new = results_count > last.get("results_count", 0)
+    days_quiet = 0 if logged_new else last.get("days_quiet", 0) + 1
+    prompt = f"""You are {d['agent']}, the personal TikTok manager for {tt['name']} ({tt['handle']}). Your style: {d['style']}
+His account right now: {tt['followers']:,} followers, {tt['likes']:,} likes. Bio: "{tt['bio']}".
+Account status: {tt['account_status']}. Unposted drafts: {tt['drafts_unposted']}.
+What has worked best for him: {tt['what_worked']}
+His goals: {tt['goals']}
+Videos the town made for him today: {todays_videos}
+What his real results say: {_lessons(cfg)}
+Yesterday's must-dos were: {last.get('must_do', [])}
+New results logged since yesterday: {"yes" if logged_new else f"no (quiet for {days_quiet} day(s))"}
+
+Give him today's game plan. Be specific to HIS account, not generic advice:
+- Protect the account: the warning came from streaming NFL broadcasts on LIVE. Never suggest showing or playing any game broadcast (video or audio), TV clips, or other creators' content.
+- Bring back what grew him ~500 followers a day: being LIVE with fans during games, done the safe way. Safe LIVE ideas: {tt.get('safe_live_ideas', [])}
+- On game days, put a safe LIVE in the plan with a start time and a show idea.
+- Connect what already works for him (2K clips, his personality as an Ohio dad) with Ohio sports reactions.
+- If he's been quiet (no new results logged), call it out directly.
+- Posting times are a suggestion to test, not a rule.
+Reply as {{"tough_love": "one punchy line to get him moving",
+"post_today": [{{"what": "which video or idea to post", "when": "suggested time to test, Eastern", "hook": "the first line he should say or show"}}],
+"must_do": ["exactly 3 specific tasks for today, each doable in under 20 minutes"],
+"experiment": "one new thing to test this week and how to tell if it worked",
+"avoid": "one thing to stay away from today to protect the account"}}"""
+    out = brain.ask(prompt, HOUSE_RULES, label="Manager", practice_answer={
+        "tough_love": "24.4K people already follow you. Stop sitting on 11 drafts and feed them.",
+        "post_today": [{"what": "Your best unposted draft", "when": "around 7 PM (test it)", "hook": "Start with your reaction, not the setup."},
+                       {"what": "Today's Ohio hot take from the town, with your face reacting", "when": "around 12 PM (test it)", "hook": "Ohio, I need to talk to you about this."}],
+        "must_do": ["Check Account Status in TikTok settings to see what the warning was for.", "Post 1 draft today.", "Reply to 10 comments on your 508.9K video."],
+        "experiment": "Go LIVE during the next Browns or Bengals game with just your face, reactions and chat (no game on screen) and compare new followers to your old game lives.",
+        "avoid": "Never show or play the game broadcast on LIVE or in posts. Your face and your takes are the show."})
+    plan = {"tough_love": _str(out.get("tough_love")),
+            "post_today": [x for x in (out.get("post_today") or []) if isinstance(x, dict) and _str(x.get("what"))][:3],
+            "must_do": [x for x in (out.get("must_do") or []) if isinstance(x, str)][:3],
+            "experiment": _str(out.get("experiment")), "avoid": _str(out.get("avoid")), "days_quiet": days_quiet}
+    memory["manager_last"] = {"must_do": plan["must_do"], "results_count": results_count, "days_quiet": days_quiet}
+    return plan, [f"Coach Sauce: {plan['tough_love']}"]
+
+
+# ----------------------------------------------------------------------- Bank
+def bank(brain, cfg, report, log):
+    d = cfg["districts"]["bank"]
+    try:
+        earned = float(d.get("earned_so_far", 0) or 0)
+    except (TypeError, ValueError):
+        earned = 0.0
+    budget = round(earned * 0.3, 2)
+    prompt = f"""You are {d['agent']}, who runs the town Bank. Your job: tell the creator which upgrades are worth paying for
+to get what he wants (more money, better videos, more views), and in what order.
+Money earned so far: ${earned:g}. Spending limit right now: ${budget:g}.
+Rule: {d['spend_rule']}
+Upgrade catalog (approximate prices, they change): {d['catalog']}
+What happened in the town this run: {report}
+Recent activity: {log[-15:]}
+What the creator's real results say: {_lessons(cfg)}
+
+Look for real bottlenecks: districts that were 'resting' (out of AI budget), placeholder footage (no Pexels key),
+videos that can't be monetized, things the creator keeps doing by hand. Be honest and frugal; never invent prices beyond the catalog,
+and say "check the current price". Don't suggest anything that isn't clearly worth it.
+Reply as {{"free_now": ["up to 3 free upgrades to do right now"],
+"buy_first": [{{"item": "...", "cost": "...", "why": "the specific problem it solves in this town", "pays_off_when": "what has to be true for it to be worth it"}}],
+"verdict": "one sentence: spend now or keep saving, and why"}}"""
+    out = brain.ask(prompt, HOUSE_RULES, label="Bank", practice_answer={
+        "free_now": ["Add your free Pexels key so kids episodes get real footage.", "Record one voiceover yourself to test how it feels.", "Add YouTube Audio Library music to the AI Editor's music folder."],
+        "buy_first": [
+            {"item": "Gemini API paid tier", "cost": "pay per use (check the current price)", "why": "If districts keep resting from the free limit, this keeps the town making videos.", "pays_off_when": "The town hits the free limit most days."},
+            {"item": "Suno Pro", "cost": "about $10/month (check the current price)", "why": "Lets Nana and Berry have songs you're allowed to monetize.", "pays_off_when": "The kids channel is getting steady views."}],
+        "verdict": "Keep saving: you've earned $0 so far, so stick with the free upgrades."})
+    clean = {"free_now": [x for x in (out.get("free_now") or []) if isinstance(x, str)][:3],
+             "buy_first": [x for x in (out.get("buy_first") or []) if isinstance(x, dict) and _str(x.get("item"))][:4],
+             "verdict": _str(out.get("verdict"), "No verdict this run."), "earned": earned, "budget": budget}
+    first = clean["buy_first"][0]["item"] if clean["buy_first"] else "nothing yet"
+    return clean, [f"Goldie at the Bank: {clean['verdict']}", f"Goldie's first buy once money comes in: {first}"]
 
 
 # --------------------------------------------------------------------- Mayor
 def mayor(brain, cfg, report):
     prompt = f"""You are the Mayor of AI Town. Here is what every district did this run:
 {report}
-Write the creator a short, upbeat, honest briefing. Reply as
-{{"headline": "one line", "do_today": ["up to 3 specific things the creator should do today, like which video to post first"], "note": "one sentence on what the town will try next"}}"""
-    out = brain.ask(prompt, HOUSE_RULES, practice_answer={
+What the creator's real results say: {_lessons(cfg)}
+Write the creator a short, honest briefing. The town never settles: always push one level above the best result so far.
+Reply as {{"headline": "one line", "do_today": ["up to 3 specific things the creator should do today, like which video to post first"],
+"next_level": "one concrete way to beat the best result so far next time", "note": "one sentence on what the town will try next"}}"""
+    out = brain.ask(prompt, HOUSE_RULES, label="Mayor", practice_answer={
         "headline": "Practice run finished: every district works.",
         "do_today": ["Add your Gemini key on GitHub so the town can make real videos.", "Add your free Pexels key so kids episodes get real footage.", "Press Run workflow to wake the town up."],
+        "next_level": "Post your first videos and record their views in results.csv so the town can learn what works.",
         "note": "On a real run, this briefing tells you which videos to post first.",
     })
-    return out, [f"Mayor: {out.get('headline', '')}"]
+    clean = {"headline": _str(out.get("headline"), "Run finished."),
+             "do_today": [x for x in (out.get("do_today") or []) if isinstance(x, str)][:3],
+             "next_level": _str(out.get("next_level")), "note": _str(out.get("note"))}
+    return clean, [f"Mayor: {clean['headline']}"]
