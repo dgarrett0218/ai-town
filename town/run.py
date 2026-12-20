@@ -80,6 +80,17 @@ def main():
     brain = Brain(os.environ.get("GEMINI_API_KEY", "").strip(), b["models"], b["seconds_between_calls"], allowance, practice,
                   lite_models=b.get("lite_models", []), lite_allowance=lite_allowance, lite_labels=b.get("lite_jobs", []),
                   top_models=top, top_labels=b.get("top_jobs", []))
+    # skills: one small file per district, editable on GitHub without touching code
+    for f in sorted((ROOT / "town" / "skills").glob("*.md")):
+        text = f.read_text(encoding="utf-8").strip()
+        first = text.splitlines()[0].lstrip("# ").strip() if text else ""
+        if f.name == "_voice.md":
+            brain.voice = text
+        else:
+            for lab in first.split("|"):
+                if lab.strip():
+                    brain.skills[lab.strip()] = text
+    brain.voice_labels = tuple(b.get("voice_jobs", []))
     mayor_reserve = min(2 if top else 1, max(0, brain.allowance - 1))   # the Mayor always gets the last word (2 if trying the top model)
     brain.allowance -= mayor_reserve
     print(f"{run_name.title()} run. AI budget today: {b['daily_ai_requests']}, used before this run: {used_before}, this run may use: {allowance}.")

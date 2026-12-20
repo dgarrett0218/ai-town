@@ -72,6 +72,12 @@ Every afternoon the Shirt Studio designs 3 shirts for Ohio sports fans and makes
 
 **Trademark rule:** designs that mention a team, player, league, school or brand are thrown out automatically. Never add a logo yourself.
 
+## Skills (each district's instructions, in plain English)
+
+Every district reads its own small file in `town/skills/`: its goal, its quality bar (what a good result must have) and how much freedom it gets. `_voice.md` describes how you talk, and the sports desks, Coach Sauce, Ad Studio and Shirt Studio read it before writing.
+
+To change how a district works, open its file on GitHub, tap the pencil, change the words and commit. No code needed. Changes count from the next run.
+
 ## Three brains
 
 - **Lite** (gemini-flash-lite) does the simple jobs: Trend Scout, Ad Studio, Bank, Game Studio and Shirt Studio. It has its own daily budget, so it doesn't eat the main one.

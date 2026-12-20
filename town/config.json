@@ -29,7 +29,14 @@
     "top_jobs": [
       "Mayor"
     ],
-    "note_levels": "lite = cheap model for simple jobs (own daily budget). main = most districts. top = strongest model for the Mayor; if Google's free tier says no, the Mayor uses the main model and the town stops asking for 7 days."
+    "note_levels": "lite = cheap model for simple jobs (own daily budget). main = most districts. top = strongest model for the Mayor; if Google's free tier says no, the Mayor uses the main model and the town stops asking for 7 days.",
+    "voice_jobs": [
+      "Ohio Sports Arena",
+      "National Sports Desk",
+      "Manager",
+      "Ad Studio",
+      "Shirt Studio"
+    ]
   },
   "kids_voices": {
     "Nana": {

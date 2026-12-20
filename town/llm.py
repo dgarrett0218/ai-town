@@ -38,6 +38,9 @@ class Brain:
         self.top_models = list(top_models or [])
         self.top_labels = set(top_labels)
         self.top_failed = False
+        self.skills = {}          # label prefix -> skill text (town/skills/*.md)
+        self.voice = ""           # Dev's voice, added for jobs that write for an audience
+        self.voice_labels = ()
         self.practice = practice or not key
         self.models = list(models)
         self.gap = seconds_between_calls
@@ -47,6 +50,16 @@ class Brain:
         self.tokens = 0
         self._last = 0.0
         self.quota_hit = False
+
+    def with_skills(self, system, label):
+        """Each district only reads its own skill file (plus Dev's voice when it writes for people)."""
+        best = max((k for k in self.skills if label.startswith(k)), key=len, default=None)
+        extra = []
+        if best:
+            extra.append(self.skills[best])
+        if self.voice and any(label.startswith(v) for v in self.voice_labels):
+            extra.append(self.voice)
+        return "\n\n".join([system] + extra) if extra else system
 
     def left(self):
         return self.allowance - self.requests
@@ -63,6 +76,7 @@ class Brain:
 
     def ask(self, prompt, system="", practice_answer=None, label=""):
         """Ask for a JSON answer. Returns a dict."""
+        system = self.with_skills(system, label)
         lite = label in self.lite_labels and self.lite_models and self.lite_requests < self.lite_allowance
         top = label in self.top_labels and self.top_models and not self.top_failed
         if self.quota_hit and not lite:
@@ -150,6 +164,7 @@ def ask_grounded(brain, prompt, system="", label=""):
     brain._spend()
     brain._last = time.time()
     print(f"  AI request {brain.requests}/{brain.allowance} {label} (gemini-2.5-flash + Google Search)", flush=True)
+    system = brain.with_skills(system, label)
     body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "tools": [{"google_search": {}}]}
     if system:
         body["systemInstruction"] = {"parts": [{"text": system}]}
