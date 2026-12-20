@@ -601,7 +601,7 @@
  },
  "budget": {
   "date": "2026-12-20",
-  "used": 10,
+  "used": 12,
   "daily": 20
  },
  "coach": {
@@ -666,5 +666,129 @@
   "advertise_contact": "https://beacons.ai/devgot2muchsauce",
   "advertise_offer": "Starter sponsorship: 'Presented by' spot on the daily games for one week, plus a shout-out in one TikTok. Set your own price; lower it for your first sponsors to get testimonials."
  },
- "archive": []
+ "archive": [],
+ "picks": [],
+ "postgame_done": [
+  "401873129",
+  "401873130"
+ ],
+ "film_today": [
+  {
+   "date": "2026-12-20",
+   "run": "postgame",
+   "title": "Browns Fall 21-13 to Giants | Postgame Reaction",
+   "script": "That one hurts right in the gut. The Cleveland Browns drop this one 21 to 13 against the New York Giants, and it is a tough pill to swallow. We started out alright when Andre Szmyt knocked through a twenty-seven-yard field goal to get things going, and Raheim Sanders punched in a one-yard touchdown run. Plus, Harold Fannin was fighting out there, going over the century mark with a big twenty-four-yard catch. But New York kept extending drives when it mattered most. Isaiah Likely hauled in a twelve-yard pass to convert their second fourth down on a single drive, and Cam Skattebo wore down the defense, scoring his fifth touchdown of the season along with a bruising fourteen-yard run up the middle. Even John Harbaugh went viral being irate with the officiating during this one. Now, Cleveland sits at 8 and 6, and every single snap the rest of December is going to matter if we want to stay in position. What frustrated you most about how this game slipped away? Tell me in the comments.",
+   "cards": [
+    {
+     "type": "vs",
+     "when": "The Cleveland Browns drop this",
+     "text": "Final: NYG 21, CLE 13",
+     "label": "Final Score"
+    },
+    {
+     "type": "card",
+     "when": "going over the century mark",
+     "text": "Harold Fannin: 100+ Rec Yards",
+     "label": "Browns TE"
+    },
+    {
+     "type": "count",
+     "when": "Cleveland sits at 8 and",
+     "text": "8-6",
+     "label": "Browns Record"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873130/browns-giants",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSko1bEIxXzNULWtuZHdTckNKa0NIdFgySnlteDRaZzRjZjVpLU1yejJ5d19aVGY3NHRRdkMyemFGblJOekVlVE5lTnhlZU9zTTFnaGdnOEZpTFJtYk5xQkYteDhYbks0cXZ4YUl0TVhzMDZTVGZldEhoVWF6MDNfakJ4Q1NXYnpoYzF5cUdPYXg4TkxrbEgzWFFyZFk?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkdRamVnWnZ3a1FBSHY5eUdNTDhucXJHdFFkZXk1THRya2tOcWNlWHdXek9LZV9DMjkzTGpQYkc3anVyUFIwTm5XM1ViVG5iQ2E5U1VDMm05ZE9vN1JQVjQ0SHFFbkFGYW5EaUt6M05uYkZWby1YMldpUlpUOWZZeFdjTlRCU3NVaGtZMm9laS0wenpDWkNqZWNVVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRGMydjM0bzVCcFhGamUxaWl2X0gtWU53dEtJdUl3YWFaUGtIN1E4WXcyd3JDNE85ejQyLUZkMzhXMHRpbC1IOWUxODF1WkRlYUMxRGEtT2dvd0VqdkZjbGF3UzNrd3R1Ym5wWHpURTBjczNXTXpDR3RicnN2YmZMTUEwUGN6UHhCUUhMag?oc=5"
+   ],
+   "captions": {
+    "tiktok": "Browns fall 21-13 to the Giants to move to 8-6 on the season. What went wrong? #Browns #DawgPound #NFL #ClevelandBrowns",
+    "youtube_title": "Browns Fall to Giants 21-13: Postgame Reaction",
+    "instagram": "A tough 21-13 loss to the Giants drops the Browns to 8-6. Where does Cleveland go from here? #Browns #DawgPound #ClevelandBrowns #NFL",
+    "facebook": "Cleveland Browns fall 21-13 to the New York Giants, moving to 8-6 on the year. What frustrated you most about this loss?"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "run": "postgame",
+   "title": "Panthers 45, Bengals 20 Postgame Reaction",
+   "script": "That was brutal to watch, plain and simple. The Bengals just got blown out 45 to 20 by Carolina, and this defense had zero answers today. The turning point felt set when Chuba Hubbard scored his nineteenth touchdown of the year on a critical fourth down, followed by John Metchie the Third burning our secondary on a thirty-yard touchdown from Bryce Young. Even with Joe Burrow finding Ja'Marr Chase on a forty-seven yard strike and later a twenty-seven yard touchdown in the fourth quarter, Cincinnati was playing from behind the entire afternoon. Now sitting at nine and five, this loss stings hard in December. When you surrender forty-five points in Week Fifteen, your postseason momentum takes a massive hit. You can\u2019t expect Burrow and Chase to bail out a defense that gives up explosive plays and fourth-down conversions like that. The margin for error is gone. How are you feeling about this Bengals defense after giving up forty-five points? Drop your thoughts in the comments.",
+   "cards": [
+    {
+     "type": "vs",
+     "when": "blown out 45 to 20",
+     "text": "CIN 20 - 45 CAR",
+     "label": "Final Score"
+    },
+    {
+     "type": "card",
+     "when": "twenty-seven yard touchdown in the",
+     "text": "Burrow to Chase 27-Yd TD",
+     "label": "4th Quarter"
+    },
+    {
+     "type": "card",
+     "when": "sitting at nine and five",
+     "text": "Bengals Record: 9-5",
+     "label": "Week 15"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873129/bengals-panthers",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTHlORjJoM1JnVDJZRGd2MjgxdThiTHJnRGIxbS1DTDVrbi1JVHMtY1JKb3o3X3dmT1VvcWZNSDVfRHBESkFKbXBLeExaMi1ITmdzcGpRM2tfX1FFa2VJVjVnUHdCbkJUWDctQVNiY3o3Y0hRSTFtMVNRMkFNcVVVRjcydktvNlBKYXVjV1d3akc5bVJMMEdN?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVB3WVphWUxzT0FKTlB5SmdCdnJnSkMyblRMNjdxRzdQZjR0aWRVU0pmN184enBzQU4yU0x5RWRiWkpQUTRGRzlWUTdSZnFGb0xXUmFKSWRuUzVQWFA1bDNXZTJ4Y0xfcHhhS3hEc01Zb1VHNkVZTHFHUVRZdERtd01iNU81bXp6a3c1VTctcDlJcENDQWJKdllxUzRZZUd3dFVILW1B?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00dF9MWTkzeVlOWDRmanFpaDl2eS03YnRkcTY5V0o2NVhSXzJQSnoxODBRODBjUzREUmM0ZDd3S2c5S3FkYUdBVWVRNkVYdHJLNkhHYjVlNGN5NmR3?oc=5"
+   ],
+   "captions": {
+    "tiktok": "Tough 45-20 loss in Carolina drops Cincinnati to 9-5. What went wrong? #Bengals #WhoDey #NFL #BengalsNation",
+    "youtube_title": "Bengals Blown Out 45-20 by Panthers | Postgame Reaction",
+    "instagram": "A tough 45-20 road loss drops the Bengals to 9-5 on the year. What needs to change defensively? #Bengals #WhoDey #CincinnatiBengals #NFL",
+    "facebook": "Final from Carolina: Panthers 45, Bengals 20. Cincinnati drops to 9-5 on the year after surrendering 45 points."
+   }
+  }
+ ],
+ "film_this": {
+  "date": "2026-12-20",
+  "run": "postgame",
+  "title": "Browns Fall 21-13 to Giants | Postgame Reaction",
+  "script": "That one hurts right in the gut. The Cleveland Browns drop this one 21 to 13 against the New York Giants, and it is a tough pill to swallow. We started out alright when Andre Szmyt knocked through a twenty-seven-yard field goal to get things going, and Raheim Sanders punched in a one-yard touchdown run. Plus, Harold Fannin was fighting out there, going over the century mark with a big twenty-four-yard catch. But New York kept extending drives when it mattered most. Isaiah Likely hauled in a twelve-yard pass to convert their second fourth down on a single drive, and Cam Skattebo wore down the defense, scoring his fifth touchdown of the season along with a bruising fourteen-yard run up the middle. Even John Harbaugh went viral being irate with the officiating during this one. Now, Cleveland sits at 8 and 6, and every single snap the rest of December is going to matter if we want to stay in position. What frustrated you most about how this game slipped away? Tell me in the comments.",
+  "cards": [
+   {
+    "type": "vs",
+    "when": "The Cleveland Browns drop this",
+    "text": "Final: NYG 21, CLE 13",
+    "label": "Final Score"
+   },
+   {
+    "type": "card",
+    "when": "going over the century mark",
+    "text": "Harold Fannin: 100+ Rec Yards",
+    "label": "Browns TE"
+   },
+   {
+    "type": "count",
+    "when": "Cleveland sits at 8 and",
+    "text": "8-6",
+    "label": "Browns Record"
+   }
+  ],
+  "desk": "ohio_sports",
+  "sources": [
+   "https://www.espn.com/nfl/game/_/gameId/401873130/browns-giants",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSko1bEIxXzNULWtuZHdTckNKa0NIdFgySnlteDRaZzRjZjVpLU1yejJ5d19aVGY3NHRRdkMyemFGblJOekVlVE5lTnhlZU9zTTFnaGdnOEZpTFJtYk5xQkYteDhYbks0cXZ4YUl0TVhzMDZTVGZldEhoVWF6MDNfakJ4Q1NXYnpoYzF5cUdPYXg4TkxrbEgzWFFyZFk?oc=5",
+   "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkdRamVnWnZ3a1FBSHY5eUdNTDhucXJHdFFkZXk1THRya2tOcWNlWHdXek9LZV9DMjkzTGpQYkc3anVyUFIwTm5XM1ViVG5iQ2E5U1VDMm05ZE9vN1JQVjQ0SHFFbkFGYW5EaUt6M05uYkZWby1YMldpUlpUOWZZeFdjTlRCU3NVaGtZMm9laS0wenpDWkNqZWNVVQ?oc=5",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRGMydjM0bzVCcFhGamUxaWl2X0gtWU53dEtJdUl3YWFaUGtIN1E4WXcyd3JDNE85ejQyLUZkMzhXMHRpbC1IOWUxODF1WkRlYUMxRGEtT2dvd0VqdkZjbGF3UzNrd3R1Ym5wWHpURTBjczNXTXpDR3RicnN2YmZMTUEwUGN6UHhCUUhMag?oc=5"
+  ],
+  "captions": {
+   "tiktok": "Browns fall 21-13 to the Giants to move to 8-6 on the season. What went wrong? #Browns #DawgPound #NFL #ClevelandBrowns",
+   "youtube_title": "Browns Fall to Giants 21-13: Postgame Reaction",
+   "instagram": "A tough 21-13 loss to the Giants drops the Browns to 8-6. Where does Cleveland go from here? #Browns #DawgPound #ClevelandBrowns #NFL",
+   "facebook": "Cleveland Browns fall 21-13 to the New York Giants, moving to 8-6 on the year. What frustrated you most about this loss?"
+  }
+ }
 }
