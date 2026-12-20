@@ -72,6 +72,14 @@ Every afternoon the Shirt Studio designs 3 shirts for Ohio sports fans and makes
 
 **Trademark rule:** designs that mention a team, player, league, school or brand are thrown out automatically. Never add a logo yourself.
 
+## Game days (Ohio Sports)
+
+- **Game watcher:** every 30 minutes (about 11 AM to 1 AM), a free check of ESPN's scoreboard. When an Ohio game ends, it writes your postgame Film This script right away and publishes a release called "Postgame script ready", so the GitHub app pings your phone (turn on notifications for Releases: open the repo in the GitHub app, then Watch, then Custom, then Releases).
+- **Game night LIVE kit:** on Ohio game days, the morning run makes a LIVE plan: run of show, talking points, polls and stakes. Camera on you, never the broadcast.
+- **Dev's Picks:** your pick for every Ohio game, graded automatically from the final score. The record shows on your Today tab.
+- **Weekly shows:** Monday Report Card, Truth or Trash Tuesday, By the Numbers Wednesday, Dev's Picks Thursday, Friday Overreaction, Buckeyes Saturday, Sunday Game Day. Game mode beats the show when there's a game. Change them in `town/config.json` → `ohio_sports` → `series`.
+- **Post everywhere:** every Film This script comes with captions for TikTok, YouTube Shorts, Instagram Reels and Facebook Reels.
+
 ## Hook Lab (what openings are blowing up)
 
 Every morning, with no AI request, the town checks the latest videos on big sports YouTube channels (list in `town/config.json` → `hook_lab`) and finds the outliers: videos with 2x or more of that channel's normal views. The sports desks study how those videos open, and you see them in the **Ideas** tab.

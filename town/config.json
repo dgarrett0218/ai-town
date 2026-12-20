@@ -19,7 +19,8 @@
       "Ad Studio",
       "Bank",
       "Game Studio",
-      "Shirt Studio"
+      "Shirt Studio",
+      "Game Day"
     ],
     "lite_daily_ai_requests": 20,
     "lite_max_requests_per_run": 10,
@@ -197,7 +198,17 @@
         "BlueJackets",
         "ClevelandGuardians",
         "Reds"
-      ]
+      ],
+      "series": {
+        "note": "One show per weekday. Video 1 is this show unless an Ohio game just happened or is today (game mode wins).",
+        "Monday": "MONDAY REPORT CARD: grade the Browns and Bengals from Sunday, A to F, with one stat per grade",
+        "Tuesday": "TRUTH OR TRASH TUESDAY: take the hottest Ohio fan opinion this week and rule it truth or trash",
+        "Wednesday": "BY THE NUMBERS WEDNESDAY: one Ohio team, one number that explains their season",
+        "Thursday": "DEV'S PICKS THURSDAY: pick this weekend's Ohio games and show the season record",
+        "Friday": "FRIDAY OVERREACTION: the week's biggest overreaction in Ohio sports, overreaction or not?",
+        "Saturday": "BUCKEYES SATURDAY: everything Buckeyes (in the offseason, the biggest Ohio State storyline)",
+        "Sunday": "SUNDAY GAME DAY: the Browns and Bengals games, what to watch and the pick"
+      }
     },
     "national_sports": {
       "name": "National Sports Desk",
@@ -344,12 +355,18 @@
       "agent": "Stitch",
       "how_it_works": "Designs 3 shirts a day and makes print-ready files. You list them on Etsy through Printify or Printful (free): they print and ship only when someone orders, so it costs $0 up front.",
       "blocked_words_note": "Designs that mention a team, player, league, school or brand are thrown out automatically (trademark risk)."
+    },
+    "game_day": {
+      "name": "Game Day",
+      "agent": "Coach Sauce",
+      "job": "On Ohio game days: a safe LIVE plan for game night and Dev's pick for each game."
     }
   },
   "creator_name": "Dev (DevGot2MuchSauce)",
   "schedule": {
     "morning": [
       "ohio_sports",
+      "game_day",
       "kids_studio",
       "national_sports",
       "manager",

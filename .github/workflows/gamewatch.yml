@@ -1,0 +1,45 @@
+name: Game watcher
+
+on:
+  schedule:
+    - cron: "*/30 16-23 * * *"   # every 30 minutes, about 11 AM to 7 PM Eastern
+    - cron: "*/30 0-5 * * *"     # and about 7 PM to 1 AM Eastern (night games)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: game-watcher
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Check for Ohio games that just ended
+        id: watch
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m town.gamewatch
+      - name: Save
+        run: |
+          git config user.name "AI Town"
+          git config user.email "ai-town@users.noreply.github.com"
+          git add docs/state.json outputs
+          if git commit -m "Game watcher"; then
+            for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
+          fi
+      - name: Notify (a release pings the GitHub app on your phone)
+        if: steps.watch.outputs.postgame == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "postgame-${{ github.run_number }}" --title "🚨 Postgame script ready: film it now" --notes-file out/postgame_notes.md

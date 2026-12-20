@@ -29,6 +29,7 @@ VIDEO_SHAPE = """{
   "hashtags": ["5 to 8 hashtags without the # sign"],
   "story_ids": [numbers of the stories you used],
   "film_script": "ONLY for the first video (empty for the rest): a 60 to 75 second version Dev reads to camera himself, 150 to 190 words, in his voice. Line 1 is the hook (the take itself). Short lines, one thought per line. Every fact from the stories. Ends with a question for the comments.",
+  "captions": "ONLY for the first video: {\"tiktok\": \"caption + 3 to 5 hashtags\", \"youtube_title\": \"Shorts title under 70 characters\", \"instagram\": \"caption + hashtags\", \"facebook\": \"caption, no hashtags needed\"}",
   "cards": "ONLY for the first video: 3 to 5 on-screen graphics as [{\"type\": \"card | count | vs | list\", \"when\": \"3 to 6 exact words from film_script where it pops\", \"text\": \"see below\", \"label\": \"optional 1-2 word label\"}]. card: short text like 6-5 FINAL. count: a number that counts up, like 41 or 1,250+. vs: two numbers to compare as 'NUMBER, NAME ; NUMBER, NAME' like '3, BROWNS ; 27, RAVENS'. list: 2 to 4 short items split by ';'. Use a list whenever the script lists things. Facts only from the stories"
 }"""
 
@@ -213,11 +214,14 @@ def _sports_videos(brain, cfg, memory, key, formats):
     games, pulse, game_note = [], [], ""
     if ohio:
         # game mode: last night's finals and upcoming games, straight from ESPN's scoreboard
-        try:
-            from . import games_espn
-            games = games_espn.ohio_games()
-        except Exception as e:
-            print("  games not available:", e, flush=True)
+        games = cfg.get("_games")
+        if games is None:
+            try:
+                from . import games_espn
+                games = games_espn.ohio_games()
+            except Exception as e:
+                games = []
+                print("  games not available:", e, flush=True)
         busy = {g["team"].replace("_hoops", "") for g in games}
         def team_of(st):
             text = (st["title"] + " " + st.get("summary", "")).lower()
@@ -241,6 +245,12 @@ def _sports_videos(brain, cfg, memory, key, formats):
             game_note = "GAME MODE: an Ohio team just played. Video 1 MUST be the postgame reaction to that game, using the final score and record above."
         elif today_g:
             game_note = "GAME MODE: an Ohio team plays today. Video 1 MUST be a game-day video: what to watch, the matchup and your prediction (clearly an opinion)."
+        else:
+            show = (d.get("series") or {}).get(dt.date.today().strftime("%A"))
+            if show and cfg.get("_run") == "morning":
+                game_note = f"TODAY'S WEEKLY SHOW: video 1 MUST be today's show: {show}. Start the title with the show's name so fans recognize it every week."
+        if cfg.get("_record"):
+            game_note += "\n" + cfg["_record"] + " (use it for 'I called it' or 'I was wrong' moments when it fits)"
     if not items:
         return [], items, [f"{d['agent']} found no new stories from ESPN, Bleacher Report, NFL.com, NBA.com or MLB.com in the last {d.get('max_age_hours', 36)} hours, so no video this run."]
     n = min(len(formats), d["videos_per_run"])
@@ -287,6 +297,8 @@ Reply as {{"videos": [ {shape} ]}}"""
             fs = _str(raw.get("film_script"))
             if len(fs.split()) >= 80:
                 v["film_script"] = fs
+                caps = raw.get("captions") if isinstance(raw.get("captions"), dict) else {}
+                v["captions"] = {k: _str(caps.get(k))[:400] for k in ("tiktok", "youtube_title", "instagram", "facebook") if _str(caps.get(k))}
                 low = re.sub(r"[^a-z0-9 ]", " ", fs.lower())
                 v["cards"] = [{"type": (_str(c.get("type")).lower() if _str(c.get("type")).lower() in ("card", "count", "vs", "list") else "card"),
                                "when": _str(c.get("when")), "text": _str(c.get("text"))[:60], "label": _str(c.get("label"))[:24]} for c in (raw.get("cards") or [])
@@ -782,3 +794,52 @@ Reply as {{"shirts": [{{"slogan": "the exact words on the shirt", "line2": "opti
     if dropped:
         lines.append(f"Shirt Studio threw out {dropped} design(s) that used a team, player or brand name (trademark risk).")
     return {"shirts": shirts}, lines
+
+
+# ---------------------------------------------------------------- Game Day (LIVE kit + Dev's Picks)
+def game_day(brain, cfg, memory, games, record_line=""):
+    """On days an Ohio team plays: a safe LIVE plan for game night, and Dev's pick for every game."""
+    today_games = [g for g in games if g["status"] in ("today", "live")]
+    if not today_games:
+        return {"kits": [], "picks": []}, ["Game Day: no Ohio games today, so no LIVE kit."]
+    stories_ = sports.stories(keywords=[g["name"].split()[-1] for g in today_games], max_age_hours=48, limit=12)
+    glines = "\n".join(f"G{i+1}. {g['line']}" for i, g in enumerate(today_games))
+    prompt = f"""You are Coach Sauce's game-day producer for Dev (Ohio sports TikTok, 24K followers).
+Ohio games today, from ESPN's scoreboard:
+{glines}
+Recent stories (ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com only):
+{sports.as_text(stories_) or "(none)"}
+{record_line}
+
+For EACH game, make a LIVE kit Dev can run on TikTok LIVE during the game WITHOUT showing the broadcast.
+Hard rule: his camera is on HIM, maybe a scoreboard graphic or stat sheet. Never the game, never the TV, never game audio. (His account was warned for that.)
+Facts only from the lists above. Opinions are fine when they're clearly his.
+Reply as {{"games": [{{"ref": "G1",
+"title": "LIVE title that makes people tap in, under 60 characters",
+"stakes": "one or two sentences: why this game matters",
+"run_of_show": [{{"when": "30 min before", "what": "what Dev does"}}, {{"when": "kickoff / tip-off", "what": "..."}}, {{"when": "halftime / intermission", "what": "..."}}, {{"when": "final", "what": "..."}}],
+"talking_points": ["4 to 6 points with facts from the lists"],
+"polls": ["3 questions for chat, like 'Who scores first? Type 1 or 2'"],
+"pick": {{"team": "the team Dev picks to win (full name)", "score": "predicted final like 24-17", "why": "one sentence"}}}}]}}"""
+    out = brain.ask(prompt, HOUSE_RULES, label="Game Day", practice_answer={"games": [
+        {"ref": "G1", "title": "PRACTICE: Cavs game night LIVE", "stakes": "Practice only.", "run_of_show": [{"when": "30 min before", "what": "Practice."}],
+         "talking_points": ["Practice point."], "polls": ["Practice poll?"], "pick": {"team": "Cleveland Cavaliers", "score": "112-104", "why": "Practice."}}]})
+    refs = {f"G{i+1}": g for i, g in enumerate(today_games)}
+    kits, picks = [], []
+    for k in out.get("games", []):
+        if not isinstance(k, dict):
+            continue
+        g = refs.get(_str(k.get("ref")).upper())
+        if not g:
+            continue
+        kit = {"game": g["line"], "game_id": g.get("id", ""), "title": _str(k.get("title")), "stakes": _str(k.get("stakes")),
+               "run_of_show": [{"when": _str(x.get("when")), "what": _str(x.get("what"))} for x in (k.get("run_of_show") or []) if isinstance(x, dict)][:6],
+               "talking_points": [_str(x) for x in (k.get("talking_points") or []) if _str(x)][:6],
+               "polls": [_str(x) for x in (k.get("polls") or []) if _str(x)][:4], "date": dt.date.today().isoformat()}
+        pk = k.get("pick") if isinstance(k.get("pick"), dict) else {}
+        if _str(pk.get("team")) and g.get("id"):
+            kit["pick"] = {"team": _str(pk.get("team")), "score": _str(pk.get("score")), "why": _str(pk.get("why"))}
+            picks.append({"date": kit["date"], "game_id": g["id"], "game": g["line"], "pick_team": kit["pick"]["team"],
+                          "pick_score": kit["pick"]["score"], "why": kit["pick"]["why"]})
+        kits.append(kit)
+    return {"kits": kits, "picks": picks}, [f"Game Day: LIVE kit ready for {k['title'] or k['game']}" for k in kits] + [f"Dev's Pick: {p['pick_team']} ({p['pick_score']})" for p in picks]

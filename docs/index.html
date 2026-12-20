@@ -123,6 +123,7 @@ const DISTRICTS = {
   bank:{name:"Bank",agent:"Goldie",color:0xffcc3d},
   game_studio:{name:"Game Studio",agent:"Trivia Tim",color:0x3fd16f},
   shirt_studio:{name:"Shirt Studio",agent:"Stitch",color:0xff5fa2},
+  game_day:{name:"Game Day",agent:"Coach Sauce",color:0x3dff7a},
   doitall:{name:"Mr. Do-It-All",agent:"Mr. Do-It-All",color:0x1f6feb}
 };
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -221,9 +222,30 @@ const filmCard = () => {
   return list.map((f, n) => `<div class="card" style="border-color:#ff5fa2"><h3 style="color:#ff5fa2">🎥 ${n === 0 ? "Film this first" : "Also film"} (60+ sec)${f.run ? ` <span class="chip">${esc(f.run)}</span>` : ""}</h3><p><b style="color:#fff">${esc(f.title)}</b></p>
   <p style="white-space:pre-line">${esc(f.script)}</p>
   ${(f.cards || []).length ? `<p><b style="color:#fff">On-screen graphics:</b> ${f.cards.map(c => `<span class="chip">${esc((c.type || "card").toUpperCase())}: ${esc(c.text)}</span>`).join(" ")}</p>` : ""}
+  ${f.captions && Object.keys(f.captions).length ? `<p><b style="color:#fff">Post it everywhere:</b></p>${Object.entries(f.captions).map(([k, t]) => `<p><span class="chip">${esc(({tiktok: "TikTok", youtube_title: "YouTube Shorts", instagram: "Instagram", facebook: "Facebook"})[k] || k)}</span> ${esc(t)} <button class="btn ghost" data-copy="${esc(t)}">Copy</button></p>`).join("")}` : ""}
   ${(f.sources || []).length ? `<p><b style="color:#fff">Facts from:</b> ${f.sources.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener">source ${i + 1}</a>`).join(" · ")}</p>` : ""}
   <button class="btn ghost" data-copy="${esc(f.script)}">Copy script</button>
   ${n === 0 ? `<p class="note">Film it, then put the clip in your AI Editor's inbox with the matching FILM-THIS file from GitHub (outputs folder) to get the graphics.</p>` : ""}</div>`).join("");
+};
+const todayET = () => new Date().toLocaleDateString("en-CA", {timeZone: "America/New_York"});
+const liveCard = () => {
+  const kits = (S.live_kits || []).filter(k => k.date === todayET());
+  if (!kits.length) return "";
+  return kits.map(k => `<div class="card" style="border-color:#3dff7a"><h3 style="color:#3dff7a">🔴 Game night LIVE kit</h3>
+  <p><b style="color:#fff">${esc(k.title || "")}</b></p><p>${esc(k.game)}</p><p>${esc(k.stakes || "")}</p>
+  <p class="note">Camera on YOU: your face, the chat, a stat sheet. Never the game, the TV or the game audio.</p>
+  ${(k.run_of_show || []).length ? `<p><b style="color:#fff">Run of show:</b></p><ol class="todo">${k.run_of_show.map(r => `<li><b>${esc(r.when)}:</b> ${esc(r.what)}</li>`).join("")}</ol>` : ""}
+  ${(k.talking_points || []).length ? `<p><b style="color:#fff">Talking points:</b></p><ul>${k.talking_points.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
+  ${(k.polls || []).length ? `<p><b style="color:#fff">Polls for chat:</b></p><ul>${k.polls.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
+  ${k.pick ? `<p><b style="color:var(--gold)">Dev's Pick:</b> ${esc(k.pick.team)} ${esc(k.pick.score)}: ${esc(k.pick.why)}</p>` : ""}</div>`).join("");
+};
+const picksCard = () => {
+  const all = S.picks || [], done = all.filter(p => p.result);
+  if (!all.length) return "";
+  const w = done.filter(p => p.result === "W").length;
+  return `<div class="card"><h3>🎯 Dev's Picks: <span style="color:var(--gold)">${w}-${done.length - w}</span></h3>
+  ${all.slice(-6).reverse().map(p => `<p>${p.result ? (p.result === "W" ? "✅" : "❌") : "⏳"} Picked <b style="color:#fff">${esc(p.pick_team)}</b> ${esc(p.pick_score || "")}${p.final ? ` · final ${esc(p.final)}` : ""}</p>`).join("")}
+  <p class="note">Put the record in your bio. "I called it" and "I was wrong" videos write themselves.</p></div>`;
 };
 const planCard = () => {
   const g = S.game_plan; if (!g) return "";
@@ -237,7 +259,7 @@ const today = () => {
   const br = S.briefing || {};
   const fresh = (S.trends || []).filter(t => !t.date || t.date === new Date().toLocaleDateString("en-CA", {timeZone: "America/New_York"})).slice(0, 3);
   const trendBox = fresh.length ? `<div class="card"><h3 style="color:var(--gold)">🔥 Hot right now: post today</h3>${fresh.map(t => `<p><b style="color:#fff">${esc(t.name)}</b> (${esc(t.post_by || "today")}): ${esc(t.angle || "")}</p>`).join("")}</div>` : "";
-  return `${planCard()}${filmCard()}${trendBox}${S.sample ? '<p class="note">Sample data from a practice run. Your real town shows here once it runs on GitHub.</p>' : ""}
+  return `${planCard()}${filmCard()}${liveCard()}${trendBox}${picksCard()}${S.sample ? '<p class="note">Sample data from a practice run. Your real town shows here once it runs on GitHub.</p>' : ""}
   <div class="card"><h3>${esc(br.headline || "No briefing yet")}</h3>
   ${(br.picks || []).length ? `<div class="card"><h3 style="color:var(--gold)">Mayor's top 3</h3>${br.picks.map((p, i) => `<p><b style="color:#fff">#${i + 1} ${esc(p.district)}:</b> ${esc(p.pitch)}<br><span style="opacity:.75">${esc(p.why)}</span></p>`).join("")}</div>` : ""}
   ${(br.do_today || []).length ? `<ol class="todo">${br.do_today.map(x => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}

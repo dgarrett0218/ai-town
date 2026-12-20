@@ -34,7 +34,12 @@ def _events(league, start, end):
 def ohio_games(today=None, back_days=1, ahead_days=3):
     """[{team, opponent, home, when, status: final|today|upcoming|live, score, line, link}] for Ohio teams."""
     if os.environ.get("TOWN_PRACTICE") == "1":
-        return [{"team": "browns", "line": "PRACTICE: Browns 20, Practice Team 17 (final, last night). Not real.", "status": "final", "link": "https://www.espn.com/practice"}]
+        return [{"team": "browns", "line": "PRACTICE: Browns 20, Practice Team 17 (final, last night). Not real.", "status": "final",
+                 "link": "https://www.espn.com/practice", "id": "p1", "name": "Cleveland Browns", "opponent": "Practice Team", "home": True,
+                 "score": 20, "opp_score": 17, "won": True, "league": "nfl", "ended": True, "when": "2026-01-01T13:00:00-05:00"},
+                {"team": "cavaliers", "line": "PRACTICE: TODAY 7:30 PM ET: Cleveland Cavaliers vs Practice Team. Not real.", "status": "today",
+                 "link": "https://www.espn.com/practice2", "id": "p2", "name": "Cleveland Cavaliers", "opponent": "Practice Team", "home": True,
+                 "score": 0, "opp_score": 0, "won": None, "league": "nba", "ended": False, "when": "2026-01-01T19:30:00-05:00"}]
     today = today or dt.date.today()
     start, end = today - dt.timedelta(days=back_days), today + dt.timedelta(days=ahead_days)
     wanted = {}
@@ -74,6 +79,13 @@ def ohio_games(today=None, back_days=1, ahead_days=3):
                     status = "today" if local.date() == today else "upcoming"
                     line = f"{'TODAY' if status == 'today' else f'{local:%a %b %d}'} {local:%I:%M %p} ET: {name} ({rec(me)}) {where} {opp_name} ({rec(opp)})."
                 link = next((l.get("href") for l in ev.get("links", []) if l.get("href")), "")
-                out.append({"team": key, "status": status, "line": line, "link": link, "when": local.isoformat()})
+                try:
+                    ms, os_ = int(me.get("score") or 0), int(opp.get("score") or 0)
+                except ValueError:
+                    ms, os_ = 0, 0
+                out.append({"team": key, "status": status, "line": line, "link": link, "when": local.isoformat(),
+                            "id": str(ev.get("id", "")), "name": name, "opponent": opp_name, "home": where == "vs",
+                            "score": ms, "opp_score": os_, "won": bool(me.get("winner")) if state == "post" else None,
+                            "league": league, "ended": (ev.get("status", {}).get("type", {}).get("completed") is True)})
     order = {"live": 0, "final": 1, "today": 2, "upcoming": 3}
     return sorted(out, key=lambda g: (order.get(g["status"], 9), g["when"]))

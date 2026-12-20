@@ -26,6 +26,7 @@ UPLOAD_CHECKLIST = """## Before you post (checklist)
 - Watch the whole video once.
 - Check the facts against the sources below.
 - AI disclosure: the voice and script are AI-made. On YouTube, tick "Altered or synthetic content" if anything looks or sounds like a real person or real event; on TikTok, turn on the "AI-generated content" label.
+- Post everywhere: the same video goes on TikTok, YouTube Shorts, Instagram Reels and Facebook Reels (Facebook pays for Reels too). Captions for each are in the FILM-THIS file and on your Today tab.
 """
 KIDS_CHECKLIST = """## Before you post (checklist)
 - Watch the whole episode once and read the fact check below.
@@ -101,6 +102,19 @@ def main():
     cfg["_lessons"] = coach.lessons_text(analysis)
     cfg["_run"] = run_name
 
+    # ------------------------------------------------------------ Ohio games + Dev's Picks (no AI needed)
+    from . import games_espn, picks as picks_book
+    try:
+        games = games_espn.ohio_games()
+    except Exception as e:
+        games = []
+        print(f"ESPN scoreboard not reachable this run: {e}", flush=True)
+    graded_lines = []
+    for p in picks_book.grade(state, games):
+        graded_lines.append(f"Dev's Pick graded: {'called it' if p['result'] == 'W' else 'missed'}, picked {p['pick_team']} ({p['final']})")
+    cfg["_games"] = games
+    cfg["_record"] = picks_book.record_text(state) if state.get("picks") else ""
+
     # ------------------------------------------------------------ Hook Lab (no AI needed)
     hl = state.get("hooks", {})
     if hl.get("date") != today and not practice and cfg.get("hook_lab"):
@@ -124,7 +138,7 @@ def main():
     run_dir.mkdir(parents=True, exist_ok=True)
     (OUT / "videos").mkdir(parents=True, exist_ok=True)
 
-    log, status = [], {}
+    log, status = list(graded_lines), {}
     trends, ideas, problems, pitches, videos, episodes = [], [], [], [], [], []
     idea_board = None
     bank_advice = None
@@ -182,6 +196,12 @@ def main():
             todays = [{"title": v["title"], "format": v.get("format", ""), "district": v["district"]} for v in videos] + \
                      [{"title": e["title"], "district": "kids_studio"} for e in episodes]
             game_plan = step(key, districts.manager, memory, todays, len(results)) or None
+        elif key == "game_day":
+            gd = step(key, districts.game_day, memory, cfg.get("_games", []), cfg.get("_record", ""))
+            if gd.get("kits"):
+                state["live_kits"] = gd["kits"]
+            have = {p.get("game_id") for p in state.setdefault("picks", [])}
+            state["picks"] = (state["picks"] + [p for p in gd.get("picks", []) if p["game_id"] not in have])[-200:]
         elif key == "shirt_studio":
             shirts = step(key, districts.shirt_studio, memory).get("shirts", [])
             shirt_dir = ROOT / "outputs" / "shirts"   # outputs/ is saved to GitHub after every run
@@ -373,7 +393,7 @@ def main():
     STATE.parent.mkdir(parents=True, exist_ok=True)
     # Film This is the main event: every script for you to film today (Ohio first), newest run on top
     new_films = [{"date": today, "run": run_name, "title": v["title"], "script": v["film_script"], "cards": v.get("cards", []),
-                  "desk": v["district"], "sources": v.get("sources", [])} for v in videos if v.get("film_script")]
+                  "desk": v["district"], "sources": v.get("sources", []), "captions": v.get("captions", {})} for v in videos if v.get("film_script")]
     new_films.sort(key=lambda f: f["desk"] != "ohio_sports")
     kept = [f for f in state.get("film_today", []) if f.get("date") == today and f.get("run") != run_name]
     if new_films or kept:
@@ -392,7 +412,8 @@ def main():
         receipts = "".join(f"- {u}\n" for u in fv.get("sources", []))
         text = (f"FILM THIS YOURSELF (60-75 seconds, talk to the camera)\n{fv['title']}\n\n{fv['film_script']}\n\n"
                 f"Facts come from these stories (check one before you post):\n{receipts}\n"
-                f"--- For the AI Editor: save this file next to your clip with the same name (or as script.txt) ---\n{card_lines}")
+                + ("Captions for every platform (post the same video everywhere):\n" + "".join(f"  {k.replace('_', ' ').upper()}: {t}\n" for k, t in fv.get("captions", {}).items()) + "\n" if fv.get("captions") else "")
+                + f"--- For the AI Editor: save this file next to your clip with the same name (or as script.txt) ---\n{card_lines}")
         (run_dir / f"{run_name}-FILM-THIS-{slug(fv['title'])[:40]}.txt").write_text(text, encoding="utf-8")
         notes += f"## 🎥 Film this yourself: {fv['title']}\n\n{fv['film_script']}\n\n" + (f"Cards: " + " · ".join(c['text'] for c in fv.get('cards', [])) + "\n\n" if fv.get("cards") else "") + "---\n\n"
     notes += f"## {briefing.get('headline', '')}\n\n" + "".join(f"- {x}\n" for x in briefing.get("do_today", []))
