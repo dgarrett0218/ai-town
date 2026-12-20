@@ -1,5 +1,7 @@
 name: Voice samples (temporary)
 on: workflow_dispatch
+permissions:
+  contents: write
 jobs:
   voices:
     runs-on: ubuntu-latest
@@ -18,7 +20,6 @@ jobs:
           edge-tts --voice en-US-AnaNeural --rate=+12% --pitch=+25Hz --text "$LINE_B" --write-media "samples/3-berry-ana-higher.mp3"
           edge-tts --voice en-US-JennyNeural --rate=+12% --pitch=+30Hz --text "$LINE_B" --write-media "samples/4-berry-OLD-voice.mp3"
           ls -la samples
-      - uses: actions/upload-artifact@v4
-        with:
-          name: voice-samples
-          path: samples
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "voice-samples-${{ github.run_number }}" samples/*.mp3 --repo ${{ github.repository }} --title "🎙️ Nana and Berry voice samples" --notes "Listen to each one and tell Claude which voices you like."
