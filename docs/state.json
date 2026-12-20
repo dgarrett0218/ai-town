@@ -1,0 +1,295 @@
+{
+ "memory": {
+  "known_trends": [
+   "YouTube Shorts Originality Focus",
+   "Higher YouTube Monetization Requirements",
+   "Platform Revenue Share Differences"
+  ],
+  "ideas": [
+   {
+    "name": "Ohio Sports Substack Newsletter",
+    "how": "Launch a free-to-paid Substack covering Ohio sports culture and original commentary, capturing the platform's 87% revenue split. Use 100% original YouTube Shorts sharing personal fan reflections and discussion prompts to drive viewers directly to paid subscriptions.",
+    "first_step": "Create a free Substack publication titled for Ohio sports fans and draft an introductory post.",
+    "money_in": "3 weeks",
+    "effort": "medium",
+    "score": 94
+   },
+   {
+    "name": "Original Kids Drawing Shorts with Printables",
+    "how": "Produce 100% original Shorts demonstrating simple character drawings and storytelling to maximize reach under YouTube's originality update. Offer digital download packs of printable coloring sheets on Ko-fi or Gumroad with a pay-what-you-want model linked in the channel description.",
+    "first_step": "Film a 45-second original drawing tutorial of a cute Ohio buckeye or cardinal character using paper and a phone camera.",
+    "money_in": "2 weeks",
+    "effort": "medium",
+    "score": 91
+   },
+   {
+    "name": "Direct Ohio Small Business Video Sponsorships",
+    "how": "Partner directly with local Ohio family businesses or sports shops to include a 15-second host-read shoutout in original videos, bypassing YouTube's increased ad monetization hurdles. Charge a modest flat fee per mention to deliver direct local audience exposure without relying on platform ad splits.",
+    "first_step": "Compile a contact list of 10 local family-friendly Ohio businesses and draft a polite, one-paragraph sponsorship pitch email.",
+    "money_in": "4 weeks",
+    "effort": "high",
+    "score": 87
+   },
+   {
+    "name": "Original Sports Fan Digital Party Packs",
+    "how": "Create digital, printable game-day trivia and fan activity cards for Ohio sports gatherings using free design tools. Promote these party packs through quick original trivia Shorts on YouTube, selling the downloadable files for a few dollars on a free storefront.",
+    "first_step": "Design a single-page Ohio sports trivia challenge sheet using free templates on Canva.",
+    "money_in": "2 weeks",
+    "effort": "low",
+    "score": 84
+   },
+   {
+    "name": "Personalized Audio Messages for Kids and Fans",
+    "how": "Offer custom, creator-voiced birthday greetings, hype messages, or short bedtime stories for parents and sports fans to order directly. Showcase voice acting and storytelling skills through original kid-friendly Shorts, directing viewers to a free order form in the channel bio.",
+    "first_step": "Set up a free Google Form detailing audio greeting options, delivery turnarounds, and pricing.",
+    "money_in": "1 week",
+    "effort": "low",
+    "score": 80
+   }
+  ],
+  "covered": [
+   "Bucknuts Put Up a Fight Against Kansas!",
+   "Blake Baker Joins Ohio State!",
+   "NBA Hammers Milwaukee Bucks With Massive Penalties"
+  ],
+  "kids_episodes": [
+   "otters",
+   "honey"
+  ]
+ },
+ "totals": {
+  "videos": 5,
+  "ideas": 5,
+  "trends": 3,
+  "runs": 1,
+  "ai_calls": 7,
+  "tokens": 13183
+ },
+ "last_run": {
+  "at": "2026-12-20T04:24:00+00:00",
+  "calls": 7,
+  "tokens": 13183,
+  "practice": false,
+  "status": {
+   "trend_scout": "worked",
+   "idea_lab": "worked",
+   "ohio_sports": "worked",
+   "national_sports": "worked",
+   "kids_studio": "worked"
+  }
+ },
+ "briefing": {
+  "headline": "AI Town had a massive run across all five districts!",
+  "do_today": [
+   "Post the Bucknuts Put Up a Fight Against Kansas! video first",
+   "Launch the Ohio Sports Substack Newsletter",
+   "Draft a pitch for Direct Ohio Small Business Video Sponsorships"
+  ],
+  "note": "The town will try focusing even deeper on YouTube Shorts originality and higher monetization strategies next."
+ },
+ "ideas": [
+  {
+   "name": "Ohio Sports Substack Newsletter",
+   "how": "Launch a free-to-paid Substack covering Ohio sports culture and original commentary, capturing the platform's 87% revenue split. Use 100% original YouTube Shorts sharing personal fan reflections and discussion prompts to drive viewers directly to paid subscriptions.",
+   "first_step": "Create a free Substack publication titled for Ohio sports fans and draft an introductory post.",
+   "money_in": "3 weeks",
+   "effort": "medium",
+   "score": 94
+  },
+  {
+   "name": "Original Kids Drawing Shorts with Printables",
+   "how": "Produce 100% original Shorts demonstrating simple character drawings and storytelling to maximize reach under YouTube's originality update. Offer digital download packs of printable coloring sheets on Ko-fi or Gumroad with a pay-what-you-want model linked in the channel description.",
+   "first_step": "Film a 45-second original drawing tutorial of a cute Ohio buckeye or cardinal character using paper and a phone camera.",
+   "money_in": "2 weeks",
+   "effort": "medium",
+   "score": 91
+  },
+  {
+   "name": "Direct Ohio Small Business Video Sponsorships",
+   "how": "Partner directly with local Ohio family businesses or sports shops to include a 15-second host-read shoutout in original videos, bypassing YouTube's increased ad monetization hurdles. Charge a modest flat fee per mention to deliver direct local audience exposure without relying on platform ad splits.",
+   "first_step": "Compile a contact list of 10 local family-friendly Ohio businesses and draft a polite, one-paragraph sponsorship pitch email.",
+   "money_in": "4 weeks",
+   "effort": "high",
+   "score": 87
+  },
+  {
+   "name": "Original Sports Fan Digital Party Packs",
+   "how": "Create digital, printable game-day trivia and fan activity cards for Ohio sports gatherings using free design tools. Promote these party packs through quick original trivia Shorts on YouTube, selling the downloadable files for a few dollars on a free storefront.",
+   "first_step": "Design a single-page Ohio sports trivia challenge sheet using free templates on Canva.",
+   "money_in": "2 weeks",
+   "effort": "low",
+   "score": 84
+  },
+  {
+   "name": "Personalized Audio Messages for Kids and Fans",
+   "how": "Offer custom, creator-voiced birthday greetings, hype messages, or short bedtime stories for parents and sports fans to order directly. Showcase voice acting and storytelling skills through original kid-friendly Shorts, directing viewers to a free order form in the channel bio.",
+   "first_step": "Set up a free Google Form detailing audio greeting options, delivery turnarounds, and pricing.",
+   "money_in": "1 week",
+   "effort": "low",
+   "score": 80
+  }
+ ],
+ "trends": [
+  {
+   "name": "YouTube Shorts Originality Focus",
+   "what_changed": "The YouTube Shorts algorithm now prioritizes original content creators.",
+   "why_it_matters": "Producing completely original Shorts will help increase reach and channel growth under the updated algorithm.",
+   "headline_id": 18,
+   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUG5QUWd2Z2hsNmlKaDNEeTR1UlNUYWM3NTNjWXN6WGtzdXdmN1pPYlBZcmVQWVYxQjR3Zm5nU1c0eHBMcVNwRDJYM25jbWsyVzd3VEdMOE80OWJmQnVQWFJaYnRsMmMzNDdUejNoWGU2LXFEdjFnYjFkOWhXQXhKUEo5SmNxZGotdkRvRWRvSWlRb0ZnZ2FSekZfbC1YTFhr?oc=5"
+  },
+  {
+   "name": "Higher YouTube Monetization Requirements",
+   "what_changed": "YouTube doubled its eligibility requirements for creator monetization.",
+   "why_it_matters": "Reaching monetization will require planning for higher metric targets across video views and audience size.",
+   "headline_id": 14,
+   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcUR6aDRIbW5GUUt5bXQ0ZVJkSlpxSFRMWTlEanJxWHBlbFdjNGZTeXlZaEJ6NEk4US1EQ0ZITjJ5YWN0ZlJkQ0pqV2Q1aGdIU1hrUjF6b0JabktKS0JhRlpiWjAyWDktdGxzQUlzQmlfTDBrNE9vc3hxN205WnBtZlIxYTU2Z3NtN215MEVTMWJVNWRPdEtjdlB5SndxRUNFem5aRGJ0aXJtMzYwUEZqMW5wZldJd1FwSUQycG9aSQ?oc=5"
+  },
+  {
+   "name": "Platform Revenue Share Differences",
+   "what_changed": "Creator revenue splits are 55% on YouTube compared to 87% on Substack.",
+   "why_it_matters": "Evaluating platforms with higher payout percentages can help identify better direct monetisation paths alongside video channels.",
+   "headline_id": 11,
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRFczNmIyelBOeXh0QUhFa3VzemZzN19taGVBTElkakpFZkRtcjY2Q2RXc0hVMWlNa2psUzJLT2E0ajR3V3VaeEpQanVIa0t2Y016aUVRbHJBaVB4V3ZnOGdnTzRNYjVwaURwaGRjbkNZbUZWbnI0TksxLU1WQVBiRzRubXROXzZnMUhteWI5WDNHM2FZYjhrVlNKU3pWZm1SMVBoZTlSdWpydzNFalE?oc=5"
+  }
+ ],
+ "videos": [
+  {
+   "title": "Bucknuts Put Up a Fight Against Kansas!",
+   "district": "ohio_sports",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-2/2026-12-19-bucknuts-put-up-a-fight-against-kansas.mp4",
+   "seconds": 21.5,
+   "caption": "Mobley put up 32 in a tough battle against No. 12 Kansas.",
+   "hashtags": [
+    "OhioState",
+    "Buckeyes",
+    "CollegeBasketball",
+    "GoBucks",
+    "OSU"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUXBDakR4Ym5Db3RQR1NLM0xJbXN4c1dpeDZRUnBRRHNsTGwwWE5ac0xjZmVIak45VVlIRk1LX3I4UGF6SnNrWHFVNmlnRi1qdVJsOGRsY0M2TVlRb1JDZVZqZTBYS0NiRDd3NC02Q3dEZmlXaC1yR2dFSEx3QVhoS3lsSy1zMFhiSHRTWXpiOGQxaUIzeWpqa1RaMU9CXzM4ajNWenFqNjBNcVU1NWQwUmdIcDRvSnBSdkdlWjF2T3dzZw?oc=5"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Blake Baker Joins Ohio State!",
+   "district": "ohio_sports",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-2/2026-12-19-blake-baker-joins-ohio-state.mp4",
+   "seconds": 18.6,
+   "caption": "Blake Baker heads to Columbus on a massive new deal.",
+   "hashtags": [
+    "OhioState",
+    "Buckeyes",
+    "FootballNews",
+    "GoBucks",
+    "OSU"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZW1PRncyWHowZjZFZ0RvTEVoR1l2RHNidkNhZFJqaXc3ZDdWNjVRVjJXUDJZYkJDRUpLbFRvVWFQc3o2QW1ZQWRTeDJncjc2ZEY5aldMMHYzNjVNeEs1ZU9Rd1dEYl9vcThPWnZlbzN5dHhRcnh6WnlKN2toQVp6VE5fekNyZi1tc3Bod1YyTFhwcENreFFwX0RNOA?oc=5"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "title": "NBA Hammers Milwaukee Bucks With Massive Penalties",
+   "district": "national_sports",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-2/2026-12-19-nba-hammers-milwaukee-bucks-with-massive-penalties.mp4",
+   "seconds": 31.2,
+   "caption": "The NBA handed down massive penalties to the Milwaukee Bucks after an investigation into the Gary Trent Jr. deal.",
+   "hashtags": [
+    "NBA",
+    "Bucks",
+    "GaryTrentJr",
+    "Basketball",
+    "SportsNews",
+    "Cleveland",
+    "Hoops"
+   ],
+   "sources": [
+    "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9nZ2lzeHN2WU92ekZZVDY2RjRiWWMwRWZDSlVWUU5qNEJDQ2R1bUN3YThVbWlfMGpUeHBmdnNldGVSSjJ5ZmFwU21sRGVwMURvX3h5N003UERwT19hemRfYXdBUWNRSVBmbkxWbjZwRFNXdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRUFfOFNlMHFVOUt0V3A5dlhBblpBOXZudURLTktibFJ6QjhhYWc1UnJQREhLUlExQVFiRUk4alhodmtMUzhYblJJV3dVUzRGY2VQZWFWSkl2M2t6X2d4c2ZSSFU2cUxOUC1OTk5pTlRIbDZEQ3d2enp2NkR1d1pFZmlUNllPUU54N0Z2N1VpLUp2Y0xTTW5DMmxOMEJIV0ZBWVE?oc=5",
+    "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQzF5R0ZFaTFJRE95VExEYzhpY195N3ZFc29UUG53LXlWbkxPNVpYQV9CaEtPeDZKcmtxODdBRGVhRUl2ZGlrZFdBVHBmZnlLOXlJbmNwR0sxVmlJSDVZWlNIdWNtOHFudkNScmJoTEJBTVVPVmp3Q3F5TjlieFVKVG5ZdG5VVDRienNYX05Oclk5Y1AyN01zZTFRellmQW9ZLVZXT1FSYVZvaDIwQloxdGo0UEpsaTZkTWJYR0hCOEt2b0ZRVlFRRHdTZ3JDWTBfT0R1VURKZDlGQUx3cm9jNTJoWkRNTzBIYWctZ3VZcm5NakRmRi1faThhYTZnWmhGSGc?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNckQ4X0dvTkEzNFFmakpiNDBMQVlaZlBBUGxRVl8xRWZFazRjOUM1eDBNSlNMdEcxMXZTYTYzazlvQ1RrUWpHUVVDRExZYmxCd1JJWWlaVUViZTJEOFlKMG9FZFNiUk14X2xYYnFDMHNuMmNqeS10enVGREVJYWFuVXAxYnZzOFR0OE10SVEyakxRVGdwWDVnT04wU0o0NC0t?oc=5"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Pip and Pickle: Why Otters Hold Hands",
+   "district": "kids_studio",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-2/2026-12-19-pip-and-pickle-why-otters-hold-hands-short.mp4",
+   "seconds": 40.9,
+   "caption": "Pip and Pickle discover the sweet reason sea otters hold hands while taking a nap!",
+   "hashtags": [
+    "pipandpickle",
+    "kidslearning",
+    "scienceforkids",
+    "seaotters",
+    "funfacts",
+    "toddlerlearning"
+   ],
+   "sources": [],
+   "fact_check": "Sea otters hold paws while sleeping in water so ocean currents do not pull them away from each other.",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Pip and Pickle: Honey Never Spoils (full episode)",
+   "district": "kids_studio",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-2/2026-12-19-pip-and-pickle-honey-never-spoils-full-episode.mp4",
+   "seconds": 147.4,
+   "caption": "Pip and Pickle discover how sweet honey stays fresh forever in this fun, gentle science adventure.",
+   "hashtags": [
+    "kids",
+    "learning",
+    "animals",
+    "bees",
+    "science"
+   ],
+   "sources": [],
+   "fact_check": "Pure honey can last thousands of years without spoiling because it has very little water and high acidity.",
+   "date": "2026-12-19"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-20T04:24:00+00:00",
+   "text": "Scout spotted: YouTube Shorts Originality Focus"
+  },
+  {
+   "at": "2026-12-20T04:24:00+00:00",
+   "text": "Scout spotted: Higher YouTube Monetization Requirements"
+  },
+  {
+   "at": "2026-12-20T04:24:00+00:00",
+   "text": "Scout spotted: Platform Revenue Share Differences"
+  },
+  {
+   "at": "2026-12-20T04:24:00+00:00",
+   "text": "Idea Lab's new #1: Ohio Sports Substack Newsletter"
+  },
+  {
+   "at": "2026-12-20T04:24:00+00:00",
+   "text": "Scarlet wrote: Bucknuts Put Up a Fight Against Kansas!"
+  },
+  {
+   "at": "2026-12-20T04:24:00+00:00",
+   "text": "Scarlet wrote: Blake Baker Joins Ohio State!"
+  },
+  {
+   "at": "2026-12-20T04:24:00+00:00",
+   "text": "Dash wrote: NBA Hammers Milwaukee Bucks With Massive Penalties"
+  },
+  {
+   "at": "2026-12-20T04:24:00+00:00",
+   "text": "Pip made an episode: Pip and Pickle: Why Otters Hold Hands"
+  },
+  {
+   "at": "2026-12-20T04:24:00+00:00",
+   "text": "Pip made this week's long episode: Pip and Pickle: Honey Never Spoils"
+  },
+  {
+   "at": "2026-12-20T04:24:00+00:00",
+   "text": "Mayor: AI Town had a massive run across all five districts!"
+  }
+ ],
+ "spent_dollars": 0
+}
