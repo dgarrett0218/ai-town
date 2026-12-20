@@ -1,0 +1,59 @@
+name: AI Town
+
+on:
+  schedule:
+    - cron: "7 12 * * *"   # about 7 AM Eastern
+    - cron: "7 21 * * *"   # about 4 PM Eastern
+  workflow_dispatch:        # lets you press "Run workflow" any time
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-town
+  cancel-in-progress: false
+
+jobs:
+  run-town:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install tools
+        run: |
+          which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          pip install -r requirements.txt
+          mkdir -p town/fonts
+          curl -sfL -o town/fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf || true
+          curl -sfL -o town/fonts/LilitaOne-Regular.ttf https://github.com/google/fonts/raw/main/ofl/lilitaone/LilitaOne-Regular.ttf || true
+
+      - name: Run the town
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          TOWN_TAG: day-${{ github.run_number }}
+        run: python -m town.run
+
+      - name: Save the town's memory and dashboard
+        run: |
+          git config user.name "AI Town"
+          git config user.email "ai-town@users.noreply.github.com"
+          git add docs/state.json outputs
+          git commit -m "Town run ${{ github.run_number }}" || echo "nothing new"
+          git push
+
+      - name: Publish today's videos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ls out/videos/*.mp4 >/dev/null 2>&1; then
+            gh release create "day-${{ github.run_number }}" out/videos/*.mp4 \
+              --title "Videos from run ${{ github.run_number }}" \
+              --notes-file out/release_notes.md
+          fi
