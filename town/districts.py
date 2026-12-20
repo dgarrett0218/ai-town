@@ -72,25 +72,56 @@ def _lessons(cfg):
 
 # ---------------------------------------------------------------- Trend Scout
 def trend_scout(brain, cfg, memory):
+    """What's hot RIGHT NOW that Dev can post about today: Google Trends, Ohio fan Reddit,
+    and (once a week) TikTok / YouTube rule and payout changes."""
     d = cfg["districts"]["trend_scout"]
-    items = news.headlines([news.google_news(q, days=7) for q in d["searches"]], per_feed=5)
-    prompt = f"""You are {d['agent']}, the Trend Scout. Your job: spot NEW and changing ways creators make money.
-Here are this week's headlines:
-{news.as_text(items)}
+    searches = news.google_trends(d.get("trends_geo", "US"))
+    posts = news.reddit_hot(d.get("reddit_subs", []), per_sub=d.get("posts_per_sub", 5))
+    posts.sort(key=lambda p: (p["score"] or 0), reverse=True)
+    today = dt.date.today()
+    last_platform = memory.get("platform_check", "")
+    weekly = not last_platform or (today - dt.date.fromisoformat(last_platform)).days >= 7
+    platform = news.headlines([news.google_news(q, days=7) for q in d.get("platform_searches", [])], per_feed=4) if weekly else []
+    lines = ["GOOGLE SEARCHES TRENDING IN THE US RIGHT NOW (G#):"]
+    lines += [f"G{i+1}. {x['title']} ({x['traffic']} searches){' - news: ' + x['news'] if x['news'] else ''}" for i, x in enumerate(searches)]
+    lines += ["", "TOP POSTS TODAY ON OHIO FAN REDDITS (R#):"]
+    lines += [f"R{i+1}. r/{x['sub']}: {x['title']}" + (f" ({x['score']} upvotes, {x['comments']} comments)" if x["score"] is not None else "") for i, x in enumerate(posts[:30])]
+    if platform:
+        lines += ["", "THIS WEEK'S TIKTOK / YOUTUBE PLATFORM NEWS (P#):"]
+        lines += [f"P{i+1}. {x['title']} ({x['source'] or 'news'})" for i, x in enumerate(platform)]
+    prompt = f"""You are {d['agent']}, the Trend Scout. Your ONLY job: find what's hot right now that Dev can post about TODAY.
+Dev: Ohio sports content creator (Browns, Bengals, Cavs, Guardians, Reds, Blue Jackets, Buckeyes), dad of 3, TikTok @devgot2muchsauce.
+{chr(10).join(lines)}
 
-Ideas the town already knows about (don't repeat): {', '.join(memory.get('known_trends', [])[-30:]) or 'none yet'}
+Already reported (don't repeat): {', '.join(memory.get('known_trends', [])[-30:]) or 'none yet'}
 
-Pick the 3 most useful signals for a small Ohio creator who makes TikToks, YouTube Shorts, kids videos and sports videos.
-Reply as {{"trends": [{{"name": "short name", "what_changed": "one sentence, only facts from the headline", "why_it_matters": "one sentence", "headline_id": number}}]}}"""
+Pick the 3 best trends for Dev to post on today. Best = lots of people care right now + Dev has a real angle (sports first, Ohio especially).
+Fan arguments with lots of comments are gold: they're ready-made hot takes. Skip anything sad, political, or about a crime.
+{"If a platform change (P#) affects Dev's money or reach, make it one of the 3, with what he should do about it." if platform else ""}
+Reply as {{"trends": [{{"name": "short name", "kind": "search | ohio_fans | platform", "why_hot": "one sentence, only facts from the list above",
+"angle": "the take or video idea for Dev, one or two sentences, in his voice", "format": "hot take | overreaction or not | by the numbers | reaction | explainer",
+"post_by": "when it goes stale, like 'tonight' or 'before Sunday's game'", "ref": "the id you used, like G3 or R5 or P1"}}]}}"""
     out = brain.ask(prompt, HOUSE_RULES, label="Trend Scout", practice_answer={"trends": [
-        {"name": "Practice trend", "what_changed": "Placeholder: real runs read this week's news.", "why_it_matters": "Shows where the Scout's findings appear.", "headline_id": 1},
-    ]})
-    trends = [t for t in out.get("trends", []) if isinstance(t, dict) and _str(t.get("name"))][:3]
-    for t in trends:
-        hid = t.get("headline_id")
-        if isinstance(hid, int) and 0 < hid <= len(items):
-            t["source"] = items[hid - 1]["link"]
-    return {"trends": trends}, [f"Scout spotted: {t['name']}" for t in trends]
+        {"name": "PRACTICE trend", "kind": "ohio_fans", "why_hot": "Practice: real runs read Google Trends and Ohio fan Reddit.",
+         "angle": "Practice angle: your take goes here.", "format": "hot take", "post_by": "tonight", "ref": "R1"}]})
+    refs = {f"G{i+1}": x for i, x in enumerate(searches)}
+    refs.update({f"R{i+1}": x for i, x in enumerate(posts[:30])})
+    refs.update({f"P{i+1}": x for i, x in enumerate(platform)})
+    trends = []
+    for t in out.get("trends", []):
+        if not isinstance(t, dict) or not _str(t.get("name")) or not _str(t.get("angle")):
+            continue
+        src = refs.get(_str(t.get("ref")).upper())
+        t = {k: _str(t.get(k)) for k in ("name", "kind", "why_hot", "angle", "format", "post_by")}
+        t["source"] = (src or {}).get("link", "")
+        t["date"] = today.isoformat()
+        trends.append(t)
+    trends = trends[:3]
+    if weekly and platform:
+        memory["platform_check"] = today.isoformat()
+    memory.setdefault("known_trends", []).extend(t["name"] for t in trends)
+    memory["known_trends"] = memory["known_trends"][-60:]
+    return {"trends": trends}, [f"Scout: post on \"{t['name']}\" {t['post_by']}: {t['angle']}" for t in trends]
 
 
 # ------------------------------------------------------------------- Idea Lab

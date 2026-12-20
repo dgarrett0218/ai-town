@@ -42,6 +42,52 @@ def headlines(urls, per_feed=6):
     return out
 
 
+def google_trends(geo="US", limit=25):
+    """What people are searching for right now (Google Trends daily trending searches, free RSS)."""
+    if os.environ.get("TOWN_PRACTICE") == "1":
+        return [{"title": "PRACTICE trend: not real", "traffic": "100K+", "news": "Practice news headline", "link": ""}]
+    out = []
+    try:
+        feed = feedparser.parse(f"https://trends.google.com/trending/rss?geo={geo}", agent="Mozilla/5.0 AI-Town")
+        for e in feed.entries[:limit]:
+            out.append({"title": (e.get("title") or "").strip(), "traffic": e.get("ht_approx_traffic", ""),
+                        "news": (e.get("ht_news_item_title") or "").strip(), "link": e.get("ht_news_item_url") or e.get("link", "")})
+    except Exception:
+        pass
+    return [x for x in out if x["title"]]
+
+
+def reddit_hot(subs, per_sub=5):
+    """Today's top posts in each subreddit, with upvotes and comments when Reddit allows it."""
+    if os.environ.get("TOWN_PRACTICE") == "1":
+        return [{"title": "PRACTICE Reddit post: not real", "score": 900, "comments": 300, "sub": subs[0] if subs else "", "link": ""}]
+    import requests
+    out = []
+    for sub in subs:
+        got = False
+        try:
+            r = requests.get(f"https://www.reddit.com/r/{sub}/top.json?t=day&limit={per_sub + 2}",
+                             headers={"User-Agent": "ai-town/1.0 (trend research)"}, timeout=20)
+            if r.ok:
+                for c in r.json().get("data", {}).get("children", []):
+                    d = c.get("data", {})
+                    if d.get("stickied"):
+                        continue
+                    out.append({"title": d.get("title", "").strip(), "score": d.get("score", 0), "comments": d.get("num_comments", 0),
+                                "sub": sub, "link": "https://www.reddit.com" + d.get("permalink", "")})
+                    got = True
+        except Exception:
+            pass
+        if not got:   # Reddit sometimes blocks cloud computers from the JSON; the RSS feed often still works
+            try:
+                feed = feedparser.parse(f"https://www.reddit.com/r/{sub}/top/.rss?t=day", agent="Mozilla/5.0 AI-Town")
+                for e in feed.entries[:per_sub]:
+                    out.append({"title": (e.get("title") or "").strip(), "score": None, "comments": None, "sub": sub, "link": e.get("link", "")})
+            except Exception:
+                pass
+    return [x for x in out if x["title"]]
+
+
 def as_text(items):
     return "\n".join(
         f"{i+1}. {h['title']} ({h['source'] or 'news'}, {h['published'][:16]})" for i, h in enumerate(items)

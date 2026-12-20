@@ -64,11 +64,25 @@
     "trend_scout": {
       "name": "Trend Scout",
       "agent": "Scout",
-      "searches": [
-        "new ways to make money online",
-        "creator economy new monetization",
+      "job": "What's hot right now that Dev can post about today.",
+      "trends_geo": "US",
+      "reddit_subs": [
+        "Browns",
+        "bengals",
+        "OhioStateFootball",
+        "clevelandcavs",
+        "ClevelandGuardians",
+        "Reds",
+        "BlueJackets",
+        "Columbus",
+        "Ohio"
+      ],
+      "posts_per_sub": 5,
+      "platform_searches": [
         "TikTok creator rewards program changes",
-        "YouTube Shorts monetization update"
+        "TikTok new rules creators",
+        "YouTube Shorts monetization update",
+        "YouTube Partner Program changes"
       ]
     },
     "idea_lab": {
@@ -308,6 +322,7 @@
       "mayor"
     ],
     "afternoon": [
+      "trend_scout",
       "ohio_sports",
       "national_sports",
       "kids_studio",

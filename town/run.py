@@ -315,8 +315,6 @@ def main():
     memory["covered_titles"] = memory["covered_titles"][-200:]
     memory["covered_links"] = memory["covered_links"][-300:]
     memory["recent_formats"] = (recent_formats + [m["format"] for m in made if m["format"] in districts.FORMATS])[-30:]
-    memory.setdefault("known_trends", []).extend(t.get("name", "") for t in trends)
-    memory["known_trends"] = memory["known_trends"][-60:]
     if ideas:
         memory["ideas"] = ideas
     memory.setdefault("kids_episodes", []).extend(e.get("topic") or e["title"] for e in episodes)

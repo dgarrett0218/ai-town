@@ -107,7 +107,7 @@ const SAMPLE = {"sample":true,"totals":{"videos":4,"ideas":3,"trends":1,"runs":1
 "problems":[{"problem":"PRACTICE: new puppy owners can't stop their puppy biting.","who":"New puppy owners","pain":8,"pay":7,"guide":{"title":"Stop the Bite: 14 Days to a Calmer Puppy"},"upgrade":"Chew-toy makers could add a cooling insert for teething puppies.","invention":"A clip-on leash handle with a built-in treat dispenser.","video":"Every new puppy owner complains about this one thing...","sources":[]}],
 "bank":{"earned":0,"budget":0,"verdict":"Keep saving: you've earned $0 so far, so stick with the free upgrades.","free_now":["Add your free Pixabay key so videos get real background footage.","Record one voiceover yourself to test how it feels."],"buy_first":[{"item":"Gemini API paid tier","cost":"pay per use (check the current price)","why":"If districts keep resting from the free limit, this keeps the town making videos.","pays_off_when":"The town hits the free limit most days."},{"item":"Suno Pro","cost":"about $10/month (check the current price)","why":"Lets Nana and Berry have songs you're allowed to monetize.","pays_off_when":"The kids channel is getting steady views."}]},
 "shirts":[{"slogan":"PRACTICE: Sundays Are For Yelling At The TV","line2":"Ohio","buyer":"Ohio sports dads","price":"$24.99","title":"Funny Ohio Sports Dad Shirt","tags":["ohio shirt","sports dad"],"why":"Practice sample.","art":"a small TV with lightning bolts"}],
-"trends":[{"name":"Practice trend","what_changed":"Placeholder: real runs read this week's news."}],
+"trends":[{"name":"PRACTICE: Browns QB debate","kind":"ohio_fans","why_hot":"Sample: real runs read Google Trends and Ohio fan Reddit.","angle":"Sample angle: your take goes here.","format":"hot take","post_by":"tonight"}],
 "videos":[{"title":"Nana and Berry: Why do cats purr? (full episode)","district":"kids_studio","url":"","seconds":45,"caption":"Nana and Berry find out how cats make their cozy purring sound.","hashtags":["kidslearning","funfacts"]},{"title":"Nana and Berry: Why do cats purr?","district":"kids_studio","url":"","seconds":45,"caption":"Nana and Berry find out how cats make their cozy purring sound.","hashtags":["kidslearning","funfacts"]},{"title":"PRACTICE: Ohio sports video","district":"ohio_sports","format":"hot_take","source_names":["ESPN"],"url":"","seconds":16,"caption":"Practice video: not for posting.","hashtags":["practice"]},{"title":"PRACTICE: National sports video","district":"national_sports","url":"","seconds":12,"caption":"Practice video: not for posting.","hashtags":["practice"]}],
 "log":[{"at":"2026-12-19T22:27:00+00:00","text":"Mayor: Practice run finished: every district works."},{"at":"2026-12-19T22:26:00+00:00","text":"Nana made an episode: Nana and Berry: Why do cats purr?"},{"at":"2026-12-19T22:25:00+00:00","text":"Dash wrote: PRACTICE: National sports video"},{"at":"2026-12-19T22:24:00+00:00","text":"Scarlet wrote: PRACTICE: Ohio sports video"},{"at":"2026-12-19T22:23:00+00:00","text":"Idea Lab's new #1: Sponsored spots from Ohio sports bars"},{"at":"2026-12-19T22:22:00+00:00","text":"Scout spotted: Practice trend"}]};
 
@@ -170,7 +170,7 @@ function renderBody(){
     const logs = (S.log || []).filter(l => l.text.startsWith(d.agent) || l.text.startsWith(d.name));
     let extra = "";
     if (focus === "idea_lab") extra = (S.ideas || []).slice(0, 3).map(ideaCard).join("");
-    if (focus === "trend_scout") extra = (S.trends || []).map(t => `<div class="card"><h3>${esc(t.name)}</h3><p>${esc(t.what_changed)}</p></div>`).join("");
+    if (focus === "trend_scout") extra = trendsHtml(8);
     if (focus === "mayor") extra = today();
     if (focus === "bank") extra = bankCard();
     if (focus === "game_studio") extra = gamesCard();
@@ -191,6 +191,10 @@ function renderBody(){
   if (tab === "log") b.innerHTML = (S.log || []).map(logRow).join("") || '<p class="empty">Quiet so far.</p>';
 }
 const SHIRT_BASE = `https://github.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1] || "ai-town"}/raw/main/outputs/shirts/`;
+const trendCard = t => `<div class="card"><h3>${esc(t.name)} ${t.post_by ? `<span class="chip">post ${esc(t.post_by)}</span>` : ""}</h3>
+  <p>${esc(t.why_hot || t.what_changed || "")}</p>${t.angle ? `<p><b style="color:#fff">Your angle:</b> ${esc(t.angle)}${t.format ? ` <span class="chip">${esc(t.format)}</span>` : ""}</p>` : ""}
+  ${t.source ? `<p><a href="${esc(t.source)}" target="_blank" rel="noopener">Where it's hot</a></p>` : ""}</div>`;
+const trendsHtml = n => (S.trends || []).length ? '<p class="note">What\'s hot right now. Trends go stale fast: post the same day.</p>' + S.trends.slice(0, n).map(trendCard).join("") : '<p class="empty">No trends yet.</p>';
 const hooksCard = () => {
   const h = S.hooks; if (!h || !(h.outliers || []).length) return "";
   return `<div class="card"><h3>🔥 Openings blowing up this week</h3><p class="note">Videos on big sports channels that got way more views than normal. Study how they start. Your scripts learn from these.</p>
@@ -223,7 +227,9 @@ const planCard = () => {
 };
 const today = () => {
   const br = S.briefing || {};
-  return `${planCard()}${filmCard()}${S.sample ? '<p class="note">Sample data from a practice run. Your real town shows here once it runs on GitHub.</p>' : ""}
+  const fresh = (S.trends || []).filter(t => !t.date || t.date === new Date().toLocaleDateString("en-CA", {timeZone: "America/New_York"})).slice(0, 3);
+  const trendBox = fresh.length ? `<div class="card"><h3 style="color:var(--gold)">🔥 Hot right now: post today</h3>${fresh.map(t => `<p><b style="color:#fff">${esc(t.name)}</b> (${esc(t.post_by || "today")}): ${esc(t.angle || "")}</p>`).join("")}</div>` : "";
+  return `${planCard()}${filmCard()}${trendBox}${S.sample ? '<p class="note">Sample data from a practice run. Your real town shows here once it runs on GitHub.</p>' : ""}
   <div class="card"><h3>${esc(br.headline || "No briefing yet")}</h3>
   ${(br.picks || []).length ? `<div class="card"><h3 style="color:var(--gold)">Mayor's top 3</h3>${br.picks.map((p, i) => `<p><b style="color:#fff">#${i + 1} ${esc(p.district)}:</b> ${esc(p.pitch)}<br><span style="opacity:.75">${esc(p.why)}</span></p>`).join("")}</div>` : ""}
   ${(br.do_today || []).length ? `<ol class="todo">${br.do_today.map(x => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}
