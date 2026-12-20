@@ -355,6 +355,9 @@ def main():
     state["log"] = ([{"at": stamp, "text": line} for line in log] + state.get("log", []))[:200]
     state["spent_dollars"] = 0
     STATE.parent.mkdir(parents=True, exist_ok=True)
+    film = next((v for v in videos if v.get("film_script")), None)
+    if film:
+        state["film_this"] = {"date": today, "title": film["title"], "script": film["film_script"], "cards": film.get("cards", [])}
     STATE.write_text(json.dumps(state, indent=1))
 
     notes = ""
@@ -362,6 +365,13 @@ def main():
         notes += f"## Coach Sauce: {game_plan['tough_love']}\n\n**Must do today:**\n" + "".join(f"- {x}\n" for x in game_plan["must_do"])
         notes += "\n**Post today:**\n" + "".join(f"- {p.get('what', '')} ({p.get('when', '')}). Hook: {p.get('hook', '')}\n" for p in game_plan["post_today"])
         notes += f"\n**Avoid:** {game_plan['avoid']}\n\n---\n\n"
+    films = [v for v in videos if v.get("film_script")]
+    for fv in films[:2]:
+        card_lines = "".join(f"CARD: {c['when']} | {c['text']}\n" for c in fv.get("cards", []))
+        text = (f"FILM THIS YOURSELF (60-75 seconds, talk to the camera)\n{fv['title']}\n\n{fv['film_script']}\n\n"
+                f"--- For the AI Editor: save this file next to your clip with the same name (or as script.txt) ---\n{card_lines}")
+        (run_dir / f"{run_name}-FILM-THIS-{slug(fv['title'])[:40]}.txt").write_text(text, encoding="utf-8")
+        notes += f"## 🎥 Film this yourself: {fv['title']}\n\n{fv['film_script']}\n\n" + (f"Cards: " + " · ".join(c['text'] for c in fv.get('cards', [])) + "\n\n" if fv.get("cards") else "") + "---\n\n"
     notes += f"## {briefing.get('headline', '')}\n\n" + "".join(f"- {x}\n" for x in briefing.get("do_today", []))
     if briefing.get("next_level"):
         notes += f"\n**Next level:** {briefing['next_level']}\n"

@@ -27,7 +27,9 @@ VIDEO_SHAPE = """{
   "footage": "2 to 5 words to search a stock video site for a calm background clip, generic with no logos or real players, e.g. 'football stadium lights night', 'basketball hoop slow motion', 'baseball field sunset'",
   "caption": "post caption, 1 to 2 sentences, ends with a question",
   "hashtags": ["5 to 8 hashtags without the # sign"],
-  "story_ids": [numbers of the stories you used]
+  "story_ids": [numbers of the stories you used],
+  "film_script": "ONLY for the first video (empty for the rest): a 60 to 75 second version Dev reads to camera himself, 150 to 190 words, in his voice. Line 1 is the hook (the take itself). Short lines, one thought per line. Every fact from the stories. Ends with a question for the comments.",
+  "cards": "ONLY for the first video: up to 4 on-screen cards as [{\"when\": \"3 to 6 exact words from film_script where the card should pop\", \"text\": \"short card text, like 6-5 FINAL or 3 GOALS IN THE 3RD\"}], facts only from the stories"
 }"""
 
 FORMATS = {
@@ -153,7 +155,9 @@ Reply as {{"videos": [ {shape} ]}}"""
         {"format": f, "team": "buckeyes" if ohio else "national", "title": f"PRACTICE: {f.replace('_', ' ')} video", "top_title": "PRACTICE",
          "stat_big": "SAMPLE", "stat_small": "not real news", "footage": "football stadium lights night",
          "narration": "This is a practice video, not real news. When your town runs for real, this holds a fresh story from ESPN, Bleacher Report, NFL.com, NBA.com or MLB.com, told in this show format with a real take and a question for the comments.",
-         "caption": "Practice video: not for posting. What do you think?", "hashtags": ["practice"], "story_ids": [1]} for f in formats[:n]]}
+         "caption": "Practice video: not for posting. What do you think?", "hashtags": ["practice"], "story_ids": [1],
+         "film_script": " ".join(["PRACTICE script, not real news. Read this to camera to test the editor."] * 12),
+         "cards": [{"when": "Read this to camera", "text": "PRACTICE CARD"}]} for f in formats[:n]]}
     out = brain.ask(prompt, HOUSE_RULES, label=d["name"], practice_answer=practice)
     vids, dropped = [], []
     for i, raw in enumerate((out.get("videos") or [])[:n]):
@@ -166,6 +170,14 @@ Reply as {{"videos": [ {shape} ]}}"""
         if not v["sources"]:  # no proof which approved story it came from: don't make it
             dropped.append(f"{d['agent']} skipped \"{v['title']}\": it didn't say which ESPN/BR/NFL/NBA/MLB story it used.")
             continue
+        if not vids:   # the first good video carries the film-it-yourself script
+            fs = _str(raw.get("film_script"))
+            if len(fs.split()) >= 80:
+                v["film_script"] = fs
+                low = re.sub(r"[^a-z0-9 ]", " ", fs.lower())
+                v["cards"] = [{"when": _str(c.get("when")), "text": _str(c.get("text"))[:40]} for c in (raw.get("cards") or [])
+                              if isinstance(c, dict) and _str(c.get("text")) and _str(c.get("when"))
+                              and " ".join(re.sub(r"[^a-z0-9 ]", " ", c["when"].lower()).split()) in " ".join(low.split())][:4]
         vids.append(v)
     return vids, items, [f"{d['agent']} wrote ({v['format'].replace('_', ' ')}): {v['title']}" for v in vids] + dropped
 

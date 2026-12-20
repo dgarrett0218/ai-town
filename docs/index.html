@@ -200,6 +200,14 @@ const shirtCard = sh => `<div class="card"><h3>"${esc(sh.slogan)}"${sh.line2 ? `
 const shirtsHtml = () => (S.shirts || []).length
   ? '<p class="note">List these on Etsy through Printify or Printful (both free): they print and ship only when someone orders. Never add team names, logos or players: that gets shirts pulled.</p>' + S.shirts.map(shirtCard).join("")
   : '<p class="empty">No shirts yet. The Shirt Studio designs 3 every afternoon.</p>';
+const filmCard = () => {
+  const f = S.film_this; if (!f || !f.script) return "";
+  return `<div class="card" style="border-color:#ff5fa2"><h3 style="color:#ff5fa2">🎥 Film this yourself (60+ sec)</h3><p><b style="color:#fff">${esc(f.title)}</b></p>
+  <p style="white-space:pre-line">${esc(f.script)}</p>
+  ${(f.cards || []).length ? `<p><b style="color:#fff">On-screen cards:</b> ${f.cards.map(c => `<span class="chip">${esc(c.text)}</span>`).join(" ")}</p>` : ""}
+  <button class="btn ghost" data-copy="${esc(f.script)}">Copy script</button>
+  <p class="note">Film it, then drop the clip in your AI Editor's inbox with the matching FILM-THIS file from GitHub (outputs folder) to get the cards added.</p></div>`;
+};
 const planCard = () => {
   const g = S.game_plan; if (!g) return "";
   return `<div class="card" style="border-color:var(--gold)"><h3 style="color:var(--gold)">Coach Sauce: ${esc(g.tough_love)}</h3>
@@ -210,7 +218,7 @@ const planCard = () => {
 };
 const today = () => {
   const br = S.briefing || {};
-  return `${planCard()}${S.sample ? '<p class="note">Sample data from a practice run. Your real town shows here once it runs on GitHub.</p>' : ""}
+  return `${planCard()}${filmCard()}${S.sample ? '<p class="note">Sample data from a practice run. Your real town shows here once it runs on GitHub.</p>' : ""}
   <div class="card"><h3>${esc(br.headline || "No briefing yet")}</h3>
   ${(br.picks || []).length ? `<div class="card"><h3 style="color:var(--gold)">Mayor's top 3</h3>${br.picks.map((p, i) => `<p><b style="color:#fff">#${i + 1} ${esc(p.district)}:</b> ${esc(p.pitch)}<br><span style="opacity:.75">${esc(p.why)}</span></p>`).join("")}</div>` : ""}
   ${(br.do_today || []).length ? `<ol class="todo">${br.do_today.map(x => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}

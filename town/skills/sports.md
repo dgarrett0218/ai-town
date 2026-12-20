@@ -7,3 +7,10 @@ Quality bar (don't pitch a script that misses any of these):
 - 60+ seconds of talking value when it's meant for Creator Rewards; tight, no filler.
 - Ends with a question fans will fight about.
 Freedom: pick the format that fits the story best; you don't have to use the same one every day.
+
+What Dev's favorite videos do (copy the moves, not the content):
+- Open with a question the viewer answers in their head ("Would you swing?", "Overreaction or not?").
+- One idea per video. Teach it, show it, then prove it with one number.
+- Key words and numbers pop on screen as cards while he says them.
+- Fast: a new thing on screen every 2 to 3 seconds, no dead air.
+- End on a question that makes people comment.
