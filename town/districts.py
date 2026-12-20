@@ -12,6 +12,7 @@ Rules you never break:
 - No game footage, league logos or copyrighted music: videos are the creator's own takes, graphics and voice.
 - No gambling picks, betting odds, politics, or anything mean about real people.
 - Original work only: no copying other creators. Avoid tired AI phrases like "game-changer", "buckle up", "let's dive in", "in today's video".
+- Stay in your own lane: do only your district's job. Don't plan for other districts or connect ideas across them; the Mayor does that.
 - Answer with JSON only, exactly in the shape asked for."""
 
 VIDEO_SHAPE = """{
@@ -95,7 +96,6 @@ def idea_lab(brain, cfg, memory, trends):
     prompt = f"""You are {d['agent']}, head of the Idea Lab. Come up with bright, realistic ways to make money.
 The creator: based in Ohio; channels for Ohio sports, national sports and kids videos; starting with $0.
 {d['rules']}
-New trends from the Scout: {trends}
 Current top ideas (improve or replace them, never just repeat them): {memory.get('ideas', [])[:5]}
 What the creator's real results say: {_lessons(cfg)}
 
@@ -576,20 +576,35 @@ Reply as {{"free_now": ["up to 3 free upgrades to do right now"],
 
 
 # --------------------------------------------------------------------- Mayor
-def mayor(brain, cfg, report):
-    prompt = f"""You are the Mayor of AI Town. Here is what every district did this run:
-{report}
+def mayor(brain, cfg, report, pitches):
+    """Every district hands the Mayor its best 3. He walks the town and picks what matters most today."""
+    lines = []
+    for district, items in pitches.items():
+        if items:
+            lines.append(f"{district}:\n" + "\n".join(f"  - {x}" for x in items[:3]))
+    board = "\n".join(lines) or "(no district had anything this run)"
+    prompt = f"""You are the Mayor of AI Town. Each district did only its own job and pitched you its best 3 finds:
+{board}
+
+Run facts: {report}
 What the creator's real results say: {_lessons(cfg)}
-Write the creator a short, honest briefing. The town never settles: always push one level above the best result so far.
-Reply as {{"headline": "one line", "do_today": ["up to 3 specific things the creator should do today, like which video to post first"],
+The whole point of the town is to make the creator money. Pick the 3 pitches that matter most today, ranked,
+judging by how likely they are to make money soon and how little they cost. Be honest; don't hype.
+Reply as {{"headline": "one line", "picks": [{{"district": "district name", "pitch": "the pitch, short", "why": "one sentence on why it wins"}}],
+"do_today": ["up to 3 specific things the creator should do today"],
 "next_level": "one concrete way to beat the best result so far next time", "note": "one sentence on what the town will try next"}}"""
     out = brain.ask(prompt, HOUSE_RULES, label="Mayor", practice_answer={
         "headline": "Practice run finished: every district works.",
-        "do_today": ["Add your Gemini key on GitHub so the town can make real videos.", "Add your free Pixabay key so videos get real background footage.", "Press Run workflow to wake the town up."],
+        "picks": [{"district": "Ohio Sports", "pitch": "PRACTICE: the first Ohio sports video", "why": "Sports videos are your proven lane."}],
+        "do_today": ["Post the first Ohio sports video from Releases.", "Film one 60+ second video talking to the camera.", "Check Problem Hunter's top complaint."],
         "next_level": "Post your first videos and record their views in results.csv so the town can learn what works.",
-        "note": "On a real run, this briefing tells you which videos to post first.",
+        "note": "On a real run, the Mayor picks the best 3 finds from all the districts.",
     })
-    clean = {"headline": _str(out.get("headline"), "Run finished."),
+    picks = []
+    for p in (out.get("picks") or [])[:3]:
+        if isinstance(p, dict) and _str(p.get("pitch")):
+            picks.append({"district": _str(p.get("district")), "pitch": _str(p.get("pitch")), "why": _str(p.get("why"))})
+    clean = {"headline": _str(out.get("headline"), "Run finished."), "picks": picks,
              "do_today": [x for x in (out.get("do_today") or []) if isinstance(x, str)][:3],
              "next_level": _str(out.get("next_level")), "note": _str(out.get("note"))}
-    return clean, [f"Mayor: {clean['headline']}"]
+    return clean, [f"Mayor: {clean['headline']}"] + [f"Mayor's pick #{i + 1} ({p['district']}): {p['pitch']}" for i, p in enumerate(picks)]

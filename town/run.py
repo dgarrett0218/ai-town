@@ -221,11 +221,34 @@ def main():
               "pitches": [p["business"] for p in pitches], "problems": [p.get("problem") for p in problems],
               "trends": [t.get("name") for t in trends], "top_ideas": [i.get("name") for i in ideas[:3]],
               "bank": (bank_advice or {}).get("verdict"), "manager": (game_plan or {}).get("tough_love"), "quiz": bool(quiz), "ai_budget_left_this_run": brain.left()}
+    # every district's best 3, handed to the Mayor (no extra AI needed for this part)
+    def top(items, key, n=3, score=None):
+        items = [i for i in items if isinstance(i, dict)]
+        if score:
+            items = sorted(items, key=lambda i: i.get(score) or 0, reverse=True)
+        return [str(i.get(key)) for i in items[:n] if i.get(key)]
+    D = cfg["districts"]
+    to_mayor = {
+        D["ohio_sports"]["name"]: [m["title"] for m in made if m["district"] == "ohio_sports"][:3],
+        D["national_sports"]["name"]: [m["title"] for m in made if m["district"] == "national_sports"][:3],
+        D["kids_studio"]["name"]: [m["title"] for m in made if m["district"] == "kids_studio"][:3],
+        D["ad_studio"]["name"]: [f"{p.get('business', '')}: {p.get('offer', '')}".strip(": ") for p in pitches[:3]],
+        D["trend_scout"]["name"]: top(trends, "name"),
+        D["idea_lab"]["name"]: top(ideas, "name", score="score"),
+        D["problem_hunter"]["name"]: top(problems, "problem", score="score"),
+        D["manager"]["name"]: [x for x in [(game_plan or {}).get("tough_love")] + list((game_plan or {}).get("do_today") or []) if isinstance(x, str) and x][:3],
+        D["bank"]["name"]: [x for x in [(bank_advice or {}).get("verdict")] + [b.get("item", "") for b in (bank_advice or {}).get("buy_first", []) if isinstance(b, dict)] if x][:3],
+        D["game_studio"]["name"]: (["Today's quiz is ready on the games site"] if quiz else []),
+    }
+    to_mayor = {k: v for k, v in to_mayor.items() if v}
+    state["pitches_to_mayor"] = to_mayor
     try:
-        briefing, lines = districts.mayor(brain, cfg, report)
+        briefing, lines = districts.mayor(brain, cfg, report, to_mayor)
         log.extend(lines)
     except Exception as e:
-        briefing = {"headline": f"{len(made)} new videos this {run_name}.", "do_today": [], "next_level": "",
+        first = [(k, v[0]) for k, v in to_mayor.items()][:3]
+        briefing = {"headline": f"{len(made)} new videos this {run_name}.", "do_today": [],
+                    "picks": [{"district": k, "pitch": p, "why": "Top find from this district (picked without AI to save budget)."} for k, p in first], "next_level": "",
                     "note": "The Mayor rested to save AI budget; this briefing was written without AI."}
         log.append(f"Mayor: {briefing['headline']} (written without AI to save budget)")
 

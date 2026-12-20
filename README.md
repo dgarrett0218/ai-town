@@ -58,6 +58,10 @@ At **https://dgarrett0218.github.io/ai-town/games/**:
 
 **Grow it:** play the daily games on TikTok and on your LIVEs ("Can I beat today's quiz?"). It's 100% safe LIVE content, and every share brings players back to the site.
 
+## How the town is organized
+
+Each district does only its own job and hands the Mayor its **best 3 finds**. The Mayor walks the town, compares everything and picks the **top 3 that matter most today** (most likely to make money soon, for the least cost). You see his picks at the top of the Today tab.
+
 ## Mr. Do-It-All (your middleman business)
 
 **Customers:** they call or text your business number, or scan the QR code on your card. It opens **https://dgarrett0218.github.io/ai-town/doitall/**, where they describe the job and send it to you.
