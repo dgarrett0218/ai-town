@@ -21,14 +21,31 @@ OHIO = {
 }
 
 
-def _events(league, start, end):
-    url = f"https://site.api.espn.com/apis/site/v2/sports/{LEAGUES[league]}/scoreboard"
-    params = {"dates": f"{start:%Y%m%d}-{end:%Y%m%d}", "limit": 400}
-    if league.startswith("college"):
-        params["groups"] = "80" if league == "college_football" else "50"   # all of Division I
+def _get(url, params):
     r = requests.get(url, params=params, timeout=20, headers={"User-Agent": "Mozilla/5.0 AI-Town"})
     r.raise_for_status()
     return r.json().get("events", [])
+
+
+def _events(league, start, end):
+    """Asks ESPN for a date range first; if ESPN refuses, asks one day at a time."""
+    url = f"https://site.api.espn.com/apis/site/v2/sports/{LEAGUES[league]}/scoreboard"
+    extra = {"groups": "80" if league == "college_football" else "50"} if league.startswith("college") else {}
+    try:
+        return _get(url, dict(extra, dates=f"{start:%Y%m%d}-{end:%Y%m%d}"))
+    except requests.RequestException:
+        pass
+    events, day, seen = [], start, set()
+    while day <= end:
+        try:
+            for ev in _get(url, dict(extra, dates=f"{day:%Y%m%d}")):
+                if ev.get("id") not in seen:
+                    seen.add(ev.get("id"))
+                    events.append(ev)
+        except requests.RequestException as e:
+            print(f"  ESPN {league} {day}: {e}", flush=True)
+        day += dt.timedelta(days=1)
+    return events
 
 
 def ohio_games(today=None, back_days=1, ahead_days=3):
