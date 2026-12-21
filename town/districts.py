@@ -892,6 +892,21 @@ Reply as {{"games": [{{"ref": "G1",
 
 
 # ---------------------------------------------------------------- Family Channel (Dev's kids' YouTube channel)
+def family_counters(cfg, today=None):
+    """Piano Day N, Dirt Bike Day N... and the next milestone video for each."""
+    d = cfg["districts"]["family_channel"]
+    today = today or dt.date.today()
+    out = []
+    for c in d.get("counters", []):
+        start = dt.date.fromisoformat(c["start"])
+        n = (today - start).days + 1
+        nxt = next((m for m in d.get("milestones", [1, 7, 30, 100, 365]) if m >= max(1, n)), None)
+        out.append({"name": c["name"], "who": c["who"], "start": c["start"], "day": n,
+                    "next": nxt, "next_date": (start + dt.timedelta(days=nxt - 1)).isoformat() if nxt else "",
+                    "video": c.get("video", "{n}").format(n=nxt) if nxt else ""})
+    return out
+
+
 def family_channel(brain, cfg, memory):
     """Once a week: the plan for the kids' own channel: what to film, how to film it, titles,
     thumbnails and growth moves. Dev runs the channel; the kids are the stars."""
@@ -904,6 +919,10 @@ def family_channel(brain, cfg, memory):
     posts.sort(key=lambda p: (p["score"] or 0), reverse=True)
     kids = "\n".join(f"- {k['who']}: loves {', '.join(k['loves'])}" for k in d["kids"])
     done = memory.get("family_done", [])[-40:]
+    counters = family_counters(cfg, today)
+    soon = [c for c in counters if c["next"] and 0 <= (dt.date.fromisoformat(c["next_date"]) - today).days <= 7]
+    ctext = "\n".join(f"- {c['name']} ({c['who']}): " + (f"Day {c['day']}" if c["day"] >= 1 else f"starts {c['start']}")
+                      + (f"; milestone Day {c['next']} is on {c['next_date']}" if c["next"] else "") for c in counters)
     prompt = f"""You are {d['agent']}, the producer of Dev's KIDS' family YouTube channel (Dev runs it; his kids are the stars).
 The kids:
 {kids}
@@ -912,6 +931,9 @@ Today is {today:%A %B %d, %Y}. Plan around the calendar (holidays, school breaks
 What's hot this week in their worlds (Reddit, for ideas only):
 {chr(10).join(f"- r/{p['sub']}: {p['title']}" for p in posts[:20]) or "(nothing this week)"}
 Already planned before (don't repeat): {', '.join(done) or 'none yet'}
+Progress counters (journey videos grow channels: Day 1 vs today):
+{ctext}
+{("A milestone lands THIS WEEK, so make it one of the videos: " + "; ".join(c['video'] + " on " + c['next_date'] for c in soon)) if soon else ""}
 
 {d['rules']}
 

@@ -398,6 +398,8 @@ def main():
         state["problems"] = (problems + state.get("problems", []))[:12]
     if bank_advice:
         state["bank"] = bank_advice
+    if cfg["districts"].get("family_channel"):
+        state["counters"] = districts.family_counters(cfg)
     if shirts:
         state["shirts"] = (shirts + state.get("shirts", []))[:15]
     if game_plan:

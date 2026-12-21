@@ -404,6 +404,30 @@
         "piano",
         "Dirtbikes",
         "toys"
+      ],
+      "counters": [
+        {
+          "name": "Piano",
+          "who": "daughter",
+          "start": "2026-12-25",
+          "video": "Piano Day {n}: show how far she's come since day 1"
+        },
+        {
+          "name": "Dirt bikes",
+          "who": "both",
+          "start": "2026-12-25",
+          "video": "Dirt Bike Day {n}: first ride vs now"
+        }
+      ],
+      "milestones": [
+        1,
+        7,
+        14,
+        30,
+        50,
+        100,
+        180,
+        365
       ]
     }
   },

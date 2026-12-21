@@ -249,7 +249,13 @@ const picksCard = () => {
   ${all.slice(-6).reverse().map(p => `<p>${p.result ? (p.result === "W" ? "✅" : "❌") : "⏳"} Picked <b style="color:#fff">${esc(p.pick_team)}</b> ${esc(p.pick_score || "")}${p.final ? ` · final ${esc(p.final)}` : ""}</p>`).join("")}
   <p class="note">Put the record in your bio. "I called it" and "I was wrong" videos write themselves.</p></div>`;
 };
-const familyHtml = () => {
+const countersCard = () => {
+  const cs = S.counters || []; if (!cs.length) return "";
+  return `<div class="card"><h3>📅 Progress counters</h3>${cs.map(c => `<p><b style="color:#fff">${esc(c.name)}</b> (${esc(c.who)}): ${c.day >= 1 ? `<span style="color:var(--gold);font-size:20px">Day ${c.day}</span>` : `starts ${esc(c.start)}`}${c.next ? `<br><span style="opacity:.8">Next milestone: Day ${c.next} on ${esc(c.next_date)}: ${esc(c.video)}</span>` : ""}</p>`).join("")}
+  <p class="note">Film a little on every milestone day. "Day 1 vs Day 100" videos are some of the best on YouTube.</p></div>`;
+};
+const familyHtml = () => countersCard() + familyPlan();
+const familyPlan = () => {
   const f = S.family_plan;
   if (!f) return '<p class="empty">The Family Channel plan comes once a week (Monday mornings).</p>';
   return `<div class="card"><h3 style="color:var(--gold)">👨‍👧‍👦 Kids' channel: this week</h3><p>${esc(f.week_theme || "")}</p>
