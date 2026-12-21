@@ -965,6 +965,85 @@ Reply ONLY with JSON: {{"bench": [{{"trade": "...", "name": "business name", "li
     return {"desk": desk}, lines
 
 
+
+# ---------------------------------------------------------------- Dropship Lab (products for the Shopify store, with the real math)
+def _profit(price, cost, ship, d):
+    fee = price * d.get("shopify_fee_pct", 2.9) / 100 + d.get("shopify_fee_fixed", 0.30)
+    profit = price - cost - ship - fee
+    return round(fee, 2), round(profit, 2), round(max(0.0, profit - price * d.get("target_margin_pct", 30) / 100), 2)
+
+
+def dropship_lab(brain, cfg, memory):
+    """Finds products worth selling in Sauce Supply. Proof required. The math is done here (not by the AI), from the AI's
+    cost ESTIMATES, which Dev must confirm with a real supplier before listing."""
+    d = cfg["districts"]["dropship_lab"]
+    today = dt.date.today()
+    posts = [p for p in news.reddit_hot(d.get("proof_subs", []), per_sub=6, window="week") if p.get("title")][:30]
+    trends = news.google_trends(limit=15)
+    post_text = "\n".join(f"{i + 1}. [r/{p.get('sub', '')}] {p['title']}" + (f" ({p['score']} upvotes)" if p.get("score") else "") for i, p in enumerate(posts))
+    board = memory.get("dropship_board", [])
+    prompt = f"""You are {d['agent']}, who finds products for Dev's Shopify store "{d['store']}" (dropshipped: a supplier ships, no inventory).
+Who buys: {d['audience']}. Dev sells them with his OWN TikTok videos first (free traffic), paid ads only later.
+Already in the store: {'; '.join(d.get('in_store', []))}. Already on the board: {'; '.join(b['name'] for b in board) or 'none'}.
+Month: {today.strftime('%B')} (think about the season: holidays, winter, playoffs, Super Bowl watch parties, back to school...).
+What people are excited about this week (numbered):
+{post_text or 'nothing came in'}
+Google searches spiking today: {'; '.join(t.get('title', '') for t in trends[:12]) or 'none'}
+
+Pick 3 products that are: easy to show in a 15-second video (the "wow" is visible), priced $20-$60, light and small to ship, not fragile,
+not medical, not a brand-name item, not something TikTok or Shopify restricts, and a fit for Dev's audience. Proof: cite the posts above
+that show people want it, or say which search is spiking. No proof = don't pick it.
+Give honest ESTIMATES for supplier cost and shipping (typical for this kind of product from a dropship supplier) and a price people pay.
+Reply as {{"products": [{{"name": "generic product name, no brands", "who": "which part of his audience buys it", "why_now": "one sentence",
+"proof": [post numbers], "proof_search": "spiking search, or empty", "est_cost": number, "est_ship": number, "price": number,
+"hooks": ["3 first lines for Dev's TikTok videos, each showing the product doing its thing"],
+"description": "2-3 sentence store description, no fake claims, no reviews", "risk": "the catch (returns, breakage, saturated, slow shipping...)",
+"score": 1-10}}]}}"""
+    practice = {"products": [{"name": "PRACTICE: Heated Stadium Seat Cushion", "who": "sports dads", "why_now": "playoff games in the cold",
+                              "proof": [1], "proof_search": "", "est_cost": 14, "est_ship": 6, "price": 44.99,
+                              "hooks": ["Bleachers at 20 degrees? Watch this.", "", ""], "description": "Practice.", "risk": "bulky to ship", "score": 7}]}
+    out = brain.ask(prompt, HOUSE_RULES, label="Dropship Lab", practice_answer=practice)
+    picks, dropped = [], 0
+    for p in out.get("products") or []:
+        if not isinstance(p, dict) or not _str(p.get("name")):
+            continue
+        ids = [i for i in (p.get("proof") or []) if isinstance(i, int) and 0 < i <= len(posts)]
+        if not ids and not _str(p.get("proof_search")):
+            dropped += 1
+            continue
+        try:
+            cost, ship, price = float(p.get("est_cost")), float(p.get("est_ship")), float(p.get("price"))
+        except (TypeError, ValueError):
+            dropped += 1
+            continue
+        fee, profit, ad_room = _profit(price, cost, ship, d)
+        if profit <= 5:
+            dropped += 1
+            continue
+        try:
+            score = max(1, min(10, int(p.get("score"))))
+        except (TypeError, ValueError):
+            score = 5
+        picks.append({"name": _str(p.get("name")), "who": _str(p.get("who")), "why_now": _str(p.get("why_now")),
+                      "proof": [{"title": posts[i - 1]["title"], "link": posts[i - 1].get("link", "")} for i in ids[:3]],
+                      "proof_search": _str(p.get("proof_search")), "est_cost": cost, "est_ship": ship, "price": price, "fees": fee,
+                      "profit": profit, "max_ad_per_sale": profit, "ad_room_at_target": ad_room,
+                      "hooks": [h for h in (p.get("hooks") or []) if isinstance(h, str) and h][:3], "description": _str(p.get("description")),
+                      "risk": _str(p.get("risk")), "score": score, "date": today.isoformat(),
+                      "find_supplier": "https://www.google.com/search?q=" + quote_plus(f"{_str(p.get('name'))} dropshipping supplier US warehouse")})
+    board = sorted(board + picks, key=lambda b: (b["score"], b["profit"]), reverse=True)
+    seen, kept = set(), []
+    for b in board:
+        if b["name"].lower() not in seen:
+            seen.add(b["name"].lower())
+            kept.append(b)
+    memory["dropship_board"] = kept[:6]
+    lines = [f"Dropship Lab found {len(picks)} product(s): " + "; ".join(f"{x['name']} (~${x['profit']:.0f} profit each)" for x in picks)]
+    if dropped:
+        lines.append(f"Dropship Lab threw out {dropped}: no proof, or too little profit after costs.")
+    return {"products": picks, "board": memory["dropship_board"]}, lines
+
+
 # --------------------------------------------------------------------- Mayor
 DEV_RULES = """Dev's rules (you are Dev: decide exactly the way he would):
 - Everything is about making money. Brutally honest, no hype. If something won't make money, say so.

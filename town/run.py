@@ -216,6 +216,11 @@ def main():
             fam = step(key, districts.family_channel, memory)
             if fam.get("plan"):
                 state["family_plan"] = fam["plan"]
+        elif key == "dropship_lab":
+            dl = step(key, districts.dropship_lab, memory)
+            if dl.get("board") is not None:
+                state["dropship"] = {"new": dl.get("products", []), "board": dl.get("board", []), "date": today,
+                                     "in_store": cfg["districts"]["dropship_lab"].get("in_store", [])}
         elif key == "doitall":
             desk = step(key, districts.doitall, memory).get("desk")
             if desk:
@@ -393,6 +398,7 @@ def main():
         D["problem_hunter"]["name"]: top(problems, "problem", score="score"),
         D["manager"]["name"]: [x for x in [(game_plan or {}).get("tough_love")] + [f"Post: {p.get('what')} ({p.get('when')})" for p in (game_plan or {}).get("post_today", [])]
                                + [f"LIVE: {(game_plan or {}).get('live')}" if (game_plan or {}).get("live") else ""] if isinstance(x, str) and x][:3],
+        "Dropship Lab": [f"Sell {x['name']} at ${x['price']:.2f}: about ${x['profit']:.0f} profit each, {x['who']}" for x in (state.get("dropship") or {}).get("new", [])[:3]] if status.get("dropship_lab") == "worked" else [],
         "Mr. Do-It-All": ([f"Weather: {state['doitall_desk']['alerts'][0]}: post a snow/storm offer tonight"] if (state.get("doitall_desk") or {}).get("alerts") else []) +
                          [f"Push {p['job']} this week ({p['why']})" for p in (state.get("doitall_desk") or {}).get("push", [])[:2]] if status.get("doitall") == "worked" else [],
         D["bank"]["name"]: ([f"Best next buy: {bank_advice['best_buy']['item']} ({bank_advice['best_buy'].get('unit', '')}), worth it {bank_advice['best_buy'].get('buy_when', '')}"]

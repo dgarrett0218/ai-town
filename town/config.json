@@ -21,7 +21,8 @@
       "Game Studio",
       "Shirt Studio",
       "Game Day",
-      "Mr. Do-It-All"
+      "Mr. Do-It-All",
+      "Dropship Lab"
     ],
     "lite_daily_ai_requests": 20,
     "lite_max_requests_per_run": 10,
@@ -522,6 +523,29 @@
       "name": "Mr. Do-It-All",
       "agent": "Mr. Do-It-All",
       "explain": "Weekly: lines up trusted local pros (with the referral pitch), writes this week's posts to get customers. Daily: checks the Columbus forecast and season for jobs to push right now."
+    },
+    "dropship_lab": {
+      "name": "Dropship Lab",
+      "agent": "Flip",
+      "explain": "Finds products to sell in your Shopify store (Sauce Supply) with proof people want them, does the full profit math (supplier cost, shipping, fees, the most you can pay for ads per sale), and writes 3 videos so your own TikTok sells it first for free. Paid ads only with your OK.",
+      "store": "Sauce Supply",
+      "shopify_fee_pct": 2.9,
+      "shopify_fee_fixed": 0.3,
+      "target_margin_pct": 30,
+      "audience": "Dev's 24K TikTok followers: Ohio sports fans, dads, parents, gamers (NBA 2K), Columbus locals",
+      "proof_subs": [
+        "shutupandtakemymoney",
+        "DidntKnowIWantedThat",
+        "gadgets",
+        "BuyItForLife",
+        "INEEEEDIT"
+      ],
+      "in_store": [
+        "Rechargeable Hand Warmers (2-Pack) $29.99",
+        "Mini Turbo Jet Blower $39.99",
+        "Galaxy Star Projector $29.99",
+        "Sync LED TV Backlight $24.99"
+      ]
     }
   },
   "creator_name": "Dev (DevGot2MuchSauce)",
@@ -547,6 +571,7 @@
       "game_studio",
       "problem_hunter",
       "shirt_studio",
+      "dropship_lab",
       "mayor"
     ],
     "explain": "Districts run in this order; if the AI budget runs out, the ones at the end rest until the next run. The Mayor always gets a briefing (without AI if needed)."

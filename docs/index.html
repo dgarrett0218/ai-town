@@ -88,6 +88,7 @@ ol.todo li{margin:4px 0}
     <button class="tab" role="tab" data-tab="problems" aria-selected="false">Problems</button>
     <button class="tab" role="tab" data-tab="pitches" aria-selected="false">Pitches</button>
     <button class="tab" role="tab" data-tab="family" aria-selected="false">Kids' Channel</button>
+    <button class="tab" role="tab" data-tab="store" aria-selected="false">Store</button>
     <button class="tab" role="tab" data-tab="shirts" aria-selected="false">Merch</button>
     <button class="tab" role="tab" data-tab="bank" aria-selected="false">Bank</button>
     <button class="tab" role="tab" data-tab="log" aria-selected="false">Log</button>
@@ -192,6 +193,7 @@ function renderBody(){
   if (tab === "problems") b.innerHTML = (list = S.problems || []).length ? '<p class="note">What people are complaining about, and ways to make money fixing it.</p>' + list.map(problemCard).join("") : '<p class="empty">No problems found yet.</p>';
   if (tab === "bank") b.innerHTML = bankCard();
   if (tab === "shirts") b.innerHTML = shirtsHtml();
+  if (tab === "store") b.innerHTML = storeHtml();
   if (tab === "family") b.innerHTML = familyHtml();
   if (tab === "pitches") b.innerHTML = pitchesHtml();
   if (tab === "log") b.innerHTML = (S.log || []).map(logRow).join("") || '<p class="empty">Quiet so far.</p>';
@@ -225,6 +227,24 @@ const shirtCard = sh => sh.design_text ? `<div class="card">${sh.rush ? '<span c
 const ideaMerch = m => `<div class="card"><h3>"${esc(m.design_text)}" <span class="chip">${esc(m.score)}/10</span></h3>
   <p><b style="color:#fff">${esc(m.item)}</b> · ${esc(m.color)} · ${esc(m.placement)} · <span style="opacity:.75">${esc(LINE_NAMES[m.line] || m.line)}</span></p>
   <p>${esc(m.look || "")}</p><p>${esc(m.why_now || "")}</p>${proofHtml(m)}</div>`;
+const dropCard = (x, n) => `<div class="card"><h3>${typeof n === "number" ? n + 1 + ". " : ""}${esc(x.name)} <span class="chip">${esc(x.score)}/10</span></h3>
+  <p><b style="color:#fff">Sell at $${Number(x.price).toFixed(2)}</b> · about <b style="color:#2fd16b">$${Number(x.profit).toFixed(2)} profit</b> each before ads</p>
+  <p style="opacity:.8">Supplier ~$${Number(x.est_cost).toFixed(2)} + shipping ~$${Number(x.est_ship).toFixed(2)} + Shopify fees $${Number(x.fees).toFixed(2)} (estimates: confirm with a real supplier)</p>
+  <p><b style="color:#fff">Ads:</b> you can pay up to $${Number(x.max_ad_per_sale).toFixed(2)} in ads per sale and still break even.</p>
+  <p><b style="color:#fff">Who buys:</b> ${esc(x.who)} · ${esc(x.why_now)}</p>
+  ${(x.proof || []).length ? `<p><b style="color:#fff">Proof:</b> ${x.proof.map(p => p.link ? `<a href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)).join(" · ")}</p>` : ""}
+  ${x.proof_search ? `<p><b style="color:#fff">Searches spiking:</b> ${esc(x.proof_search)}</p>` : ""}
+  ${(x.hooks || []).length ? `<p><b style="color:#fff">Your videos (free ads):</b></p><ol class="todo">${x.hooks.map(h => `<li>"${esc(h)}"</li>`).join("")}</ol>` : ""}
+  ${x.risk ? `<p><b style="color:#fff">The catch:</b> ${esc(x.risk)}</p>` : ""}
+  <div class="row"><a class="btn ghost" href="${esc(x.find_supplier)}" target="_blank" rel="noopener">Find a supplier</a><button class="btn ghost" data-copy="${esc(x.description)}">Copy store description</button></div>
+  <p class="note">Like it? Tell Claude "add ${esc(x.name)} to Sauce Supply".</p></div>`;
+const storeHtml = () => {
+  const d = S.dropship || {};
+  const head = `<div class="card"><h3>Sauce Supply (Shopify)</h3><p>Your store. Products in it now: ${esc((d.in_store || ["Hand warmers", "Jet blower", "Galaxy projector", "LED TV backlight"]).join(" · "))}</p>
+  <p class="note">The rule: sell it with your own TikTok videos first (free). Paid ads only after a product sells, with your OK, $20/day max for 3 days, and it stops if a sale costs more in ads than it makes.</p></div>`;
+  return head + ((d.new || []).length ? `<h3 style="color:var(--gold);margin:6px 0">New finds today</h3>` + d.new.map(x => dropCard(x)).join("") : "")
+    + ((d.board || []).length ? `<h3 style="color:var(--gold);margin:14px 0 6px">Best products so far</h3>` + d.board.map((x, n) => dropCard(x, n)).join("") : '<p class="empty">The Dropship Lab looks every afternoon.</p>');
+};
 const shirtsHtml = () => {
   const drop = (S.shirts || []).filter(x => x.design_text), ideas = S.merch_ideas || [];
   const how = '<p class="note">Make these in Printify (free: nothing is paid until someone buys), connect it to TikTok Shop, then pin the item in your videos and LIVE. Printify makes the real product photos. Never add team names, logos or players: that gets items pulled.</p>';
