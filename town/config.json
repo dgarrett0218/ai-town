@@ -330,7 +330,8 @@
     "manager": {
       "name": "Manager",
       "agent": "Coach Sauce",
-      "style": "Tough love. Direct, specific, no fluff, like a coach who believes in him. Never mean, never shaming."
+      "style": "Tough love. Direct, specific, no fluff, like a coach who believes in him. Never mean, never shaming.",
+      "explain": "Coach Sauce is your TikTok growth coach: what to post and when, the exact hook, a safe LIVE plan on Ohio game days, one fix and one experiment a week. The Mayor owns your to-do list. Every Sunday he posts a check-in in your GitHub app: answer with one comment of views and followers and every district learns from your real numbers."
     },
     "bank": {
       "name": "Bank",
@@ -564,7 +565,7 @@
     ],
     "drafts_unposted": 11,
     "goals": "Grow followers, qualify for TikTok Creator Rewards, and make money from Ohio sports and the AI town.",
-    "update_me": "Update followers, likes and drafts here every week or two so the Manager's advice stays sharp.",
+    "update_me": "No need to edit: answer Sunday's Coach check-in with your followers and the Coach updates these numbers himself.",
     "safe_live_ideas": [
       "Game-day watch-along LIVE with only his face, reactions and chat: no game video or audio on screen",
       "Show a live score/stat graphic or a whiteboard instead of the broadcast",

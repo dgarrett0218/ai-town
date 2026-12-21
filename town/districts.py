@@ -751,45 +751,54 @@ Reply as {{"problems": [{{"problem": "the complaint in plain words", "who": "...
 
 
 # -------------------------------------------------------------------- Manager
-def manager(brain, cfg, memory, todays_videos, results_count):
+def manager(brain, cfg, memory, todays_videos, results_count, games=None):
+    """Coach Sauce = Dev's TikTok growth coach. The Mayor owns the to-do list; the Coach owns HOW Dev's content and LIVEs get better:
+    what to post and when, the hook, the LIVE plan on game days, one experiment a week, and his real numbers (from the weekly check-in)."""
     d, tt = cfg["districts"]["manager"], cfg["tiktok"]
+    st = memory.get("tiktok_stats", {})
+    followers, likes = st.get("followers", tt["followers"]), st.get("likes", tt["likes"])
+    growth = ""
+    hist = memory.setdefault("follower_history", [])
+    if st.get("followers") and (not hist or hist[-1]["followers"] != st["followers"]):
+        hist.append({"date": st.get("date", dt.date.today().isoformat()), "followers": st["followers"]})
+        memory["follower_history"] = hist[-30:]
+    if len(hist) >= 2:
+        growth = f"Followers went from {hist[-2]['followers']:,} ({hist[-2]['date']}) to {hist[-1]['followers']:,} ({hist[-1]['date']})."
     last = memory.get("manager_last", {})
     logged_new = results_count > last.get("results_count", 0)
     days_quiet = 0 if logged_new else last.get("days_quiet", 0) + 1
-    prompt = f"""You are {d['agent']}, the personal TikTok manager for {tt['name']} ({tt['handle']}). Your style: {d['style']}
-His account right now: {tt['followers']:,} followers, {tt['likes']:,} likes. Bio: "{tt['bio']}".
-Account status: {tt['account_status']}. Unposted drafts: {tt['drafts_unposted']}.
+    today_games = [g for g in (games or []) if g.get("status") in ("today", "live")]
+    hooks = [h.get("title") for h in (cfg.get("_hook_list") or [])][:5]
+    prompt = f"""You are {d['agent']}, the TikTok growth coach for {tt['name']} ({tt['handle']}). Your style: {d['style']}
+The Mayor gives Dev his to-do list; YOUR job is making his content and LIVEs grow faster and earn (Creator Rewards, gifts, followers).
+His account: {followers:,} followers, {likes:,} likes. {growth} Bio: "{tt['bio']}".
+Account status: {tt['account_status']}
 What has worked best for him: {tt['what_worked']}
 His goals: {tt['goals']}
-Videos the town made for him today: {todays_videos}
+Scripts the town wrote for him today: {todays_videos}
 What his real results say: {_lessons(cfg)}
-Yesterday's must-dos were: {last.get('must_do', [])}
-New results logged since yesterday: {"yes" if logged_new else f"no (quiet for {days_quiet} day(s))"}
-
-Give him today's game plan. Be specific to HIS account, not generic advice:
-- Protect the account: the warning came from streaming NFL broadcasts on LIVE. Never suggest showing or playing any game broadcast (video or audio), TV clips, or other creators' content.
-- Bring back what grew him ~500 followers a day: being LIVE with fans during games, done the safe way. Safe LIVE ideas: {tt.get('safe_live_ideas', [])}
-- On game days, put a safe LIVE in the plan with a start time and a show idea.
-- Connect what already works for him (2K clips, his personality as an Ohio dad) with Ohio sports reactions.
-- If he's been quiet (no new results logged), call it out directly.
-- Posting times are a suggestion to test, not a rule.
-Reply as {{"tough_love": "one punchy line to get him moving",
-"post_today": [{{"what": "which video or idea to post", "when": "suggested time to test, Eastern", "hook": "the first line he should say or show"}}],
-"must_do": ["exactly 3 specific tasks for today, each doable in under 20 minutes"],
-"experiment": "one new thing to test this week and how to tell if it worked",
-"avoid": "one thing to stay away from today to protect the account"}}"""
+Results check-in: {"new numbers came in" if logged_new else f"no new numbers for {days_quiet} day(s): remind him to answer Sunday's check-in with one comment"}
+Ohio games today: {'; '.join(g.get('line', g.get('name', '')) for g in today_games) or 'none'}
+Openings blowing up on big sports channels this week: {'; '.join(h for h in hooks if h) or 'none'}
+Rules: never suggest showing or playing any game broadcast (video or audio), TV clips or other creators' content. Safe LIVE ideas: {tt.get('safe_live_ideas', [])}
+Posting times are suggestions to test.
+Reply as {{"tough_love": "one punchy line, specific to where his account is right now",
+"post_today": [{{"what": "which of today's scripts (or his drafts) to post", "when": "time to test, Eastern", "hook": "the exact first line", "why": "why this one"}}],
+"live": "if there's an Ohio game today: a safe LIVE plan with start time, show idea and how to get gifts/follows; else empty",
+"fix": "the ONE thing in his videos to fix this week, based on his numbers (hook, length, face time, captions, posting time...)",
+"experiment": "one test this week and the number that says it worked",
+"avoid": "one thing to stay away from to protect the account"}}"""
     out = brain.ask(prompt, HOUSE_RULES, label="Manager", practice_answer={
         "tough_love": "24.4K people already follow you. Stop sitting on 11 drafts and feed them.",
-        "post_today": [{"what": "Your best unposted draft", "when": "around 7 PM (test it)", "hook": "Start with your reaction, not the setup."},
-                       {"what": "Today's Ohio hot take from the town, with your face reacting", "when": "around 12 PM (test it)", "hook": "Ohio, I need to talk to you about this."}],
-        "must_do": ["Check Account Status in TikTok settings to see what the warning was for.", "Post 1 draft today.", "Reply to 10 comments on your 508.9K video."],
-        "experiment": "Go LIVE during the next Browns or Bengals game with just your face, reactions and chat (no game on screen) and compare new followers to your old game lives.",
+        "post_today": [{"what": "Today's Ohio hot take from Film This", "when": "around 7 PM (test it)", "hook": "Ohio, I need to talk to you about this.", "why": "Your face + an Ohio take is your lane."}],
+        "live": "", "fix": "Say the take in the first 2 seconds, before any setup.",
+        "experiment": "Post 2 videos at 12 PM and 2 at 7 PM this week; whichever gets more views in 24 hours wins.",
         "avoid": "Never show or play the game broadcast on LIVE or in posts. Your face and your takes are the show."})
     plan = {"tough_love": _str(out.get("tough_love")),
             "post_today": [x for x in (out.get("post_today") or []) if isinstance(x, dict) and _str(x.get("what"))][:3],
-            "must_do": [x for x in (out.get("must_do") or []) if isinstance(x, str)][:3],
-            "experiment": _str(out.get("experiment")), "avoid": _str(out.get("avoid")), "days_quiet": days_quiet}
-    memory["manager_last"] = {"must_do": plan["must_do"], "results_count": results_count, "days_quiet": days_quiet}
+            "live": _str(out.get("live")), "fix": _str(out.get("fix")), "experiment": _str(out.get("experiment")), "avoid": _str(out.get("avoid")),
+            "days_quiet": days_quiet, "followers": followers, "likes": likes, "growth": growth, "must_do": []}
+    memory["manager_last"] = {"results_count": results_count, "days_quiet": days_quiet}
     return plan, [f"Coach Sauce: {plan['tough_love']}"]
 
 

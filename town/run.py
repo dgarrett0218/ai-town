@@ -99,7 +99,14 @@ def main():
     LABEL_OF = {"Merch Studio": "Shirt Studio", "Kids Studio": "Kids", "Town Hall": "Mayor"}
     brain.notes = {LABEL_OF.get(k, k): v for k, v in (state.get("memory", {}).get("mayor_notes") or {}).items() if isinstance(v, dict)}
 
-    # ------------------------------------------------------------ the Coach
+    # ------------------------------------------------------------ the Coach (his weekly check-in feeds real numbers in)
+    if not practice:
+        try:
+            from . import checkin
+            ci_lines, _ = checkin.collect(memory, RESULTS, today)
+            log.extend(ci_lines)
+        except Exception as e:
+            log.append(f"Coach Sauce couldn't read the check-in: {str(e)[:80]}")
     results = coach.load_results(RESULTS)
     analysis = coach.analyse(results, state.get("videos", []) + state.get("archive", []))
     cfg["_lessons"] = coach.lessons_text(analysis)
@@ -133,6 +140,7 @@ def main():
         state["hooks"] = hl
         from . import hooks as hook_lab
         cfg["_hooks"] = hook_lab.as_text(hl["outliers"][:8])
+        cfg["_hook_list"] = hl["outliers"][:8]
     recent_formats = memory.get("recent_formats", [])
 
     repo = os.environ.get("GITHUB_REPOSITORY", "")
@@ -203,7 +211,7 @@ def main():
         elif key == "manager":
             todays = [{"title": v["title"], "format": v.get("format", ""), "district": v["district"]} for v in videos] + \
                      [{"title": e["title"], "district": "kids_studio"} for e in episodes]
-            game_plan = step(key, districts.manager, memory, todays, len(results)) or None
+            game_plan = step(key, districts.manager, memory, todays, len(results), cfg.get("_games", [])) or None
         elif key == "family_channel":
             fam = step(key, districts.family_channel, memory)
             if fam.get("plan"):
@@ -383,7 +391,8 @@ def main():
         D["trend_scout"]["name"]: top(trends, "name"),
         D["idea_lab"]["name"]: top(ideas, "name", score="score"),
         D["problem_hunter"]["name"]: top(problems, "problem", score="score"),
-        D["manager"]["name"]: [x for x in [(game_plan or {}).get("tough_love")] + list((game_plan or {}).get("do_today") or []) if isinstance(x, str) and x][:3],
+        D["manager"]["name"]: [x for x in [(game_plan or {}).get("tough_love")] + [f"Post: {p.get('what')} ({p.get('when')})" for p in (game_plan or {}).get("post_today", [])]
+                               + [f"LIVE: {(game_plan or {}).get('live')}" if (game_plan or {}).get("live") else ""] if isinstance(x, str) and x][:3],
         "Mr. Do-It-All": ([f"Weather: {state['doitall_desk']['alerts'][0]}: post a snow/storm offer tonight"] if (state.get("doitall_desk") or {}).get("alerts") else []) +
                          [f"Push {p['job']} this week ({p['why']})" for p in (state.get("doitall_desk") or {}).get("push", [])[:2]] if status.get("doitall") == "worked" else [],
         D["bank"]["name"]: ([f"Best next buy: {bank_advice['best_buy']['item']} ({bank_advice['best_buy'].get('unit', '')}), worth it {bank_advice['best_buy'].get('buy_when', '')}"]
@@ -523,6 +532,16 @@ def main():
                   "desk": v["district"], "sources": v.get("sources", []), "captions": v.get("captions", {})} for v in videos if v.get("film_script")]
     new_films.sort(key=lambda f: f["desk"] != "ohio_sports")
     kept = [f for f in state.get("film_today", []) if f.get("date") == today and f.get("run") != run_name]
+    memory.setdefault("film_log", []).extend({"date": today, "title": f["title"]} for f in new_films)
+    memory["film_log"] = memory["film_log"][-60:]
+    if not practice:
+        try:
+            from . import checkin
+            line = checkin.post(memory, today)
+            if line:
+                log.append(line)
+        except Exception as e:
+            log.append(f"Coach Sauce couldn't post the check-in: {str(e)[:80]}")
     if new_films or kept:
         state["film_today"] = (new_films + kept)[:4]
         state["film_this"] = state["film_today"][0]
@@ -530,7 +549,7 @@ def main():
 
     notes = ""
     if game_plan:
-        notes += f"## Coach Sauce: {game_plan['tough_love']}\n\n**Must do today:**\n" + "".join(f"- {x}\n" for x in game_plan["must_do"])
+        notes += f"## Coach Sauce: {game_plan['tough_love']}\n"
         notes += "\n**Post today:**\n" + "".join(f"- {p.get('what', '')} ({p.get('when', '')}). Hook: {p.get('hook', '')}\n" for p in game_plan["post_today"])
         notes += f"\n**Avoid:** {game_plan['avoid']}\n\n---\n\n"
     films = [v for v in videos if v.get("film_script")]

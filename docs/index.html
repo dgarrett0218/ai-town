@@ -311,6 +311,7 @@ const planCard = () => {
   return `<div class="card" style="border-color:var(--gold)"><h3 style="color:var(--gold)">Coach Sauce: ${esc(g.tough_love)}</h3>
   ${(g.must_do || []).length ? `<p><b style="color:#fff">Must do today:</b></p><ol class="todo">${g.must_do.map(x => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}
   ${(g.post_today || []).map(p => `<p><b style="color:#fff">Post:</b> ${esc(p.what)} <span class="chip">${esc(p.when)}</span><br>Hook: "${esc(p.hook)}"</p>`).join("")}
+  ${g.live ? `<p><b style="color:#fff">🔴 LIVE tonight:</b> ${esc(g.live)}</p>` : ""}${g.fix ? `<p><b style="color:#fff">Fix this week:</b> ${esc(g.fix)}</p>` : ""}
   ${g.experiment ? `<p><b style="color:#fff">This week's experiment:</b> ${esc(g.experiment)}</p>` : ""}
   ${g.avoid ? `<p><b style="color:#fff">Avoid:</b> ${esc(g.avoid)}</p>` : ""}</div>`;
 };
@@ -335,10 +336,15 @@ const today = () => {
   <p class="note">Tap any building to see what that district made.</p>`;
 };
 const coachCard = () => {
-  const c = S.coach; if (!c) return "";
+  const c = S.coach || {}, g = S.game_plan;
   const best = c.best ? `<p><b style="color:#fff">Best so far:</b> ${esc(c.best.title)}, ${Number(c.best.views || 0).toLocaleString()} views</p>` : "";
-  return `<div class="card"><h3>Coach</h3>${best}<p>${esc(c.lessons)}</p>
-  <p class="note">Add your real views to docs/results.csv on GitHub so the Coach can learn (${esc(c.results_recorded || 0)} recorded so far).</p></div>`;
+  const plan = g ? `${g.followers ? `<p><b style="color:#fff">Your account:</b> ${Number(g.followers).toLocaleString()} followers · ${Number(g.likes || 0).toLocaleString()} likes${g.growth ? `<br><span style="opacity:.75">${esc(g.growth)}</span>` : ""}</p>` : ""}
+    ${(g.post_today || []).map(p => `<p><b style="color:#fff">Post:</b> ${esc(p.what)} <span class="chip">${esc(p.when)}</span><br>Hook: "${esc(p.hook)}"${p.why ? `<br><span style="opacity:.75">${esc(p.why)}</span>` : ""}</p>`).join("")}
+    ${g.live ? `<p><b style="color:#fff">🔴 LIVE tonight:</b> ${esc(g.live)}</p>` : ""}
+    ${g.fix ? `<p><b style="color:#fff">Fix this week:</b> ${esc(g.fix)}</p>` : ""}${g.experiment ? `<p><b style="color:#fff">Experiment:</b> ${esc(g.experiment)}</p>` : ""}
+    ${g.avoid ? `<p><b style="color:#fff">Avoid:</b> ${esc(g.avoid)}</p>` : ""}` : "";
+  return `<div class="card"><h3>Coach Sauce${g?.tough_love ? `: ${esc(g.tough_love)}` : ""}</h3>${plan}${best}<p>${esc(c.lessons || "")}</p>
+  <p class="note">Every Sunday the Coach posts a check-in in your GitHub app. Answer with one comment like "1 12k, 3 800 followers 25.3k" and every district learns from your real numbers (${esc(c.results_recorded || 0)} recorded so far).</p></div>`;
 };
 const ideaCard = (i, n) => `<div class="card"><h3>${typeof n === "number" ? n + 1 + ". " : ""}${esc(i.name)}</h3><p>${esc(i.how)}</p>
   ${i.proof ? `<p><b style="color:#fff">Proof:</b> ${esc(i.proof)}${i.source ? ` <a href="${esc(i.source)}" target="_blank" rel="noopener">(see it)</a>` : ""}</p>` : ""}

@@ -50,7 +50,7 @@ jobs:
         run: |
           git config user.name "AI Town"
           git config user.email "ai-town@users.noreply.github.com"
-          git add docs/state.json outputs
+          git add docs/state.json docs/results.csv outputs
           git add docs/bank.enc.json 2>/dev/null || true
           git commit -m "Town run ${{ github.run_number }}" || echo "nothing new"
           for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
