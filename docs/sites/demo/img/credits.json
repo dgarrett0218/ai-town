@@ -1,0 +1,42 @@
+{
+ "hero": {
+  "by": "px_steven_be",
+  "page": "https://pixabay.com/photos/pizza-oven-restaurant-meal-yummy-6478478/"
+ },
+ "pizza": {
+  "by": "garten-gg",
+  "page": "https://pixabay.com/photos/eat-pizza-drink-restaurant-wine-1237431/"
+ },
+ "pasta": {
+  "by": "MAKY_OREL",
+  "page": "https://pixabay.com/photos/spaghetti-meat-balls-pasta-lunch-745468/"
+ },
+ "lasagna": {
+  "by": "Foodart",
+  "page": "https://pixabay.com/photos/lasagna-pasta-meal-italian-kitchen-5994612/"
+ },
+ "sub": {
+  "by": "DanielaElenaTentis",
+  "page": "https://pixabay.com/photos/club-sandwich-fast-food-snack-fries-3538455/"
+ },
+ "salad": {
+  "by": "congerdesign",
+  "page": "https://pixabay.com/photos/tomatoes-caprese-mozzarella-basil-1580273/"
+ },
+ "bread": {
+  "by": "Couleur",
+  "page": "https://pixabay.com/photos/baguette-bread-herb-baguette-fresh-1378049/"
+ },
+ "dining": {
+  "by": "Pexels",
+  "page": "https://pixabay.com/photos/brick-wall-chairs-furniture-1834784/"
+ },
+ "dessert": {
+  "by": "lucas_holiday",
+  "page": "https://pixabay.com/photos/sicilian-cannoli-sweets-dessert-3686050/"
+ },
+ "chef": {
+  "by": "px_steven_be",
+  "page": "https://pixabay.com/photos/pizza-oven-yummy-meal-restaurant-6478481/"
+ }
+}
