@@ -201,6 +201,10 @@ def main():
             fam = step(key, districts.family_channel, memory)
             if fam.get("plan"):
                 state["family_plan"] = fam["plan"]
+        elif key == "doitall":
+            desk = step(key, districts.doitall, memory).get("desk")
+            if desk:
+                state["doitall_desk"] = desk
         elif key == "game_day":
             gd = step(key, districts.game_day, memory, cfg.get("_games", []), cfg.get("_record", ""))
             if gd.get("kits"):
@@ -356,6 +360,8 @@ def main():
         D["idea_lab"]["name"]: top(ideas, "name", score="score"),
         D["problem_hunter"]["name"]: top(problems, "problem", score="score"),
         D["manager"]["name"]: [x for x in [(game_plan or {}).get("tough_love")] + list((game_plan or {}).get("do_today") or []) if isinstance(x, str) and x][:3],
+        "Mr. Do-It-All": ([f"Weather: {state['doitall_desk']['alerts'][0]}: post a snow/storm offer tonight"] if (state.get("doitall_desk") or {}).get("alerts") else []) +
+                         [f"Push {p['job']} this week ({p['why']})" for p in (state.get("doitall_desk") or {}).get("push", [])[:2]] if status.get("doitall") == "worked" else [],
         D["bank"]["name"]: ([f"Best next buy: {bank_advice['best_buy']['item']} ({bank_advice['best_buy'].get('unit', '')}), worth it {bank_advice['best_buy'].get('buy_when', '')}"]
                             if (bank_advice or {}).get("best_buy") else []) +
                            ([f"Money is coming from (most first): {', '.join(money_book_rank)}"] if money_book_rank else []),
@@ -440,7 +446,7 @@ def main():
     if game_plan:
         state["game_plan"] = dict(game_plan, date=today)
     da = cfg.get("doitall", {})
-    state["doitall"] = {k: da.get(k) for k in ("name", "area", "phone", "email", "services")}
+    state["doitall"] = {k: da.get(k) for k in ("name", "area", "phone", "email", "services", "form_url")}
     games = state.setdefault("games", {})
     games["site_name"] = cfg.get("games", {}).get("site_name", "Sports Games")
     games["sponsor"] = cfg.get("games", {}).get("sponsor", {"active": False})

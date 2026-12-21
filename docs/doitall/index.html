@@ -40,7 +40,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 <header class="hero">
   <div class="wrap">
     <div class="top"><div class="mark">DI</div><div><b>Mr. Do-It-All</b><small id="area">Columbus, Ohio</small></div></div>
-    <h1>One call. <span>Three options.</span> Done.</h1>
+    <h1>Any job. <span>Three options.</span> Done.</h1>
     <p class="lede">Tell me what needs doing around the house. I find the right local pros and give you three choices, then set it up for you.</p>
     <div class="tiers">
       <div class="tier"><b>Budget</b><span>Lowest price that still gets it done right</span></div>
@@ -95,7 +95,7 @@ textarea{min-height:110px;resize:vertical}
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let D = {name: "Mr. Do-It-All", area: "Columbus, Ohio", phone: "", email: "",
-  services: ["Plumbing","Lawn mowing","Leaf raking","Snow removal","Roofing","Gutters","Handyman","Electrical","Painting","Moving help","Cleaning","Anything else"]};
+  services: ["Snow removal","Leaf cleanup","Gutter cleaning","Firewood","TV mounting","Christmas lights","Moving help","Handyman","Kitchen remodel","Building projects","Plumbing","Electrical","Roofing","Anything else"]};
 
 function apply(){
   $("area").textContent = D.area || "Columbus, Ohio";
@@ -116,6 +116,7 @@ $("req").addEventListener("submit", e => {
     acts.push(`<a class="btn ghost" href="tel:${tel}">Call ${esc(D.phone)}</a>`);
   }
   if (D.email) acts.push(`<a class="btn ghost" href="mailto:${esc(D.email)}?subject=${encodeURIComponent("Job request: " + f.service)}&body=${encodeURIComponent(text)}">Email instead</a>`);
+  if (D.form_url && /^https:\/\//.test(D.form_url)) acts.push(`<a class="btn ${tel ? "ghost" : "primary"}" href="${esc(D.form_url)}" target="_blank" rel="noopener">Send it with the request form</a>`);
   acts.push(`<button class="btn ghost" type="button" id="copy">Copy my request</button>`);
   $("actions").innerHTML = acts.join("") + (tel ? "" : `<p class="fine" style="width:100%">Send this to the number on your Mr. Do-It-All card.</p>`);
   $("out").style.display = "block";

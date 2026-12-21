@@ -6,6 +6,8 @@ import os
 import random
 import re
 
+from urllib.parse import quote_plus
+
 from . import news, sports
 
 HOUSE_RULES = """You work inside AI Town, a team of AI agents helping an Ohio-based content creator earn money.
@@ -855,6 +857,103 @@ Reply ONLY with JSON: {{"best_buy": {{"item": "...", "cost": "current price, as 
     memory["bank_checked"] = today.isoformat()
     memory["bank_advice"] = {k: v for k, v in advice.items() if k != "verdict"}   # the verdict can mention money: it stays locked
     return dict(advice, fresh=True), [f"Goldie at the Bank {'checked current prices' if pairs else 'ranked the buys (no price search this time)'}: best next buy is {best['item'] if best else 'nothing yet'}"]
+
+
+
+# ---------------------------------------------------------------- Mr. Do-It-All (the desk: pros lined up, posts, weather)
+SEASON_JOBS = {12: ["Snow removal", "Christmas lights", "TV mounting", "Furniture assembly"], 1: ["Snow removal", "Christmas lights takedown", "Junk removal", "Painting"],
+               2: ["Snow removal", "Painting", "Drywall", "Bathroom remodel"], 3: ["Gutter cleaning", "Spring cleanup", "Pressure washing", "Junk removal"],
+               4: ["Lawn care", "Spring cleanup", "Pressure washing", "Decks and fences"], 5: ["Lawn care", "Decks and fences", "Moving help", "Pressure washing"],
+               6: ["Lawn care", "Moving help", "Decks and fences", "Painting"], 7: ["Lawn care", "Moving help", "Building projects", "Painting"],
+               8: ["Lawn care", "Moving help", "Pressure washing", "Kitchen remodel"], 9: ["Gutter cleaning", "Lawn care", "Firewood", "Painting"],
+               10: ["Leaf cleanup", "Gutter cleaning", "Firewood", "Christmas lights"], 11: ["Leaf cleanup", "Gutter cleaning", "Christmas lights", "Firewood"]}
+DIY_OK = {"Snow removal", "Leaf cleanup", "Christmas lights", "Christmas lights takedown", "TV mounting", "Furniture assembly", "Moving help", "Junk removal",
+          "Spring cleanup", "Firewood", "Lawn care", "Pressure washing", "Painting"}
+
+
+def _forecast(lat, lon):
+    """Free National Weather Service forecast: the next 3 days for Columbus. Returns (alerts, short text)."""
+    if os.environ.get("TOWN_PRACTICE") == "1":
+        return ["PRACTICE: snow tomorrow night, 2-4 inches"], "Practice forecast."
+    import requests
+    hdr = {"User-Agent": "ai-town (github.com/dgarrett0218/ai-town)", "Accept": "application/geo+json"}
+    try:
+        pt = requests.get(f"https://api.weather.gov/points/{lat},{lon}", headers=hdr, timeout=20).json()
+        periods = requests.get(pt["properties"]["forecast"], headers=hdr, timeout=20).json()["properties"]["periods"][:6]
+    except Exception:
+        return [], ""
+    alerts = []
+    for p in periods:
+        t = (p.get("shortForecast", "") + " " + p.get("detailedForecast", "")).lower()
+        if any(w in t for w in ("snow", "sleet", "freezing rain", "ice")):
+            alerts.append(f"{p['name']}: {p['shortForecast']}")
+        elif "wind" in t and any(f"{n} mph" in t for n in range(30, 70)):
+            alerts.append(f"{p['name']}: strong wind ({p['shortForecast']})")
+    text = "; ".join(f"{p['name']}: {p['shortForecast']}, {p['temperature']}°{p['temperatureUnit']}" for p in periods)
+    return alerts[:3], text
+
+
+def doitall(brain, cfg, memory):
+    from .llm import ask_grounded, OutOfRequests
+    da, d = cfg["doitall"], cfg["districts"]["doitall"]
+    today = dt.date.today()
+    season = SEASON_JOBS.get(today.month, [])
+    alerts, forecast = _forecast(da.get("lat", 39.96), da.get("lon", -83.0))
+    push = []
+    if alerts:
+        push.append({"job": "Snow removal" if any(w in " ".join(alerts).lower() for w in ("snow", "sleet", "ice")) else "Storm cleanup",
+                     "why": " / ".join(alerts), "when": "post your offer tonight, before it hits"})
+    push += [{"job": j, "why": "in season right now", "when": "this week"} for j in season[:3] if not any(p["job"] == j for p in push)]
+    desk = dict(memory.get("doitall_desk") or {}, date=today.isoformat(), alerts=alerts, forecast=forecast, push=push)
+    lines = [f"Mr. Do-It-All: weather alert: {alerts[0]}" if alerts else "Mr. Do-It-All: no storms coming; pushing in-season jobs."]
+    last = desk.get("bench_date")
+    if last and (today - dt.date.fromisoformat(last)).days < 7 and today.weekday() != 0:
+        memory["doitall_desk"] = desk
+        return {"desk": desk}, lines
+    trades = season[:3] + [["Kitchen remodel", "Roofing", "Bathroom remodel", "Plumbing", "Electrical"][today.isocalendar()[1] % 5]]
+    prompt = f"""You are Mr. Do-It-All, the middleman who gets ANY home job done in {da['area']}: you find the pros, give customers 3 options
+(cheapest, best value, most expensive) plus upgrades, and earn a referral fee ({da.get('referral_fee', '10%')}) from the pro. Dev also does simple jobs himself.
+This week's trades: {', '.join(trades)}. Forecast: {forecast or 'unknown'}. Alerts: {'; '.join(alerts) or 'none'}.
+1) For EACH trade, use Google Search to find {da.get('pros_per_trade', 3)} real, well-reviewed local businesses in or near {da['area']} (small local shops answer
+   referral pitches more than big chains). Only list businesses you actually found.
+2) Write a short partner pitch Dev can text or say to them: he sends them local jobs, they pay {da.get('referral_fee', '10%')} only when a job books, agreed in writing.
+3) Write this week's posts to get customers: one TikTok caption idea (Dev's Columbus audience, he's a dad of 3 who gets stuff done), one Nextdoor post and one
+   local Facebook group post. Friendly, clear, say what he does (any home job, 3 price options) and how to reach him (the link in his bio / message him).
+   No fake reviews, no made-up deals.
+Reply ONLY with JSON: {{"bench": [{{"trade": "...", "name": "business name", "link": "their site from search", "why": "why they're a good partner (reviews, size)"}}],
+"pitch": "the partner pitch", "posts": {{"tiktok": "...", "nextdoor": "...", "facebook": "..."}}}}"""
+    practice = {"bench": [{"trade": "Snow removal", "name": "PRACTICE Snow Co.", "link": "", "why": "practice"}],
+                "pitch": "PRACTICE: Hi, I'm Dev with Mr. Do-It-All...", "posts": {"tiktok": "PRACTICE", "nextdoor": "PRACTICE", "facebook": "PRACTICE"}}
+    try:
+        out, pairs, _ = ask_grounded(brain, prompt, HOUSE_RULES, label="Mr. Do-It-All")
+    except OutOfRequests:
+        out, pairs = None, []
+    if not out:
+        try:
+            out = brain.ask(prompt.replace("1) For EACH trade, use Google Search to find", "1) For EACH trade, describe (do NOT name businesses)")
+                            .replace("Only list businesses you actually found.", "Use the type of pro as the name, and leave link empty."),
+                            HOUSE_RULES, label="Mr. Do-It-All", practice_answer=practice)
+        except OutOfRequests:                         # out of AI for today: the weather/season part still goes out
+            memory["doitall_desk"] = desk
+            return {"desk": desk}, lines + ["Mr. Do-It-All's weekly pro lineup waits for the next run (AI budget used up)."]
+    found = [u for u, _ in pairs]
+    bench = []
+    for b in out.get("bench") or []:
+        if not isinstance(b, dict) or not _str(b.get("name")):
+            continue
+        link = _str(b.get("link"))
+        host = link.split("//")[-1].split("/")[0].replace("www.", "")
+        verified = bool(link) and bool(found) and any(host and host in u for u in found) or bool(found) and any(_str(b.get("name")).lower() in t.lower() for _, t in pairs)
+        trade = _str(b.get("trade"))
+        bench.append({"trade": trade, "name": _str(b.get("name")) if found else f"{trade} pro", "verified": verified,
+                      "link": link if verified else "https://www.google.com/maps/search/" + quote_plus(f"{trade} near {da['area']}"),
+                      "why": _str(b.get("why")), "diy": trade in DIY_OK})
+    posts = out.get("posts") if isinstance(out.get("posts"), dict) else {}
+    desk.update(bench=bench[:16], pitch=_str(out.get("pitch")), posts={k: _str(posts.get(k)) for k in ("tiktok", "nextdoor", "facebook")},
+                bench_date=today.isoformat(), trades=trades)
+    memory["doitall_desk"] = desk
+    lines.append(f"Mr. Do-It-All lined up {len(bench)} pro(s) for {', '.join(trades)} and wrote this week's posts")
+    return {"desk": desk}, lines
 
 
 # --------------------------------------------------------------------- Mayor

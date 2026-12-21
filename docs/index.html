@@ -177,7 +177,7 @@ function renderBody(){
     if (focus === "mayor") extra = today();
     if (focus === "bank") extra = bankCard();
     if (focus === "game_studio") extra = gamesCard();
-    if (focus === "doitall") extra = `<div class="card"><h3>Mr. Do-It-All</h3><p>The middleman for any home job in Columbus. Every request gets 3 options: Budget, Best Value and Premium.</p><p>New job: on GitHub, open Issues, then New issue, then New Do-It-All job. Customers can request at <a href="doitall/">the request page</a>.</p></div>`;
+    if (focus === "doitall") extra = doitallHtml();
     if (focus === "shirt_studio") extra = shirtsHtml();
     if (focus === "ad_studio") extra = pitchesHtml();
     if (focus === "problem_hunter") extra = (S.problems || []).map(problemCard).join("") || '<p class="empty">No problems found yet.</p>';
@@ -393,6 +393,21 @@ const buyCard = (x, top) => x ? `<div class="card"${top ? ' style="border:2px so
   ${MONEY?.money && x.cost_usd != null ? `<span class="chip" style="background:${MONEY.money.budget >= x.cost_usd ? "#2fd16b" : "#ffffff22"};color:${MONEY.money.budget >= x.cost_usd ? "#06210f" : "#fff"}">${MONEY.money.budget >= x.cost_usd ? "You can afford it" : "Not yet in budget"}</span>` : ""}</div>
   <p><b style="color:#fff">Makes money by:</b> ${esc(x.makes_money_how)}</p><p><b style="color:#fff">Pays back after:</b> ${esc(x.payback)}</p>
   <p><b style="color:#fff">Buy it when:</b> ${esc(x.buy_when)}</p>${x.free_first ? `<p><b style="color:#fff">Free test first:</b> ${esc(x.free_first)}</p>` : ""}</div>` : "";
+const doitallHtml = () => {
+  const k = S.doitall_desk || {}, info = S.doitall || {};
+  const copyBtn = t => t ? ` <button class="btn ghost" data-copy="${esc(t)}">Copy</button>` : "";
+  return `<div class="card"><h3>Mr. Do-It-All does it all</h3><p>Any home job: snow, leaves, gutters, firewood, TV mounting, kitchens, building, whatever. Every job gets 3 options (cheapest, best value, most expensive) plus upgrades, and he tells you when you can do it yourself and keep all the money.</p>
+  <p><b style="color:#fff">New job:</b> GitHub app → your repo → Issues → New issue → New Do-It-All job.</p>
+  <p><b style="color:#fff">Customers:</b> <a href="doitall/" target="_blank" rel="noopener">your request page</a>${info.phone ? "" : " · add your Google Voice number to make it textable"}${info.form_url ? "" : " · add your Google Form link"}</p></div>
+  ${(k.alerts || []).length ? `<div class="card" style="border:2px solid var(--gold)"><h3>❄️ Weather alert</h3>${k.alerts.map(a => `<p>${esc(a)}</p>`).join("")}<p><b style="color:#fff">Post your snow-removal offer tonight, before it hits.</b></p></div>` : ""}
+  ${(k.push || []).length ? `<div class="card"><h3>Push these jobs now</h3>${k.push.map(p => `<p><b style="color:#fff">${esc(p.job)}</b>: ${esc(p.why)} · ${esc(p.when)}</p>`).join("")}</div>` : ""}
+  ${k.posts && (k.posts.tiktok || k.posts.nextdoor) ? `<div class="card"><h3>This week's posts to get customers</h3>
+    ${["tiktok", "nextdoor", "facebook"].filter(x => k.posts[x]).map(x => `<p><b style="color:#fff">${x === "tiktok" ? "TikTok" : x === "nextdoor" ? "Nextdoor" : "Facebook group"}:</b> ${esc(k.posts[x])}${copyBtn(k.posts[x])}</p>`).join("")}
+    <p class="note">Post these yourself. No auto-posting to Nextdoor or Facebook (it gets accounts banned).</p></div>` : ""}
+  ${(k.bench || []).length ? `<div class="card"><h3>Your pro lineup (${esc(k.bench_date || "")})</h3><p>Call or text them before you have a job, so they've already agreed to the fee when one comes in.</p>
+    ${k.bench.map(b => `<p><b style="color:#fff">${esc(b.trade)}:</b> <a href="${esc(b.link)}" target="_blank" rel="noopener">${esc(b.name)}</a>${b.verified ? "" : " (search the map)"}${b.diy ? ' <span class="chip">you can do this one</span>' : ""}<br><span style="opacity:.75">${esc(b.why)}</span></p>`).join("")}
+    ${k.pitch ? `<p><b style="color:#fff">What to say:</b> ${esc(k.pitch)}${copyBtn(k.pitch)}</p>` : ""}</div>` : ""}`;
+};
 const bankCard = () => {
   const pub = S.bank || {}, adv = MONEY?.advice || pub, m = MONEY?.money;
   let money = "";

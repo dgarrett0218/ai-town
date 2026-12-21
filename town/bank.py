@@ -59,7 +59,7 @@ def read_entries(token, repo):
         if r.status_code != 200:
             raise RuntimeError(f"couldn't read the private bank repo (HTTP {r.status_code})")
         for it in r.json():
-            if "pull_request" in it or any(l.get("name") == "ignore" for l in it.get("labels", [])):
+            if "pull_request" in it or any(l.get("name") in ("ignore", "job", "job-done") for l in it.get("labels", [])):
                 continue
             e = parse_title(it.get("title", ""), it.get("created_at", ""))
             if e:

@@ -49,7 +49,9 @@ SHAPE = """Reply with JSON only:
  "questions_to_ask": ["3 to 5 questions to ask any pro before booking"],
  "call_script": "what Mr. Do-It-All says when calling the pro, including asking for the referral fee politely",
  "customer_message": "a short, friendly text to the customer presenting the 3 options and asking which they want",
- "red_flags": ["2 or 3 warning signs to avoid with this kind of job"]}"""
+ "red_flags": ["2 or 3 warning signs to avoid with this kind of job"],
+ "upgrades": [{"upgrade": "an add-on the customer may want (e.g. hide the TV cables, add a gutter guard, salt the walkway)", "est_cost": "range", "why": "one sentence"}],
+ "dev_can_do": {"yes": true or false, "how": "if a handy guy with basic tools can do it safely himself (shoveling, leaf cleanup, TV mounting on drywall, moving help, light hanging, furniture assembly): what to charge and what tools he needs; else why it needs a licensed pro"}}"""
 
 
 def say(msg):
@@ -143,6 +145,12 @@ def render_comment(job, plan, opts, area, cfg, grounded):
     rf = [x for x in (plan.get("red_flags") or []) if isinstance(x, str)]
     if rf:
         lines += ["### Red flags"] + [f"- {x}" for x in rf] + [""]
+    up = [u for u in (plan.get("upgrades") or []) if isinstance(u, dict) and u.get("upgrade")]
+    if up:
+        lines += ["### Upgrades to offer (more value for them, bigger job for you)"] + [f"- **{u['upgrade']}** ({u.get('est_cost', 'ask')}): {u.get('why', '')}" for u in up[:4]] + [""]
+    dc = plan.get("dev_can_do") if isinstance(plan.get("dev_can_do"), dict) else {}
+    if dc.get("how"):
+        lines += [f"### {'You can do this one yourself' if dc.get('yes') else 'Leave this one to a pro'}", f"{dc['how']}", ""]
     lines += ["### Call script for the pro", f"> {scrub(plan.get('call_script', ''))}", "",
               "### Text to send the customer", f"> {scrub(plan.get('customer_message', ''))}", "",
               f"_Referral fee: {cfg.get('referral_fee', '')}. Get it agreed in writing (a text is fine) before you send the job._",
@@ -185,6 +193,7 @@ def main():
     f = parse_issue(issue.get("body", ""))
     job = {"service": scrub(f.get("service needed", "") or issue.get("title", "")), "where": scrub(f.get("neighborhood", "")),
            "details": scrub(f.get("what needs doing?", "")), "when": scrub(f.get("when?", "")), "budget": scrub(f.get("customer's budget feel", ""))}
+    first = (f.get("customer first name", "") or "").split(" ")[0][:20]
     say(f"Planning job #{issue['number']}: {job['service']} in {job['where'] or area}")
 
     prompt = f"""A customer in {job['where'] or 'the area'}, {area} needs help.
@@ -192,7 +201,8 @@ Service: {job['service']}
 Details: {job['details']}
 When: {job['when']}
 Customer's budget feel: {job['budget']}
-Find three options for {area} (budget, value, premium) and help Mr. Do-It-All make this easy.
+Find three options for {area}: budget (cheapest that still does it right), value (best for the money) and premium (most expensive, and exactly what extra it buys).
+Add upgrades the customer may want, and say if Dev (a handy guy with basic tools) could safely do it himself and keep the whole payment.
 Referral fee he asks pros for: {cfg.get('referral_fee', '')}.
 {SHAPE}"""
 
@@ -219,6 +229,8 @@ Referral fee he asks pros for: {cfg.get('referral_fee', '')}.
                                  "est_cost": "ask for a quote", "what_you_get": "Call 2 or 3 well-reviewed shops from the map.", "watch_out": ""})
             opts.sort(key=lambda x: {"Budget": 0, "Best Value": 1, "Premium": 2}[x["tier"]])
         body = render_comment(job, plan, opts, area, cfg, grounded)
+        if first:
+            body = body.replace("> Hey!", f"> Hey {first}!", 1).replace("> Hi!", f"> Hi {first}!", 1)
 
     if practice:
         print("\n" + body)
@@ -241,7 +253,10 @@ PRACTICE_PLAN = {
     "questions_to_ask": ["Are you licensed and insured in Ohio?", "Is there a trip or diagnostic fee?", "Do you guarantee the work, and for how long?"],
     "call_script": "Hi, this is Dev with Mr. Do-It-All. I have a customer in Clintonville with a slow kitchen drain this week. Are you available? I send steady local jobs to a few trusted pros and work on a 10% referral fee for jobs that book. Does that work for you?",
     "customer_message": "Hey! Mr. Do-It-All here. For your sink I found 3 options: Budget about $90-$150 (handyman snake), Best Value about $150-$275 (licensed plumber, guaranteed), Premium about $300-$500 (camera + jetting, same day). Which one do you want me to set up?",
-    "red_flags": ["Won't give a price range over the phone at all", "Pushes pipe replacement without showing proof", "Asks for full payment upfront"]}
+    "red_flags": ["Won't give a price range over the phone at all", "Pushes pipe replacement without showing proof", "Asks for full payment upfront"],
+    "upgrades": [{"upgrade": "Camera inspection of the line", "est_cost": "$100-$200", "why": "Shows if the clog will come back."},
+                 {"upgrade": "Garbage disposal check or swap", "est_cost": "$150-$350 installed", "why": "Old disposals cause a lot of kitchen clogs."}],
+    "dev_can_do": {"yes": False, "how": "A simple plunge is fine, but a deep clog needs a pro with a power snake; leave it to a plumber."}}
 
 
 if __name__ == "__main__":

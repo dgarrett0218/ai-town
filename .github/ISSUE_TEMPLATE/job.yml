@@ -1,5 +1,5 @@
 name: New Do-It-All job
-description: Mr. Do-It-All finds 3 options (Budget, Best Value, Premium). No customer names, phone numbers or street addresses.
+description: Mr. Do-It-All finds 3 options (Budget, Best Value, Premium) plus upgrades. No customer names, phone numbers or street addresses.
 title: "Job: "
 labels: ["job"]
 body:
@@ -10,7 +10,7 @@ body:
     id: service
     attributes:
       label: Service needed
-      options: [Plumbing, Lawn mowing, Leaf raking, Snow removal, Roofing, Gutters, Handyman, Electrical, Painting, Moving help, Cleaning, Other]
+      options: [Snow removal, Leaf cleanup, Gutter cleaning, Lawn care, Firewood, TV mounting, Furniture assembly, Christmas lights, Moving help, Junk removal, Handyman, Painting, Drywall, Plumbing, Electrical, Roofing, Kitchen remodel, Bathroom remodel, Flooring, Decks and fences, Building projects, Cleaning, Pressure washing, Appliance install, Other]
     validations:
       required: true
   - type: input

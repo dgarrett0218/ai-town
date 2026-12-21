@@ -20,7 +20,8 @@
       "Bank",
       "Game Studio",
       "Shirt Studio",
-      "Game Day"
+      "Game Day",
+      "Mr. Do-It-All"
     ],
     "lite_daily_ai_requests": 20,
     "lite_max_requests_per_run": 10,
@@ -513,6 +514,11 @@
         180,
         365
       ]
+    },
+    "doitall": {
+      "name": "Mr. Do-It-All",
+      "agent": "Mr. Do-It-All",
+      "explain": "Weekly: lines up trusted local pros (with the referral pitch), writes this week's posts to get customers. Daily: checks the Columbus forecast and season for jobs to push right now."
     }
   },
   "creator_name": "Dev (DevGot2MuchSauce)",
@@ -527,6 +533,7 @@
       "ad_studio",
       "trend_scout",
       "idea_lab",
+      "doitall",
       "bank",
       "mayor"
     ],
@@ -583,20 +590,37 @@
     "referral_fee": "10% of the job, paid by the contractor when the job books",
     "max_jobs_per_day": 5,
     "services": [
-      "Plumbing",
-      "Lawn mowing",
-      "Leaf raking",
       "Snow removal",
-      "Roofing",
-      "Gutters",
-      "Handyman",
-      "Electrical",
-      "Painting",
+      "Leaf cleanup",
+      "Gutter cleaning",
+      "Lawn care",
+      "Firewood",
+      "TV mounting",
+      "Furniture assembly",
+      "Christmas lights",
       "Moving help",
+      "Junk removal",
+      "Handyman",
+      "Painting",
+      "Drywall",
+      "Plumbing",
+      "Electrical",
+      "Roofing",
+      "Kitchen remodel",
+      "Bathroom remodel",
+      "Flooring",
+      "Decks and fences",
+      "Building projects",
       "Cleaning",
+      "Pressure washing",
+      "Appliance install",
       "Anything else"
     ],
-    "explain": "Add your business phone (Google Voice or TextNow) here when you have it. Never put customer names, phones or addresses in GitHub jobs."
+    "explain": "Mr. Do-It-All does it all: any home job, 3 options (cheapest, best value, most expensive) plus upgrades, and says when Dev can do it himself. Add your Google Voice number to phone and your Google Form link to form_url when you have them. Jobs in the PUBLIC repo must not have customer names/phones; jobs in your private repo can.",
+    "form_url": "",
+    "pros_per_trade": 3,
+    "lat": 39.9612,
+    "lon": -82.9988
   },
   "hook_lab": {
     "note": "Big sports YouTube channels to study. Add or remove @handles any time. The town finds their videos that got 2x+ their normal views and learns from the openings.",

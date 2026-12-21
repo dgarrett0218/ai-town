@@ -1,0 +1,50 @@
+name: New Do-It-All job
+description: Mr. Do-It-All finds 3 options (Budget, Best Value, Premium) plus upgrades. Private: customer details stay in this repo.
+title: "Job: "
+labels: ["job"]
+body:
+  - type: markdown
+    attributes:
+      value: "**Private repo:** only you can see this. The customer's name, phone and address stay here; only the service, neighborhood and details go to the AI."
+  - type: input
+    id: first
+    attributes:
+      label: Customer first name
+  - type: input
+    id: phone
+    attributes:
+      label: Customer phone
+  - type: input
+    id: address
+    attributes:
+      label: Street address
+  - type: dropdown
+    id: service
+    attributes:
+      label: Service needed
+      options: [Snow removal, Leaf cleanup, Gutter cleaning, Lawn care, Firewood, TV mounting, Furniture assembly, Christmas lights, Moving help, Junk removal, Handyman, Painting, Drywall, Plumbing, Electrical, Roofing, Kitchen remodel, Bathroom remodel, Flooring, Decks and fences, Building projects, Cleaning, Pressure washing, Appliance install, Other]
+    validations:
+      required: true
+  - type: input
+    id: hood
+    attributes:
+      label: Neighborhood
+      placeholder: "e.g. Clintonville"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What needs doing?
+    validations:
+      required: true
+  - type: dropdown
+    id: when
+    attributes:
+      label: When?
+      options: [As soon as possible, This week, Next week or later, Just getting prices]
+  - type: dropdown
+    id: budget
+    attributes:
+      label: Customer's budget feel
+      options: [Not sure, Cheapest that works, Best value, Wants the best]
