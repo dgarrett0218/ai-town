@@ -6,7 +6,10 @@
    "Platform Revenue Share Differences",
    "Browns and Bengals Week 15",
    "AFC North Battle",
-   "YouTube Monetization 2027"
+   "YouTube Monetization 2027",
+   "Cavs Back-to-Back",
+   "Blue Jackets in Philly",
+   "Guardians Minor League Depth"
   ],
   "ideas": [
    {
@@ -131,7 +134,12 @@
    "@ufc": "UCPQDDlGe7lbgmEJ0ge7a_JA",
    "@ThePatMcAfeeShow": "UCxcTeAKWJca6XyJ37_ZoKIQ",
    "@FirstTake": "UCfqgnDBOHDMsu65LL2ZVi1Q",
-   "@NightCapShow": "UCPciSa7qoWIzL1dIqOw07OA"
+   "@NightCapShow": "UCPciSa7qoWIzL1dIqOw07OA",
+   "@JulianGoldieSEO": "UCc-FovAyBAQDw2Y7PQ_v0Zw",
+   "@AliAbdaal": "UChfo46ZNOV-vtehDc25A1Ug",
+   "@MarkTilbury": "UCNIoLiHvnuKTKoJuLQUS--A",
+   "@DuncanRogoff": "UC37JpWP5PxLSma2lh79HU9A",
+   "@JoshuaMayo": "UCJZ7zr9a6AT6STkyOFztgiQ"
   },
   "platform_check": "2026-12-20",
   "shirts_done": [
@@ -139,60 +147,198 @@
    "JUST HERE FOR THE DIP",
    "SUFFERING BUILDS CHARACTER"
   ],
-  "top_model_off_until": "2026-12-27"
+  "top_model_off_until": "2026-12-27",
+  "follower_history": [],
+  "doitall_desk": {
+   "date": "2026-12-21",
+   "alerts": [
+    "Wednesday: strong wind (Rain)"
+   ],
+   "forecast": "Today: Mostly Sunny, 49\u00b0F; Tonight: Partly Cloudy, 34\u00b0F; Tuesday: Mostly Sunny, 57\u00b0F; Tuesday Night: Mostly Cloudy then Light Rain, 45\u00b0F; Wednesday: Rain, 61\u00b0F; Wednesday Night: Light Rain, 34\u00b0F",
+   "push": [
+    {
+     "job": "Storm cleanup",
+     "why": "Wednesday: strong wind (Rain)",
+     "when": "post your offer tonight, before it hits"
+    },
+    {
+     "job": "Snow removal",
+     "why": "in season right now",
+     "when": "this week"
+    },
+    {
+     "job": "Christmas lights",
+     "why": "in season right now",
+     "when": "this week"
+    },
+    {
+     "job": "TV mounting",
+     "why": "in season right now",
+     "when": "this week"
+    }
+   ],
+   "bench": [
+    {
+     "trade": "Snow removal",
+     "name": "Snow removal pro",
+     "verified": false,
+     "link": "https://www.google.com/maps/search/Snow+removal+near+Columbus%2C+Ohio",
+     "why": "Independent local contractor with glowing reviews for prompt driveway clearing and salting in Columbus.",
+     "diy": true
+    },
+    {
+     "trade": "Snow removal",
+     "name": "Snow removal pro",
+     "verified": false,
+     "link": "https://www.google.com/maps/search/Snow+removal+near+Columbus%2C+Ohio",
+     "why": "Small local team known for reliable residential snow blowing and walk-shoveling.",
+     "diy": true
+    },
+    {
+     "trade": "Snow removal",
+     "name": "Snow removal pro",
+     "verified": false,
+     "link": "https://www.google.com/maps/search/Snow+removal+near+Columbus%2C+Ohio",
+     "why": "Highly rated neighborhood snow service with a reputation for quick response times during winter storms.",
+     "diy": true
+    },
+    {
+     "trade": "Christmas lights",
+     "name": "Christmas lights pro",
+     "verified": false,
+     "link": "https://www.google.com/maps/search/Christmas+lights+near+Columbus%2C+Ohio",
+     "why": "Specializes in custom residential holiday light installation with strong local customer satisfaction.",
+     "diy": true
+    },
+    {
+     "trade": "Christmas lights",
+     "name": "Christmas lights pro",
+     "verified": false,
+     "link": "https://www.google.com/maps/search/Christmas+lights+near+Columbus%2C+Ohio",
+     "why": "Small local crew focused on safe rooftop installations and clean takedowns after the season.",
+     "diy": true
+    },
+    {
+     "trade": "Christmas lights",
+     "name": "Christmas lights pro",
+     "verified": false,
+     "link": "https://www.google.com/maps/search/Christmas+lights+near+Columbus%2C+Ohio",
+     "why": "Independently owned lighting service praised for attention to detail and professional design.",
+     "diy": true
+    },
+    {
+     "trade": "TV mounting",
+     "name": "TV mounting pro",
+     "verified": false,
+     "link": "https://www.google.com/maps/search/TV+mounting+near+Columbus%2C+Ohio",
+     "why": "Expert in clean wire concealment and secure wall anchoring with top-tier local reviews.",
+     "diy": true
+    },
+    {
+     "trade": "TV mounting",
+     "name": "TV mounting pro",
+     "verified": false,
+     "link": "https://www.google.com/maps/search/TV+mounting+near+Columbus%2C+Ohio",
+     "why": "Reliable local specialist providing fast, level installations for all screen sizes.",
+     "diy": true
+    },
+    {
+     "trade": "TV mounting",
+     "name": "TV mounting pro",
+     "verified": false,
+     "link": "https://www.google.com/maps/search/TV+mounting+near+Columbus%2C+Ohio",
+     "why": "Trusted neighborhood handyman with extensive experience hanging heavy electronics and soundbars.",
+     "diy": true
+    },
+    {
+     "trade": "Bathroom remodel",
+     "name": "Bathroom remodel pro",
+     "verified": false,
+     "link": "https://www.google.com/maps/search/Bathroom+remodel+near+Columbus%2C+Ohio",
+     "why": "Detailed local craftsman known for quality tile work and fixture updates.",
+     "diy": false
+    },
+    {
+     "trade": "Bathroom remodel",
+     "name": "Bathroom remodel pro",
+     "verified": false,
+     "link": "https://www.google.com/maps/search/Bathroom+remodel+near+Columbus%2C+Ohio",
+     "why": "Small independent contractor specializing in mid-range bath refreshes and excellent client communication.",
+     "diy": false
+    },
+    {
+     "trade": "Bathroom remodel",
+     "name": "Bathroom remodel pro",
+     "verified": false,
+     "link": "https://www.google.com/maps/search/Bathroom+remodel+near+Columbus%2C+Ohio",
+     "why": "Local renovation specialist praised for clean job sites and honest pricing on remodels.",
+     "diy": false
+    }
+   ],
+   "pitch": "Hey! I'm Dev, a local dad in Columbus helping homeowners get projects done. I send ready-to-book local home jobs straight to your phone. All I ask is a simple written agreement that you pay a 10% referral fee, but ONLY when the job actually books and gets paid. No upfront costs, just warm leads. Interested in teaming up?",
+   "posts": {
+    "tiktok": "Between school drop-offs and dad life, I help Columbus homeowners handle every project on their list without the hassle. Need snow removal before the next cold snap, holiday lights hung, a TV mounted, or a bathroom updated? I do the heavy lifting, find trusted local pros, and give you three clear pricing options\u2014cheapest, best value, and premium. Hit the link in my bio to get started.",
+    "nextdoor": "Hi neighbors! If your home to-do list is piling up and you don't have time to vet contractors, I'm here to help. I handle any home job around Columbus\u2014whether it's snow removal, setting up Christmas lights, mounting a TV, or tackling a bathroom remodel. I provide three honest price options so you can pick what fits your budget. Send me a message or check my profile link to get your project on the schedule.",
+    "facebook": "Hey Columbus friends! Juggling three kids means I know how precious your weekends are. Stop stressing over house projects and let me handle them. From snow removal and holiday lighting to TV mounting and bathroom remodels, I find the right local pros and give you three transparent price options (cheapest, best value, and most expensive) plus upgrades. Reach out via message or check my page link to tell me what you need fixed today!"
+   },
+   "bench_date": "2026-12-21",
+   "trades": [
+    "Snow removal",
+    "Christmas lights",
+    "TV mounting",
+    "Bathroom remodel"
+   ]
+  },
+  "orders_history": [],
+  "film_log": []
  },
  "totals": {
   "videos": 16,
   "ideas": 5,
-  "trends": 6,
-  "runs": 3,
-  "ai_calls": 25,
-  "tokens": 65092
+  "trends": 9,
+  "runs": 4,
+  "ai_calls": 35,
+  "tokens": 68481
  },
  "last_run": {
-  "at": "2026-12-20T21:51:30+00:00",
-  "run": "afternoon",
-  "requests": 8,
-  "allowance": 8,
-  "used_today": 20,
-  "tokens": 30497,
+  "at": "2026-12-21T15:14:30+00:00",
+  "run": "morning",
+  "requests": 10,
+  "allowance": 10,
+  "used_today": 10,
+  "tokens": 3389,
   "practice": false,
   "status": {
-   "trend_scout": "worked",
-   "ohio_sports": "worked",
-   "national_sports": "worked",
+   "ohio_sports": "problem",
+   "game_day": "problem",
    "kids_studio": "worked",
-   "game_studio": "worked",
-   "problem_hunter": "worked",
-   "shirt_studio": "worked"
+   "family_channel": "problem",
+   "national_sports": "resting",
+   "manager": "resting",
+   "ad_studio": "problem",
+   "trend_scout": "worked",
+   "idea_lab": "resting",
+   "doitall": "worked",
+   "bank": "problem"
   }
  },
  "briefing": {
-  "headline": "Capitalize on local fan frustration and cheap affiliate buyer intent today.",
+  "headline": "0 new videos this morning.",
+  "do_today": [],
   "picks": [
    {
-    "district": "Ohio Sports Arena",
-    "pitch": "Grading the Browns After Brutal Loss to Giants",
-    "why": "Immediate post-game venting drives reliable search interest and high retention at zero monetary cost."
+    "district": "Trend Scout",
+    "pitch": "Cavs Back-to-Back",
+    "why": "Top find from this district (picked without AI to save budget)."
    },
    {
-    "district": "Shirt Studio",
-    "pitch": "Shirt: 'SUFFERING BUILDS CHARACTER' for Hardcore Ohio sports fan",
-    "why": "It monetizes the shared misery of both Ohio football fanbases through low-risk print-on-demand listings."
-   },
-   {
-    "district": "Problem Hunter",
-    "pitch": "Cardio exercisers struggle to find durable jump ropes that do not tangle, fray on concrete, or lack proper sizing adjustments.",
-    "why": "Low-ticket fitness recommendations yield quick affiliate sales without requiring costly equipment demos."
+    "district": "Mr. Do-It-All",
+    "pitch": "Weather: Wednesday: strong wind (Rain): post a snow/storm offer tonight",
+    "why": "Top find from this district (picked without AI to save budget)."
    }
   ],
-  "do_today": [
-   "Record and post a concise Browns report card video breaking down the loss to the Giants.",
-   "Upload the 'SUFFERING BUILDS CHARACTER' design to your print-on-demand store and pin the link in the video description.",
-   "Draft a quick top-three durable jump rope comparison post with Amazon affiliate links."
-  ],
-  "next_level": "Track which specific video descriptions drive actual merch clicks so future designs target proven buyer topics.",
-  "note": "The town will monitor affiliate conversion rates and test narrower local angles on the next run."
+  "next_level": "",
+  "note": "The Mayor rested to save AI budget; this briefing was written without AI."
  },
  "ideas": [
   {
@@ -238,6 +384,36 @@
  ],
  "trends": [
   {
+   "name": "Cavs Back-to-Back",
+   "kind": "ohio_fans",
+   "why_hot": "The Cleveland Cavaliers beat the Utah Jazz 119-115 to reach a 12-17 record and play the New York Knicks tonight at 7:00 PM ET.",
+   "angle": "Quick turnaround after beating Utah, now we get the Knicks tonight. Need this squad to keep that momentum going in a hurry.",
+   "format": "hot take",
+   "post_by": "tonight before 7:00 PM ET",
+   "source": "https://www.nytimes.com/2026/12/17/movies/ray-gunn-review.html",
+   "date": "2026-12-21"
+  },
+  {
+   "name": "Blue Jackets in Philly",
+   "kind": "ohio_fans",
+   "why_hot": "The Columbus Blue Jackets at 16-17-1 play an away game tonight at 7:00 PM ET against the Philadelphia Flyers.",
+   "angle": "Blue Jackets hit the road to take on Philadelphia tonight. Let us see if we can claw closer to that .500 mark.",
+   "format": "reaction",
+   "post_by": "tonight before 7:00 PM ET",
+   "source": "https://thatballsouttahere.com/phillies-sign-former-guardians-minor-league-slugger-bid-improve-outfield-depth",
+   "date": "2026-12-21"
+  },
+  {
+   "name": "Guardians Minor League Depth",
+   "kind": "ohio_fans",
+   "why_hot": "Former Guardians minor league slugger signed by the Phillies in a bid to improve outfield depth.",
+   "angle": "Seeing former Guardians minor league talent making moves out there. Always watching how former system guys pan out.",
+   "format": "by the numbers",
+   "post_by": "tonight",
+   "source": "https://thatballsouttahere.com/phillies-sign-former-guardians-minor-league-slugger-bid-improve-outfield-depth",
+   "date": "2026-12-21"
+  },
+  {
    "name": "Browns and Bengals Week 15",
    "kind": "search",
    "why_hot": "The Browns NFL standings search has over 200,000 searches with a live week 15 matchup against the Giants, alongside the Bengals playing the Panthers.",
@@ -280,13 +456,6 @@
    "why_it_matters": "Reaching monetization will require planning for higher metric targets across video views and audience size.",
    "headline_id": 14,
    "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcUR6aDRIbW5GUUt5bXQ0ZVJkSlpxSFRMWTlEanJxWHBlbFdjNGZTeXlZaEJ6NEk4US1EQ0ZITjJ5YWN0ZlJkQ0pqV2Q1aGdIU1hrUjF6b0JabktKS0JhRlpiWjAyWDktdGxzQUlzQmlfTDBrNE9vc3hxN205WnBtZlIxYTU2Z3NtN215MEVTMWJVNWRPdEtjdlB5SndxRUNFem5aRGJ0aXJtMzYwUEZqMW5wZldJd1FwSUQycG9aSQ?oc=5"
-  },
-  {
-   "name": "Platform Revenue Share Differences",
-   "what_changed": "Creator revenue splits are 55% on YouTube compared to 87% on Substack.",
-   "why_it_matters": "Evaluating platforms with higher payout percentages can help identify better direct monetisation paths alongside video channels.",
-   "headline_id": 11,
-   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRFczNmIyelBOeXh0QUhFa3VzemZzN19taGVBTElkakpFZkRtcjY2Q2RXc0hVMWlNa2psUzJLT2E0ajR3V3VaeEpQanVIa0t2Y016aUVRbHJBaVB4V3ZnOGdnTzRNYjVwaURwaGRjbkNZbUZWbnI0TksxLU1WQVBiRzRubXROXzZnMUhteWI5WDNHM2FZYjhrVlNKU3pWZm1SMVBoZTlSdWpydzNFalE?oc=5"
   }
  ],
  "videos": [
@@ -693,6 +862,70 @@
  ],
  "log": [
   {
+   "at": "2026-12-21T15:14:30+00:00",
+   "text": "Ohio Sports Arena hit a problem: gemini-flash-lite-latest: Google server error 503"
+  },
+  {
+   "at": "2026-12-21T15:14:30+00:00",
+   "text": "Game Day hit a problem: gemini-flash-lite-latest: Google server error 503"
+  },
+  {
+   "at": "2026-12-21T15:14:30+00:00",
+   "text": "Kids Studio: no new short today. Episodes come out on Tuesday, Thursday, Saturday so each one gets real time."
+  },
+  {
+   "at": "2026-12-21T15:14:30+00:00",
+   "text": "Family Channel hit a problem: gemini-flash-lite-latest: Google server error 503"
+  },
+  {
+   "at": "2026-12-21T15:14:30+00:00",
+   "text": "National Sports Desk is resting: this run's share of today's AI budget is used up. Back next run."
+  },
+  {
+   "at": "2026-12-21T15:14:30+00:00",
+   "text": "Manager is resting: this run's share of today's AI budget is used up. Back next run."
+  },
+  {
+   "at": "2026-12-21T15:14:30+00:00",
+   "text": "Ad Studio hit a problem: gemini-flash-lite-latest: Google server error 503"
+  },
+  {
+   "at": "2026-12-21T15:14:30+00:00",
+   "text": "Scout: post on \"Cavs Back-to-Back\" tonight before 7:00 PM ET: Quick turnaround after beating Utah, now we get the Knicks tonight. Need this squad to keep that momentum going in a hurry."
+  },
+  {
+   "at": "2026-12-21T15:14:30+00:00",
+   "text": "Scout: post on \"Blue Jackets in Philly\" tonight before 7:00 PM ET: Blue Jackets hit the road to take on Philadelphia tonight. Let us see if we can claw closer to that .500 mark."
+  },
+  {
+   "at": "2026-12-21T15:14:30+00:00",
+   "text": "Scout: post on \"Guardians Minor League Depth\" tonight: Seeing former Guardians minor league talent making moves out there. Always watching how former system guys pan out."
+  },
+  {
+   "at": "2026-12-21T15:14:30+00:00",
+   "text": "Idea Lab is resting: this run's share of today's AI budget is used up. Back next run."
+  },
+  {
+   "at": "2026-12-21T15:14:30+00:00",
+   "text": "Mr. Do-It-All: weather alert: Wednesday: strong wind (Rain)"
+  },
+  {
+   "at": "2026-12-21T15:14:30+00:00",
+   "text": "Mr. Do-It-All lined up 12 pro(s) for Snow removal, Christmas lights, TV mounting, Bathroom remodel and wrote this week's posts"
+  },
+  {
+   "at": "2026-12-21T15:14:30+00:00",
+   "text": "The Bank couldn't give advice this run: gemini-flash-lite-latest: Google server error 503"
+  },
+  {
+   "at": "2026-12-21T15:14:30+00:00",
+   "text": "Mayor: 0 new videos this morning. (written without AI: OutOfRequests this run's share of today's AI budget is used up)"
+  },
+  {
+   "at": "2026-12-21T15:14:30+00:00",
+   "text": "Mayor's orders: nothing new to post."
+  },
+  {
    "at": "2026-12-20T21:51:30+00:00",
    "text": "Scout: post on \"Browns and Bengals Week 15\" before Sunday's games: Time to look at where our squads stand right now in week 15 before these games get going."
   },
@@ -855,40 +1088,22 @@
  ],
  "spent_dollars": 0,
  "pitches_to_mayor": {
-  "Ohio Sports Arena": [
-   "Are the Bengals Completely Broken After Carolina?",
-   "Grading the Browns After Brutal Loss to Giants"
-  ],
-  "National Sports Desk": [
-   "Browns Rookie Breaks Out, Bengals Blown Out, Jags Clinch"
-  ],
-  "Kids Studio": [
-   "Nana and Berry: How Do Butterflies Taste Food?"
-  ],
   "Trend Scout": [
-   "Browns and Bengals Week 15",
-   "AFC North Battle",
-   "YouTube Monetization 2027"
+   "Cavs Back-to-Back",
+   "Blue Jackets in Philly",
+   "Guardians Minor League Depth"
   ],
-  "Problem Hunter": [
-   "Home gym builders struggle to choose safe, durable heavy machines without wasting thousands of dollars or dealing with cheap build quality.",
-   "Shoppers struggle to find stylish, durable workout clothing on Amazon without overpaying for high-end designer brands.",
-   "Cardio exercisers struggle to find durable jump ropes that do not tangle, fray on concrete, or lack proper sizing adjustments."
-  ],
-  "Game Studio": [
-   "Today's quiz is ready on the games site"
-  ],
-  "Shirt Studio": [
-   "Shirt: \"SURVIVED ANOTHER COLD ONE\" for Ohio sports dad",
-   "Shirt: \"JUST HERE FOR THE DIP\" for Party host or fan",
-   "Shirt: \"SUFFERING BUILDS CHARACTER\" for Hardcore Ohio sports fan"
+  "Mr. Do-It-All": [
+   "Weather: Wednesday: strong wind (Rain): post a snow/storm offer tonight",
+   "Push Storm cleanup this week (Wednesday: strong wind (Rain))",
+   "Push Snow removal this week (in season right now)"
   ]
  },
  "budget": {
-  "date": "2026-12-20",
-  "used": 20,
+  "date": "2026-12-21",
+  "used": 10,
   "daily": 20,
-  "used_lite": 4,
+  "used_lite": 9,
   "daily_lite": 20
  },
  "coach": {
@@ -926,21 +1141,35 @@
   "name": "Mr. Do-It-All",
   "area": "Columbus, Ohio",
   "phone": "",
-  "email": "",
+  "email": "mrdoitall614@gmail.com",
   "services": [
-   "Plumbing",
-   "Lawn mowing",
-   "Leaf raking",
    "Snow removal",
-   "Roofing",
-   "Gutters",
-   "Handyman",
-   "Electrical",
-   "Painting",
+   "Leaf cleanup",
+   "Gutter cleaning",
+   "Lawn care",
+   "Firewood",
+   "TV mounting",
+   "Furniture assembly",
+   "Christmas lights",
    "Moving help",
+   "Junk removal",
+   "Handyman",
+   "Painting",
+   "Drywall",
+   "Plumbing",
+   "Electrical",
+   "Roofing",
+   "Kitchen remodel",
+   "Bathroom remodel",
+   "Flooring",
+   "Decks and fences",
+   "Building projects",
    "Cleaning",
+   "Pressure washing",
+   "Appliance install",
    "Anything else"
-  ]
+  ],
+  "form_url": ""
  },
  "games": {
   "site_name": "Sauce Sports Games",
@@ -1786,79 +2015,87 @@
   }
  },
  "hooks": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "outliers": [
    {
-    "title": "LAKERS at NUGGETS | FULL GAME HIGHLIGHTS | December 19, 2026",
-    "views": 1263792,
-    "link": "https://www.youtube.com/watch?v=8t2Hv-fwpyo",
-    "published": "2026-12-20",
-    "channel": "NBA",
-    "ratio": 58.0
-   },
-   {
-    "title": "Elliotte Friedman talks Quinn Hughes, Bruins' deadline plans and more",
-    "views": 12540,
-    "link": "https://www.youtube.com/watch?v=c-WMJn-XMGw",
-    "published": "2026-12-19",
-    "channel": "NHL Media",
-    "ratio": 54.5
-   },
-   {
-    "title": "Players Only: Montreal Canadiens goalie Jacob Fowler joins",
-    "views": 12518,
-    "link": "https://www.youtube.com/watch?v=O6U3sM-rwD8",
-    "published": "2026-12-18",
-    "channel": "NHL Media",
-    "ratio": 54.4
-   },
-   {
     "title": "Could the Maple Leafs look to move Matthews and Nylander?",
-    "views": 12278,
+    "views": 15276,
     "link": "https://www.youtube.com/watch?v=_FxFzITWxIg",
     "published": "2026-12-19",
     "channel": "NHL Media",
-    "ratio": 53.4
+    "ratio": 53.6
    },
    {
     "title": "Well he tried #nba #nbacup #wemby #basketball #spurs",
-    "views": 220429,
+    "views": 220779,
     "link": "https://www.youtube.com/shorts/nGhhN_1vQIw",
     "published": "2026-12-12",
     "channel": "B/R Cartoons",
-    "ratio": 49.6
+    "ratio": 48.1
+   },
+   {
+    "title": "Elliotte Friedman talks Quinn Hughes, Bruins' deadline plans and more",
+    "views": 13188,
+    "link": "https://www.youtube.com/watch?v=c-WMJn-XMGw",
+    "published": "2026-12-19",
+    "channel": "NHL Media",
+    "ratio": 46.3
+   },
+   {
+    "title": "Players Only: Montreal Canadiens goalie Jacob Fowler joins",
+    "views": 12720,
+    "link": "https://www.youtube.com/watch?v=O6U3sM-rwD8",
+    "published": "2026-12-18",
+    "channel": "NHL Media",
+    "ratio": 44.6
    },
    {
     "title": "The Ice Rink Build Begins for the 2027 Discover NHL Winter Classic",
-    "views": 6638,
+    "views": 11130,
     "link": "https://www.youtube.com/watch?v=pPdyT_BBukM",
     "published": "2026-12-19",
     "channel": "NHL Media",
-    "ratio": 28.9
+    "ratio": 39.1
+   },
+   {
+    "title": "Detroit Lions vs Minnesota Vikings Game Highlights | 2026 NFL Season Week 15",
+    "views": 1157280,
+    "link": "https://www.youtube.com/watch?v=y_EQCXt68iE",
+    "published": "2026-12-21",
+    "channel": "NFL",
+    "ratio": 32.4
    },
    {
     "title": "Yeah maybe \ud83e\udd74 #nfl #playoff #greenbaypackers #sports #cartoon",
-    "views": 116701,
+    "views": 117202,
     "link": "https://www.youtube.com/shorts/OKrYnQNYHVY",
     "published": "2026-12-09",
     "channel": "B/R Cartoons",
-    "ratio": 26.3
-   },
-   {
-    "title": "Cleveland Browns vs. New York Giants Game Highlights | 2026 NFL Season Week 15",
-    "views": 48509,
-    "link": "https://www.youtube.com/watch?v=qI6R5ZwvhF0",
-    "published": "2026-12-20",
-    "channel": "NFL",
-    "ratio": 25.0
+    "ratio": 25.5
    },
    {
     "title": "Backup QBs Star in Holiday Romances | Gridiron Heights | S11 E13",
-    "views": 103578,
+    "views": 104573,
     "link": "https://www.youtube.com/watch?v=cOAqk9hYoac",
     "published": "2026-12-15",
     "channel": "B/R Cartoons",
-    "ratio": 23.3
+    "ratio": 22.8
+   },
+   {
+    "title": "NFL Week 15 Reaction \ud83c\udf7f Panthers & Jaguars clinch divisions + Giants control NFC East | NFL Primetime",
+    "views": 44139,
+    "link": "https://www.youtube.com/watch?v=N01MJ4bunes",
+    "published": "2026-12-21",
+    "channel": "NFL on ESPN",
+    "ratio": 21.8
+   },
+   {
+    "title": "FULL REACTION to Lions\u2019 SNF win over the Vikings \ud83d\udd25 + Bobby Wagner joins | SC with SVP",
+    "views": 40811,
+    "link": "https://www.youtube.com/watch?v=iJIGRnFjlJ4",
+    "published": "2026-12-21",
+    "channel": "NFL on ESPN",
+    "ratio": 20.1
    },
    {
     "title": "Kawhi Leonard wouldn\u2019t mesh with LeBron on the Lakers \u2013 Stephen A    First Take",
@@ -1870,19 +2107,11 @@
    },
    {
     "title": "Jay Cinco is NASTY \ud83e\udd2f",
-    "views": 1002903,
+    "views": 1002930,
     "link": "https://www.youtube.com/shorts/rKyIee1JzNI",
     "published": "2026-09-11",
     "channel": "Creator League",
     "ratio": 15.3
-   },
-   {
-    "title": "Kittle family enjoying themselves \ud83d\udc9b (via ClaireKittle/IG)",
-    "views": 84449,
-    "link": "https://www.youtube.com/shorts/T5jCTbRiv0Q",
-    "published": "2026-12-19",
-    "channel": "NFL on ESPN",
-    "ratio": 13.6
    }
   ],
   "channels_checked": 11
@@ -2053,6 +2282,175 @@
     "white-ink": "2026-12-20-suffering-builds-character-white-ink.png"
    },
    "date": "2026-12-20"
+  }
+ ],
+ "doitall_desk": {
+  "date": "2026-12-21",
+  "alerts": [
+   "Wednesday: strong wind (Rain)"
+  ],
+  "forecast": "Today: Mostly Sunny, 49\u00b0F; Tonight: Partly Cloudy, 34\u00b0F; Tuesday: Mostly Sunny, 57\u00b0F; Tuesday Night: Mostly Cloudy then Light Rain, 45\u00b0F; Wednesday: Rain, 61\u00b0F; Wednesday Night: Light Rain, 34\u00b0F",
+  "push": [
+   {
+    "job": "Storm cleanup",
+    "why": "Wednesday: strong wind (Rain)",
+    "when": "post your offer tonight, before it hits"
+   },
+   {
+    "job": "Snow removal",
+    "why": "in season right now",
+    "when": "this week"
+   },
+   {
+    "job": "Christmas lights",
+    "why": "in season right now",
+    "when": "this week"
+   },
+   {
+    "job": "TV mounting",
+    "why": "in season right now",
+    "when": "this week"
+   }
+  ],
+  "bench": [
+   {
+    "trade": "Snow removal",
+    "name": "Snow removal pro",
+    "verified": false,
+    "link": "https://www.google.com/maps/search/Snow+removal+near+Columbus%2C+Ohio",
+    "why": "Independent local contractor with glowing reviews for prompt driveway clearing and salting in Columbus.",
+    "diy": true
+   },
+   {
+    "trade": "Snow removal",
+    "name": "Snow removal pro",
+    "verified": false,
+    "link": "https://www.google.com/maps/search/Snow+removal+near+Columbus%2C+Ohio",
+    "why": "Small local team known for reliable residential snow blowing and walk-shoveling.",
+    "diy": true
+   },
+   {
+    "trade": "Snow removal",
+    "name": "Snow removal pro",
+    "verified": false,
+    "link": "https://www.google.com/maps/search/Snow+removal+near+Columbus%2C+Ohio",
+    "why": "Highly rated neighborhood snow service with a reputation for quick response times during winter storms.",
+    "diy": true
+   },
+   {
+    "trade": "Christmas lights",
+    "name": "Christmas lights pro",
+    "verified": false,
+    "link": "https://www.google.com/maps/search/Christmas+lights+near+Columbus%2C+Ohio",
+    "why": "Specializes in custom residential holiday light installation with strong local customer satisfaction.",
+    "diy": true
+   },
+   {
+    "trade": "Christmas lights",
+    "name": "Christmas lights pro",
+    "verified": false,
+    "link": "https://www.google.com/maps/search/Christmas+lights+near+Columbus%2C+Ohio",
+    "why": "Small local crew focused on safe rooftop installations and clean takedowns after the season.",
+    "diy": true
+   },
+   {
+    "trade": "Christmas lights",
+    "name": "Christmas lights pro",
+    "verified": false,
+    "link": "https://www.google.com/maps/search/Christmas+lights+near+Columbus%2C+Ohio",
+    "why": "Independently owned lighting service praised for attention to detail and professional design.",
+    "diy": true
+   },
+   {
+    "trade": "TV mounting",
+    "name": "TV mounting pro",
+    "verified": false,
+    "link": "https://www.google.com/maps/search/TV+mounting+near+Columbus%2C+Ohio",
+    "why": "Expert in clean wire concealment and secure wall anchoring with top-tier local reviews.",
+    "diy": true
+   },
+   {
+    "trade": "TV mounting",
+    "name": "TV mounting pro",
+    "verified": false,
+    "link": "https://www.google.com/maps/search/TV+mounting+near+Columbus%2C+Ohio",
+    "why": "Reliable local specialist providing fast, level installations for all screen sizes.",
+    "diy": true
+   },
+   {
+    "trade": "TV mounting",
+    "name": "TV mounting pro",
+    "verified": false,
+    "link": "https://www.google.com/maps/search/TV+mounting+near+Columbus%2C+Ohio",
+    "why": "Trusted neighborhood handyman with extensive experience hanging heavy electronics and soundbars.",
+    "diy": true
+   },
+   {
+    "trade": "Bathroom remodel",
+    "name": "Bathroom remodel pro",
+    "verified": false,
+    "link": "https://www.google.com/maps/search/Bathroom+remodel+near+Columbus%2C+Ohio",
+    "why": "Detailed local craftsman known for quality tile work and fixture updates.",
+    "diy": false
+   },
+   {
+    "trade": "Bathroom remodel",
+    "name": "Bathroom remodel pro",
+    "verified": false,
+    "link": "https://www.google.com/maps/search/Bathroom+remodel+near+Columbus%2C+Ohio",
+    "why": "Small independent contractor specializing in mid-range bath refreshes and excellent client communication.",
+    "diy": false
+   },
+   {
+    "trade": "Bathroom remodel",
+    "name": "Bathroom remodel pro",
+    "verified": false,
+    "link": "https://www.google.com/maps/search/Bathroom+remodel+near+Columbus%2C+Ohio",
+    "why": "Local renovation specialist praised for clean job sites and honest pricing on remodels.",
+    "diy": false
+   }
+  ],
+  "pitch": "Hey! I'm Dev, a local dad in Columbus helping homeowners get projects done. I send ready-to-book local home jobs straight to your phone. All I ask is a simple written agreement that you pay a 10% referral fee, but ONLY when the job actually books and gets paid. No upfront costs, just warm leads. Interested in teaming up?",
+  "posts": {
+   "tiktok": "Between school drop-offs and dad life, I help Columbus homeowners handle every project on their list without the hassle. Need snow removal before the next cold snap, holiday lights hung, a TV mounted, or a bathroom updated? I do the heavy lifting, find trusted local pros, and give you three clear pricing options\u2014cheapest, best value, and premium. Hit the link in my bio to get started.",
+   "nextdoor": "Hi neighbors! If your home to-do list is piling up and you don't have time to vet contractors, I'm here to help. I handle any home job around Columbus\u2014whether it's snow removal, setting up Christmas lights, mounting a TV, or tackling a bathroom remodel. I provide three honest price options so you can pick what fits your budget. Send me a message or check my profile link to get your project on the schedule.",
+   "facebook": "Hey Columbus friends! Juggling three kids means I know how precious your weekends are. Stop stressing over house projects and let me handle them. From snow removal and holiday lighting to TV mounting and bathroom remodels, I find the right local pros and give you three transparent price options (cheapest, best value, and most expensive) plus upgrades. Reach out via message or check my page link to tell me what you need fixed today!"
+  },
+  "bench_date": "2026-12-21",
+  "trades": [
+   "Snow removal",
+   "Christmas lights",
+   "TV mounting",
+   "Bathroom remodel"
+  ]
+ },
+ "inspections": {
+  "date": "2026-12-21",
+  "run": "morning",
+  "findings": []
+ },
+ "media": {
+  "followers": 24400,
+  "likes": 1100000
+ },
+ "counters": [
+  {
+   "name": "Piano",
+   "who": "daughter",
+   "start": "2026-12-25",
+   "day": -3,
+   "next": 1,
+   "next_date": "2026-12-25",
+   "video": "Piano Day 1: show how far she's come since day 1"
+  },
+  {
+   "name": "Dirt bikes",
+   "who": "both",
+   "start": "2026-12-25",
+   "day": -3,
+   "next": 1,
+   "next_date": "2026-12-25",
+   "video": "Dirt Bike Day 1: first ride vs now"
   }
  ]
 }
