@@ -196,6 +196,10 @@ def main():
             todays = [{"title": v["title"], "format": v.get("format", ""), "district": v["district"]} for v in videos] + \
                      [{"title": e["title"], "district": "kids_studio"} for e in episodes]
             game_plan = step(key, districts.manager, memory, todays, len(results)) or None
+        elif key == "family_channel":
+            fam = step(key, districts.family_channel, memory)
+            if fam.get("plan"):
+                state["family_plan"] = fam["plan"]
         elif key == "game_day":
             gd = step(key, districts.game_day, memory, cfg.get("_games", []), cfg.get("_record", ""))
             if gd.get("kits"):

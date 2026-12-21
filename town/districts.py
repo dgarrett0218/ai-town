@@ -889,3 +889,55 @@ Reply as {{"games": [{{"ref": "G1",
                           "pick_score": kit["pick"]["score"], "why": kit["pick"]["why"]})
         kits.append(kit)
     return {"kits": kits, "picks": picks}, [f"Game Day: LIVE kit ready for {k['title'] or k['game']}" for k in kits] + [f"Dev's Pick: {p['pick_team']} ({p['pick_score']})" for p in picks]
+
+
+# ---------------------------------------------------------------- Family Channel (Dev's kids' YouTube channel)
+def family_channel(brain, cfg, memory):
+    """Once a week: the plan for the kids' own channel: what to film, how to film it, titles,
+    thumbnails and growth moves. Dev runs the channel; the kids are the stars."""
+    d = cfg["districts"]["family_channel"]
+    today = dt.date.today()
+    last = memory.get("family_plan_date", "")
+    if last and (today - dt.date.fromisoformat(last)).days < 6 and os.environ.get("TOWN_FORCE_FAMILY") != "1":
+        return {}, ["Family Channel: this week's plan is already made."]
+    posts = news.reddit_hot(d.get("reddit_subs", []), per_sub=4, window="week")
+    posts.sort(key=lambda p: (p["score"] or 0), reverse=True)
+    kids = "\n".join(f"- {k['who']}: loves {', '.join(k['loves'])}" for k in d["kids"])
+    done = memory.get("family_done", [])[-40:]
+    prompt = f"""You are {d['agent']}, the producer of Dev's KIDS' family YouTube channel (Dev runs it; his kids are the stars).
+The kids:
+{kids}
+Things they have: {', '.join(d.get('gear', []))}
+Today is {today:%A %B %d, %Y}. Plan around the calendar (holidays, school breaks, seasons, new game updates).
+What's hot this week in their worlds (Reddit, for ideas only):
+{chr(10).join(f"- r/{p['sub']}: {p['title']}" for p in posts[:20]) or "(nothing this week)"}
+Already planned before (don't repeat): {', '.join(done) or 'none yet'}
+
+{d['rules']}
+
+Make THIS WEEK's plan: 3 videos (at least one for each kid) that real kids and parents would click.
+For each: a title kids click (no clickbait lies), the thumbnail idea and 2-4 thumbnail words, what to film as a simple shot list
+Dev can follow with a phone, the opening line the kid says in the first 3 seconds, how long it should be, Short or long video,
+whether to mark it "made for kids", and one safety note if it's needed.
+Also: one series idea that can repeat every week, and 3 growth moves for the channel this week.
+Reply as {{"week_theme": "one line", "videos": [{{"kid": "son | daughter | both", "title": "...", "thumbnail": "the picture idea", "thumb_words": "2-4 words",
+"opening_line": "what the kid says first", "shots": ["shot 1", "shot 2", "..."], "length": "like 8-10 minutes or 45 seconds", "type": "Short | long",
+"made_for_kids": "yes | no, and why in a few words", "safety": "one note, or empty"}}],
+"series": {{"name": "...", "how": "one or two sentences"}}, "growth": ["move 1", "move 2", "move 3"]}}"""
+    out = brain.ask(prompt, HOUSE_RULES, label="Family Channel", practice_answer={"week_theme": "PRACTICE week", "videos": [
+        {"kid": "both", "title": "PRACTICE: Christmas morning surprise", "thumbnail": "Kids' faces seeing the gifts", "thumb_words": "BEST CHRISTMAS?!",
+         "opening_line": "It's Christmas morning!", "shots": ["Practice shot"], "length": "8-10 minutes", "type": "long",
+         "made_for_kids": "no: a family video for everyone", "safety": ""}], "series": {"name": "PRACTICE series", "how": "Practice."}, "growth": ["Practice move"]})
+    vids = []
+    for v in out.get("videos", []):
+        if not isinstance(v, dict) or not _str(v.get("title")):
+            continue
+        vids.append({k: _str(v.get(k)) for k in ("kid", "title", "thumbnail", "thumb_words", "opening_line", "length", "type", "made_for_kids", "safety")}
+                    | {"shots": [_str(x) for x in (v.get("shots") or []) if _str(x)][:10]})
+    ser = out.get("series") if isinstance(out.get("series"), dict) else {}
+    plan = {"date": today.isoformat(), "week_theme": _str(out.get("week_theme")), "videos": vids[:4],
+            "series": {"name": _str(ser.get("name")), "how": _str(ser.get("how"))},
+            "growth": [_str(x) for x in (out.get("growth") or []) if _str(x)][:4]}
+    memory["family_plan_date"] = today.isoformat()
+    memory["family_done"] = (done + [v["title"] for v in vids])[-60:]
+    return {"plan": plan}, [f"Family Channel planned: {v['title']}" for v in vids]

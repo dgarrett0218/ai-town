@@ -366,6 +366,45 @@
       "name": "Game Day",
       "agent": "Coach Sauce",
       "job": "On Ohio game days: a safe LIVE plan for game night and Dev's pick for each game."
+    },
+    "family_channel": {
+      "name": "Family Channel",
+      "agent": "Producer Pop",
+      "job": "Once a week: the plan for the kids' own YouTube channel.",
+      "kids": [
+        {
+          "who": "son",
+          "loves": [
+            "gaming",
+            "Roblox",
+            "Minecraft",
+            "dirt bikes"
+          ]
+        },
+        {
+          "who": "daughter",
+          "loves": [
+            "toys",
+            "gymnastics",
+            "piano (getting one for Christmas 2026, starting from day 1)",
+            "dirt bikes"
+          ]
+        }
+      ],
+      "gear": [
+        "two dirt bikes (Christmas 2026)",
+        "a piano (Christmas 2026)",
+        "a phone camera"
+      ],
+      "rules": "Safety and privacy first: first names only (or nicknames), never the school, street, house number, license plates or anything that shows where they live; location off. Dirt bike videos: helmet and full gear in every shot, an adult nearby, no stunts. Kids have fun first: if they don't want to film, skip it. Gaming: show the game and the kid's reactions; no bad language, no showing other players' usernames up close. Nothing that looks staged to trick people.",
+      "reddit_subs": [
+        "roblox",
+        "Minecraft",
+        "Gymnastics",
+        "piano",
+        "Dirtbikes",
+        "toys"
+      ]
     }
   },
   "creator_name": "Dev (DevGot2MuchSauce)",
@@ -374,6 +413,7 @@
       "ohio_sports",
       "game_day",
       "kids_studio",
+      "family_channel",
       "national_sports",
       "manager",
       "ad_studio",

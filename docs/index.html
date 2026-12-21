@@ -86,6 +86,7 @@ ol.todo li{margin:4px 0}
     <button class="tab" role="tab" data-tab="videos" aria-selected="false">Videos</button>
     <button class="tab" role="tab" data-tab="ideas" aria-selected="false">Ideas</button>
     <button class="tab" role="tab" data-tab="problems" aria-selected="false">Problems</button>
+    <button class="tab" role="tab" data-tab="family" aria-selected="false">Kids' Channel</button>
     <button class="tab" role="tab" data-tab="shirts" aria-selected="false">Shirts</button>
     <button class="tab" role="tab" data-tab="bank" aria-selected="false">Bank</button>
     <button class="tab" role="tab" data-tab="log" aria-selected="false">Log</button>
@@ -189,6 +190,7 @@ function renderBody(){
   if (tab === "problems") b.innerHTML = (list = S.problems || []).length ? '<p class="note">What people are complaining about, and ways to make money fixing it.</p>' + list.map(problemCard).join("") : '<p class="empty">No problems found yet.</p>';
   if (tab === "bank") b.innerHTML = bankCard();
   if (tab === "shirts") b.innerHTML = shirtsHtml();
+  if (tab === "family") b.innerHTML = familyHtml();
   if (tab === "log") b.innerHTML = (S.log || []).map(logRow).join("") || '<p class="empty">Quiet so far.</p>';
 }
 const SHIRT_BASE = `https://github.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1] || "ai-town"}/raw/main/outputs/shirts/`;
@@ -246,6 +248,19 @@ const picksCard = () => {
   return `<div class="card"><h3>🎯 Dev's Picks: <span style="color:var(--gold)">${w}-${done.length - w}</span></h3>
   ${all.slice(-6).reverse().map(p => `<p>${p.result ? (p.result === "W" ? "✅" : "❌") : "⏳"} Picked <b style="color:#fff">${esc(p.pick_team)}</b> ${esc(p.pick_score || "")}${p.final ? ` · final ${esc(p.final)}` : ""}</p>`).join("")}
   <p class="note">Put the record in your bio. "I called it" and "I was wrong" videos write themselves.</p></div>`;
+};
+const familyHtml = () => {
+  const f = S.family_plan;
+  if (!f) return '<p class="empty">The Family Channel plan comes once a week (Monday mornings).</p>';
+  return `<div class="card"><h3 style="color:var(--gold)">👨‍👧‍👦 Kids' channel: this week</h3><p>${esc(f.week_theme || "")}</p>
+  <p class="note">Safety first: first names only, nothing that shows where you live, helmets and gear on every bike shot.</p></div>`
+  + (f.videos || []).map(v => `<div class="card"><h3>${esc(v.title)} <span class="chip">${esc(v.kid)}</span> <span class="chip">${esc(v.type)} · ${esc(v.length)}</span></h3>
+  <p><b style="color:#fff">Thumbnail:</b> ${esc(v.thumbnail)} <span class="chip">${esc(v.thumb_words)}</span></p>
+  <p><b style="color:#fff">First words:</b> "${esc(v.opening_line)}"</p>
+  ${(v.shots || []).length ? `<p><b style="color:#fff">What to film:</b></p><ol class="todo">${v.shots.map(x => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}
+  <p><b style="color:#fff">Made for kids?</b> ${esc(v.made_for_kids)}</p>${v.safety ? `<p><b style="color:#ff8a8a">Safety:</b> ${esc(v.safety)}</p>` : ""}</div>`).join("")
+  + (f.series && f.series.name ? `<div class="card"><h3>Weekly series idea: ${esc(f.series.name)}</h3><p>${esc(f.series.how)}</p></div>` : "")
+  + ((f.growth || []).length ? `<div class="card"><h3>Grow the channel this week</h3><ol class="todo">${f.growth.map(x => `<li>${esc(x)}</li>`).join("")}</ol></div>` : "");
 };
 const planCard = () => {
   const g = S.game_plan; if (!g) return "";
