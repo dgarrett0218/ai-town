@@ -100,13 +100,14 @@ def main():
     brain.notes = {LABEL_OF.get(k, k): v for k, v in (state.get("memory", {}).get("mayor_notes") or {}).items() if isinstance(v, dict)}
 
     # ------------------------------------------------------------ the Coach (his weekly check-in feeds real numbers in)
+    early_log = []
     if not practice:
         try:
             from . import checkin
             ci_lines, _ = checkin.collect(memory, RESULTS, today)
-            log.extend(ci_lines)
+            early_log.extend(ci_lines)
         except Exception as e:
-            log.append(f"Coach Sauce couldn't read the check-in: {str(e)[:80]}")
+            early_log.append(f"Coach Sauce couldn't read the check-in: {type(e).__name__} {str(e)[:80]}")
     results = coach.load_results(RESULTS)
     analysis = coach.analyse(results, state.get("videos", []) + state.get("archive", []))
     cfg["_lessons"] = coach.lessons_text(analysis)
@@ -149,7 +150,7 @@ def main():
     run_dir.mkdir(parents=True, exist_ok=True)
     (OUT / "videos").mkdir(parents=True, exist_ok=True)
 
-    log, status = list(graded_lines), {}
+    log, status = list(graded_lines) + early_log, {}
     trends, ideas, problems, pitches, videos, episodes = [], [], [], [], [], []
     idea_board = None
     bank_advice = money = None
