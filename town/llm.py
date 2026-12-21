@@ -103,7 +103,7 @@ class Brain:
 
         last_error = "no models configured"
         for model in models:
-            for attempt in range(2):
+            for attempt in range(3):
                 wait = self.gap - (time.time() - self._last)
                 if wait > 0:
                     time.sleep(wait)
@@ -128,9 +128,16 @@ class Brain:
                         time.sleep(60)
                         continue
                     break  # daily limit for this model: try the next model
-                if r.status_code >= 500:
+                if r.status_code >= 500 or r.status_code == 404:
+                    # Google was busy (or the model name is gone): that request didn't count, so give it back to the budget
+                    if lite:
+                        self.lite_requests -= 1
+                    else:
+                        self.requests -= 1
                     last_error = f"{model}: Google server error {r.status_code}"
-                    time.sleep(20)
+                    if r.status_code == 404:
+                        break
+                    time.sleep(20 * (attempt + 1))
                     continue
                 if r.status_code != 200:
                     last_error = f"{model}: {r.status_code} {r.text[:200]}"
