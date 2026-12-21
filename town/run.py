@@ -96,6 +96,8 @@ def main():
     mayor_reserve = min(2 if top else 1, max(0, brain.allowance - 1))   # the Mayor always gets the last word (2 if trying the top model)
     brain.allowance -= mayor_reserve
     print(f"{run_name.title()} run. AI budget today: {b['daily_ai_requests']}, used before this run: {used_before}, this run may use: {allowance}.")
+    LABEL_OF = {"Merch Studio": "Shirt Studio", "Kids Studio": "Kids", "Town Hall": "Mayor"}
+    brain.notes = {LABEL_OF.get(k, k): v for k, v in (state.get("memory", {}).get("mayor_notes") or {}).items() if isinstance(v, dict)}
 
     # ------------------------------------------------------------ the Coach
     results = coach.load_results(RESULTS)
@@ -163,7 +165,12 @@ def main():
             status[key] = "problem"
         return {}
 
-    order = cfg["schedule"]["afternoon" if afternoon else "morning"]
+    order = list(cfg["schedule"]["afternoon" if afternoon else "morning"])
+    EARNS = {"Merch": "shirt_studio", "Nia / affiliate": "problem_hunter", "Business deals": "ad_studio", "Mr. Do-It-All": "doitall", "Games": "game_studio"}
+    first = [EARNS[r] for r in memory.get("money_rank", []) if EARNS.get(r) in order]   # independent units only: safe to move up
+    if first:
+        order = first + [k for k in order if k not in first]
+        log.append("Follow the money: " + ", ".join(cfg["districts"][k]["name"] for k in first) + " ran first (they're earning).")
     for key in order:
         if key == "mayor":
             continue
@@ -247,6 +254,21 @@ def main():
             except Exception as e:
                 log.append(f"The Bank couldn't give advice this run: {str(e)[:80]}")
                 status["bank"] = "problem"
+
+    # ------------------------------------------------------------ the Mayor's inspector checks everybody's work first
+    from . import inspector
+    findings = inspector.inspect(videos, episodes, problems, pitches, merch_ideas + shirts, state.get("family_plan"), state.get("live_kits"),
+                                 past_titles=memory.get("covered_titles", [])[-60:])
+    bad = inspector.pulled(findings)
+    if bad:
+        bad_items = {i for _, i in bad}
+        videos = [v for v in videos if str(v.get("title"))[:80] not in bad_items]
+        episodes = [e for e in episodes if str(e.get("title"))[:80] not in bad_items]
+        problems = [p for p in problems if str(p.get("problem") or p.get("bad"))[:80] not in bad_items]
+        merch_ideas = [m for m in merch_ideas if str(m.get("design_text"))[:80] not in bad_items]
+        shirts = [m for m in shirts if str(m.get("design_text"))[:80] not in bad_items]
+        log.append(f"Mayor's inspector pulled {len(bad)} item(s) that broke your rules: " + "; ".join(f"{f['district']}: {f['problem']}" for f in findings if f["severity"] == "hard")[:300])
+    state["inspections"] = {"date": today, "run": run_name, "findings": findings[:30]}
 
     # ------------------------------------------------------------ render
     made = []
@@ -351,6 +373,8 @@ def main():
         return [str(i.get(key)) for i in items[:n] if i.get(key)]
     D = cfg["districts"]
     money_book_rank = [x["label"] for x in (money or {}).get("streams", []) if x["month"] > 0] if money else []
+    if money:
+        memory["money_rank"] = money_book_rank
     to_mayor = {
         D["ohio_sports"]["name"]: [m["title"] for m in made if m["district"] == "ohio_sports"][:3],
         D["national_sports"]["name"]: [m["title"] for m in made if m["district"] == "national_sports"][:3],
@@ -370,18 +394,46 @@ def main():
             [f"Merch idea: \"{x['design_text']}\" {x['item']} ({x['line']})" for x in sorted(merch_ideas, key=lambda m: -m['score'])[:3]],
     }
     to_mayor = {k: v for k, v in to_mayor.items() if v}
+
+    def work_digest():
+        """What each unit actually made this run, so the Mayor can check the work itself (not just the pitch)."""
+        w = {}
+        for v in videos:
+            if v.get("district") in ("ohio_sports", "national_sports"):
+                w.setdefault(D[v["district"]]["name"], []).append(f"{v['title']} | starts: {str(v.get('film_script') or v.get('script') or '')[:160]}")
+        for e in episodes:
+            w.setdefault(D["kids_studio"]["name"], []).append(f"{e.get('title')} | {str(e.get('script') or '')[:120]}")
+        for p in problems:
+            w.setdefault(D["problem_hunter"]["name"], []).append(f"don't buy {p.get('bad')} -> buy {p.get('better')} | hook: {p.get('hook')}")
+        for p in pitches:
+            w.setdefault(D["ad_studio"]["name"], []).append(f"{p.get('business')} ({p.get('type')}): {p.get('product')} | message: {str(p.get('message'))[:140]}")
+        for m in merch_ideas[:4]:
+            w.setdefault(D["shirt_studio"]["name"], []).append(f"\"{m['design_text']}\" {m['item']} ({m['line']}, proof: {len(m.get('proof', []))} posts)")
+        for t in trends[:3]:
+            w.setdefault(D["trend_scout"]["name"], []).append(f"{t.get('name')}: {t.get('angle')}")
+        for i in ideas[:3]:
+            w.setdefault(D["idea_lab"]["name"], []).append(f"{i.get('name')}: {str(i.get('steps') or '')[:120]}")
+        return "\n".join(f"{k}:\n" + "\n".join(f"  - {x}" for x in v[:3]) for k, v in w.items())[:3500]
     state["pitches_to_mayor"] = to_mayor
     try:
         brain.allowance += mayor_reserve
         mayor_reserve = 0
-        briefing, lines = districts.mayor(brain, cfg, report, to_mayor)
+        briefing, lines = districts.mayor(brain, cfg, report, to_mayor, work_digest(), findings, memory)
         log.extend(lines)
     except Exception as e:
         first = [(k, v[0]) for k, v in to_mayor.items()][:3]
         briefing = {"headline": f"{len(made)} new videos this {run_name}.", "do_today": [],
                     "picks": [{"district": k, "pitch": p, "why": "Top find from this district (picked without AI to save budget)."} for k, p in first], "next_level": "",
                     "note": "The Mayor rested to save AI budget; this briefing was written without AI."}
-        log.append(f"Mayor: {briefing['headline']} (written without AI to save budget)")
+        log.append(f"Mayor: {briefing['headline']} (written without AI: {type(e).__name__} {str(e)[:80]})")
+
+    # the Mayor's orders go to Dev's phone (GitHub app); yesterday's checked boxes teach the Mayor what Dev actually does
+    if not practice:
+        try:
+            from . import orders
+            log.append(orders.post(briefing, run_name, today, memory, cfg["districts"]["mayor"].get("dev_minutes_per_day", 120)))
+        except Exception as e:
+            log.append(f"Mayor's orders couldn't reach the GitHub app: {str(e)[:80]}")
 
     # ------------------------------------------------------------ memory & state
     sports_made = [v for v in videos if v["district"] in ("ohio_sports", "national_sports") and any(m["title"] == v["title"] for m in made)]

@@ -40,6 +40,7 @@ class Brain:
         self.top_failed = False
         self.skills = {}          # label prefix -> skill text (town/skills/*.md)
         self.voice = ""           # Dev's voice, added for jobs that write for an audience
+        self.notes = {}           # label prefix -> the Mayor's fix for that unit (from his last grade)
         self.voice_labels = ()
         self.practice = practice or not key
         self.models = list(models)
@@ -59,6 +60,9 @@ class Brain:
             extra.append(self.skills[best])
         if self.voice and any(label.startswith(v) for v in self.voice_labels):
             extra.append(self.voice)
+        note = max((k for k in self.notes if label.startswith(k)), key=len, default=None)
+        if note:
+            extra.append(f"THE MAYOR SENT YOUR LAST WORK BACK (grade {self.notes[note]['grade']}). Fix this now: {self.notes[note]['note']}")
         return "\n\n".join([system] + extra) if extra else system
 
     def left(self):

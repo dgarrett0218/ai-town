@@ -398,7 +398,9 @@
     },
     "mayor": {
       "name": "Town Hall",
-      "agent": "Mayor"
+      "agent": "Mayor",
+      "dev_minutes_per_day": 120,
+      "explain": "The Mayor is Dev. He checks every unit's work (an inspector pulls anything that breaks Dev's rules), grades each unit A-F and sends weak work back with a fix that unit reads next run, ranks every pitch by money per minute of Dev's time, and posts Dev's orders to the GitHub app every morning (check them off there). Sundays: week review. Units that earn run first."
     },
     "shirt_studio": {
       "name": "Merch Studio",

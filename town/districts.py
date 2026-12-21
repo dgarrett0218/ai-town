@@ -957,38 +957,101 @@ Reply ONLY with JSON: {{"bench": [{{"trade": "...", "name": "business name", "li
 
 
 # --------------------------------------------------------------------- Mayor
-def mayor(brain, cfg, report, pitches):
-    """Every district hands the Mayor its best 3. He walks the town and picks what matters most today."""
+DEV_RULES = """Dev's rules (you are Dev: decide exactly the way he would):
+- Everything is about making money. Brutally honest, no hype. If something won't make money, say so.
+- $0 budget until the town earns: free first, spend only what the Bank says is safe.
+- Never show or stream game broadcast footage (Dev already got a TikTok warning for it).
+- Kids: first names only, no school, street, house or plates, helmets on bikes, nothing posted until Dev says it's perfect.
+- Nia never claims she used a product; captions carry #ad / AI host. Merch never uses team names, logos, players or schools.
+- No customer names, phones or addresses in public. No scraping or auto-posting to Facebook, Discord, Craigslist or Nextdoor.
+- Dev is a dad of 3 with limited time: the best order is the one that makes the most money per minute of HIS time, soonest."""
+
+
+def mayor(brain, cfg, report, pitches, work="", findings=None, memory=None):
+    """The Mayor is Dev. He checks everybody's work, grades every unit, sends back what's weak (the note reaches that unit's
+    next run), ranks every pitch by money per minute of Dev's time, and writes Dev's orders for today."""
+    m = cfg["districts"]["mayor"]
+    memory = memory if memory is not None else {}
+    minutes = int(m.get("dev_minutes_per_day", 120))
     lines = []
     for district, items in pitches.items():
         if items:
             lines.append(f"{district}:\n" + "\n".join(f"  - {x}" for x in items[:3]))
     board = "\n".join(lines) or "(no district had anything this run)"
-    prompt = f"""You are the Mayor of AI Town. Each district did only its own job and pitched you its best 3 finds:
-{board}
+    hist = memory.get("orders_history", [])[-40:]
+    done = [h["task"] for h in hist if h.get("done")][-8:]
+    skipped = [h["task"] for h in hist if h.get("done") is False][-8:]
+    issues = "\n".join(f"- [{f['severity']}] {f['district']}: {f['problem']} ({f['item']})" for f in (findings or [])[:15]) or "none"
+    sunday = dt.date.today().weekday() == 6
+    prompt = f"""You are the Mayor of AI Town, and the Mayor IS Dev: you run the town for him and check everybody's work the way he would.
+{DEV_RULES}
 
+1) CHECK EVERYBODY'S WORK. What each unit actually made this run:
+{work or '(nothing made this run)'}
+The inspector already pulled anything that broke a hard rule:
+{issues}
+Grade every unit that made something (A = would make money as-is, C = needs work, F = useless or risky). For anything below A, give ONE specific fix
+that unit must do next run (the note goes straight to that unit).
+
+2) PICK. Each unit's best 3 pitches:
+{board}
+Score every pitch: money (realistic $ in the next 30 days), minutes of Dev's time, days until money comes in, confidence 1-10.
+Pick the 3 with the most money per minute of Dev's time, soonest. Free quick wins beat big long shots unless the big one is clearly worth it.
+
+3) DEV'S ORDERS for today: up to 4 tasks that fit in {minutes} minutes total, most important first, each with minutes.
+Dev did these recently: {'; '.join(done) or 'no record yet'}. He skipped these: {'; '.join(skipped) or 'none'}.
+Don't keep pushing what he skips unless it's the money-maker; then say why in one line.
+Where money is coming from (most first): {', '.join(memory.get('money_rank', [])) or 'nothing logged yet'}.
 Run facts: {report}
-What the creator's real results say: {_lessons(cfg)}
-The whole point of the town is to make the creator money. Pick the 3 pitches that matter most today, ranked,
-judging by how likely they are to make money soon and how little they cost. Be honest; don't hype.
-Reply as {{"headline": "one line", "picks": [{{"district": "district name", "pitch": "the pitch, short", "why": "one sentence on why it wins"}}],
-"do_today": ["up to 3 specific things the creator should do today"],
-"next_level": "one concrete way to beat the best result so far next time", "note": "one sentence on what the town will try next"}}"""
-    out = brain.ask(prompt, HOUSE_RULES, label="Mayor", practice_answer={
-        "headline": "Practice run finished: every district works.",
-        "picks": [{"district": "Ohio Sports", "pitch": "PRACTICE: the first Ohio sports video", "why": "Sports videos are your proven lane."}],
-        "do_today": ["Post the first Ohio sports video from Releases.", "Film one 60+ second video talking to the camera.", "Check Problem Hunter's top complaint."],
-        "next_level": "Post your first videos and record their views in results.csv so the town can learn what works.",
-        "note": "On a real run, the Mayor picks the best 3 finds from all the districts.",
-    })
+What Dev's real results say: {_lessons(cfg)}
+{"4) It's Sunday: also write the week review: what worked, what to cut, what to double down on next week." if sunday else ""}
+Reply as {{"headline": "one honest line",
+"grades": [{{"district": "unit name", "grade": "A|B|C|D|F", "fix": "one specific fix for next run, or empty for A"}}],
+"picks": [{{"district": "unit name", "pitch": "short", "money": "$ estimate", "minutes": number, "days_to_cash": number, "confidence": number, "why": "one sentence"}}],
+"orders": [{{"task": "exactly what to do", "minutes": number, "why": "how it makes money"}}],
+"next_level": "one concrete way to beat the best result so far", "note": "one sentence on what the town tries next",
+"week_review": {"{"}"worked": "...", "cut": "...", "double_down": "..."{"}"} or null}}"""
+    practice = {"headline": "Practice run finished: every district works.",
+                "grades": [{"district": "Ohio Sports Arena", "grade": "B", "fix": "PRACTICE: open with the score in the first line."}],
+                "picks": [{"district": "Ohio Sports", "pitch": "PRACTICE: the first Ohio sports video", "money": "$0-20", "minutes": 20, "days_to_cash": 30, "confidence": 5, "why": "Sports videos are your proven lane."}],
+                "orders": [{"task": "Film today's Ohio video from Film This", "minutes": 20, "why": "Views are the base of everything."},
+                           {"task": "Make your Printify account", "minutes": 10, "why": "Unlocks merch sales."}],
+                "next_level": "Post your first videos and record their views in results.csv so the town can learn what works.",
+                "note": "On a real run, the Mayor checks every unit's work and picks the best 3.", "week_review": None}
+    out = brain.ask(prompt, HOUSE_RULES, label="Mayor", practice_answer=practice)
+
+    def num(v, default=0):
+        try:
+            return float(v)
+        except (TypeError, ValueError):
+            return default
     picks = []
     for p in (out.get("picks") or [])[:3]:
         if isinstance(p, dict) and _str(p.get("pitch")):
-            picks.append({"district": _str(p.get("district")), "pitch": _str(p.get("pitch")), "why": _str(p.get("why"))})
-    clean = {"headline": _str(out.get("headline"), "Run finished."), "picks": picks,
-             "do_today": [x for x in (out.get("do_today") or []) if isinstance(x, str)][:3],
-             "next_level": _str(out.get("next_level")), "note": _str(out.get("note"))}
-    return clean, [f"Mayor: {clean['headline']}"] + [f"Mayor's pick #{i + 1} ({p['district']}): {p['pitch']}" for i, p in enumerate(picks)]
+            picks.append({"district": _str(p.get("district")), "pitch": _str(p.get("pitch")), "why": _str(p.get("why")), "money": _str(p.get("money")),
+                          "minutes": int(num(p.get("minutes"))), "days_to_cash": int(num(p.get("days_to_cash"))), "confidence": int(num(p.get("confidence")))})
+    orders, total = [], 0
+    for o in out.get("orders") or []:
+        if isinstance(o, dict) and _str(o.get("task")):
+            mins = max(1, int(num(o.get("minutes"), 15)))
+            if total + mins > minutes and orders:
+                break
+            total += mins
+            orders.append({"task": _str(o.get("task")), "minutes": mins, "why": _str(o.get("why"))})
+    grades = [{"district": _str(g.get("district")), "grade": _str(g.get("grade")).upper()[:1] or "?", "fix": _str(g.get("fix"))}
+              for g in (out.get("grades") or []) if isinstance(g, dict) and _str(g.get("district"))]
+    notes = memory.setdefault("mayor_notes", {})          # each unit reads its note on its next run
+    for g in grades:
+        if g["fix"] and g["grade"] != "A":
+            notes[g["district"]] = {"note": g["fix"], "grade": g["grade"], "date": dt.date.today().isoformat()}
+        elif g["grade"] == "A":
+            notes.pop(g["district"], None)
+    wr = out.get("week_review") if isinstance(out.get("week_review"), dict) else None
+    clean = {"headline": _str(out.get("headline"), "Run finished."), "picks": picks, "grades": grades, "orders": orders,
+             "do_today": [o["task"] for o in orders][:4], "minutes": total, "next_level": _str(out.get("next_level")), "note": _str(out.get("note")),
+             "week_review": {k: _str(wr.get(k)) for k in ("worked", "cut", "double_down")} if wr else None}
+    return clean, ([f"Mayor: {clean['headline']}"] + [f"Mayor graded {g['district']}: {g['grade']}" + (f" (fix: {g['fix']})" if g["fix"] else "") for g in grades]
+                   + [f"Mayor's pick #{i + 1} ({p['district']}): {p['pitch']}" for i, p in enumerate(picks)])
 
 
 # ---------------------------------------------------------------- Shirt Studio

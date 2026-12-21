@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: ai-town
@@ -41,6 +42,7 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           BANK_TOKEN: ${{ secrets.BANK_TOKEN }}
           BANK_KEY: ${{ secrets.BANK_KEY }}
+          GH_TOKEN: ${{ github.token }}
           TOWN_TAG: day-${{ github.run_number }}
         run: python -m town.run
 
