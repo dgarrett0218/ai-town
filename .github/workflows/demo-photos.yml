@@ -19,13 +19,21 @@ jobs:
                    "sub": "italian sub sandwich", "salad": "italian salad", "bread": "garlic bread", "dining": "restaurant interior cozy",
                    "dessert": "cannoli", "chef": "pizza dough chef"}
           out = {}
+          UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"}
+          get = lambda url: urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60)
           for name, q in wants.items():
               u = "https://pixabay.com/api/?" + urllib.parse.urlencode({"key": key, "q": q, "image_type": "photo", "orientation": "horizontal", "safesearch": "true", "per_page": 5, "editors_choice": "false"})
-              hits = json.load(urllib.request.urlopen(u)).get("hits", [])
+              try:
+                  hits = json.load(get(u)).get("hits", [])
+              except Exception as e:
+                  print(name, "search failed", e); continue
               if not hits:
                   continue
               h = hits[0]
-              urllib.request.urlretrieve(h["largeImageURL"], f"docs/sites/demo/img/{name}.jpg")
+              try:
+                  open(f"docs/sites/demo/img/{name}.jpg", "wb").write(get(h["largeImageURL"]).read())
+              except Exception as e:
+                  print(name, "download failed", e); continue
               out[name] = {"by": h.get("user"), "page": h.get("pageURL")}
           json.dump(out, open("docs/sites/demo/img/credits.json", "w"), indent=1)
           print(out)
