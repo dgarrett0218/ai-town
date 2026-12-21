@@ -792,39 +792,69 @@ Reply as {{"tough_love": "one punchy line to get him moving",
 
 
 # ----------------------------------------------------------------------- Bank
-def bank(brain, cfg, report, log):
+def bank(brain, cfg, report, log, money=None, memory=None):
+    """The Bank's job: find the ONE purchase that makes Dev the most money next, and say when it's worth it.
+    Daily numbers need no AI (town/bank.py). Once a week it checks current prices with Google Search and re-ranks the buys."""
+    from .llm import ask_grounded
     d = cfg["districts"]["bank"]
+    memory = memory if memory is not None else {}
+    today = dt.date.today()
+    last = memory.get("bank_checked")
+    weekly = not last or (today - dt.date.fromisoformat(last)).days >= 7 or today.weekday() == d.get("report_weekday", 6)
+    if not weekly and memory.get("bank_advice"):
+        return dict(memory["bank_advice"], fresh=False), ["Goldie at the Bank: no new price check today (weekly on Sundays)."]
+    m = money or {}
+    if m:
+        by_stream = ", ".join(f"{x['label']} ${x['month']:g}" for x in m.get("streams", [])) or "nothing yet"
+        money_text = (f"Earned so far: ${m['earned']:g} (this month ${m['month']:g}); spent on upgrades: ${m['spent']:g}; "
+                      f"spending limit right now (30% of earnings minus what's spent): ${m['budget']:g}. Money by stream this month: {by_stream}.")
+    else:
+        money_text = "Money tracker not set up yet: assume $0 earned."
+    units = "; ".join(f"{k}: {v}" for k, v in d.get("units", {}).items())
+    prompt = f"""You are {d['agent']}, who runs the Bank of AI Town for Dev (Ohio sports TikTok, 24K followers, $0 budget until the town earns).
+Your ONE job: find the purchases that will make Dev the MOST money next, ranked by return on the money, and say exactly when each is worth buying.
+{money_text}
+Rules: {d['spend_rule']}
+What each unit does and what's holding it back: {units}
+This run: {report}
+Recent activity: {log[-12:]}
+What Dev's real results say: {_lessons(cfg)}
+Ideas to consider (not the only ones): {json.dumps(d['catalog'])}
+Use Google Search to check each item's CURRENT price (and free plan, if any). Only rank something if you can tie it to a unit above and a way it brings in money.
+Reply ONLY with JSON: {{"best_buy": {{"item": "...", "cost": "current price, as found", "cost_usd": number per month or one time,
+  "unit": "which unit it upgrades", "makes_money_how": "the specific way it earns", "payback": "rough sales/views needed to pay it back",
+  "buy_when": "the exact moment it's worth buying", "free_first": "the free way to test the idea before paying, or empty"}},
+"ranked": [up to 4 more in the same shape], "free_now": ["up to 3 free upgrades to do this week"],
+"verdict": "one sentence: buy now or wait, and why"}}"""
+    practice = {"best_buy": {"item": "PRACTICE: HeyGen Creator", "cost": "check current price", "cost_usd": 29, "unit": "Nia (Don't Buy That, Buy This)",
+                             "makes_money_how": "Nia videos with a real-looking host earn affiliate commissions", "payback": "about 15 affiliate sales a month",
+                             "buy_when": "after 3 free test videos get good views", "free_first": "use the free plan's watermarked videos"},
+                "ranked": [], "free_now": ["Make your Printify account", "Make your CrazyGames account"], "verdict": "Practice: keep testing for free first."}
+    from .llm import OutOfRequests
     try:
-        earned = float(d.get("earned_so_far", 0) or 0)
-    except (TypeError, ValueError):
-        earned = 0.0
-    budget = round(earned * 0.3, 2)
-    prompt = f"""You are {d['agent']}, who runs the town Bank. Your job: tell the creator which upgrades are worth paying for
-to get what he wants (more money, better videos, more views), and in what order.
-Money earned so far: ${earned:g}. Spending limit right now: ${budget:g}.
-Rule: {d['spend_rule']}
-Upgrade catalog (approximate prices, they change): {d['catalog']}
-What happened in the town this run: {report}
-Recent activity: {log[-15:]}
-What the creator's real results say: {_lessons(cfg)}
-
-Look for real bottlenecks: districts that were 'resting' (out of AI budget), placeholder footage (no Pixabay or Pexels key),
-videos that can't be monetized, things the creator keeps doing by hand. Be honest and frugal; never invent prices beyond the catalog,
-and say "check the current price". Don't suggest anything that isn't clearly worth it.
-Reply as {{"free_now": ["up to 3 free upgrades to do right now"],
-"buy_first": [{{"item": "...", "cost": "...", "why": "the specific problem it solves in this town", "pays_off_when": "what has to be true for it to be worth it"}}],
-"verdict": "one sentence: spend now or keep saving, and why"}}"""
-    out = brain.ask(prompt, HOUSE_RULES, label="Bank", practice_answer={
-        "free_now": ["Add your free Pixabay key so videos get real background footage.", "Record one voiceover yourself to test how it feels.", "Add YouTube Audio Library music to the AI Editor's music folder."],
-        "buy_first": [
-            {"item": "Gemini API paid tier", "cost": "pay per use (check the current price)", "why": "If districts keep resting from the free limit, this keeps the town making videos.", "pays_off_when": "The town hits the free limit most days."},
-            {"item": "Suno Pro", "cost": "about $10/month (check the current price)", "why": "Lets Nana and Berry have songs you're allowed to monetize.", "pays_off_when": "The kids channel is getting steady views."}],
-        "verdict": "Keep saving: you've earned $0 so far, so stick with the free upgrades."})
-    clean = {"free_now": [x for x in (out.get("free_now") or []) if isinstance(x, str)][:3],
-             "buy_first": [x for x in (out.get("buy_first") or []) if isinstance(x, dict) and _str(x.get("item"))][:4],
-             "verdict": _str(out.get("verdict"), "No verdict this run."), "earned": earned, "budget": budget}
-    first = clean["buy_first"][0]["item"] if clean["buy_first"] else "nothing yet"
-    return clean, [f"Goldie at the Bank: {clean['verdict']}", f"Goldie's first buy once money comes in: {first}"]
+        out, pairs, _ = ask_grounded(brain, prompt, HOUSE_RULES, label="Bank")
+    except OutOfRequests:
+        out, pairs = None, []                       # main budget used up: the lite brain does it without the price search
+    if not out:
+        out = brain.ask(prompt.replace("Use Google Search to check each item's CURRENT price", "Use your best knowledge of prices and say 'check the current price'"),
+                        HOUSE_RULES, label="Bank", practice_answer=practice)
+    def clean(b):
+        if not isinstance(b, dict) or not _str(b.get("item")):
+            return None
+        c = {k: _str(b.get(k)) for k in ("item", "cost", "unit", "makes_money_how", "payback", "buy_when", "free_first")}
+        try:
+            c["cost_usd"] = round(float(b.get("cost_usd")), 2)
+        except (TypeError, ValueError):
+            c["cost_usd"] = None
+        return c
+    best = clean(out.get("best_buy"))
+    ranked = [x for x in (clean(r) for r in (out.get("ranked") or [])) if x][:4]
+    advice = {"best_buy": best, "ranked": ranked, "free_now": [x for x in (out.get("free_now") or []) if isinstance(x, str)][:3],
+              "verdict": _str(out.get("verdict"), "No verdict this week."), "checked": today.isoformat(),
+              "sources": [{"url": u, "site": t} for u, t in pairs[:6]]}
+    memory["bank_checked"] = today.isoformat()
+    memory["bank_advice"] = {k: v for k, v in advice.items() if k != "verdict"}   # the verdict can mention money: it stays locked
+    return dict(advice, fresh=True), [f"Goldie at the Bank {'checked current prices' if pairs else 'ranked the buys (no price search this time)'}: best next buy is {best['item'] if best else 'nothing yet'}"]
 
 
 # --------------------------------------------------------------------- Mayor

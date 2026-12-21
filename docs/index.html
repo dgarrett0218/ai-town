@@ -138,7 +138,7 @@ function renderHud(){
   const t = S.totals || {};
   $("sVideos").textContent = t.videos || 0;
   $("sIdeas").textContent = (S.ideas || []).length;
-  $("sEarned").textContent = "$" + (S.bank?.earned || 0);
+  $("sEarned").textContent = MONEY?.money ? "$" + Math.round(MONEY.money.earned) : (S.bank?.locked ? "🔒" : "$0");
   $("sSpent").textContent = "$" + (S.spent_dollars || 0);
   $("headline").textContent = S.briefing?.headline || "No runs yet. Press Run workflow on GitHub.";
   const m = $("mode");
@@ -370,14 +370,59 @@ const gamesCard = () => {
   ${ng.chat ? `<p><b style="color:#fff">Chat:</b> ${esc(ng.chat)}</p>` : ""}<p><b style="color:#fff">TikTok clip:</b> ${esc(ng.tiktok_clip)}</p>${ng.proof ? `<p><b style="color:#fff">Proof:</b> ${esc(ng.proof)}</p>` : ""}
   <p class="note">Tell Claude "build ${esc(ng.name)}" to make it.</p></div>` : ""}`;
 };
+// ---------------------------------------------------------------- Bank (money is locked; unlocked only in Dev's browser)
+let MONEY = null;
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function unlockBank(pass, quiet) {
+  try {
+    const r = await fetch("bank.enc.json?" + Date.now()); if (!r.ok) throw new Error("none");
+    const box = await r.json(), enc = new TextEncoder();
+    const base = await crypto.subtle.importKey("raw", enc.encode(pass), "PBKDF2", false, ["deriveKey"]);
+    const key = await crypto.subtle.deriveKey({ name: "PBKDF2", hash: "SHA-256", salt: b64(box.salt), iterations: box.iter }, base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+    const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(box.iv) }, key, b64(box.data));
+    MONEY = JSON.parse(new TextDecoder().decode(plain));
+    try { localStorage.setItem("bank_pass", pass); } catch (e) {}
+    $("sEarned").textContent = "$" + Math.round(MONEY.money?.earned || 0);
+    return true;
+  } catch (e) { if (!quiet) alert("That passphrase didn't unlock it (or the Bank hasn't saved anything yet)."); return false; }
+}
+(async () => { let p = null; try { p = localStorage.getItem("bank_pass"); } catch (e) {} if (p) { await unlockBank(p, true); if (tab === "bank" || focus === "bank") renderBody(); } })();
+const money$ = n => "$" + Number(n || 0).toLocaleString(undefined, { maximumFractionDigits: 2 });
+const buyCard = (x, top) => x ? `<div class="card"${top ? ' style="border:2px solid var(--gold)"' : ""}>${top ? '<span class="chip" style="background:var(--gold);color:#111">BEST NEXT BUY</span>' : ""}
+  <h3>${esc(x.item)}</h3><div class="row"><span class="chip">${esc(x.cost)}</span><span class="chip">${esc(x.unit)}</span>
+  ${MONEY?.money && x.cost_usd != null ? `<span class="chip" style="background:${MONEY.money.budget >= x.cost_usd ? "#2fd16b" : "#ffffff22"};color:${MONEY.money.budget >= x.cost_usd ? "#06210f" : "#fff"}">${MONEY.money.budget >= x.cost_usd ? "You can afford it" : "Not yet in budget"}</span>` : ""}</div>
+  <p><b style="color:#fff">Makes money by:</b> ${esc(x.makes_money_how)}</p><p><b style="color:#fff">Pays back after:</b> ${esc(x.payback)}</p>
+  <p><b style="color:#fff">Buy it when:</b> ${esc(x.buy_when)}</p>${x.free_first ? `<p><b style="color:#fff">Free test first:</b> ${esc(x.free_first)}</p>` : ""}</div>` : "";
 const bankCard = () => {
-  const b = S.bank; if (!b) return '<p class="empty">The Bank hasn\'t given advice yet.</p>';
-  return `<div class="card"><h3>${esc(b.verdict)}</h3><p>Earned so far: $${esc(b.earned ?? 0)} · Safe to spend now: $${esc(b.budget ?? 0)}</p>
-  ${(b.free_now || []).length ? `<p><b style="color:#fff">Free upgrades to do now:</b></p><ol class="todo">${b.free_now.map(x => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}</div>
-  ${(b.buy_first || []).map((x, i) => `<div class="card"><h3>${i + 1}. ${esc(x.item)}</h3><div class="row"><span class="chip">${esc(x.cost)}</span></div>
-  <p>${esc(x.why)}</p><p><b style="color:#fff">Worth it when:</b> ${esc(x.pays_off_when)}</p></div>`).join("")}
-  <p class="note">Prices change: check the real price before buying. Tell the town what you've earned in town/config.json (bank → earned_so_far).</p>`;
+  const pub = S.bank || {}, adv = MONEY?.advice || pub, m = MONEY?.money;
+  let money = "";
+  if (m) {
+    money = `<div class="card"><h3>Your money (private)</h3>
+    <div class="row"><span class="chip">Earned ${money$(m.earned)}</span><span class="chip">Spent ${money$(m.spent)}</span><span class="chip">Net ${money$(m.net)}</span></div>
+    <p><b style="color:#fff">This month:</b> ${money$(m.month)} of your ${money$(m.goal)} goal</p>
+    <div style="background:#ffffff1a;border-radius:99px;height:14px;overflow:hidden"><div style="width:${m.goal_pct}%;height:100%;background:var(--gold)"></div></div>
+    <p><b style="color:#fff">Safe to spend on upgrades:</b> ${money$(m.budget)} <span style="opacity:.7">(30% of what you've earned, minus what you've spent)</span></p>
+    <p><b style="color:#fff">Tax jar:</b> set aside ${money$(m.tax_jar)} (${Math.round(m.tax_rate * 100)}% of earnings) <span style="opacity:.7">· a starting guess, not tax advice: confirm with a tax pro</span></p>
+    ${(m.streams || []).length ? `<p><b style="color:#fff">By stream</b> (this week · this month · all time)</p>` + m.streams.map(x => `<p>${esc(x.label)}: ${money$(x.week)} · ${money$(x.month)} · ${money$(x.all)}</p>`).join("") : "<p>No money logged yet.</p>"}
+    ${(m.recent || []).length ? `<details><summary>Recent entries</summary>${m.recent.map(e => `<p>${esc(e.date)} · ${e.amount < 0 ? "spent " : ""}${money$(Math.abs(e.amount))} · ${esc(e.note)}</p>`).join("")}</details>` : ""}
+    <p class="note">Log money: in the GitHub app, open your private ai-town-bank repo → New issue → title like "45 merch", "120 tiktok payout", "300 website" or "-29 heygen" for spending. Updates at the next run.</p></div>`;
+  } else if (pub.locked) {
+    money = `<div class="card"><h3>🔒 Your money is locked</h3><p>Type your Bank passphrase to see it. It stays on this phone only.</p>
+    <div class="row"><input id="bankPass" type="password" autocomplete="current-password" placeholder="Bank passphrase" style="flex:1;padding:12px;border-radius:10px;border:0;font:inherit">
+    <button class="btn" id="bankGo">Unlock</button></div></div>`;
+  } else {
+    money = `<div class="card"><h3>Money tracker: not set up yet</h3><p>It needs your private ai-town-bank repo and two secrets (BANK_TOKEN and BANK_KEY). Ask Claude for the steps.</p></div>`;
+  }
+  return money + (adv.verdict ? `<div class="card"><h3>${esc(adv.verdict)}</h3></div>` : "")
+    + buyCard(adv.best_buy, true) + (adv.ranked || []).map(x => buyCard(x)).join("")
+    + ((adv.free_now || []).length ? `<div class="card"><h3>Free upgrades this week</h3><ol class="todo">${adv.free_now.map(x => `<li>${esc(x)}</li>`).join("")}</ol></div>` : "")
+    + (adv.checked ? `<p class="note">Prices checked ${esc(adv.checked)} with Google Search${(adv.sources || []).length ? ": " + adv.sources.slice(0, 4).map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.site || "source")}</a>`).join(" · ") : ""}. Prices change: check again before you buy.</p>` : "");
 };
+document.addEventListener("click", async e => {
+  if (e.target.id !== "bankGo") return;
+  const p = ($("bankPass") || {}).value || ""; if (!p) return;
+  if (await unlockBank(p)) renderBody();
+});
 const logRow = l => `<div class="log"><time>${esc(ago(l.at))}</time>${esc(l.text)}</div>`;
 
 document.querySelector(".tabs").addEventListener("click", e => {

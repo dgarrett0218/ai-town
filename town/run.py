@@ -12,6 +12,7 @@ import sys
 import traceback
 from pathlib import Path
 
+from . import bank as money_book
 from . import coach, districts, video
 from .llm import Brain, OutOfRequests, run_allowance
 
@@ -141,7 +142,7 @@ def main():
     log, status = list(graded_lines), {}
     trends, ideas, problems, pitches, videos, episodes = [], [], [], [], [], []
     idea_board = None
-    bank_advice = None
+    bank_advice = money = None
     game_plan = None
     quiz = studio = None
     shirts, merch_ideas = [], []
@@ -226,8 +227,14 @@ def main():
                     f.unlink()
         elif key == "bank":
             report_so_far = {"status": status, "videos": len(videos), "episodes": len(episodes), "practice": practice}
+            bank_token, bank_key = os.environ.get("BANK_TOKEN", ""), os.environ.get("BANK_KEY", "")
+            if bank_token and bank_key and not practice:
+                try:
+                    money = money_book.summarize(money_book.read_entries(bank_token, cfg["districts"]["bank"].get("bank_repo", "")), cfg)
+                except Exception as e:
+                    log.append(f"The Bank couldn't read your private money log: {str(e)[:80]}")
             try:
-                bank_advice, lines = districts.bank(brain, cfg, report_so_far, log)
+                bank_advice, lines = districts.bank(brain, cfg, report_so_far, log, money, memory)
                 log.extend(lines)
                 status["bank"] = "worked"
             except OutOfRequests as e:
@@ -331,7 +338,7 @@ def main():
     report = {"run": run_name, "videos": [m["title"] for m in made], "status": status,
               "pitches": [p["business"] for p in pitches], "problems": [p.get("problem") for p in problems],
               "trends": [t.get("name") for t in trends], "top_ideas": [i.get("name") for i in ideas[:3]],
-              "bank": (bank_advice or {}).get("verdict"), "manager": (game_plan or {}).get("tough_love"), "quiz": bool(quiz), "studio": bool(studio), "ai_budget_left_this_run": brain.left()}
+              "bank": ((bank_advice or {}).get("best_buy") or {}).get("item"), "manager": (game_plan or {}).get("tough_love"), "quiz": bool(quiz), "studio": bool(studio), "ai_budget_left_this_run": brain.left()}
     # every district's best 3, handed to the Mayor (no extra AI needed for this part)
     def top(items, key, n=3, score=None):
         items = [i for i in items if isinstance(i, dict)]
@@ -339,6 +346,7 @@ def main():
             items = sorted(items, key=lambda i: i.get(score) or 0, reverse=True)
         return [str(i.get(key)) for i in items[:n] if i.get(key)]
     D = cfg["districts"]
+    money_book_rank = [x["label"] for x in (money or {}).get("streams", []) if x["month"] > 0] if money else []
     to_mayor = {
         D["ohio_sports"]["name"]: [m["title"] for m in made if m["district"] == "ohio_sports"][:3],
         D["national_sports"]["name"]: [m["title"] for m in made if m["district"] == "national_sports"][:3],
@@ -348,7 +356,9 @@ def main():
         D["idea_lab"]["name"]: top(ideas, "name", score="score"),
         D["problem_hunter"]["name"]: top(problems, "problem", score="score"),
         D["manager"]["name"]: [x for x in [(game_plan or {}).get("tough_love")] + list((game_plan or {}).get("do_today") or []) if isinstance(x, str) and x][:3],
-        D["bank"]["name"]: [x for x in [(bank_advice or {}).get("verdict")] + [b.get("item", "") for b in (bank_advice or {}).get("buy_first", []) if isinstance(b, dict)] if x][:3],
+        D["bank"]["name"]: ([f"Best next buy: {bank_advice['best_buy']['item']} ({bank_advice['best_buy'].get('unit', '')}), worth it {bank_advice['best_buy'].get('buy_when', '')}"]
+                            if (bank_advice or {}).get("best_buy") else []) +
+                           ([f"Money is coming from (most first): {', '.join(money_book_rank)}"] if money_book_rank else []),
         D["game_studio"]["name"]: ([f"New {studio['new_game']['kind']} game planned: {studio['new_game']['name']}"] if (studio or {}).get("new_game") else []) + [f"Upgrade {u['game']}: {u['change']}" for u in (studio or {}).get("upgrades", [])][:3 - bool((studio or {}).get("new_game"))],
         D.get("shirt_studio", {}).get("name", "Merch Studio"): [f"{'Drop' if not x.get('rush') else 'Rush'}: \"{x['design_text']}\" {x['item']}" for x in shirts[:3]] or
             [f"Merch idea: \"{x['design_text']}\" {x['item']} ({x['line']})" for x in sorted(merch_ideas, key=lambda m: -m['score'])[:3]],
@@ -409,7 +419,16 @@ def main():
     if problems:
         state["problems"] = (problems + state.get("problems", []))[:12]
     if bank_advice:
-        state["bank"] = bank_advice
+        # PRIVATE: amounts and the verdict are locked with BANK_KEY; the public site only sees the shopping list
+        key = os.environ.get("BANK_KEY", "")
+        public = {k: v for k, v in bank_advice.items() if k not in ("verdict", "fresh")}
+        if key:
+            box = money_book.lock({"money": money, "advice": bank_advice, "at": today}, key)
+            (ROOT / "docs" / "bank.enc.json").write_text(json.dumps(box))
+            public["locked"], public["tracker"] = True, bool(money)
+        else:
+            public["verdict"], public["locked"], public["tracker"] = bank_advice.get("verdict"), False, False
+        state["bank"] = public
     tk = cfg.get("tiktok", {})
     state["media"] = {"followers": tk.get("followers"), "likes": tk.get("likes")}
     if cfg["districts"].get("family_channel"):

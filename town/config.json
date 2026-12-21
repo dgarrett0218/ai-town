@@ -334,41 +334,66 @@
     "bank": {
       "name": "Bank",
       "agent": "Goldie",
-      "earned_so_far": 0,
-      "spend_rule": "Never suggest spending more than 30% of the money earned so far. While earnings are $0, suggest only free upgrades, plus a ranked list of what to buy first once money comes in.",
+      "spend_rule": "Rank purchases by how much money they bring back per dollar. While the spending limit (30% of earnings minus what's already spent) is $0, still name the best buy, but tell Dev the free way to test it first and the exact moment it's worth paying for. Never suggest Google/Gemini billing unless Dev says so.",
       "catalog": [
+        {
+          "item": "HeyGen Creator plan",
+          "approx_cost": "about $29/month",
+          "unlocks": "realistic AI presenter for Nia, no watermark"
+        },
+        {
+          "item": "One Printify sample order",
+          "approx_cost": "about $15-30 one time",
+          "unlocks": "a real shirt to film and wear in videos (sells merch better than mockups)"
+        },
+        {
+          "item": "TikTok Promote on a proven video",
+          "approx_cost": "you pick, from about $5",
+          "unlocks": "pushes a video that already converts (merch, game, Nia)"
+        },
+        {
+          "item": "Own domain",
+          "approx_cost": "about $12/year",
+          "unlocks": "pro email and website for pitching businesses"
+        },
+        {
+          "item": "USB microphone",
+          "approx_cost": "about $30-60 one time",
+          "unlocks": "cleaner voice in your videos and LIVEs"
+        },
+        {
+          "item": "Google Voice / second number",
+          "approx_cost": "often free",
+          "unlocks": "phone line for Mr. Do-It-All and business pitches"
+        },
         {
           "item": "Suno Pro",
           "approx_cost": "about $10/month",
-          "unlocks": "AI-made songs you're allowed to monetize (free Suno songs can't be monetized)"
-        },
-        {
-          "item": "ElevenLabs Starter",
-          "approx_cost": "about $6/month",
-          "unlocks": "downloadable AI music and more natural voices with commercial use"
+          "unlocks": "songs you can monetize for Nana and Berry"
         },
         {
           "item": "Gemini API paid tier",
-          "approx_cost": "pay per use, usually a few dollars a month at this size",
-          "unlocks": "more AI calls per day so the town never 'rests' and can make more videos"
-        },
-        {
-          "item": "Canva Pro",
-          "approx_cost": "check current price",
-          "unlocks": "more AI image-to-video animations, brand kit, more templates"
-        },
-        {
-          "item": "A microphone",
-          "approx_cost": "about $30-$60 one time",
-          "unlocks": "clean voiceovers in your own voice, which helps monetization"
-        },
-        {
-          "item": "Own website domain",
-          "approx_cost": "about $12/year",
-          "unlocks": "a professional link for pitching businesses and selling guides"
+          "approx_cost": "pay per use",
+          "unlocks": "town never rests (ONLY if Dev approves billing)"
         }
       ],
-      "note": "Prices change: always check the real price before buying. Update earned_so_far whenever money comes in."
+      "note": "Prices change: the Bank checks them weekly with Google Search.",
+      "explain": "Finds the ONE purchase that will make you the most money next, checks current prices weekly with Google Search, and tracks your money privately: you log money as issues in your private ai-town-bank repo; amounts are locked with your passphrase before anything is saved to the public site.",
+      "bank_repo": "dgarrett0218/ai-town-bank",
+      "spend_share": 0.3,
+      "tax_rate": 0.25,
+      "monthly_goal": 500,
+      "report_weekday": 6,
+      "units": {
+        "Ohio Sports + National Sports": "daily video scripts Dev films himself; money from TikTok Creator Rewards once eligible and from views",
+        "Nia (Don't Buy That, Buy This)": "AI host product videos on her own new channel; money from TikTok Shop / Amazon affiliate links; needs a realistic AI presenter video tool to look real",
+        "Merch Studio": "Too Much Sauce and Ohio-fan merch on Printify + TikTok Shop; money per sale; needs real product photos/samples to film",
+        "Ad Studio": "sells shoutouts, LIVE sponsors, ad videos and $300 websites to Columbus businesses; money per deal; looks more pro with a domain and business email",
+        "Game Studio": "free web games on CrazyGames/Poki paid by ad revenue share; money from players x minutes",
+        "Kids Studio (Nana and Berry)": "AI cartoon episodes for YouTube kids; not posted yet",
+        "Mr. Do-It-All": "local odd jobs; needs a phone number",
+        "AI Town itself": "runs on the free Gemini limit (about 20 main requests a day); districts rest when it runs out"
+      }
     },
     "mayor": {
       "name": "Town Hall",

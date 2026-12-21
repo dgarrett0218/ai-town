@@ -39,6 +39,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          BANK_TOKEN: ${{ secrets.BANK_TOKEN }}
+          BANK_KEY: ${{ secrets.BANK_KEY }}
           TOWN_TAG: day-${{ github.run_number }}
         run: python -m town.run
 
@@ -47,6 +49,7 @@ jobs:
           git config user.name "AI Town"
           git config user.email "ai-town@users.noreply.github.com"
           git add docs/state.json outputs
+          git add docs/bank.enc.json 2>/dev/null || true
           git commit -m "Town run ${{ github.run_number }}" || echo "nothing new"
           for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
 
