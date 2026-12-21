@@ -144,7 +144,7 @@ def main():
     bank_advice = None
     game_plan = None
     quiz = studio = None
-    shirts = []
+    shirts, merch_ideas = [], []
 
     def step(key, fn, *args):
         name = cfg["districts"][key]["name"]
@@ -207,18 +207,21 @@ def main():
             have = {p.get("game_id") for p in state.setdefault("picks", [])}
             state["picks"] = (state["picks"] + [p for p in gd.get("picks", []) if p["game_id"] not in have])[-200:]
         elif key == "shirt_studio":
-            shirts = step(key, districts.shirt_studio, memory).get("shirts", [])
+            own = [v["title"] for v in videos] + [f.get("title", "") for f in state.get("film_today", [])]
+            merch = step(key, districts.shirt_studio, memory, own) or {}
+            merch_ideas = merch.get("ideas", [])
+            shirts = merch.get("drop", []) + [dict(r, rush=True) for r in merch.get("rush", [])]
             shirt_dir = ROOT / "outputs" / "shirts"   # outputs/ is saved to GitHub after every run
-            for i, sh in enumerate(shirts):
+            for sh in shirts:
                 try:
                     from . import shirts as shirt_files
-                    sh["files"] = shirt_files.make_files(sh, shirt_dir, f"{today}-{slug(sh['slogan'])[:40]}")
-                    sh["date"] = today
+                    sh["files"] = shirt_files.make_merch(sh, shirt_dir, f"{today}-{slug(sh['design_text'])[:40]}")
+                    sh["slogan"], sh["made"] = sh["design_text"], today
                 except Exception as e:
-                    log.append(f"Shirt Studio couldn't make the print file for one shirt: {str(e)[:80]}")
+                    log.append(f"Merch Studio couldn't make the files for one design: {str(e)[:80]}")
             # keep the last 30 days of print files so the website stays small
             cutoff = (dt.date.fromisoformat(today) - dt.timedelta(days=30)).isoformat()
-            for f in shirt_dir.glob("*.png") if shirt_dir.exists() else []:
+            for f in shirt_dir.glob("*.*") if shirt_dir.exists() else []:
                 if f.name[:10] < cutoff:
                     f.unlink()
         elif key == "bank":
@@ -347,7 +350,8 @@ def main():
         D["manager"]["name"]: [x for x in [(game_plan or {}).get("tough_love")] + list((game_plan or {}).get("do_today") or []) if isinstance(x, str) and x][:3],
         D["bank"]["name"]: [x for x in [(bank_advice or {}).get("verdict")] + [b.get("item", "") for b in (bank_advice or {}).get("buy_first", []) if isinstance(b, dict)] if x][:3],
         D["game_studio"]["name"]: ([f"New {studio['new_game']['kind']} game planned: {studio['new_game']['name']}"] if (studio or {}).get("new_game") else []) + [f"Upgrade {u['game']}: {u['change']}" for u in (studio or {}).get("upgrades", [])][:3 - bool((studio or {}).get("new_game"))],
-        D.get("shirt_studio", {}).get("name", "Shirt Studio"): [f"Shirt: \"{x['slogan']}\" for {x.get('buyer', 'fans')}" for x in shirts[:3]],
+        D.get("shirt_studio", {}).get("name", "Merch Studio"): [f"{'Drop' if not x.get('rush') else 'Rush'}: \"{x['design_text']}\" {x['item']}" for x in shirts[:3]] or
+            [f"Merch idea: \"{x['design_text']}\" {x['item']} ({x['line']})" for x in sorted(merch_ideas, key=lambda m: -m['score'])[:3]],
     }
     to_mayor = {k: v for k, v in to_mayor.items() if v}
     state["pitches_to_mayor"] = to_mayor
@@ -411,7 +415,9 @@ def main():
     if cfg["districts"].get("family_channel"):
         state["counters"] = districts.family_counters(cfg)
     if shirts:
-        state["shirts"] = (shirts + state.get("shirts", []))[:15]
+        state["shirts"] = (shirts + [x for x in state.get("shirts", []) if x.get("design_text")])[:15]
+    if merch_ideas:
+        state["merch_ideas"] = (merch_ideas + [m for m in state.get("merch_ideas", []) if m.get("date") != today])[:15]
     if game_plan:
         state["game_plan"] = dict(game_plan, date=today)
     da = cfg.get("doitall", {})

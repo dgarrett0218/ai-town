@@ -966,40 +966,91 @@ Reply as {{"upgrades": [{{"game": "game name", "change": "what to build", "why_m
     return {"studio": studio}, log
 
 
-def shirt_studio(brain, cfg, memory):
-    """Designs print-on-demand shirts (Etsy + Printify/Printful: no money up front)."""
+def shirt_studio(brain, cfg, memory, own_lines=None):
+    """Merch Studio: looks every day for clothes people actually want (style trends, fan sayings, Dev's own lines),
+    shows the ideas, and once a week (drop day) turns the best 3 into print files + mockups. Big moments get rushed same day."""
     d = cfg["districts"]["shirt_studio"]
-    month = dt.date.today().strftime("%B")
-    prompt = f"""You are {d['agent']}, head of the Shirt Studio. Design 3 print-on-demand shirts to sell on Etsy.
-Buyers: Ohio sports fans, Ohio people, and parents. Month: {month} (think about the season, holidays and what fans are feeling).
-Shirts that sell: short, funny or proud sayings in big bold text; 2 to 7 words; something people say out loud.
-HARD RULES (trademarks, or Etsy removes the shirt and can close the shop):
-- NO team names, nicknames, logos, mascots, colors-as-a-team-reference, chants, players, leagues or schools.
-- Use only general Ohio and general sports words (Ohio, Columbus, Cleveland, Cincinnati, football Saturdays, tailgate, sports dad...).
-- Nothing about real people. Nothing copied from songs, movies or brands.
-Already designed (don't repeat): {', '.join(memory.get('shirts_done', [])[-40:]) or 'none yet'}
-Reply as {{"shirts": [{{"slogan": "the exact words on the shirt", "line2": "optional small second line or empty", "style": "bold | retro | handwritten",
-"art": "a simple graphic idea (no logos)", "buyer": "who buys it", "title": "Etsy title, under 140 characters",
-"tags": ["13 Etsy tags, each under 20 characters"], "price": "suggested price like $24.99", "why": "one sentence on why it sells"}}]}}"""
-    out = brain.ask(prompt, HOUSE_RULES, label="Shirt Studio", practice_answer={"shirts": [
-        {"slogan": "PRACTICE: Sundays Are For Yelling At The TV", "line2": "Ohio", "style": "bold", "art": "a small TV with lightning bolts",
-         "buyer": "Ohio sports dads", "title": "PRACTICE shirt title", "tags": ["ohio shirt", "sports dad"], "price": "$24.99", "why": "Practice sample."}]})
-    shirts, dropped = [], 0
-    for sh in out.get("shirts", []):
-        if not isinstance(sh, dict) or not _str(sh.get("slogan")):
+    today = dt.date.today()
+    style = news.reddit_hot(d.get("style_subs", []), per_sub=5, window="week")
+    fans = news.reddit_hot(cfg["districts"]["ohio_sports"].get("fan_subs", []), per_sub=3, window="day")
+    posts = [p for p in style if p.get("title")][:24] + [p for p in fans if p.get("title")][:18]
+    n_style = len([p for p in style if p.get("title")][:24])
+    own = [x for x in (own_lines or []) if x][:8]
+    post_text = "\n".join(f"{i + 1}. [{'STYLE' if i < n_style else 'FANS'} r/{p.get('sub', '')}] {p['title']}"
+                          + (f" ({p['score']} upvotes)" if p.get("score") else "") for i, p in enumerate(posts))
+    prompt = f"""You are {d['agent']}, head of Merch for Dev (TikTok @devgot2muchsauce, "DevGot2MuchSauce", Ohio sports reactions, dad of 3, 24K followers).
+Merch is print-on-demand through Printify (nothing paid until someone buys), sold on TikTok Shop so Dev can pin it in videos and on LIVE.
+Items we can make: {', '.join(d['items'])}. Colors: {', '.join(d['colors'])}.
+
+What people are posting right now (numbered):
+{post_text or 'nothing came in today'}
+Dev's own recent lines and video titles: {'; '.join(own) or 'none today'}
+Dev's brand: {d['brand']}. Catchphrases: {', '.join(d['sauce_lines'])}.
+Already done (don't repeat): {', '.join(m.get('design_text', '') for m in memory.get('merch_week', [])[-30:]) or 'none'}
+
+Come up with 5 merch ideas, mixing these lines:
+- "sauce": Dev's own brand ("Too Much Sauce" merch). Clean, wearable, looks like real streetwear, not a meme. Proof not needed.
+- "style": the CLOTHES people want right now (fit, item, color, vibe: e.g. boxy heavyweight tees, washed colors, small chest hits with a big back print, trucker hats). Cite the STYLE posts that show it.
+- "slogan": something Ohio fans are saying THIS week, as a shirt. Cite the FANS posts or Dev's lines that show it.
+- "moment": only if something huge just happened that fans will want to wear TODAY. Cite it.
+HARD RULES (or TikTok Shop and Etsy pull it): NO team names, nicknames, logos, mascots, players, coaches, leagues, schools or brands. Nothing about real people.
+Say it so a fan gets it without the team name. Text is 1 to 6 words.
+Reply as {{"ideas": [{{"line": "sauce|style|slogan|moment", "item": "one item from the list", "color": "one color from the list",
+"placement": "front|back|left chest|sleeve", "design_text": "the exact words printed", "line2": "optional small second line or empty",
+"look": "how it should look (font vibe, small graphic, layout)", "why_now": "one sentence: why people buy this now",
+"proof": [post numbers], "title": "listing title under 100 characters", "tags": ["up to 13 tags under 20 characters"],
+"price": "like $29.99", "score": 1-10 for how likely it sells}}]}}"""
+    practice = {"ideas": [{"line": "sauce", "item": "heavyweight tee", "color": "vintage black", "placement": "front",
+                           "design_text": "PRACTICE: Got 2 Much Sauce", "line2": "", "look": "big bold stacked letters",
+                           "why_now": "Practice sample.", "proof": [], "title": "PRACTICE title", "tags": ["sauce"], "price": "$29.99", "score": 7}]}
+    out = brain.ask(prompt, HOUSE_RULES, label="Shirt Studio", practice_answer=practice)
+    ideas, dropped = [], 0
+    for it in out.get("ideas") or []:
+        if not isinstance(it, dict) or not _str(it.get("design_text")):
             continue
-        if not _shirt_ok(sh):
+        line = _str(it.get("line")).lower()
+        if line not in ("sauce", "style", "slogan", "moment"):
+            continue
+        check = {"slogan": it.get("design_text"), "title": it.get("title"), "art": " ".join(map(str, [it.get("look"), it.get("line2")])), "tags": it.get("tags")}
+        if not _shirt_ok(check):
             dropped += 1
             continue
-        sh["tags"] = [str(t)[:20] for t in (sh.get("tags") or []) if isinstance(t, str)][:13]
-        shirts.append({k: sh.get(k) for k in ("slogan", "line2", "style", "art", "buyer", "title", "tags", "price", "why")})
-    shirts = shirts[:3]
-    memory.setdefault("shirts_done", []).extend(s_["slogan"] for s_ in shirts)
-    memory["shirts_done"] = memory["shirts_done"][-80:]
-    lines = [f"Shirt Studio designed: {s_['slogan']}" for s_ in shirts]
+        ids = [i for i in (it.get("proof") or []) if isinstance(i, int) and 0 < i <= len(posts)]
+        if line == "style":
+            ids = [i for i in ids if i <= n_style]
+        if line != "sauce" and not ids and not (line == "slogan" and own):
+            dropped += 1
+            continue
+        item = _str(it.get("item")).lower()
+        item = item if item in d["items"] else d["items"][0]
+        try:
+            score = max(1, min(10, int(it.get("score"))))
+        except (TypeError, ValueError):
+            score = 5
+        ideas.append({"line": line, "item": item, "color": _str(it.get("color"), "black"), "placement": _str(it.get("placement"), "front"),
+                      "design_text": _str(it.get("design_text"))[:60], "line2": _str(it.get("line2"))[:40], "look": _str(it.get("look")),
+                      "why_now": _str(it.get("why_now")), "title": _str(it.get("title"))[:100],
+                      "tags": [str(t)[:20] for t in (it.get("tags") or []) if isinstance(t, str)][:13], "price": _str(it.get("price"), "$29.99"),
+                      "score": score, "date": today.isoformat(),
+                      "proof": [{"title": posts[i - 1]["title"], "link": posts[i - 1].get("link", "")} for i in ids[:3]]})
+    ideas = ideas[:5]
+    week = [m for m in memory.get("merch_week", []) if m.get("date", "") >= (today - dt.timedelta(days=14)).isoformat()] + ideas
+    memory["merch_week"] = week[-60:]
+    rush = [i for i in ideas if i["line"] == "moment" and i["score"] >= 8][:1]
+    drop = []
+    if today.weekday() == d.get("drop_weekday", 4):
+        recent = [m for m in memory["merch_week"] if m.get("date", "") >= (today - dt.timedelta(days=7)).isoformat() and not m.get("dropped")]
+        drop = sorted(recent, key=lambda m: m.get("score", 0), reverse=True)[:3]
+        for m in drop:
+            m["dropped"] = True
+    lines = [f"Merch Studio found {len(ideas)} idea(s): " + "; ".join(f"{i['design_text']} ({i['line']}, {i['item']})" for i in ideas)]
     if dropped:
-        lines.append(f"Shirt Studio threw out {dropped} design(s) that used a team, player or brand name (trademark risk).")
-    return {"shirts": shirts}, lines
+        lines.append(f"Merch Studio threw out {dropped} idea(s): a team/player/brand name, or no proof people want it.")
+    if drop:
+        lines.append("Merch drop day: " + ", ".join(m["design_text"] for m in drop))
+    if rush:
+        lines.append(f"Merch Studio rushed a moment shirt: {rush[0]['design_text']}")
+    return {"ideas": ideas, "drop": [dict(m) for m in drop], "rush": rush}, lines
 
 
 # ---------------------------------------------------------------- Game Day (LIVE kit + Dev's Picks)

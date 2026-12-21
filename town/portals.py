@@ -1,5 +1,6 @@
 """Portal Scout: once a week, reads the public 'new' and 'sports' pages of CrazyGames and Poki (one request per page)
 and lists which games are there, so Game Studio copies genres that are already working instead of guessing."""
+import os
 import re
 
 import requests
@@ -50,6 +51,8 @@ def fetch(name, timeout=20):
 
 def scout(previous=None):
     """previous = last week's {page: [titles]}. Returns (lists, report) with what's new on each list."""
+    if os.environ.get("TOWN_PRACTICE") == "1":
+        return {}, {}
     previous = previous or {}
     lists, report = {}, {}
     for name in PAGES:

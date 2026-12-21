@@ -375,10 +375,51 @@
       "agent": "Mayor"
     },
     "shirt_studio": {
-      "name": "Shirt Studio",
+      "name": "Merch Studio",
       "agent": "Stitch",
-      "how_it_works": "Designs 3 shirts a day and makes print-ready files. You list them on Etsy through Printify or Printful (free): they print and ship only when someone orders, so it costs $0 up front.",
-      "blocked_words_note": "Designs that mention a team, player, league, school or brand are thrown out automatically (trademark risk)."
+      "how_it_works": "Looks every afternoon for clothes people actually want: style trends (what people are wearing), what Ohio fans are saying this week, and your own Too Much Sauce brand. Shows the ideas daily; every Friday the best 3 become print files and mockups. A huge moment gets rushed the same day. Sell through Printify (free, pay nothing until a sale) connected to TikTok Shop so you can pin merch in videos and LIVE.",
+      "blocked_words_note": "Designs that mention a team, player, league, school or brand are thrown out automatically (trademark risk).",
+      "brand": "DevGot2MuchSauce / Too Much Sauce: Ohio sports, dad energy, loud and funny",
+      "sauce_lines": [
+        "Got 2 Much Sauce",
+        "Too Much Sauce",
+        "Sauce Different",
+        "Extra Sauce",
+        "Sauce Dad"
+      ],
+      "items": [
+        "heavyweight tee",
+        "oversized tee",
+        "hoodie",
+        "crewneck",
+        "long sleeve tee",
+        "trucker hat",
+        "dad hat",
+        "beanie",
+        "youth tee"
+      ],
+      "colors": [
+        "black",
+        "vintage black",
+        "white",
+        "cream",
+        "sand",
+        "heather gray",
+        "charcoal",
+        "navy",
+        "forest green",
+        "maroon",
+        "brown",
+        "sage",
+        "orange"
+      ],
+      "style_subs": [
+        "streetwear",
+        "malefashionadvice",
+        "femalefashionadvice",
+        "frugalmalefashion"
+      ],
+      "drop_weekday": 4
     },
     "game_day": {
       "name": "Game Day",

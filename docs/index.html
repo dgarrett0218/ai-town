@@ -88,7 +88,7 @@ ol.todo li{margin:4px 0}
     <button class="tab" role="tab" data-tab="problems" aria-selected="false">Problems</button>
     <button class="tab" role="tab" data-tab="pitches" aria-selected="false">Pitches</button>
     <button class="tab" role="tab" data-tab="family" aria-selected="false">Kids' Channel</button>
-    <button class="tab" role="tab" data-tab="shirts" aria-selected="false">Shirts</button>
+    <button class="tab" role="tab" data-tab="shirts" aria-selected="false">Merch</button>
     <button class="tab" role="tab" data-tab="bank" aria-selected="false">Bank</button>
     <button class="tab" role="tab" data-tab="log" aria-selected="false">Log</button>
     <button class="tab" role="tab" data-tab="hide" aria-selected="false" aria-label="Hide panel">▾</button>
@@ -124,7 +124,7 @@ const DISTRICTS = {
   problem_hunter:{name:"Problem Hunter",agent:"Hunter",color:0x2bb39a},
   bank:{name:"Bank",agent:"Goldie",color:0xffcc3d},
   game_studio:{name:"Game Studio",agent:"Trivia Tim",color:0x3fd16f},
-  shirt_studio:{name:"Shirt Studio",agent:"Stitch",color:0xff5fa2},
+  shirt_studio:{name:"Merch Studio",agent:"Stitch",color:0xff5fa2},
   game_day:{name:"Game Day",agent:"Coach Sauce",color:0x3dff7a},
   doitall:{name:"Mr. Do-It-All",agent:"Mr. Do-It-All",color:0x1f6feb}
 };
@@ -212,15 +212,26 @@ const hooksCard = () => {
   return `<div class="card"><h3>🔥 Openings blowing up this week</h3><p class="note">Videos on big sports channels that got way more views than normal. Study how they start. Your scripts learn from these.</p>
   ${h.outliers.slice(0, 8).map(v => `<p><span class="chip">${esc(v.ratio)}x</span> <a href="${esc(v.link)}" target="_blank" rel="noopener">${esc(v.title)}</a> <span style="opacity:.7">· ${esc(v.channel)}</span></p>`).join("")}</div>`;
 };
-const shirtCard = sh => `<div class="card"><h3>"${esc(sh.slogan)}"${sh.line2 ? ` <span class="chip">${esc(sh.line2)}</span>` : ""}</h3>
-  <p>${esc(sh.why || "")}</p><p><b style="color:#fff">For:</b> ${esc(sh.buyer || "")} · <b style="color:#fff">Price:</b> ${esc(sh.price || "")}</p>
-  ${sh.art ? `<p><b style="color:#fff">Graphic idea:</b> ${esc(sh.art)}</p>` : ""}
-  <p><b style="color:#fff">Etsy title:</b> ${esc(sh.title || "")} <button class="btn ghost" data-copy="${esc(sh.title || "")}">Copy</button></p>
+const LINE_NAMES = { sauce: "Too Much Sauce", style: "What people want to wear", slogan: "Fans are saying it", moment: "Big moment" };
+const proofHtml = m => (m.proof || []).length ? `<p><b style="color:#fff">Proof:</b> ${m.proof.map(p => p.link ? `<a href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)).join(" · ")}</p>` : "";
+const shirtCard = sh => sh.design_text ? `<div class="card">${sh.rush ? '<span class="chip" style="background:var(--gold);color:#111">RUSH: post today</span> ' : ""}<h3>"${esc(sh.design_text)}"</h3>
+  ${sh.files?.mockup ? `<img src="${SHIRT_BASE}${esc(sh.files.mockup)}" alt="Mockup of ${esc(sh.design_text)} on a ${esc(sh.item)}" loading="lazy" style="width:100%;border-radius:12px;margin:6px 0">` : ""}
+  <p><b style="color:#fff">${esc(sh.item)}</b> · ${esc(sh.color)} · print on the ${esc(sh.placement)} · ${esc(sh.price)}</p>
+  <p>${esc(sh.look || "")}</p><p><span style="opacity:.75">${esc(LINE_NAMES[sh.line] || "")}:</span> ${esc(sh.why_now || "")}</p>${proofHtml(sh)}
+  <p><b style="color:#fff">Listing title:</b> ${esc(sh.title || "")} <button class="btn ghost" data-copy="${esc(sh.title || "")}">Copy</button></p>
   ${(sh.tags || []).length ? `<p><b style="color:#fff">Tags:</b> ${esc(sh.tags.join(", "))} <button class="btn ghost" data-copy="${esc(sh.tags.join(", "))}">Copy</button></p>` : ""}
-  ${sh.files ? `<p><b style="color:#fff">Print files:</b> <a href="${SHIRT_BASE}${esc(sh.files["dark-ink"])}" target="_blank" rel="noopener">for light shirts</a> · <a href="${SHIRT_BASE}${esc(sh.files["white-ink"])}" target="_blank" rel="noopener">for dark shirts</a></p>` : ""}</div>`;
-const shirtsHtml = () => (S.shirts || []).length
-  ? '<p class="note">List these on Etsy through Printify or Printful (both free): they print and ship only when someone orders. Never add team names, logos or players: that gets shirts pulled.</p>' + S.shirts.map(shirtCard).join("")
-  : '<p class="empty">No shirts yet. The Shirt Studio designs 3 every afternoon.</p>';
+  ${sh.files ? `<p><b style="color:#fff">Print files:</b> <a href="${SHIRT_BASE}${esc(sh.files["dark-ink"])}" target="_blank" rel="noopener">for light colors</a> · <a href="${SHIRT_BASE}${esc(sh.files["white-ink"])}" target="_blank" rel="noopener">for dark colors</a></p>` : ""}</div>`
+  : `<div class="card"><h3>"${esc(sh.slogan)}"</h3><p>${esc(sh.why || "")}</p></div>`;
+const ideaMerch = m => `<div class="card"><h3>"${esc(m.design_text)}" <span class="chip">${esc(m.score)}/10</span></h3>
+  <p><b style="color:#fff">${esc(m.item)}</b> · ${esc(m.color)} · ${esc(m.placement)} · <span style="opacity:.75">${esc(LINE_NAMES[m.line] || m.line)}</span></p>
+  <p>${esc(m.look || "")}</p><p>${esc(m.why_now || "")}</p>${proofHtml(m)}</div>`;
+const shirtsHtml = () => {
+  const drop = (S.shirts || []).filter(x => x.design_text), ideas = S.merch_ideas || [];
+  const how = '<p class="note">Make these in Printify (free: nothing is paid until someone buys), connect it to TikTok Shop, then pin the item in your videos and LIVE. Printify makes the real product photos. Never add team names, logos or players: that gets items pulled.</p>';
+  if (!drop.length && !ideas.length) return how + '<p class="empty">No merch yet. The Merch Studio looks every afternoon and drops the best 3 every Friday.</p>';
+  return how + (drop.length ? `<h3 style="color:var(--gold);margin:6px 0">Ready to make</h3>` + drop.map(shirtCard).join("") : "")
+    + (ideas.length ? `<h3 style="color:var(--gold);margin:14px 0 6px">Ideas this week</h3><p class="note">The best 3 become files and mockups on Friday. See one you love? Tell Claude "make this one now".</p>` + ideas.slice(0, 10).map(ideaMerch).join("") : "");
+};
 const filmCard = () => {
   const list = (S.film_today && S.film_today.length) ? S.film_today : (S.film_this ? [S.film_this] : []);
   if (!list.length) return "";
