@@ -106,3 +106,43 @@ def ohio_games(today=None, back_days=1, ahead_days=3):
                             "league": league, "ended": (ev.get("status", {}).get("type", {}).get("completed") is True)})
     order = {"live": 0, "final": 1, "today": 2, "upcoming": 3}
     return sorted(out, key=lambda g: (order.get(g["status"], 9), g["when"]))
+
+
+def national_games(today=None, leagues=("nfl", "college_football", "nba"), limit=8):
+    """Last night's finals and today's games across the big leagues (ESPN), for the national desk."""
+    if os.environ.get("TOWN_PRACTICE") == "1":
+        return [{"line": "PRACTICE: FINAL: Practice Team 31, Other Team 28 (OT). Not real.", "link": "https://www.espn.com/practice3", "status": "final", "league": "nfl"}]
+    today = today or dt.date.today()
+    out = []
+    for league in leagues:
+        try:
+            events = _events(league, today - dt.timedelta(days=1), today)
+        except Exception:
+            continue
+        for ev in events:
+            comp = (ev.get("competitions") or [{}])[0]
+            sides = comp.get("competitors", [])
+            if len(sides) != 2:
+                continue
+            st = ev.get("status", {}).get("type", {})
+            when = dt.datetime.fromisoformat(ev.get("date", "").replace("Z", "+00:00")).astimezone(dt.timezone(dt.timedelta(hours=-5)))
+            name = lambda c: c.get("team", {}).get("displayName", "?")
+            rec = lambda c: (c.get("records") or [{}])[0].get("summary", "")
+            away = next((c for c in sides if c.get("homeAway") == "away"), sides[0])
+            home = next((c for c in sides if c is not away), sides[1])
+            if st.get("state") == "post":
+                line = f"FINAL ({when:%a %b %d}, {LEAGUES[league].split('/')[1].upper()}): {name(away)} {away.get('score')}, {name(home)} {home.get('score')} ({st.get('shortDetail', 'Final')})."
+                status = "final"
+            elif st.get("state") == "in":
+                line = f"LIVE: {name(away)} {away.get('score')}, {name(home)} {home.get('score')} ({st.get('shortDetail', '')})."
+                status = "live"
+            elif when.date() == today:
+                line = f"TODAY {when:%I:%M %p} ET ({LEAGUES[league].split('/')[1].upper()}): {name(away)} ({rec(away)}) at {name(home)} ({rec(home)})."
+                status = "today"
+            else:
+                continue
+            link = next((l.get("href") for l in ev.get("links", []) if l.get("href")), "")
+            out.append({"line": line, "link": link, "status": status, "league": league})
+    order = {"live": 0, "final": 1, "today": 2}
+    out.sort(key=lambda g: (order.get(g["status"], 9), list(leagues).index(g["league"])))
+    return out[:limit]

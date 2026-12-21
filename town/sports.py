@@ -143,8 +143,13 @@ def stories(keywords=None, max_age_hours=36, skip_links=(), skip_titles=(), limi
 
 
 def as_text(items):
+    """Numbered list for the AI, with a buzz tag when the national desk measured it."""
+    return _as_text(items)
+
+
+def _as_text(items):
     return "\n".join(
-        f"{i + 1}. [{s['source']}{', ' + s['sport'] if s.get('sport') else ''}, {s['hours_ago']}h ago] {s['title']}" + (f" | {s['summary']}" if s["summary"] else "")
+        f"{i + 1}. [{s['source']}{', ' + s['sport'] if s.get('sport') else ''}, {s['hours_ago']}h ago{', BUZZ ' + str(s['buzz']) if s.get('buzz') else ''}] {s['title']}" + (f" | {s['summary']}" if s["summary"] else "")
         for i, s in enumerate(items))
 
 

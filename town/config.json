@@ -215,7 +215,23 @@
       "agent": "Dash",
       "videos_per_run": 1,
       "max_age_hours": 24,
-      "sources": "ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com, theScore only"
+      "sources": "ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com, theScore only",
+      "buzz_subs": [
+        "nfl",
+        "nba",
+        "CFB",
+        "baseball",
+        "hockey",
+        "MMA",
+        "Boxing",
+        "fantasyfootball"
+      ],
+      "ohio_angles": [
+        "AFC North rivals (Steelers, Ravens) and how a result changes things for the Browns and Bengals",
+        "the playoff picture and what it means for the Browns and Bengals",
+        "Michigan and the Big Ten for Buckeyes fans",
+        "the NBA East race for Cavs fans"
+      ]
     },
     "kids_studio": {
       "name": "Kids Studio",

@@ -256,6 +256,29 @@ def _sports_videos(brain, cfg, memory, key, formats):
                 game_note = f"TODAY'S WEEKLY SHOW: video 1 MUST be today's show: {show}. Start the title with the show's name so fans recognize it every week."
         if cfg.get("_record"):
             game_note += "\n" + cfg["_record"] + " (use it for 'I called it' or 'I was wrong' moments when it fits)"
+    else:
+        # national desk: rank stories by how much people are talking about them, not just how new they are
+        pulse = news.reddit_hot(d.get("buzz_subs", []), per_sub=5)
+        pulse.sort(key=lambda p: (p["comments"] or 0), reverse=True)
+        trends = news.google_trends()
+        def words(t):
+            return {w for w in re.findall(r"[a-z][a-z'.-]{3,}", t.lower()) if w not in {"with", "that", "this", "from", "after", "they", "what", "have", "will", "about", "game", "week", "season", "team", "says"}}
+        for st in items:
+            sw = words(st["title"] + " " + st.get("summary", "")[:200])
+            st["buzz"] = sum((p["comments"] or 50) for p in pulse if len(sw & words(p["title"])) >= 2) \
+                + sum(2000 for t in trends if words(t["title"]) and words(t["title"]) <= sw)
+        try:
+            from . import games_espn
+            ngames = games_espn.national_games()
+        except Exception:
+            ngames = []
+        game_items = [{"title": g["line"], "summary": "", "link": g["link"], "source": "ESPN", "sport": "Scoreboard", "hours_ago": 0.0, "buzz": 0}
+                      for g in ngames if g.get("link")]
+        items.sort(key=lambda st: (-st.get("buzz", 0), st.get("hours_ago", 99)))
+        items = items[:14] + game_items
+        rivals = ", ".join(d.get("ohio_angles", []))
+        game_note = (f"Pick the story with the MOST BUZZ (the list is sorted by how much fans are talking about it right now). "
+                     f"When it fits, give it an Ohio angle: {rivals}. Never pick an Ohio team story here (the Ohio desk has those).")
     if not items:
         return [], items, [f"{d['agent']} found no new stories from ESPN, Bleacher Report, NFL.com, NBA.com or MLB.com in the last {d.get('max_age_hours', 36)} hours, so no video this run."]
     n = min(len(formats), d["videos_per_run"])
@@ -267,7 +290,7 @@ def _sports_videos(brain, cfg, memory, key, formats):
     prompt = f"""{who}
 Recent stories, ONLY from ESPN, Bleacher Report, NFL.com, NBA.com, MLB.com and theScore (ESPN scoreboard games first, then teams in season, with how many hours ago):
 {sports.as_text(items)}
-{("WHAT FANS ARE ARGUING ABOUT TODAY on Reddit (use ONLY for the angle and the question at the end, never as facts):" + chr(10) + chr(10).join(f"- r/{p['sub']}: {p['title']}" for p in pulse[:12])) if pulse else ""}
+{("WHAT FANS ARE ARGUING ABOUT TODAY on Reddit (use ONLY for the angle and the question at the end, never as facts):" + chr(10) + chr(10).join(f"- r/{p['sub']}: {p['title']}" + (f" ({p['comments']} comments)" if p.get('comments') else "") for p in pulse[:12])) if pulse else ""}
 {game_note}
 
 Already covered (never repeat these stories): {memory.get('covered_titles', [])[-20:]}
