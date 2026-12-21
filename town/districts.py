@@ -690,7 +690,8 @@ def problem_hunter(brain, cfg, memory):
         return {"problems": []}, ["Hunter couldn't read Reddit or the news this run."]
     n = d["problems_per_run"]
     prompt = f"""You are {d['agent']}, the Problem Hunter for the "{d['series']}" videos, presented by {host['name']}, an AI host ({host['style']}).
-Today's niche (stay inside it): {niche}. Audience: Ohio sports fans, dads, parents and gamers.
+{host.get('channel', '')}
+Today's niche (stay inside it): {niche}. Audience: everyday shoppers, dads, parents and gamers.
 Posts from real people (numbered: complaints first, then recommendations):
 {news.as_text(posts)}
 

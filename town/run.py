@@ -321,7 +321,7 @@ def main():
                      + "\nComplaints:\n" + "".join(f"- {u}\n" for u in p.get("sources", []))
                      + "Recommendations:\n" + "".join(f"- {u}\n" for u in p.get("better_sources", []))
                      + ("\n**Bonus guide idea:** " + p["guide"]["title"] + "\n" if (p.get("guide") or {}).get("title") else "") + "\n")
-        text += ("Before posting: label the video as AI-generated on TikTok and YouTube, keep #ad in the caption when you use affiliate links, "
+        text += ("These go on Nia's own channel, not on Dev's TikTok. Before posting: label the video as AI-generated on TikTok and YouTube, keep #ad in the caption when you use affiliate links, "
                  "and never say Nia personally used a product.\n")
         (run_dir / f"{run_name}-problems.md").write_text(text)
 
