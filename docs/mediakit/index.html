@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevGot2MuchSauce · Media kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1830;--card:#16244a;--ink:#fff;--muted:#b9c3d8;--gold:#ffc72c;--red:#e8344a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:28px 18px 48px}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:46px;line-height:1;margin:0;letter-spacing:.5px}
+h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:26px;margin:30px 0 10px;color:var(--gold);letter-spacing:.5px}
+.sub{color:var(--muted);margin:8px 0 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.stat{background:var(--card);border-radius:14px;padding:16px 10px;text-align:center}
+.stat b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;color:var(--gold);line-height:1.1}
+.stat span{color:var(--muted);font-size:13px}
+.card{background:var(--card);border-radius:14px;padding:16px 18px;margin:10px 0}
+.card h3{margin:0 0 4px;font-size:18px}
+.price{color:var(--gold);font-weight:800}
+.chips span{display:inline-block;background:#ffffff14;border-radius:999px;padding:4px 12px;margin:4px 6px 0 0;font-size:14px}
+a.btn{display:inline-block;background:var(--gold);color:#1a1200;text-decoration:none;font-weight:800;padding:14px 20px;border-radius:12px;margin-top:8px}
+a{color:var(--gold)}
+@media (max-width:420px){.stat b{font-size:26px}h1{font-size:38px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>DEVGOT2MUCHSAUCE</h1>
+  <p class="sub" id="tag">Ohio sports reactions · Columbus, Ohio · Dad of 3</p>
+
+  <div class="stats">
+    <div class="stat"><b id="followers">24.4K</b><span>TikTok followers</span></div>
+    <div class="stat"><b id="likes">1.1M</b><span>likes</span></div>
+    <div class="stat"><b id="best">508.9K</b><span>views on one video</span></div>
+  </div>
+
+  <h2>WHO WATCHES</h2>
+  <div class="card">
+    <p style="margin:0">Ohio sports fans: the people who fill sports bars on game day, get fresh cuts before the weekend, and grab wings for the Browns game.</p>
+    <div class="chips"><span>Browns</span><span>Bengals</span><span>Buckeyes</span><span>Cavs</span><span>Blue Jackets</span><span>Guardians</span></div>
+  </div>
+
+  <h2>WORK WITH ME</h2>
+  <div class="card"><h3>Sauce Shoutout</h3><p style="margin:0">I feature your business in one of my Ohio sports videos, in my own voice. <span class="price">$75</span></p></div>
+  <div class="card"><h3>Game-night LIVE sponsor</h3><p style="margin:0">"Tonight's LIVE is brought to you by you": 3 mentions during an Ohio game-night LIVE. <span class="price">$100 a game</span></p></div>
+  <div class="card"><h3>Ads for your own page</h3><p style="margin:0">Short vertical ad videos for your TikTok and Instagram. <span class="price">3 for $150</span></p></div>
+  <div class="card"><h3>A website for your business</h3><p style="margin:0">Just opened? A clean website that looks great on phones: what you do, your hours, a map, photos and how to reach you. <span class="price">$300</span>, plus about $12 a year for your own web address. Updates for $25 a month if you want them.</p></div>
+  <div class="card"><h3>Presented by (monthly)</h3><p style="margin:0">4 shoutouts, 1 LIVE sponsorship, and your name on my Ohio sports games site. <span class="price">$300 a month</span></p></div>
+
+  <h2>WHY LOCAL BUSINESSES USE ME</h2>
+  <div class="card">
+    <p style="margin:0">I'm a real Columbus guy talking to Ohio fans, not an ad. People trust a recommendation from someone they already watch. Every deal is simple: no contracts, pay per post.</p>
+  </div>
+
+  <h2>LET'S TALK</h2>
+  <p>Send me a message on TikTok <b>@devgot2muchsauce</b>, or find all my links here:</p>
+  <a class="btn" href="https://beacons.ai/devgot2muchsauce" target="_blank" rel="noopener">My links</a>
+</div>
+<script>
+fetch("../state.json").then(r => r.ok ? r.json() : null).then(s => {
+  const m = s && s.media; if (!m) return;
+  const k = n => n >= 1e6 ? (n / 1e6).toFixed(1).replace(".0", "") + "M" : n >= 1e3 ? (n / 1e3).toFixed(1).replace(".0", "") + "K" : String(n);
+  if (m.followers) document.getElementById("followers").textContent = k(m.followers);
+  if (m.likes) document.getElementById("likes").textContent = k(m.likes);
+}).catch(() => {});
+</script>
+</body>
+</html>

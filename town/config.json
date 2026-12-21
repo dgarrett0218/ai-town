@@ -251,14 +251,41 @@
       "name": "Ad Studio",
       "agent": "Maddie",
       "pitches_per_run": 2,
+      "area": "Columbus, Ohio (and suburbs: Dublin, Westerville, Hilliard, Grove City, Gahanna, Reynoldsburg, Worthington, Grandview)",
+      "targets": [
+        "sports bars",
+        "wing spots",
+        "pizza places",
+        "barbershops",
+        "sneaker and streetwear shops",
+        "car detailers",
+        "gyms and boxing gyms",
+        "food trucks",
+        "tattoo shops",
+        "car washes",
+        "sports card shops"
+      ],
       "searches": [
         "new restaurant opening Columbus Ohio",
-        "new business opening Cleveland Ohio",
-        "new bar opening Cincinnati Ohio",
-        "grand opening Ohio small business",
-        "Ohio gym opening"
+        "new bar opening Columbus",
+        "grand opening Columbus Ohio",
+        "Columbus small business opening",
+        "new barbershop Columbus Ohio",
+        "Columbus food truck",
+        "Columbus sports bar"
       ],
-      "offer": "Starter offer: 3 short vertical ads for $150, or a monthly package of 8 ads for $400. Lower it for your first 2 or 3 clients to get testimonials. Extra option: a 'Presented by' sponsor spot on the daily Ohio sports games site."
+      "reddit_subs": [
+        "Columbus",
+        "ColumbusFood"
+      ],
+      "products": {
+        "shoutout": "Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial.",
+        "live_sponsor": "Game-night LIVE sponsor: 'tonight's LIVE is brought to you by...' with 3 mentions during an Ohio game-night LIVE. $100 a game.",
+        "ad_video": "A short vertical ad video made for their own TikTok and Instagram: 3 for $150.",
+        "monthly": "Monthly 'Presented by' package: 4 shoutouts + 1 LIVE sponsor + their name on the Sauce Sports Games site. $300 a month.",
+        "website": "A clean, mobile-friendly website for a new business (home, menu or services, hours, map, contact, photos): $300 to build, they pay about $12 a year for their own domain name. Optional $25 a month for updates. Best for new businesses with no website or only a Facebook page."
+      },
+      "media_kit": "https://dgarrett0218.github.io/ai-town/mediakit/"
     },
     "game_studio": {
       "name": "Game Studio",

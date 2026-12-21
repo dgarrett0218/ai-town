@@ -86,6 +86,7 @@ ol.todo li{margin:4px 0}
     <button class="tab" role="tab" data-tab="videos" aria-selected="false">Videos</button>
     <button class="tab" role="tab" data-tab="ideas" aria-selected="false">Ideas</button>
     <button class="tab" role="tab" data-tab="problems" aria-selected="false">Problems</button>
+    <button class="tab" role="tab" data-tab="pitches" aria-selected="false">Pitches</button>
     <button class="tab" role="tab" data-tab="family" aria-selected="false">Kids' Channel</button>
     <button class="tab" role="tab" data-tab="shirts" aria-selected="false">Shirts</button>
     <button class="tab" role="tab" data-tab="bank" aria-selected="false">Bank</button>
@@ -178,6 +179,7 @@ function renderBody(){
     if (focus === "game_studio") extra = gamesCard();
     if (focus === "doitall") extra = `<div class="card"><h3>Mr. Do-It-All</h3><p>The middleman for any home job in Columbus. Every request gets 3 options: Budget, Best Value and Premium.</p><p>New job: on GitHub, open Issues, then New issue, then New Do-It-All job. Customers can request at <a href="doitall/">the request page</a>.</p></div>`;
     if (focus === "shirt_studio") extra = shirtsHtml();
+    if (focus === "ad_studio") extra = pitchesHtml();
     if (focus === "problem_hunter") extra = (S.problems || []).map(problemCard).join("") || '<p class="empty">No problems found yet.</p>';
     b.innerHTML = `<div class="row" style="margin:0 0 8px"><h2 style="margin:0;flex:1;font-size:20px;color:var(--gold)">${esc(d.name)} · ${esc(d.agent)}</h2><button class="btn ghost" id="unfocus">Back</button></div>`
       + extra + vids.slice(0, 6).map(videoCard).join("")
@@ -191,6 +193,7 @@ function renderBody(){
   if (tab === "bank") b.innerHTML = bankCard();
   if (tab === "shirts") b.innerHTML = shirtsHtml();
   if (tab === "family") b.innerHTML = familyHtml();
+  if (tab === "pitches") b.innerHTML = pitchesHtml();
   if (tab === "log") b.innerHTML = (S.log || []).map(logRow).join("") || '<p class="empty">Quiet so far.</p>';
 }
 const SHIRT_BASE = `https://github.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1] || "ai-town"}/raw/main/outputs/shirts/`;
@@ -254,6 +257,30 @@ const countersCard = () => {
   return `<div class="card"><h3>📅 Progress counters</h3>${cs.map(c => `<p><b style="color:#fff">${esc(c.name)}</b> (${esc(c.who)}): ${c.day >= 1 ? `<span style="color:var(--gold);font-size:20px">Day ${c.day}</span>` : `starts ${esc(c.start)}`}${c.next ? `<br><span style="opacity:.8">Next milestone: Day ${c.next} on ${esc(c.next_date)}: ${esc(c.video)}</span>` : ""}</p>`).join("")}
   <p class="note">Film a little on every milestone day. "Day 1 vs Day 100" videos are some of the best on YouTube.</p></div>`;
 };
+const pitchStatus = p => { try { return localStorage.getItem("pitch:" + p.business) || "new"; } catch (e) { return "new"; } };
+const daysSince = d => Math.floor((new Date(todayET()) - new Date(d)) / 86400000);
+const pitchesHtml = () => {
+  const book = S.pitch_book || [];
+  if (!book.length) return '<p class="empty">No pitches yet. The Ad Studio finds 2 Columbus businesses every morning.</p>';
+  const due = book.filter(p => ["new", "pitched"].includes(pitchStatus(p)) && p.date && [3, 4, 7, 8].includes(daysSince(p.date)) && pitchStatus(p) === "pitched");
+  const labels = {new: "Not sent yet", pitched: "Pitched", replied: "They replied", won: "Won 💰", lost: "Not interested"};
+  return `<div class="card"><h3>💼 Pitch tracker</h3><p class="note">Set each one's status as you go (it's saved on this phone). Follow-ups pop up 3 and 7 days after you pitch.
+  Your media kit to share: <a href="mediakit/" target="_blank" rel="noopener">media kit page</a></p>
+  ${due.length ? `<p style="color:var(--gold)"><b>Follow up today:</b> ${due.map(p => esc(p.business)).join(", ")}</p>` : ""}</div>`
+  + book.map((p, i) => `<div class="card"><h3>${esc(p.business)} <span class="chip">${esc(p.type || "")}</span> <span class="chip">${esc((p.product || "").replace("_", " "))}</span></h3>
+  <p>${esc(p.city || "")} · found ${esc(p.date || "")}</p><p>${esc(p.why || "")}</p>
+  <p><b style="color:#fff">Offer:</b> ${esc(p.offer || "")}</p>
+  <p><a href="${esc(p.maps)}" target="_blank" rel="noopener">Find them on Maps</a> · <a href="${esc(p.insta)}" target="_blank" rel="noopener">Find their Instagram</a>${p.ad_url ? ` · <a href="${esc(p.ad_url)}" target="_blank" rel="noopener">Sample ad video</a>` : ""}</p>
+  <p><b style="color:#fff">First message:</b> ${esc(p.message || "")} <button class="btn ghost" data-copy="${esc(p.message || "")}">Copy</button></p>
+  ${p.followup ? `<p><b style="color:#fff">Follow-up (day 3):</b> ${esc(p.followup)} <button class="btn ghost" data-copy="${esc(p.followup)}">Copy</button></p>` : ""}
+  <p><label>Status: <select data-pitch="${i}">${Object.entries(labels).map(([k, v]) => `<option value="${k}"${pitchStatus(p) === k ? " selected" : ""}>${v}</option>`).join("")}</select></label></p></div>`).join("");
+};
+document.addEventListener("change", e => {
+  const el = e.target.closest && e.target.closest("[data-pitch]");
+  if (!el) return;
+  const p = (S.pitch_book || [])[+el.dataset.pitch];
+  if (p) { try { localStorage.setItem("pitch:" + p.business, el.value); } catch (err) {} renderBody(); }
+});
 const familyHtml = () => countersCard() + familyPlan();
 const familyPlan = () => {
   const f = S.family_plan;

@@ -483,33 +483,50 @@ AD_SHAPE = VIDEO_SHAPE.replace('"format": "the format key you were given",\n  "t
 
 
 def ad_studio(brain, cfg, memory):
+    """Columbus businesses Dev's 24K Ohio sports followers actually use, pitched with the right product at the right time."""
+    from urllib.parse import quote_plus
     d = cfg["districts"]["ad_studio"]
     n = d["pitches_per_run"]
-    items = news.headlines([news.google_news(q, days=7) for q in d["searches"]], per_feed=4)
-    prompt = f"""You are {d['agent']}, head of the Ad Studio. You find Ohio businesses that could use short vertical video ads
-(TikTok, Instagram Reels, Facebook) and prepare a pitch the creator can send them, with a SAMPLE ad made just for them.
-This week's Ohio business headlines (numbered):
+    items = news.headlines([news.google_news(q, days=10) for q in d["searches"]], per_feed=4)
+    posts = news.reddit_hot(d.get("reddit_subs", []), per_sub=6, window="week")
+    items += [{"title": f"r/{p_['sub']}: {p_['title']}", "link": p_["link"], "source": "Reddit", "summary": ""} for p_ in posts
+              if re.search(r"open|opening|new|grand|just|finally", p_["title"], re.I)]
+    games = [g for g in (cfg.get("_games") or []) if g.get("status") in ("today", "upcoming") and g["team"] in ("browns", "bengals", "buckeyes", "cavaliers", "blue_jackets")]
+    game_line = ("BIG OHIO GAMES COMING UP (sports bars and wing spots want crowds for these, so pitch them a game-night LIVE sponsor or shoutout now): "
+                 + "; ".join(g["line"] for g in games[:4])) if games else ""
+    products = "\n".join(f"- {k}: {v}" for k, v in d["products"].items())
+    tk = cfg.get("tiktok", {})
+    prompt = f"""You are {d['agent']}, head of the Ad Studio. Your ONLY job: find local businesses that would pay Dev, and write the pitch.
+Dev: {tk.get('name', 'DevGot2MuchSauce')} ({tk.get('handle', '')}), Ohio sports TikTok, {tk.get('followers', 24400):,} followers, {tk.get('likes', 1100000):,} likes, best video 508.9K views. Lives in Columbus.
+His media kit (link it in every message): {d['media_kit']}
+Area: {d['area']}. Best fits for his audience: {', '.join(d['targets'])}.
+What he sells:
+{products}
+{game_line}
+This week's local business news and posts (numbered):
 {news.as_text(items)}
 
-Businesses already pitched (skip them): {memory.get('pitched', [])[-40:]}
-The creator's offer: {d['offer']}
+Already pitched (skip): {memory.get('pitched', [])[-60:]}
 
-Pick the {n} best real businesses NAMED in the headlines (new openings and local favourites are best; skip chains, hospitals,
-schools, government and anything with bad news around it). Use only facts from the headline about each business.
-For each, write:
-- a sample 15 to 20 second ad (voiceover 35 to 55 words) that makes people want to visit. Don't invent prices, menu items, hours or deals.
-  top_title: the business name. stat_big: 2 or 3 words like "NOW OPEN". stat_small: the city. footage: a generic clip matching the business type.
-- a short, friendly DM or email the creator can send, under 80 words, saying he made them a free sample ad and offering the starter package. No pressure, no fake claims.
-Reply as {{"pitches": [{{"business": "name", "city": "city", "why": "one sentence on why they're a good fit", "headline_id": number,
-  "message": "the DM or email", "ad": {AD_SHAPE.replace('story_ids', 'headline_ids')}}}]}}"""
+Pick the {n} best real businesses NAMED above, in the Columbus area. Skip chains, hospitals, schools, government, and anything with bad news.
+For each: pick the ONE product that fits best (a sports bar before a big game = live_sponsor; a new barbershop = shoutout;
+a brand-new business that seems to have no website yet, or only a Facebook page = website).
+Write a short, friendly first DM (under 70 words, sounds like a real Columbus guy, mentions something specific about them, links the media kit, no pressure, no fake claims),
+and a follow-up message for 3 days later if they don't answer (under 40 words).
+Also write a 15-second SAMPLE ad for them (voiceover 35 to 55 words) to show what an ad could look like. Don't invent prices, menu items, hours or deals.
+  top_title: the business name. stat_big: 2 or 3 words like "NOW OPEN". stat_small: the neighborhood or city. footage: a generic clip matching the business type.
+Reply as {{"pitches": [{{"business": "name", "city": "neighborhood or city", "type": "what kind of business", "why": "one sentence on why they're a good fit",
+  "headline_id": number, "product": "shoutout | live_sponsor | ad_video | monthly | website", "message": "first DM", "followup": "3-day follow-up",
+  "ad": {AD_SHAPE.replace('story_ids', 'headline_ids')}}}]}}"""
     out = brain.ask(prompt, HOUSE_RULES, label="Ad Studio", practice_answer={"pitches": [
-        {"business": "Practice Bar and Grill", "city": "Columbus", "why": "Placeholder: real runs pick real Ohio businesses from the news.", "headline_id": 1,
-         "message": "Hey! I'm a local Ohio creator and made you a free 15-second sample ad. Want to see it? If you like it, I do 3 ads for $150.",
-         "ad": {"title": "PRACTICE sample ad", "top_title": "PRACTICE", "stat_big": "SAMPLE AD", "stat_small": "Columbus", "footage": "restaurant kitchen cooking",
-                "narration": "This is a practice sample ad. On a real run, the Ad Studio picks a real Ohio business from this week's news and writes a short ad just for them, plus a message you can send to pitch it.",
-                "caption": "Practice only.", "hashtags": ["practice"], "headline_ids": [1]}},
-    ]})
+        {"business": "Practice Wings", "city": "Columbus", "type": "wing spot", "why": "Placeholder: real runs pick real Columbus businesses.", "headline_id": 1,
+         "product": "live_sponsor", "message": "PRACTICE: Hey! I'm Dev, an Ohio sports creator. Want to sponsor my Browns game-night LIVE?",
+         "followup": "PRACTICE: Just checking back!",
+         "ad": {"title": "PRACTICE sample ad", "top_title": "PRACTICE", "stat_big": "SAMPLE AD", "stat_small": "Columbus", "footage": "chicken wings restaurant",
+                "narration": "This is a practice sample ad. On a real run, the Ad Studio picks a real Columbus business and writes a short ad just for them, plus a message you can send to pitch it.",
+                "caption": "Practice only.", "hashtags": ["practice"], "headline_ids": [1]}}]})
     pitches = []
+    today = dt.date.today().isoformat()
     for p in (out.get("pitches") or [])[:n]:
         if not isinstance(p, dict) or not _str(p.get("business")):
             continue
@@ -520,11 +537,17 @@ Reply as {{"pitches": [{{"business": "name", "city": "city", "why": "one sentenc
             continue
         if src and src not in ad["sources"]:
             ad["sources"].append(src)
-        ad["business"] = _str(p.get("business"))
+        biz, city = _str(p.get("business")), _str(p.get("city"), "Columbus")
+        ad["business"] = biz
         ad["format"], ad["team"] = "sample_ad", "ad"
-        pitches.append({"business": ad["business"], "city": _str(p.get("city")), "why": _str(p.get("why")),
-                        "message": _str(p.get("message")), "source": src, "ad": ad})
-    return {"pitches": pitches}, [f"Maddie made a sample ad for {p['business']}" for p in pitches]
+        prod = _str(p.get("product"), "shoutout")
+        pitches.append({"business": biz, "city": city, "type": _str(p.get("type")), "why": _str(p.get("why")),
+                        "product": prod, "offer": d["products"].get(prod, ""),
+                        "message": _str(p.get("message")), "followup": _str(p.get("followup")), "source": src, "date": today,
+                        "maps": "https://www.google.com/maps/search/?api=1&query=" + quote_plus(f"{biz} {city} Ohio"),
+                        "insta": "https://www.google.com/search?q=" + quote_plus(f"{biz} {city} Ohio instagram"),
+                        "ad": ad})
+    return {"pitches": pitches}, [f"Maddie found {p['business']} ({p['type']}) for a {p['product'].replace('_', ' ')}" for p in pitches]
 
 
 # ---------------------------------------------------------------- Game Studio

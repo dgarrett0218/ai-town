@@ -367,6 +367,9 @@ def main():
     memory["recent_formats"] = (recent_formats + [m["format"] for m in made if m["format"] in districts.FORMATS])[-30:]
     memory.setdefault("kids_episodes", []).extend(e.get("topic") or e["title"] for e in episodes)
     memory["kids_episodes"] = memory["kids_episodes"][-120:]
+    if pitches:   # the pitch tracker on the dashboard keeps the last 30
+        book = [{k: v for k, v in p.items() if k != "ad"} | {"ad_url": next((m["url"] for m in made if m.get("business") == p["business"]), "")} for p in pitches]
+        state["pitch_book"] = (book + state.get("pitch_book", []))[:30]
     memory.setdefault("pitched", []).extend(p["business"] for p in pitches)
     memory["pitched"] = memory["pitched"][-80:]
     memory.setdefault("problems", []).extend(p.get("problem", "")[:80] for p in problems)
@@ -398,6 +401,8 @@ def main():
         state["problems"] = (problems + state.get("problems", []))[:12]
     if bank_advice:
         state["bank"] = bank_advice
+    tk = cfg.get("tiktok", {})
+    state["media"] = {"followers": tk.get("followers"), "likes": tk.get("likes")}
     if cfg["districts"].get("family_channel"):
         state["counters"] = districts.family_counters(cfg)
     if shirts:
