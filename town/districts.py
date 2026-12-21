@@ -673,58 +673,78 @@ Reply as {{"questions": [{{"question": "...", "options": ["...", "...", "...", "
 
 # -------------------------------------------------------------- Problem Hunter
 def problem_hunter(brain, cfg, memory):
+    """'Don't Buy That, Buy This': products lots of people complain about, the better pick people
+    actually recommend, and a script for the AI host to present it with affiliate links."""
+    from urllib.parse import quote_plus
     d = cfg["districts"]["problem_hunter"]
-    niches = d.get("niches") or d["topics"]
-    day = dt.date.today().toordinal()
-    niche = niches[day % len(niches)]
-    topics = [niche]
-    phrases = d["complaint_phrases"]
-    posts = news.headlines([news.reddit_search(f'{niche} {w}') for w in ("complaints", "worst", "broke", random.choice(phrases))], per_feed=8)
-    source_note = "Reddit posts"
-    if len(posts) < 5:  # Reddit sometimes blocks cloud servers; fall back to the news
-        posts += news.headlines([news.google_news(f"{t} complaints customers", days=30) for t in topics], per_feed=4)
-        source_note = "Reddit posts and news stories (Reddit returned few results this run)"
+    host = d["host"]
+    niches = d["niches"]
+    niche = niches[dt.date.today().toordinal() % len(niches)]
+    complaints = news.headlines([news.reddit_search(f"{niche} {w}", days="month") for w in ("broke", "worst", "waste of money", "returned")], per_feed=8)
+    recs = news.headlines([news.reddit_search(f"{niche} subreddit:BuyItForLife", days="year"),
+                           news.reddit_search(f"best {niche} that lasts", days="year")], per_feed=8)
+    posts = complaints + [r for r in recs if r["link"] not in {c["link"] for c in complaints}]
+    if len(posts) < 5:   # Reddit sometimes blocks cloud servers; fall back to the news
+        posts += news.headlines([news.google_news(f"{niche} complaints reviews", days=60)], per_feed=6)
     if not posts:
         return {"problems": []}, ["Hunter couldn't read Reddit or the news this run."]
     n = d["problems_per_run"]
-    prompt = f"""You are {d['agent']}, the Problem Hunter. You read what real people complain about and turn the
-biggest, most painful problems into money ideas for an Ohio content creator with $0 to start.
-Today's niche (stay inside it): {niche}.
-{source_note} from this week (numbered):
+    prompt = f"""You are {d['agent']}, the Problem Hunter for the "{d['series']}" videos, presented by {host['name']}, an AI host ({host['style']}).
+Today's niche (stay inside it): {niche}. Audience: Ohio sports fans, dads, parents and gamers.
+Posts from real people (numbered: complaints first, then recommendations):
 {news.as_text(posts)}
 
-Problems already covered (skip): {memory.get('problems', [])[-40:]}
+Already covered (skip): {memory.get('problems', [])[-40:]}
 {d['rules']}
 
-Pick the {n} problems that are most painful AND that lots of people share. Use only what the posts say; don't invent quotes or numbers.
-For each, give:
-- problem: one sentence in plain words; who: who has it; pain: 1-10 how frustrated people sound; pay: 1-10 how likely they'd pay to fix it
-- guide: a digital guide or checklist the creator could make for $0 and sell for $5-$15 (title + 3 chapter names)
-- upgrade: how an existing product or company could fix it (an idea to pitch, no company secrets)
-- invention: the better version of this product: what to change so people stop complaining (no patents needed)
-- video: a hook for a short video about this problem
-Reply as {{"problems": [{{"problem": "...", "who": "...", "pain": 1-10, "pay": 1-10, "post_ids": [numbers],
-  "guide": {{"title": "...", "chapters": ["...", "...", "..."]}}, "upgrade": "...", "invention": "...", "video": "..."}}]}}"""
+Find the {n} best "don't buy that, buy this" stories. Each MUST have:
+- a complaint that shows up in AT LEAST 2 different posts above (list them in complaint_ids), and
+- a better pick that people above actually recommend (list those posts in better_ids). The better pick must be a real, specific product or type that a post names.
+Never invent quotes, numbers or test results. {host['name']} is an AI host: she NEVER says she used or tested anything.
+She says what people report ("tons of people say...", "the one people keep recommending is...").
+For each, write:
+- bad: the product or type people complain about (say a brand only if the posts name it)
+- why_bad: one sentence, from the posts
+- better: the better pick; why_better: one sentence, from the posts
+- hook: the first line, under 12 words, that stops the scroll
+- script: 45 to 60 seconds for {host['name']} to say (110 to 150 words), her voice, short sentences, ends with "link's in my bio" or "it's in my showcase"
+- on_screen: 3 short text overlays for the video
+- caption: TikTok caption with 3 to 5 hashtags, ending with "#ad · AI host · links may earn a commission"
+- guide: optional, a $5 to $15 checklist idea if one fits, else empty
+Reply as {{"problems": [{{"problem": "the complaint in plain words", "who": "...", "pain": 1-10, "pay": 1-10, "complaint_ids": [numbers], "better_ids": [numbers],
+"bad": "...", "why_bad": "...", "better": "...", "why_better": "...", "hook": "...", "script": "...", "on_screen": ["...", "...", "..."], "caption": "...", "guide": ""}}]}}"""
     out = brain.ask(prompt, HOUSE_RULES, label="Problem Hunter", practice_answer={"problems": [
-        {"problem": "PRACTICE: new puppy owners can't stop their puppy biting.", "who": "New puppy owners", "pain": 8, "pay": 7, "post_ids": [1],
-         "guide": {"title": "Stop the Bite: 14 Days to a Calmer Puppy", "chapters": ["Why puppies bite", "The 5-minute daily routine", "What to do when it gets worse"]},
-         "upgrade": "Chew-toy makers could add a cooling insert for teething puppies.",
-         "invention": "A clip-on leash handle with a built-in treat dispenser for training on walks.",
-         "video": "Every new puppy owner complains about this one thing..."},
-    ]})
-    probs = []
+        {"problem": "PRACTICE: cheap jump ropes tangle and snap.", "who": "Home workout people", "pain": 7, "pay": 7, "complaint_ids": [1, 2], "better_ids": [3],
+         "bad": "PRACTICE cheap PVC jump rope", "why_bad": "Practice.", "better": "PRACTICE steel cable speed rope", "why_better": "Practice.",
+         "hook": "Stop buying this jump rope.", "script": "PRACTICE script.", "on_screen": ["Don't buy", "Buy this", "Link in bio"],
+         "caption": "Practice #ad · AI host · links may earn a commission", "guide": ""}]})
+    probs, dropped = [], 0
+    practice = os.environ.get("TOWN_PRACTICE") == "1"
     for p in (out.get("problems") or [])[:n]:
-        if not isinstance(p, dict) or not _str(p.get("problem")):
+        if not isinstance(p, dict) or not _str(p.get("problem")) or not _str(p.get("better")):
             continue
-        ids = [i for i in (p.get("post_ids") or []) if isinstance(i, int) and 0 < i <= len(posts)]
-        p["sources"] = [posts[i - 1]["link"] for i in ids if posts[i - 1].get("link")]
-        p["pain"], p["pay"] = max(0, min(10, _int(p.get("pain")))), max(0, min(10, _int(p.get("pay"))))
-        p["score"] = p["pain"] + p["pay"]
-        if not isinstance(p.get("guide"), dict):
-            p["guide"] = {"title": _str(p.get("guide")), "chapters": []}
-        probs.append(p)
+        cids = sorted({i for i in (p.get("complaint_ids") or []) if isinstance(i, int) and 0 < i <= len(posts)})
+        bids = sorted({i for i in (p.get("better_ids") or []) if isinstance(i, int) and 0 < i <= len(posts)})
+        if (len(cids) < 2 or not bids) and not practice:
+            dropped += 1          # one angry post isn't a pattern, and the better pick needs real backing
+            continue
+        q = {k: _str(p.get(k)) for k in ("problem", "who", "bad", "why_bad", "better", "why_better", "hook", "script", "caption", "guide")}
+        q["on_screen"] = [_str(x) for x in (p.get("on_screen") or []) if _str(x)][:4]
+        q["pain"], q["pay"] = max(0, min(10, _int(p.get("pain")))), max(0, min(10, _int(p.get("pay"))))
+        q["score"] = q["pain"] + q["pay"]
+        q["sources"] = [posts[i - 1]["link"] for i in cids if posts[i - 1].get("link")]
+        q["better_sources"] = [posts[i - 1]["link"] for i in bids if posts[i - 1].get("link")]
+        q["shop_links"] = {"TikTok Shop": "https://www.tiktok.com/search?q=" + quote_plus(q["better"]),
+                           "Amazon": "https://www.amazon.com/s?k=" + quote_plus(q["better"])}
+        q["niche"], q["host"], q["date"] = niche, host["name"], dt.date.today().isoformat()
+        q["guide"] = {"title": q["guide"], "chapters": []}
+        q["upgrade"], q["invention"], q["video"] = q["why_better"], q["better"], q["hook"]
+        probs.append(q)
     probs.sort(key=lambda x: -x["score"])
-    return {"problems": probs}, [f"Hunter found a problem: {p['problem'][:80]}" for p in probs]
+    log = [f"Hunter: don't buy {p['bad'][:40]}, buy {p['better'][:40]}" for p in probs]
+    if dropped:
+        log.append(f"Hunter threw out {dropped} idea(s) without enough proof (needs 2+ complaints and a real recommendation).")
+    return {"problems": probs}, log
 
 
 # -------------------------------------------------------------------- Manager

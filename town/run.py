@@ -311,13 +311,18 @@ def main():
             log.append(f"Couldn't build the weekly compilation: {str(e)[:100]}")
 
     if problems:
-        text = "# Problems people are complaining about\n\n"
+        text = "# Don't Buy That, Buy This (scripts for Nia, the AI host)\n\n"
         for p in problems:
-            g = p.get("guide") or {}
-            text += (f"## {p.get('problem', '')}\nWho: {p.get('who', '')} | Pain {p.get('pain')}/10 | Would pay {p.get('pay')}/10\n\n"
-                     f"**Guide to sell:** {g.get('title', '')}\n" + "".join(f"- {ch}\n" for ch in g.get("chapters", []) if isinstance(ch, str)) +
-                     f"\n**Upgrade to pitch:** {p.get('upgrade', '')}\n\n**Better version:** {p.get('invention', '')}\n"
-                     f"**Video hook:** {p.get('video', '')}\n\nWhere people said it:\n" + "".join(f"- {u}\n" for u in p.get("sources", [])) + "\n")
+            text += (f"## Don't buy: {p.get('bad', '')}  |  Buy: {p.get('better', '')}\n"
+                     f"Why people hate it: {p.get('why_bad', '')}\nWhy the better pick: {p.get('why_better', '')}\n\n"
+                     f"**Hook:** {p.get('hook', '')}\n\n**Script for {p.get('host', 'Nia')} (45-60 seconds):**\n{p.get('script', '')}\n\n"
+                     f"**On screen:** " + " / ".join(p.get("on_screen", [])) + f"\n\n**Caption:** {p.get('caption', '')}\n\n"
+                     + "".join(f"- Find it on {k}: {u}\n" for k, u in (p.get("shop_links") or {}).items())
+                     + "\nComplaints:\n" + "".join(f"- {u}\n" for u in p.get("sources", []))
+                     + "Recommendations:\n" + "".join(f"- {u}\n" for u in p.get("better_sources", []))
+                     + ("\n**Bonus guide idea:** " + p["guide"]["title"] + "\n" if (p.get("guide") or {}).get("title") else "") + "\n")
+        text += ("Before posting: label the video as AI-generated on TikTok and YouTube, keep #ad in the caption when you use affiliate links, "
+                 "and never say Nia personally used a product.\n")
         (run_dir / f"{run_name}-problems.md").write_text(text)
 
     report = {"run": run_name, "videos": [m["title"] for m in made], "status": status,
