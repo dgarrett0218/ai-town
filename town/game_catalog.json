@@ -1,0 +1,23 @@
+{
+  "explain": "Every game the studio has made. Game Studio reads this every day and looks for upgrades before it plans a new game. Add your own notes under dev_notes and your portal numbers under stats (players, avg_minutes, revenue) once a game is live.",
+  "portal_every_days": 14,
+  "stream_every_days": 4,
+  "games": [
+    {
+      "id": "pocket-passer",
+      "name": "Pocket Passer",
+      "kind": "portal",
+      "sport": "Football",
+      "url": "games/qb/",
+      "version": 1,
+      "made": "2026-12-20",
+      "status": "built, not submitted yet",
+      "features": ["top-down field", "4 receivers with real routes (go, slant, out, in, post, corner, curl, hitch, drag, flat, wheel)", "man coverage with reaction lag, a deep safety", "open/covered rings", "pass rush pocket clock", "downs, first downs, touchdowns", "defense gets faster every touchdown", "combo multiplier", "best score saved", "sound", "CrazyGames and Poki ad hooks: break between drives, rewarded continue", "keys 1-4 on PC"],
+      "known_issues": ["no tutorial on the first play", "only one QB look (no scramble)", "no daily challenge", "no unlockables"],
+      "dev_notes": [],
+      "stats": {}
+    }
+  ],
+  "proven_portal_genres": ["simple one-tap sports (shots, kicks, throws) with fast restarts", "driving and stunts", "idle/upgrade loops", ".io style multiplayer", "physics puzzles", "skill games with a daily challenge"],
+  "stream_formats": ["chat votes on the next play while Dev plays", "chat names join the game as players", "chat vs Dev: chat controls the defense", "gift/likes power-ups", "predictions chat locks in before each round"]
+}

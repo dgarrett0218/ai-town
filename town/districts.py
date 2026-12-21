@@ -568,7 +568,7 @@ def _check_question(q, n_pool):
     return opts, ans
 
 
-def game_studio(brain, cfg, memory):
+def quiz_maker(brain, cfg, memory):   # old daily quiz, retired from the schedule (Dec 2026)
     from .llm import ask_grounded
     d = cfg["districts"]["game_studio"]
     per = d.get("questions_per_level", 5)
@@ -871,6 +871,77 @@ SHIRT_BLOCKED = ["buckeye", "ohio state", "osu", "browns", "cavs", "cavaliers", 
 def _shirt_ok(design):
     text = " ".join(str(design.get(k, "")) for k in ("slogan", "title", "art", "tags")).lower()
     return not any(re.search(r"\b" + re.escape(w) + r"\b", text) for w in SHIRT_BLOCKED)
+
+
+
+# ---------------------------------------------------------------- Game Studio (money games)
+CATALOG = os.path.join(os.path.dirname(__file__), "game_catalog.json")
+
+
+def game_studio(brain, cfg, memory):
+    """Every day: look for upgrades to the games we already have FIRST, then plan the next game only when one is due."""
+    d = cfg["districts"]["game_studio"]
+    cat = json.load(open(CATALOG))
+    today = dt.date.today()
+    games = cat.get("games", [])
+
+    def days_since(kind):
+        ds = [g.get("made") for g in games if g.get("kind") == kind and g.get("made")]
+        planned = memory.get("game_planned", {}).get(kind)
+        ds += [planned] if planned else []
+        if not ds:
+            return 999
+        return (today - max(dt.date.fromisoformat(x) for x in ds)).days
+
+    due = [k for k, every in (("portal", cat.get("portal_every_days", 14)), ("stream", cat.get("stream_every_days", 4))) if days_since(k) >= every]
+    notes = memory.get("game_notes", [])[-10:]
+    heads = [s["title"] for s in sports.stories(keywords=None, max_age_hours=36, limit=10)] if due else []
+    lines = []
+    for g in games:
+        lines.append(f"- {g['name']} ({g['kind']}, {g.get('sport', '')}, v{g.get('version', 1)}, {g.get('status', '')})\n"
+                     f"  features: {', '.join(g.get('features', []))}\n  known issues: {', '.join(g.get('known_issues', [])) or 'none'}\n"
+                     f"  Dev's notes: {'; '.join(g.get('dev_notes', [])) or 'none'}\n  portal numbers: {json.dumps(g.get('stats') or {}) or 'not live yet'}")
+    prompt = f"""You are {d['agent']}, who runs a small game studio whose ONLY goal is money:
+- PORTAL games (CrazyGames, Poki): free HTML5 games paid by ad revenue share. Money = players x minutes played x ad breaks. Players stay when the game is instant, one-tap, fair, with quick restarts and a reason to try again.
+- STREAM games: played by Dev (TikTok @devgot2muchsauce, Ohio sports, 24K followers) on his PC while LIVE, where chat joins in. Money = longer LIVEs, more viewers, gifts and follows.
+Rules: no real team names, logos, players or leagues (ad networks ban it). Never show game broadcasts.
+
+STEP 1, always: our games right now
+{chr(10).join(lines)}
+Dev's general notes: {'; '.join(notes) or 'none'}
+Pick the 3 upgrades that will make the most money soonest, across all games. Each one must be specific enough to build (what changes on screen), not vague advice. Use the portal numbers if there are any (low minutes = fix the first 30 seconds; low return = add a reason to come back).
+
+STEP 2, only if a new game is due ({', '.join(due) or 'nothing is due today: skip step 2 and return new_game as null'}):
+Design ONE new game of the due kind (portal first if both are due). Proven portal genres: {'; '.join(cat.get('proven_portal_genres', []))}.
+Stream formats that work: {'; '.join(cat.get('stream_formats', []))}. Today's sports headlines for a theme: {'; '.join(heads[:8]) or 'none'}.
+It must be different from the games we have and buildable as ONE HTML page.
+
+Reply as {{"upgrades": [{{"game": "game name", "change": "what to build", "why_money": "how it adds minutes, return visits, shares or gifts", "effort": "small|medium|big"}}],
+"new_game": null or {{"kind": "portal|stream", "name": "...", "sport": "...", "pitch": "one sentence a player gets instantly",
+  "core_loop": "what you do every 10 seconds", "controls": "one-tap / keys", "why_replay": "...", "ad_breaks": "where ads go (portal) or empty",
+  "chat": "what chat types and what it does (stream) or empty", "tiktok_clip": "the 10-second clip Dev posts with the link", "build_notes": "the 3 hardest parts to get right"}}}}"""
+    practice = {"upgrades": [{"game": "Pocket Passer", "change": "PRACTICE: add a 3-throw tutorial", "why_money": "more first-time players stay", "effort": "small"}],
+                "new_game": None}
+    out = brain.ask(prompt, HOUSE_RULES, label="Game Studio", practice_answer=practice)
+    ups = []
+    for u in out.get("upgrades") or []:
+        if isinstance(u, dict) and _str(u.get("change")):
+            ups.append({k: _str(u.get(k)) for k in ("game", "change", "why_money", "effort")})
+    ng = out.get("new_game") if isinstance(out.get("new_game"), dict) else None
+    if ng and _str(ng.get("name")) and due:
+        ng = {k: _str(ng.get(k)) for k in ("kind", "name", "sport", "pitch", "core_loop", "controls", "why_replay", "ad_breaks", "chat", "tiktok_clip", "build_notes")}
+        if ng["kind"] not in due:
+            ng["kind"] = due[0]
+        ng["date"] = today.isoformat()
+        memory.setdefault("game_planned", {})[ng["kind"]] = today.isoformat()
+    else:
+        ng = None
+    studio = {"date": today.isoformat(), "upgrades": ups[:3], "new_game": ng,
+              "catalog": [{k: g.get(k) for k in ("name", "kind", "sport", "url", "version", "status")} for g in games]}
+    log = [f"{d['agent']} checked {len(games)} game(s) and found {len(ups[:3])} upgrade(s)"]
+    if ng:
+        log.append(f"{d['agent']} planned a new {ng['kind']} game: {ng['name']}")
+    return {"studio": studio}, log
 
 
 def shirt_studio(brain, cfg, memory):

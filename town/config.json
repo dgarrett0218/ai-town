@@ -289,8 +289,8 @@
     },
     "game_studio": {
       "name": "Game Studio",
-      "agent": "Trivia Tim",
-      "explain": "Writes the Daily Sports Quiz in four levels (Easy, Medium, Hard, Extreme). Easy to Hard come from that day's ESPN/BR/NFL.com/NBA.com/MLB.com stories; Extreme deep cuts are checked with Google Search and every answer must have a confirmed source.",
+      "agent": "Arcade Ace",
+      "explain": "Makes money games. Every afternoon it checks the games we already have for upgrades FIRST (portal numbers, Dev's notes, known issues), then plans a new game only when one is due: a portal game for CrazyGames/Poki every 2 weeks (paid by ads), and a stream game for Dev's LIVEs about twice a week. Claude builds what it plans.",
       "questions_per_level": 5
     },
     "problem_hunter": {

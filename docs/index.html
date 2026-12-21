@@ -314,7 +314,7 @@ const today = () => {
   ${br.note ? `<p>${esc(br.note)}</p>` : ""}</div>
   ${br.next_level ? `<div class="card"><h3 style="color:var(--gold)">Next level</h3><p>${esc(br.next_level)}</p></div>` : ""}
   ${coachCard()}
-  <div class="card"><h3>Sauce Sports Games</h3><p>Your free daily sports games site. Play it on TikTok and LIVE, and sell the sponsor spot.</p><div class="row"><a class="btn" href="games/" target="_blank" rel="noopener">Open the games</a></div></div>
+  <div class="card"><h3>Money games</h3><p>Pocket Passer, your first ad-paid arcade game, is built. Next: get it on CrazyGames.</p><div class="row"><a class="btn" href="games/qb/" target="_blank" rel="noopener">Play Pocket Passer</a></div></div>
   ${S.budget ? `<p class="note">AI budget today: ${esc(S.budget.used)} of ${esc(S.budget.daily)} requests used (half is saved for the afternoon run).</p>` : ""}
   <p class="note">Tap any building to see what that district made.</p>`;
 };
@@ -345,11 +345,15 @@ const problemCard = p => p.better ? `<div class="card"><h3>❌ ${esc(p.bad)}<br>
   <p class="note">Label it AI-generated, keep #ad when you use affiliate links, and Nia never claims she used it.</p></div>`
   : `<div class="card"><h3>${esc(p.problem)}</h3><p>${esc(p.video || "")}</p></div>`;
 const gamesCard = () => {
-  const q = S.games?.quiz;
-  return `<div class="card"><h3>Your games site</h3><p>Daily Sports Quiz (new every afternoon) and 4th &amp; Ohio, the play-calling game (new every midnight).</p>
-  ${q ? `<p>Today's quiz: ${esc((q.questions || []).length)} questions (${esc(q.date)})</p>` : ""}
-  <p>Sponsor: ${S.games?.sponsor?.active ? esc(S.games.sponsor.name) : "open: pitch it to local businesses"}</p>
-  <div class="row"><a class="btn" href="games/" target="_blank" rel="noopener">Open the games</a></div></div>`;
+  const st = S.studio || {}, ng = st.new_game, cat = st.catalog || [{ name: "Pocket Passer", kind: "portal", url: "games/qb/", status: "built, not submitted yet" }];
+  return `<div class="card"><h3>Money games</h3><p>Portal games earn from ads on CrazyGames and Poki. Stream games are for your LIVEs, with chat playing along.</p>
+  ${cat.map(g => `<p><b style="color:#fff">${esc(g.name)}</b> · ${esc(g.kind)} · ${esc(g.status || "")}${g.url ? ` · <a href="${esc(g.url)}" target="_blank" rel="noopener">play</a>` : ""}</p>`).join("")}</div>
+  ${(st.upgrades || []).length ? `<div class="card"><h3 style="color:var(--gold)">Upgrades first (${esc(st.date || "")})</h3>${st.upgrades.map(u => `<p><b style="color:#fff">${esc(u.game)}:</b> ${esc(u.change)}<br><span style="opacity:.75">${esc(u.why_money)} · ${esc(u.effort)}</span></p>`).join("")}</div>` : ""}
+  ${ng ? `<div class="card"><h3>Next game: ${esc(ng.name)} (${esc(ng.kind)})</h3><p>${esc(ng.pitch)}</p>
+  <p><b style="color:#fff">Every 10 seconds:</b> ${esc(ng.core_loop)}</p><p><b style="color:#fff">Controls:</b> ${esc(ng.controls)}</p>
+  <p><b style="color:#fff">Why they replay:</b> ${esc(ng.why_replay)}</p>${ng.ad_breaks ? `<p><b style="color:#fff">Ads:</b> ${esc(ng.ad_breaks)}</p>` : ""}
+  ${ng.chat ? `<p><b style="color:#fff">Chat:</b> ${esc(ng.chat)}</p>` : ""}<p><b style="color:#fff">TikTok clip:</b> ${esc(ng.tiktok_clip)}</p>
+  <p class="note">Tell Claude "build ${esc(ng.name)}" to make it.</p></div>` : ""}`;
 };
 const bankCard = () => {
   const b = S.bank; if (!b) return '<p class="empty">The Bank hasn\'t given advice yet.</p>';

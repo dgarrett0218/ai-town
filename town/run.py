@@ -143,7 +143,7 @@ def main():
     idea_board = None
     bank_advice = None
     game_plan = None
-    quiz = None
+    quiz = studio = None
     shirts = []
 
     def step(key, fn, *args):
@@ -189,7 +189,7 @@ def main():
             lab = step(key, districts.idea_lab, memory, trends)
             ideas, idea_board = lab.get("ideas", []), lab.get("board")
         elif key == "game_studio":
-            quiz = step(key, districts.game_studio, memory).get("quiz")
+            studio = step(key, districts.game_studio, memory).get("studio")
         elif key == "problem_hunter":
             problems = step(key, districts.problem_hunter, memory).get("problems", [])
         elif key == "manager":
@@ -328,7 +328,7 @@ def main():
     report = {"run": run_name, "videos": [m["title"] for m in made], "status": status,
               "pitches": [p["business"] for p in pitches], "problems": [p.get("problem") for p in problems],
               "trends": [t.get("name") for t in trends], "top_ideas": [i.get("name") for i in ideas[:3]],
-              "bank": (bank_advice or {}).get("verdict"), "manager": (game_plan or {}).get("tough_love"), "quiz": bool(quiz), "ai_budget_left_this_run": brain.left()}
+              "bank": (bank_advice or {}).get("verdict"), "manager": (game_plan or {}).get("tough_love"), "quiz": bool(quiz), "studio": bool(studio), "ai_budget_left_this_run": brain.left()}
     # every district's best 3, handed to the Mayor (no extra AI needed for this part)
     def top(items, key, n=3, score=None):
         items = [i for i in items if isinstance(i, dict)]
@@ -346,7 +346,7 @@ def main():
         D["problem_hunter"]["name"]: top(problems, "problem", score="score"),
         D["manager"]["name"]: [x for x in [(game_plan or {}).get("tough_love")] + list((game_plan or {}).get("do_today") or []) if isinstance(x, str) and x][:3],
         D["bank"]["name"]: [x for x in [(bank_advice or {}).get("verdict")] + [b.get("item", "") for b in (bank_advice or {}).get("buy_first", []) if isinstance(b, dict)] if x][:3],
-        D["game_studio"]["name"]: (["Today's quiz is ready on the games site"] if quiz else []),
+        D["game_studio"]["name"]: ([f"New {studio['new_game']['kind']} game planned: {studio['new_game']['name']}"] if (studio or {}).get("new_game") else []) + [f"Upgrade {u['game']}: {u['change']}" for u in (studio or {}).get("upgrades", [])][:3 - bool((studio or {}).get("new_game"))],
         D.get("shirt_studio", {}).get("name", "Shirt Studio"): [f"Shirt: \"{x['slogan']}\" for {x.get('buyer', 'fans')}" for x in shirts[:3]],
     }
     to_mayor = {k: v for k, v in to_mayor.items() if v}
@@ -421,6 +421,10 @@ def main():
     games["sponsor"] = cfg.get("games", {}).get("sponsor", {"active": False})
     games["advertise_contact"] = cfg.get("games", {}).get("advertise_contact", "")
     games["advertise_offer"] = cfg.get("games", {}).get("advertise_offer", "")
+    if studio:
+        state["studio"] = studio
+        if studio.get("new_game"):
+            state["game_plans"] = ([studio["new_game"]] + state.get("game_plans", []))[:10]
     if quiz:
         quiz["date"] = today
         games["quiz"] = quiz

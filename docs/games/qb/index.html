@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Pocket Passer · Read the defense, hit the open man</title>
+<meta name="description" content="Free football arcade game. You're the quarterback: read the coverage, beat the rush and hit the open receiver. How far can you drive?">
+<style>
+:root{color-scheme:dark;--bg:#0b1428;--ink:#fff;--muted:#aab6cf;--gold:#ffc72c;--orange:#ff7a1a}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent;overscroll-behavior:none;overflow:hidden;user-select:none;-webkit-user-select:none}
+#game{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at center,#14254a 0%,#070d1c 75%)}
+#box{position:relative;height:100%;aspect-ratio:9/16;max-width:100%}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:pointer}
+.big{font-family:Impact,"Arial Black","Franklin Gothic Heavy",sans-serif;letter-spacing:.5px;font-weight:900}
+.panel{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:14px;padding:26px;background:linear-gradient(#0b1428ee,#0b1428f8)}
+.panel h1{margin:0;font-size:min(15vw,64px);line-height:.95;text-shadow:0 4px 0 #000a}
+.panel h1 span{color:var(--orange)}
+.panel p{margin:0;color:var(--muted);max-width:340px}
+.panel p b{color:#fff}
+button{font:inherit;cursor:pointer;border:0;border-radius:16px;padding:16px 28px;font-weight:900;font-size:20px;min-width:220px}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.go{background:var(--orange);color:#1a0b00;box-shadow:0 5px 0 #a54700}
+.go:active{transform:translateY(3px);box-shadow:0 2px 0 #a54700}
+.alt{background:#ffffff1c;color:#fff}
+.gold{background:var(--gold);color:#1a1200;box-shadow:0 5px 0 #a07a00}
+.score{font-size:64px;color:var(--gold);line-height:1}
+.stats{display:flex;gap:18px;color:var(--muted);font-weight:700}
+.stats b{display:block;color:#fff;font-size:22px}
+.hidden{display:none!important}
+.credit{position:absolute;bottom:10px;left:0;right:0;font-size:12px;color:#ffffff66}
+.mute{position:absolute;top:10px;right:10px;min-width:0;padding:8px 10px;font-size:16px;border-radius:12px;background:#0006;color:#fff;z-index:3}
+</style>
+</head>
+<body>
+<div id="game"><div id="box">
+  <canvas id="c" aria-label="Pocket Passer football game"></canvas>
+  <button class="mute" id="mute" aria-label="Sound on or off">🔊</button>
+
+  <div class="panel" id="menu">
+    <h1 class="big">POCKET<br><span>PASSER</span></h1>
+    <p>You're the QB. Watch the routes, read the coverage, and <b>tap the open receiver</b> before the rush gets you.</p>
+    <p><b>Green ring = open.</b> Red ring = covered. Score a touchdown and the defense gets faster.</p>
+    <button class="go" id="play">PLAY</button>
+    <div class="stats"><div>Best<b id="bestMenu">0</b></div><div>Most TDs<b id="tdMenu">0</b></div></div>
+    <div class="credit">by DevGot2MuchSauce</div>
+  </div>
+
+  <div class="panel hidden" id="over">
+    <div class="big" id="overWhy" style="font-size:40px;color:#ff5a6a">INTERCEPTED</div>
+    <div class="score big" id="overScore">0</div>
+    <div class="stats"><div>Yards<b id="overYds">0</b></div><div>TDs<b id="overTd">0</b></div><div>Best<b id="overBest">0</b></div></div>
+    <p id="overTip"></p>
+    <button class="gold hidden" id="revive">▶ Watch an ad: keep the drive</button>
+    <button class="go" id="again">PLAY AGAIN</button>
+  </div>
+</div></div>
+
+<script>
+"use strict";
+// ---------------------------------------------------------------- portal ads (CrazyGames / Poki), no-ops anywhere else
+const Portal = (() => {
+  const q = new URLSearchParams(location.search), ref = document.referrer || "";
+  const which = q.get("portal") || (/crazygames/i.test(ref) ? "crazygames" : /poki/i.test(ref) ? "poki" : "");
+  let sdk = null, kind = "";
+  const load = src => new Promise(r => { const s = document.createElement("script"); s.src = src; s.onload = () => r(true); s.onerror = () => r(false); document.head.appendChild(s); });
+  const ready = (async () => {
+    try {
+      if (which === "crazygames" && await load("https://sdk.crazygames.com/crazygames-sdk-v3.js")) { await window.CrazyGames.SDK.init(); sdk = window.CrazyGames.SDK; kind = "cg"; }
+      else if (which === "poki" && await load("https://game-cdn.poki.com/scripts/v2/poki-sdk.js")) { await window.PokiSDK.init(); sdk = window.PokiSDK; kind = "poki"; }
+    } catch (e) { sdk = null; kind = ""; }
+  })();
+  const muteDuring = fn => new Promise(res => { Sound.pause(true); fn(ok => { Sound.pause(false); res(ok); }); });
+  return {
+    ready, get hasAds() { return !!sdk; },
+    loaded() { if (kind === "poki") sdk.gameLoadingFinished(); if (kind === "cg") sdk.game.loadingStop?.(); },
+    start() { try { if (kind === "cg") sdk.game.gameplayStart(); if (kind === "poki") sdk.gameplayStart(); } catch (e) {} },
+    stop() { try { if (kind === "cg") sdk.game.gameplayStop(); if (kind === "poki") sdk.gameplayStop(); } catch (e) {} },
+    happy() { try { if (kind === "cg") sdk.game.happytime(); } catch (e) {} },
+    breakAd() {
+      if (kind === "cg") return muteDuring(done => sdk.ad.requestAd("midgame", { adFinished: () => done(true), adError: () => done(false) }));
+      if (kind === "poki") return muteDuring(done => sdk.commercialBreak().then(() => done(true)));
+      return Promise.resolve(false);
+    },
+    rewardAd() {
+      if (kind === "cg") return muteDuring(done => sdk.ad.requestAd("rewarded", { adFinished: () => done(true), adError: () => done(false) }));
+      if (kind === "poki") return muteDuring(done => sdk.rewardedBreak().then(ok => done(!!ok)));
+      return Promise.resolve(false);
+    }
+  };
+})();
+
+// ---------------------------------------------------------------- sound (tiny synth, no files)
+const Sound = (() => {
+  let ac = null, muted = false, paused = false;
+  try { muted = localStorage.getItem("pp_muted") === "1"; } catch (e) {}
+  const ctx = () => { if (!ac) { try { ac = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) {} } if (ac && ac.state === "suspended") ac.resume(); return ac; };
+  const tone = (f, t, type = "square", vol = .08, slide = 0) => {
+    if (muted || paused) return; const a = ctx(); if (!a) return;
+    const o = a.createOscillator(), g = a.createGain(); o.type = type; o.frequency.setValueAtTime(f, a.currentTime);
+    if (slide) o.frequency.exponentialRampToValueAtTime(Math.max(40, f + slide), a.currentTime + t);
+    g.gain.setValueAtTime(vol, a.currentTime); g.gain.exponentialRampToValueAtTime(.0001, a.currentTime + t);
+    o.connect(g).connect(a.destination); o.start(); o.stop(a.currentTime + t);
+  };
+  const noise = (t, vol = .12) => {
+    if (muted || paused) return; const a = ctx(); if (!a) return;
+    const b = a.createBuffer(1, a.sampleRate * t, a.sampleRate), d = b.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length);
+    const s = a.createBufferSource(), g = a.createGain(); s.buffer = b; g.gain.value = vol; s.connect(g).connect(a.destination); s.start();
+  };
+  return {
+    get muted() { return muted; }, toggle() { muted = !muted; try { localStorage.setItem("pp_muted", muted ? "1" : "0"); } catch (e) {} },
+    pause(p) { paused = p; }, unlock: ctx,
+    hut() { tone(180, .12, "sawtooth", .06); setTimeout(() => tone(160, .14, "sawtooth", .06), 140); },
+    throw() { tone(500, .25, "sine", .07, 500); },
+    catch() { tone(660, .08, "square", .06); setTimeout(() => tone(990, .12, "square", .06), 70); },
+    miss() { tone(220, .25, "triangle", .08, -120); },
+    hit() { noise(.25, .2); tone(90, .2, "sine", .15, -40); },
+    first() { tone(523, .1); setTimeout(() => tone(784, .16), 90); },
+    td() { [523, 659, 784, 1046].forEach((f, i) => setTimeout(() => tone(f, .18, "square", .07), i * 110)); setTimeout(() => noise(.6, .08), 300); }
+  };
+})();
+
+// ---------------------------------------------------------------- game
+const cv = document.getElementById("c"), cx = cv.getContext("2d");
+const W = 540, H = 960, FIELD_W = 40;          // arcade field: 40 yards wide
+const S = W / FIELD_W;                          // pixels per yard
+const VIEW_Y = H / S;                           // yards visible top to bottom
+const $ = id => document.getElementById(id);
+let DPR = 1;
+function fit() {
+  DPR = Math.min(2, window.devicePixelRatio || 1);
+  const r = cv.getBoundingClientRect(); cv.width = Math.round(r.width * DPR); cv.height = Math.round(r.height * DPR);
+}
+window.addEventListener("resize", fit);
+
+let best = 0, bestTd = 0;
+try { best = +localStorage.getItem("pp_best") || 0; bestTd = +localStorage.getItem("pp_td") || 0; } catch (e) {}
+const saveBest = () => { try { localStorage.setItem("pp_best", best); localStorage.setItem("pp_td", bestTd); } catch (e) {} };
+
+const rand = (a, b) => a + Math.random() * (b - a);
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const dist = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+
+// routes: list of [dx, dy] legs from the snap spot; side = +1 for receivers on the left (break toward middle = +x)
+const ROUTES = {
+  go:    s => [[0, 40]],
+  slant: s => [[0, 3], [9 * s, 14]],
+  out:   s => [[0, 9], [-14 * s, 9.5]],
+  in:    s => [[0, 10], [16 * s, 10.5]],
+  post:  s => [[0, 11], [8 * s, 32]],
+  corner:s => [[0, 11], [-9 * s, 26]],
+  curl:  s => [[0, 12], [1.5 * s, 10]],
+  hitch: s => [[0, 6], [0, 5]],
+  drag:  s => [[0, 2], [22 * s, 4]],
+  flat:  s => [[-3 * s, 1], [-12 * s, 3]],
+  wheel: s => [[-6 * s, 1], [-8 * s, 6], [-8 * s, 34]]
+};
+const PLAYS = [
+  ["go", "slant", "curl", "flat"], ["post", "drag", "out", "flat"], ["corner", "in", "go", "hitch"],
+  ["slant", "slant", "post", "wheel"], ["out", "go", "drag", "flat"], ["curl", "post", "in", "hitch"],
+  ["go", "go", "slant", "flat"], ["in", "corner", "curl", "drag"]
+];
+const NAMES = ["X", "Y", "Z", "RB"];
+
+let G = null;            // game state
+let state = "menu";      // menu | presnap | play | air | result | over
+let t0 = 0, now = 0, shake = 0, floats = [], confetti = [], camY = 0, revived = false;
+
+function newGame() {
+  G = { score: 0, yards: 0, tds: 0, level: 0, los: 25, down: 1, firstAt: 35, combo: 0, comps: 0, att: 0, drives: 0 };
+  revived = false; camY = G.los - 15; setupDown();
+}
+
+function setupDown() {
+  const L = G.level;
+  const play = PLAYS[Math.floor(Math.random() * PLAYS.length)];
+  const flip = Math.random() < .5;
+  const xs = [4, 11, 36, 20];                       // X wide left, Y slot left, Z wide right, RB
+  const side = [1, 1, -1, 1];
+  G.rec = xs.map((x0, i) => {
+    let x = flip ? FIELD_W - x0 : x0, s = flip ? -side[i] : side[i];
+    const y = i === 3 ? G.los - 4.5 : G.los - .6;
+    if (i === 3) x = flip ? FIELD_W / 2 + 2.5 : FIELD_W / 2 - 2.5;
+    const legs = ROUTES[play[i]](s); let px = x, py = y; const pts = [];
+    for (const [dx, dy] of legs) { px = clamp(px + dx, 1.5, FIELD_W - 1.5); py += dy; pts.push({ x: px, y: py }); }
+    return { x, y, start: { x, y }, pts, leg: 0, route: play[i], name: NAMES[i], spd: (i === 3 ? 7.4 : 8.2) * rand(.96, 1.04), vx: 0, vy: 0, done: false, hist: [] };
+  });
+  const lag = clamp(.40 - L * .045, .12, .40), dspd = clamp(.91 + L * .045, .91, 1.15);
+  G.def = G.rec.map((r, i) => {
+    const cushion = i === 3 ? 6 : rand(4.5, 7.5);
+    const lev = (r.x < FIELD_W / 2 ? 1 : -1) * rand(.5, 1.5);
+    return { x: clamp(r.x + lev, 1, FIELD_W - 1), y: G.los + cushion, man: i, lag: lag * rand(.8, 1.25), spd: r.spd * dspd * rand(.95, 1.05) };
+  });
+  G.def.push({ x: FIELD_W / 2, y: G.los + 16, man: -1, lag: .3, spd: 7.6 * dspd, safety: true });
+  G.rush = [-5, 0, 5].map(dx => ({ x: FIELD_W / 2 + dx, y: G.los + .8, sx: FIELD_W / 2 + dx }));
+  G.qb = { x: FIELD_W / 2, y: G.los - 5 };
+  G.pocket = clamp(3.6 - L * .16, 2.3, 3.6) * rand(.95, 1.08);
+  G.ball = null; G.target = null; G.msg = ""; G.play = play;
+  state = "presnap"; t0 = now;
+}
+
+function snap() { state = "play"; t0 = now; Sound.hut(); Portal.start(); }
+
+function step(dt) {
+  if (state === "presnap" && now - t0 > 1.1) snap();
+  if (state !== "play" && state !== "air") return;
+  const tp = now - t0;
+  // receivers
+  for (const r of G.rec) {
+    const tgt = r.pts[r.leg];
+    if (!tgt || r.done) { r.vx *= .9; r.vy *= .9; }
+    else {
+      const dx = tgt.x - r.x, dy = tgt.y - r.y, d = Math.hypot(dx, dy);
+      if (d < .4) { r.leg++; if (r.leg >= r.pts.length) r.done = r.route === "curl" || r.route === "hitch"; }
+      else { r.vx = dx / d * r.spd; r.vy = dy / d * r.spd; }
+      if (r.leg >= r.pts.length && !r.done) { r.vy = r.spd; r.vx = 0; }   // keep running after the last cut
+    }
+    if (r !== G.target) { r.x = clamp(r.x + r.vx * dt, 1, FIELD_W - 1); r.y += r.vy * dt; }
+    r.hist.push({ t: tp, x: r.x, y: r.y }); if (r.hist.length > 90) r.hist.shift();
+  }
+  // defenders chase where their man WAS (reaction lag): cuts create separation
+  for (const d of G.def) {
+    let tx, ty;
+    if (d.safety) {
+      const deep = G.rec.reduce((a, r) => r.y > a.y ? r : a, G.rec[0]);
+      tx = deep.y > G.los + 10 ? deep.x : FIELD_W / 2; ty = Math.max(G.los + 14, deep.y + 3);
+    } else {
+      const r = G.rec[d.man], old = r.hist.find(h => h.t >= tp - d.lag) || r.hist[0] || r;
+      tx = old.x + (r.x < FIELD_W / 2 ? .6 : -.6); ty = old.y + 1.1;          // trail a step inside and over the top
+      if (G.ball && G.target === r) { tx = G.ball.tx; ty = G.ball.ty; }       // break on the throw
+    }
+    const dx = tx - d.x, dy = ty - d.y, dd = Math.hypot(dx, dy);
+    const sp = Math.min(d.spd * (G.ball && G.target ? 1.08 : 1), dd / dt);
+    if (dd > .01) { d.x += dx / dd * sp * dt; d.y += dy / dd * sp * dt; }
+  }
+  // pass rush closes in on the pocket timer
+  if (state === "play") {
+    const k = clamp(tp / G.pocket, 0, 1);
+    G.rush.forEach((p, i) => { p.x = p.sx + (G.qb.x - p.sx) * k * .85; p.y = (G.los + .8) + (G.qb.y + .6 - (G.los + .8)) * Math.pow(k, 1.4); });
+    if (tp >= G.pocket) return sack();
+  }
+  // ball in the air
+  if (state === "air") {
+    const b = G.ball; b.t += dt; const k = clamp(b.t / b.T, 0, 1);
+    b.x = b.sx + (b.tx - b.sx) * k; b.y = b.sy + (b.ty - b.sy) * k; b.h = Math.sin(k * Math.PI) * b.peak;
+    const r = G.target; r.x += (b.tx - r.x) * Math.min(1, dt * 6); r.y += (b.ty - r.y) * Math.min(1, dt * 6);
+    if (k >= 1) resolveCatch();
+  }
+}
+
+function openness(r) { return Math.min(...G.def.map(d => dist(d, r))); }
+
+function throwTo(r) {
+  if (state !== "play") return;
+  const qb = G.qb; let tx = r.x, ty = r.y, T = 0;
+  for (let i = 0; i < 3; i++) { const dd = Math.hypot(tx - qb.x, ty - qb.y); T = .18 + dd / 24; tx = clamp(r.x + r.vx * T, 1, FIELD_W - 1); ty = r.y + r.vy * T; }
+  const air = Math.hypot(tx - qb.x, ty - qb.y);
+  G.ball = { sx: qb.x, sy: qb.y, x: qb.x, y: qb.y, tx, ty, t: 0, T, h: 0, peak: 1.2 + air * .12, air };
+  G.target = r; G.att++; state = "air"; Sound.throw();
+}
+
+function resolveCatch() {
+  const r = G.target, b = G.ball, d = openness(r);
+  const deep = b.air > 24 ? .08 : 0, roll = Math.random();
+  let out;
+  if (d < 1.1) out = roll < .45 ? "int" : "pbu";
+  else if (d < 2.1) out = roll < .55 - deep ? "catch" : (roll > .93 ? "int" : "pbu");
+  else out = roll < .97 - deep ? "catch" : "drop";
+  G.ball = null;
+  if (out === "catch") {
+    const yac = Math.max(0, Math.round((d - 1.4) * 2.2 + rand(0, 3) + (r.route === "drag" || r.route === "slant" ? 2 : 0)));
+    let gain = Math.round(b.ty - G.los) + yac;
+    G.comps++; G.combo++;
+    const end = G.los + gain;
+    if (end >= 110) return touchdown(r, 110 - G.los);
+    G.los = end; G.yards += gain;
+    const pts = gain * Math.min(3, 1 + Math.floor(G.combo / 3) * .5);
+    G.score += Math.round(pts);
+    floats.push({ x: r.x, y: r.y, txt: `+${gain} YDS`, c: "#7dff9a", t: now });
+    if (G.combo >= 3 && G.combo % 3 === 0) floats.push({ x: r.x, y: r.y + 3, txt: `🔥 ${G.combo} IN A ROW`, c: "#ffc72c", t: now });
+    if (d > 4) floats.push({ x: r.x, y: r.y - 3, txt: "WIDE OPEN", c: "#fff", t: now });
+    Sound.catch(); Portal.happy();
+    if (G.los >= G.firstAt) { G.down = 1; G.firstAt = Math.min(110, G.los + 10); G.msg = "FIRST DOWN"; Sound.first(); }
+    else { G.down++; G.msg = `${gain} YARD GAIN`; }
+  } else {
+    G.combo = 0;
+    if (out === "int") { shake = .5; Sound.hit(); return gameOver("INTERCEPTED", "That one was covered: look for the green ring before you let it go."); }
+    floats.push({ x: r.x, y: r.y, txt: out === "drop" ? "DROPPED" : "BROKEN UP", c: "#ff7a8a", t: now });
+    Sound.miss(); G.down++; G.msg = "INCOMPLETE";
+  }
+  afterPlay();
+}
+
+function sack() {
+  G.combo = 0; shake = .6; Sound.hit();
+  const loss = Math.round(rand(5, 9)); const was = G.los; G.los = Math.max(10, G.los - loss); G.down++; G.msg = `SACKED  -${loss}`;
+  floats.push({ x: G.qb.x, y: G.qb.y, txt: "SACK!", c: "#ff5a6a", t: now });
+  if (was - loss <= 10) return gameOver("SAFETY", "You held it too long in your own end zone. Get it out quicker.");
+  afterPlay();
+}
+
+function touchdown(r, gain) {
+  G.yards += gain; G.tds++; G.score += 100 + G.level * 25 + gain;
+  shake = .3; Sound.td(); Portal.happy();
+  for (let i = 0; i < 90; i++) confetti.push({ x: rand(0, W), y: rand(-200, 0), vx: rand(-60, 60), vy: rand(150, 420), c: ["#ff7a1a", "#ffc72c", "#fff", "#3aa0ff"][i % 4], r: rand(0, 6) });
+  G.msg = "TOUCHDOWN!"; state = "result"; t0 = now;
+  setTimeout(async () => {
+    if (state !== "result") return;
+    G.level++; G.los = 25; G.down = 1; G.firstAt = 35; G.drives++;
+    if (G.tds % 2 === 0) { Portal.stop(); await Portal.breakAd(); }       // ad break between drives, never mid-play
+    floats.push({ x: FIELD_W / 2, y: 25 + 12, txt: `DEFENSE LEVEL ${G.level + 1}`, c: "#ffc72c", t: now });
+    setupDown();
+  }, 2200);
+}
+
+function afterPlay() {
+  state = "result"; t0 = now;
+  setTimeout(() => {
+    if (state !== "result") return;
+    if (G.down > 4) return gameOver("TURNOVER ON DOWNS", "Take the short, open throw on 3rd down: chains move, the drive lives.");
+    setupDown();
+  }, 1300);
+}
+
+function gameOver(why, tip) {
+  state = "over"; Portal.stop();
+  const newBest = G.score > best; best = Math.max(best, G.score); bestTd = Math.max(bestTd, G.tds); saveBest();
+  $("overWhy").textContent = why; $("overScore").textContent = G.score; $("overYds").textContent = G.yards; $("overTd").textContent = G.tds; $("overBest").textContent = best;
+  $("overTip").innerHTML = newBest && G.score > 0 ? "<b style='color:#ffc72c'>NEW BEST!</b> Post your score and tag a friend to beat it." : tip;
+  $("revive").classList.toggle("hidden", revived || !Portal.hasAds || G.score < 30);
+  G.why = why;
+  setTimeout(() => $("over").classList.remove("hidden"), 700);
+}
+
+// ---------------------------------------------------------------- drawing
+const Y = y => H - (y - camY) * S;                 // field yard -> screen y
+const X = x => x * S;
+
+function drawField() {
+  cx.fillStyle = "#2f8f3a"; cx.fillRect(0, 0, W, H);
+  const top = camY + VIEW_Y;
+  for (let y = Math.floor(camY / 5) * 5; y < top + 5; y += 5) {           // mowing stripes
+    if ((y / 5) % 2 === 0) { cx.fillStyle = "#33983f"; cx.fillRect(0, Y(y + 5), W, 5 * S); }
+  }
+  for (const ez of [[0, 10], [110, 120]]) {                                 // end zones
+    if (ez[1] < camY || ez[0] > top) continue;
+    cx.fillStyle = "#d9641a"; cx.fillRect(0, Y(ez[1]), W, 10 * S);
+    cx.save(); cx.fillStyle = "#ffffff55"; cx.font = `900 ${S * 4.2}px Impact,Arial Black,sans-serif`; cx.textAlign = "center"; cx.textBaseline = "middle";
+    cx.fillText(ez[0] ? "TOUCHDOWN" : "SAUCE", W / 2, Y(ez[0] + 5)); cx.restore();
+  }
+  cx.strokeStyle = "#ffffffd0"; cx.lineWidth = 2;
+  for (let y = Math.ceil(camY / 5) * 5; y <= Math.min(110, top); y += 5) {
+    if (y < 10) continue;
+    cx.beginPath(); cx.moveTo(0, Y(y)); cx.lineTo(W, Y(y)); cx.stroke();
+    if (y % 10 === 0 && y > 10 && y < 110) {
+      const n = y <= 60 ? y - 10 : 110 - y;
+      cx.save(); cx.fillStyle = "#ffffffc0"; cx.font = `800 ${S * 1.9}px system-ui,sans-serif`; cx.textAlign = "center"; cx.textBaseline = "middle";
+      cx.fillText(n, X(4), Y(y) - 1); cx.fillText(n, X(FIELD_W - 4), Y(y) - 1); cx.restore();
+    }
+  }
+  cx.fillStyle = "#ffffffaa";                                                 // hash marks
+  for (let y = Math.ceil(camY); y <= Math.min(110, top); y++) { if (y < 10) continue; cx.fillRect(X(15) - 4, Y(y), 8, 2); cx.fillRect(X(25) - 4, Y(y), 8, 2); }
+  if (G) {
+    cx.fillStyle = "#3aa0ff"; cx.fillRect(0, Y(G.los) - 2, W, 4);                       // line of scrimmage
+    if (G.firstAt < 110) { cx.fillStyle = "#ffd400"; cx.fillRect(0, Y(G.firstAt) - 2, W, 4); }
+  }
+}
+
+function player(p, fill, ring, label, sz = 1) {
+  const x = X(p.x), y = Y(p.y), r = S * 1.1 * sz;
+  cx.fillStyle = "#0004"; cx.beginPath(); cx.ellipse(x + 3, y + 4, r, r * .7, 0, 0, Math.PI * 2); cx.fill();
+  if (ring) { cx.strokeStyle = ring; cx.lineWidth = 4; cx.beginPath(); cx.arc(x, y, r + 6, 0, Math.PI * 2); cx.stroke(); }
+  cx.fillStyle = fill; cx.beginPath(); cx.arc(x, y, r, 0, Math.PI * 2); cx.fill();
+  cx.strokeStyle = "#fff"; cx.lineWidth = 2.5; cx.stroke();
+  if (label) { cx.fillStyle = "#fff"; cx.font = `900 ${r * .9}px system-ui,sans-serif`; cx.textAlign = "center"; cx.textBaseline = "middle"; cx.fillText(label, x, y + 1); }
+}
+
+function draw() {
+  const k = DPR * cv.width / (W * DPR); cx.setTransform(cv.width / W, 0, 0, cv.height / H, 0, 0);
+  if (shake > 0) cx.translate(rand(-8, 8) * shake, rand(-8, 8) * shake);
+  if (G) camY += ((G.los - 15) - camY) * .08;
+  drawField();
+  if (!G) return;
+  if (state === "presnap") {                                                   // route preview: the "read"
+    cx.setLineDash([6, 8]); cx.lineWidth = 3; cx.strokeStyle = "#ffffff70";
+    for (const r of G.rec) { cx.beginPath(); cx.moveTo(X(r.start.x), Y(r.start.y)); for (const p of r.pts) cx.lineTo(X(p.x), Y(p.y)); cx.stroke(); }
+    cx.setLineDash([]);
+  }
+  for (const d of G.def) player(d, "#1d2b53", null, d.safety ? "S" : "");
+  for (const p of G.rush) player(p, "#1d2b53", null, "", 1.15);
+  for (const r of G.rec) {
+    let ring = null;
+    if (state === "play") { const o = openness(r); ring = o > 3 ? "#39ff7a" : o > 1.8 ? "#ffd400" : "#ff4d5e"; }
+    player(r, "#ff7a1a", ring, r.name === "RB" ? "RB" : r.name);
+  }
+  player(G.qb, "#ff7a1a", null, "QB", 1.05);
+  if (G.ball) {
+    const b = G.ball, x = X(b.x), y = Y(b.y);
+    cx.fillStyle = "#0005"; cx.beginPath(); cx.ellipse(x, y, 7, 4, 0, 0, Math.PI * 2); cx.fill();
+    cx.save(); cx.translate(x, y - b.h * S); cx.rotate(Math.atan2(-(b.ty - b.sy), b.tx - b.sx));
+    cx.fillStyle = "#8a4a1c"; cx.beginPath(); cx.ellipse(0, 0, 11, 6.5, 0, 0, Math.PI * 2); cx.fill();
+    cx.strokeStyle = "#fff"; cx.lineWidth = 1.5; cx.beginPath(); cx.moveTo(-3, 0); cx.lineTo(3, 0); cx.stroke(); cx.restore();
+  }
+  // pocket clock
+  if (state === "play") {
+    const k2 = clamp((now - t0) / G.pocket, 0, 1);
+    cx.fillStyle = "#0008"; cx.fillRect(40, H - 46, W - 80, 16);
+    cx.fillStyle = k2 < .6 ? "#39ff7a" : k2 < .85 ? "#ffd400" : "#ff4d5e"; cx.fillRect(40, H - 46, (W - 80) * (1 - k2), 16);
+    cx.fillStyle = "#fff"; cx.font = "800 13px system-ui,sans-serif"; cx.textAlign = "center"; cx.fillText("POCKET", W / 2, H - 52);
+  }
+  // floating text
+  floats = floats.filter(f => now - f.t < 1.4);
+  for (const f of floats) {
+    const a = 1 - (now - f.t) / 1.4; cx.globalAlpha = a; cx.fillStyle = f.c; cx.strokeStyle = "#000"; cx.lineWidth = 5;
+    cx.font = "900 30px Impact,Arial Black,sans-serif"; cx.textAlign = "center";
+    const fy = Y(f.y) - 30 - (1 - a) * 50, fx = clamp(X(f.x), 90, W - 90);
+    cx.strokeText(f.txt, fx, fy); cx.fillText(f.txt, fx, fy); cx.globalAlpha = 1;
+  }
+  // HUD
+  cx.fillStyle = "#000a"; cx.fillRect(0, 0, W, 58);
+  cx.fillStyle = "#fff"; cx.font = "900 30px Impact,Arial Black,sans-serif"; cx.textAlign = "left"; cx.textBaseline = "middle";
+  cx.fillText(G.score, 16, 30);
+  cx.font = "800 12px system-ui,sans-serif"; cx.fillStyle = "#aab6cf"; cx.fillText(`BEST ${best}`, 16, 50);
+  const toGo = G.firstAt >= 110 ? "GOAL" : Math.max(1, Math.round(G.firstAt - G.los));
+  const spot = G.los <= 60 ? `OWN ${Math.round(G.los - 10)}` : `OPP ${Math.round(110 - G.los)}`;
+  cx.textAlign = "center"; cx.fillStyle = "#fff"; cx.font = "900 24px Impact,Arial Black,sans-serif";
+  cx.fillText(`${["", "1ST", "2ND", "3RD", "4TH", "4TH"][Math.min(5, G.down)]} & ${toGo}`, W / 2, 26);
+  cx.font = "800 12px system-ui,sans-serif"; cx.fillStyle = "#aab6cf"; cx.fillText(`${spot} · TDs ${G.tds} · DEF LV ${G.level + 1}`, W / 2, 48);
+  if (G.combo >= 2) { cx.textAlign = "right"; cx.fillStyle = "#ffc72c"; cx.font = "900 20px Impact,Arial Black,sans-serif"; cx.fillText(`🔥x${G.combo}`, W - 60, 30); }
+  // banner
+  if ((state === "result" || state === "presnap") && (G.msg || state === "presnap")) {
+    const txt = state === "presnap" ? (now - t0 > .6 ? "HUT!" : "READY…") : G.msg;
+    cx.save(); cx.textAlign = "center"; cx.font = `900 ${txt === "TOUCHDOWN!" ? 64 : 44}px Impact,Arial Black,sans-serif`;
+    cx.lineWidth = 8; cx.strokeStyle = "#000"; cx.fillStyle = txt === "TOUCHDOWN!" ? "#ffc72c" : "#fff";
+    cx.strokeText(txt, W / 2, H * .3); cx.fillText(txt, W / 2, H * .3); cx.restore();
+  }
+  // confetti
+  confetti = confetti.filter(c => c.y < H + 20);
+  for (const c of confetti) { cx.fillStyle = c.c; cx.save(); cx.translate(c.x, c.y); cx.rotate(c.r); cx.fillRect(-4, -7, 8, 14); cx.restore(); }
+}
+
+let last = performance.now();
+function frame(ms) {
+  const dt = Math.min(.05, (ms - last) / 1000); last = ms; now += dt;
+  if (shake > 0) shake = Math.max(0, shake - dt);
+  for (const c of confetti) { c.x += c.vx * dt; c.y += c.vy * dt; c.r += dt * 6; }
+  step(dt); draw(); requestAnimationFrame(frame);
+}
+
+// ---------------------------------------------------------------- input
+function tap(ev) {
+  ev.preventDefault(); Sound.unlock();
+  if (state !== "play") return;
+  const r = cv.getBoundingClientRect(), p = ev.touches ? ev.touches[0] : ev;
+  const fx = (p.clientX - r.left) / r.width * W / S, fy = camY + (H - (p.clientY - r.top) / r.height * H) / S;
+  let bestR = null, bd = 3.6;                                                    // forgiving tap radius (yards)
+  for (const rc of G.rec) { const d = Math.hypot(rc.x - fx, rc.y - fy); if (d < bd) { bd = d; bestR = rc; } }
+  if (bestR) throwTo(bestR);
+}
+cv.addEventListener("pointerdown", tap);
+window.addEventListener("keydown", e => {                                       // keys 1-4 throw to X, Y, Z, RB (PC players and streamers)
+  const i = "1234".indexOf(e.key); if (i >= 0 && state === "play") throwTo(G.rec[i]);
+  if ((e.key === " " || e.key === "Enter") && !$("menu").classList.contains("hidden")) $("play").click();
+});
+$("play").onclick = () => { Sound.unlock(); $("menu").classList.add("hidden"); newGame(); };
+$("again").onclick = async () => { $("over").classList.add("hidden"); await Portal.breakAd(); newGame(); };
+$("revive").onclick = async () => {
+  if (await Portal.rewardAd()) {
+    revived = true; $("over").classList.add("hidden");
+    if (G.why === "TURNOVER ON DOWNS") G.down = 4; if (G.why === "SAFETY") { G.los = 20; G.down = Math.min(G.down, 4); }
+    setupDown();
+  }
+};
+$("mute").onclick = e => { e.stopPropagation(); Sound.toggle(); $("mute").textContent = Sound.muted ? "🔇" : "🔊"; };
+$("mute").textContent = Sound.muted ? "🔇" : "🔊";
+$("bestMenu").textContent = best; $("tdMenu").textContent = bestTd;
+document.addEventListener("visibilitychange", () => Sound.pause(document.hidden));
+
+fit(); requestAnimationFrame(frame);
+Portal.ready.then(() => Portal.loaded());
+window.__pp = { get G() { return G; }, get state() { return state; }, throwTo, snap };   // test hook
+</script>
+</body>
