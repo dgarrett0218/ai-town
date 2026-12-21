@@ -1,0 +1,39 @@
+name: Demo website photos (temporary)
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download free Pixabay photos for the demo site
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          mkdir -p docs/sites/demo/img
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse
+          key = os.environ["PIXABAY_API_KEY"]
+          wants = {"hero": "pizza oven restaurant", "pizza": "pepperoni pizza", "pasta": "spaghetti meatballs", "lasagna": "lasagna",
+                   "sub": "italian sub sandwich", "salad": "italian salad", "bread": "garlic bread", "dining": "restaurant interior cozy",
+                   "dessert": "cannoli", "chef": "pizza dough chef"}
+          out = {}
+          for name, q in wants.items():
+              u = "https://pixabay.com/api/?" + urllib.parse.urlencode({"key": key, "q": q, "image_type": "photo", "orientation": "horizontal", "safesearch": "true", "per_page": 5, "editors_choice": "false"})
+              hits = json.load(urllib.request.urlopen(u)).get("hits", [])
+              if not hits:
+                  continue
+              h = hits[0]
+              urllib.request.urlretrieve(h["largeImageURL"], f"docs/sites/demo/img/{name}.jpg")
+              out[name] = {"by": h.get("user"), "page": h.get("pageURL")}
+          json.dump(out, open("docs/sites/demo/img/credits.json", "w"), indent=1)
+          print(out)
+          PY
+          ls -la docs/sites/demo/img
+      - run: |
+          git config user.name "AI Town"
+          git config user.email "ai-town@users.noreply.github.com"
+          git add docs/sites/demo/img
+          git commit -m "Demo website photos (Pixabay)" || echo nothing
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
