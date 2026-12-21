@@ -1,0 +1,15 @@
+POSTGAME: FILM THIS NOW (60-75 seconds)
+Cavaliers Hold Off Jazz for Win Number Twelve
+FINAL (Sun Dec 20): Cleveland Cavaliers 119, Utah Jazz 115. Cleveland Cavaliers won; now 12-17.
+
+That is massive. The Cavaliers just fought off the Jazz 119 to 115 to grab a hard-earned victory. This game came down to execution down the stretch as Cleveland closed it out to hold onto that four-point margin when the final buzzer sounded. With this result, the team moves to 12-17 on the season. Getting a win like this when things get tight in the fourth quarter shows grit, especially against a tough Utah squad. Every single win matters right now as they try to build some momentum and climb the standings. How are we feeling about this closing stretch? Drop your thoughts in the comments below.
+
+Facts from:
+- https://www.espn.com/nba/game/_/gameId/401910152/jazz-cavaliers
+- https://news.google.com/rss/articles/CBMibkFVX3lxTE1EdmtFY2Y1WlRDY09YTnhnZXdEd0JLVU13SVhqOXlXZ3FseFlNc19yd3dYRjdleFh5eTVzYmtpR2ozWGtJSFdhaTY5R256MnZlVE1kVzl3Tll0cGpPanRwR0I0MW9PclctUEp2YUxR?oc=5
+- https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FVVFoUkd1cjhoMFhsRmNoQlFqOC1SbWN1UU9SSGx6SUdYQXhsOWRZanc3dl9CSExtVTVRVk5vWFoxY04zbUpXTy02ZHRKN214THlLUGFaUktHZw?oc=5
+- https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbzZSZk5rWHVJTk9LMTJOWWNzc3RGbEJ5cGpuZHVyZkItOTNPd01JTDR4UWRlQkxqeEFDYWFydUxDRU9ENjctVlJGWTg4UVE0eDlqOFozSWt4LXBEZy10Y3RxMlJGVFJ5QUF2ZDJkYks0N0kxVGswVlF5ZFI2NjFCN0dnMkhNN1VO?oc=5
+
+--- For the AI Editor (save next to your clip with the same name) ---
+COUNT: grab a hard-earned victory | 119 | Final Score
+COUNT: moves to 12-17 | 12 | Wins
