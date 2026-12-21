@@ -1,0 +1,43 @@
+name: Game clips
+# Records a 15-second TikTok clip of any game that was built or upgraded, and posts it as a release (pings the GitHub app).
+on:
+  push:
+    branches: [main]
+    paths: ["docs/games/**"]
+  workflow_dispatch:
+    inputs:
+      game:
+        description: "Game id from town/game_catalog.json (blank = all)"
+        required: false
+permissions:
+  contents: write
+jobs:
+  clip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install recorder
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+          which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Record clips
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then python -m town.gameclip ${{ github.event.inputs.game }}; else python -m town.gameclip --changed; fi
+      - name: Post clips
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          for f in out/clips/*.mp4; do
+            id=$(basename "$f" .mp4 | sed -E 's/-[0-9]{4}-[0-9]{2}-[0-9]{2}$//')
+            cap="out/clips/${id}-caption.txt"
+            { echo "New gameplay clip for TikTok. Save it, post it, put the game link in your bio."; echo; echo "Caption:"; cat "$cap"; } > notes.txt
+            gh release create "clip-${id}-${{ github.run_number }}" "$f" --title "🎮 Clip ready: ${id}" --notes-file notes.txt
+          done

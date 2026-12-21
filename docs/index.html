@@ -348,11 +348,15 @@ const gamesCard = () => {
   const st = S.studio || {}, ng = st.new_game, cat = st.catalog || [{ name: "Pocket Passer", kind: "portal", url: "games/qb/", status: "built, not submitted yet" }];
   return `<div class="card"><h3>Money games</h3><p>Portal games earn from ads on CrazyGames and Poki. Stream games are for your LIVEs, with chat playing along.</p>
   ${cat.map(g => `<p><b style="color:#fff">${esc(g.name)}</b> · ${esc(g.kind)} · ${esc(g.status || "")}${g.url ? ` · <a href="${esc(g.url)}" target="_blank" rel="noopener">play</a>` : ""}</p>`).join("")}</div>
+  <div class="card"><h3>TikTok clips</h3><p>Every time a game is built or upgraded, the town records a 15-second clip of it being played. Save it, post it, game link in your bio.</p>
+  <div class="row"><a class="btn" href="https://github.com/dgarrett0218/ai-town/releases" target="_blank" rel="noopener">Get the clips</a></div></div>
+  ${st.portal_scout?.pages ? `<div class="card"><h3>Portal Scout (${esc(st.portal_scout.date)})</h3><p>What's on CrazyGames and Poki right now. New games copy types that already work.</p>
+  ${Object.entries(st.portal_scout.pages).map(([k, v]) => `<p><b style="color:#fff">${esc(k.replace("_", " "))}:</b> ${esc((v.top || []).slice(0, 8).join(", "))}${(v.new_this_week || []).length ? `<br><span style="color:var(--gold)">New this week: ${esc(v.new_this_week.join(", "))}</span>` : ""}</p>`).join("")}</div>` : ""}
   ${(st.upgrades || []).length ? `<div class="card"><h3 style="color:var(--gold)">Upgrades first (${esc(st.date || "")})</h3>${st.upgrades.map(u => `<p><b style="color:#fff">${esc(u.game)}:</b> ${esc(u.change)}<br><span style="opacity:.75">${esc(u.why_money)} · ${esc(u.effort)}</span></p>`).join("")}</div>` : ""}
   ${ng ? `<div class="card"><h3>Next game: ${esc(ng.name)} (${esc(ng.kind)})</h3><p>${esc(ng.pitch)}</p>
   <p><b style="color:#fff">Every 10 seconds:</b> ${esc(ng.core_loop)}</p><p><b style="color:#fff">Controls:</b> ${esc(ng.controls)}</p>
   <p><b style="color:#fff">Why they replay:</b> ${esc(ng.why_replay)}</p>${ng.ad_breaks ? `<p><b style="color:#fff">Ads:</b> ${esc(ng.ad_breaks)}</p>` : ""}
-  ${ng.chat ? `<p><b style="color:#fff">Chat:</b> ${esc(ng.chat)}</p>` : ""}<p><b style="color:#fff">TikTok clip:</b> ${esc(ng.tiktok_clip)}</p>
+  ${ng.chat ? `<p><b style="color:#fff">Chat:</b> ${esc(ng.chat)}</p>` : ""}<p><b style="color:#fff">TikTok clip:</b> ${esc(ng.tiktok_clip)}</p>${ng.proof ? `<p><b style="color:#fff">Proof:</b> ${esc(ng.proof)}</p>` : ""}
   <p class="note">Tell Claude "build ${esc(ng.name)}" to make it.</p></div>` : ""}`;
 };
 const bankCard = () => {

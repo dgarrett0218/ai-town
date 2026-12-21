@@ -893,6 +893,24 @@ def game_studio(brain, cfg, memory):
             return 999
         return (today - max(dt.date.fromisoformat(x) for x in ds)).days
 
+    # Portal Scout: once a week, see what's on CrazyGames' and Poki's new and sports lists
+    scout_lines, scout = [], memory.get("portal_scout")
+    last = memory.get("portal_scout_date")
+    if not last or (today - dt.date.fromisoformat(last)).days >= 7:
+        try:
+            from . import portals
+            lists, report = portals.scout(memory.get("portal_lists"))
+            if report:
+                memory["portal_lists"], memory["portal_scout_date"] = lists, today.isoformat()
+                scout = memory["portal_scout"] = {"date": today.isoformat(), "pages": report}
+                scout_lines.append(f"Portal Scout read {len(report)} portal page(s)")
+            else:
+                scout_lines.append("Portal Scout couldn't read CrazyGames or Poki this week (sites blocked or changed). Game ideas use the genre list instead.")
+        except Exception as e:
+            scout_lines.append(f"Portal Scout hit a problem: {str(e)[:80]}")
+    scout_text = "\n".join(f"- {k.replace('_', ' ')}: {', '.join(v['top'][:10])}" + (f" (NEW this week: {', '.join(v['new_this_week'])})" if v.get("new_this_week") else "")
+                           for k, v in ((scout or {}).get("pages") or {}).items()) or "no portal lists yet"
+
     due = [k for k, every in (("portal", cat.get("portal_every_days", 14)), ("stream", cat.get("stream_every_days", 4))) if days_since(k) >= every]
     notes = memory.get("game_notes", [])[-10:]
     heads = [s["title"] for s in sports.stories(keywords=None, max_age_hours=36, limit=10)] if due else []
@@ -913,13 +931,16 @@ Pick the 3 upgrades that will make the most money soonest, across all games. Eac
 
 STEP 2, only if a new game is due ({', '.join(due) or 'nothing is due today: skip step 2 and return new_game as null'}):
 Design ONE new game of the due kind (portal first if both are due). Proven portal genres: {'; '.join(cat.get('proven_portal_genres', []))}.
+PROOF from the portals (games on their lists right now, from Portal Scout {(scout or {}).get('date', '')}):
+{scout_text}
+A portal game must be the same TYPE as games on these lists (say which ones in "proof"), made our own way.
 Stream formats that work: {'; '.join(cat.get('stream_formats', []))}. Today's sports headlines for a theme: {'; '.join(heads[:8]) or 'none'}.
 It must be different from the games we have and buildable as ONE HTML page.
 
 Reply as {{"upgrades": [{{"game": "game name", "change": "what to build", "why_money": "how it adds minutes, return visits, shares or gifts", "effort": "small|medium|big"}}],
 "new_game": null or {{"kind": "portal|stream", "name": "...", "sport": "...", "pitch": "one sentence a player gets instantly",
   "core_loop": "what you do every 10 seconds", "controls": "one-tap / keys", "why_replay": "...", "ad_breaks": "where ads go (portal) or empty",
-  "chat": "what chat types and what it does (stream) or empty", "tiktok_clip": "the 10-second clip Dev posts with the link", "build_notes": "the 3 hardest parts to get right"}}}}"""
+  "chat": "what chat types and what it does (stream) or empty", "tiktok_clip": "the 10-second clip Dev posts with the link", "build_notes": "the 3 hardest parts to get right", "proof": "which portal games show this type works"}}}}"""
     practice = {"upgrades": [{"game": "Pocket Passer", "change": "PRACTICE: add a 3-throw tutorial", "why_money": "more first-time players stay", "effort": "small"}],
                 "new_game": None}
     out = brain.ask(prompt, HOUSE_RULES, label="Game Studio", practice_answer=practice)
@@ -929,7 +950,7 @@ Reply as {{"upgrades": [{{"game": "game name", "change": "what to build", "why_m
             ups.append({k: _str(u.get(k)) for k in ("game", "change", "why_money", "effort")})
     ng = out.get("new_game") if isinstance(out.get("new_game"), dict) else None
     if ng and _str(ng.get("name")) and due:
-        ng = {k: _str(ng.get(k)) for k in ("kind", "name", "sport", "pitch", "core_loop", "controls", "why_replay", "ad_breaks", "chat", "tiktok_clip", "build_notes")}
+        ng = {k: _str(ng.get(k)) for k in ("kind", "name", "sport", "pitch", "core_loop", "controls", "why_replay", "ad_breaks", "chat", "tiktok_clip", "build_notes", "proof")}
         if ng["kind"] not in due:
             ng["kind"] = due[0]
         ng["date"] = today.isoformat()
@@ -937,8 +958,9 @@ Reply as {{"upgrades": [{{"game": "game name", "change": "what to build", "why_m
     else:
         ng = None
     studio = {"date": today.isoformat(), "upgrades": ups[:3], "new_game": ng,
-              "catalog": [{k: g.get(k) for k in ("name", "kind", "sport", "url", "version", "status")} for g in games]}
-    log = [f"{d['agent']} checked {len(games)} game(s) and found {len(ups[:3])} upgrade(s)"]
+              "catalog": [{k: g.get(k) for k in ("name", "kind", "sport", "url", "version", "status")} for g in games],
+              "portal_scout": scout}
+    log = scout_lines + [f"{d['agent']} checked {len(games)} game(s) and found {len(ups[:3])} upgrade(s)"]
     if ng:
         log.append(f"{d['agent']} planned a new {ng['kind']} game: {ng['name']}")
     return {"studio": studio}, log

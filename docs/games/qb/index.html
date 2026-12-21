@@ -41,6 +41,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
     <h1 class="big">POCKET<br><span>PASSER</span></h1>
     <p>You're the QB. Watch the routes, read the coverage, and <b>tap the open receiver</b> before the rush gets you.</p>
     <p><b>Green ring = open.</b> Red ring = covered. Score a touchdown and the defense gets faster.</p>
+    <p id="beatMsg" class="hidden" style="color:#ffc72c;font-weight:900;font-size:20px"></p>
     <button class="go" id="play">PLAY</button>
     <div class="stats"><div>Best<b id="bestMenu">0</b></div><div>Most TDs<b id="tdMenu">0</b></div></div>
     <div class="credit">by DevGot2MuchSauce</div>
@@ -53,6 +54,8 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
     <p id="overTip"></p>
     <button class="gold hidden" id="revive">▶ Watch an ad: keep the drive</button>
     <button class="go" id="again">PLAY AGAIN</button>
+    <button class="alt hidden" id="share">📣 Challenge a friend</button>
+    <p id="shareMsg" style="min-height:1em;font-size:14px"></p>
   </div>
 </div></div>
 
@@ -81,6 +84,21 @@ const Portal = (() => {
       if (kind === "cg") return muteDuring(done => sdk.ad.requestAd("midgame", { adFinished: () => done(true), adError: () => done(false) }));
       if (kind === "poki") return muteDuring(done => sdk.commercialBreak().then(() => done(true)));
       return Promise.resolve(false);
+    },
+    async shareLink(params) {
+      try {
+        if (kind === "cg") return sdk.game.inviteLink(params);
+        if (kind === "poki") return await sdk.shareableURL(params);
+      } catch (e) { return ""; }
+      if (which) return "";                                  // on a portal without share support: no outside links
+      const u = new URL(location.href); u.search = ""; for (const k in params) u.searchParams.set(k, params[k]); return u.toString();
+    },
+    param(name) {
+      try {
+        if (kind === "cg") return sdk.game.getInviteParam(name);
+        if (kind === "poki") return sdk.getURLParam(name);
+      } catch (e) {}
+      return new URLSearchParams(location.search).get(name);
     },
     rewardAd() {
       if (kind === "cg") return muteDuring(done => sdk.ad.requestAd("rewarded", { adFinished: () => done(true), adError: () => done(false) }));
@@ -134,7 +152,10 @@ function fit() {
 }
 window.addEventListener("resize", fit);
 
-let best = 0, bestTd = 0;
+let best = 0, bestTd = 0, tutDone = false, beat = 0;
+const DEMO = new URLSearchParams(location.search).get("demo") === "1";
+try { tutDone = localStorage.getItem("pp_tut") === "1"; } catch (e) {}
+if (DEMO) tutDone = true;
 try { best = +localStorage.getItem("pp_best") || 0; bestTd = +localStorage.getItem("pp_td") || 0; } catch (e) {}
 const saveBest = () => { try { localStorage.setItem("pp_best", best); localStorage.setItem("pp_td", bestTd); } catch (e) {} };
 
@@ -169,6 +190,7 @@ let t0 = 0, now = 0, shake = 0, floats = [], confetti = [], camY = 0, revived = 
 
 function newGame() {
   G = { score: 0, yards: 0, tds: 0, level: 0, los: 25, down: 1, firstAt: 35, combo: 0, comps: 0, att: 0, drives: 0 };
+  G.tut = tutDone ? 0 : 3;
   revived = false; camY = G.los - 15; setupDown();
 }
 
@@ -196,7 +218,7 @@ function setupDown() {
   G.rush = [-5, 0, 5].map(dx => ({ x: FIELD_W / 2 + dx, y: G.los + .8, sx: FIELD_W / 2 + dx }));
   G.qb = { x: FIELD_W / 2, y: G.los - 5 };
   G.pocket = clamp(3.6 - L * .16, 2.3, 3.6) * rand(.95, 1.08);
-  G.ball = null; G.target = null; G.msg = ""; G.play = play;
+  G.ball = null; G.target = null; G.msg = ""; G.play = play; G.frozen = false; G.tutPick = null; G.tutThrow = false; G.botAt = rand(.75, 1.5);
   state = "presnap"; t0 = now;
 }
 
@@ -205,7 +227,18 @@ function snap() { state = "play"; t0 = now; Sound.hut(); Portal.start(); }
 function step(dt) {
   if (state === "presnap" && now - t0 > 1.1) snap();
   if (state !== "play" && state !== "air") return;
+  if (G.frozen) { t0 += dt; return; }                                       // tutorial pause: the clock stops
   const tp = now - t0;
+  if (state === "play" && G.tut > 0 && tp > 1.15 && !G.tutPick) {         // first 3 plays: stop and show the open man
+    const pick = G.rec.slice(0, 3).reduce((a, r) => openness(r) > openness(a) ? r : a, G.rec[0]);
+    for (const d of G.def) if (d.man === G.rec.indexOf(pick) || dist(d, pick) < 4) { const a = Math.atan2(d.y - pick.y, d.x - pick.x) || 1; d.x = clamp(pick.x + Math.cos(a) * 4.5, 1, FIELD_W - 1); d.y = pick.y + Math.abs(Math.sin(a)) * 4.5 + 1; }
+    G.tutPick = pick; G.frozen = true; return;
+  }
+  if (DEMO && state === "play" && tp > G.botAt) {                         // demo bot for the auto TikTok clips
+    const open = G.rec.filter(r => openness(r) > 3.2);
+    const pick = open.length ? open.reduce((a, r) => r.y > a.y ? r : a) : G.rec.reduce((a, r) => openness(r) > openness(a) ? r : a);
+    if (open.length || tp > G.pocket - .35) return throwTo(pick);
+  }
   // receivers
   for (const r of G.rec) {
     const tgt = r.pts[r.leg];
@@ -264,10 +297,15 @@ function resolveCatch() {
   const r = G.target, b = G.ball, d = openness(r);
   const deep = b.air > 24 ? .08 : 0, roll = Math.random();
   let out;
-  if (d < 1.1) out = roll < .45 ? "int" : "pbu";
+  if (G.tutThrow) {
+    G.tut--; G.tutThrow = false; G.tutJustDone = G.tut === 0;
+    if (G.tut <= 0) { tutDone = true; try { localStorage.setItem("pp_tut", "1"); } catch (e) {} floats.push({ x: FIELD_W / 2, y: G.los + 20, txt: "NOW YOU'RE ON YOUR OWN", c: "#ffc72c", t: now }); }
+  }
+  if (G.tut > 0 || (G.tut === 0 && G.tutJustDone)) out = "catch";
+  else if (d < 1.1) out = roll < .45 ? "int" : "pbu";
   else if (d < 2.1) out = roll < .55 - deep ? "catch" : (roll > .93 ? "int" : "pbu");
   else out = roll < .97 - deep ? "catch" : "drop";
-  G.ball = null;
+  G.ball = null; G.tutJustDone = false;
   if (out === "catch") {
     const yac = Math.max(0, Math.round((d - 1.4) * 2.2 + rand(0, 3) + (r.route === "drag" || r.route === "slant" ? 2 : 0)));
     let gain = Math.round(b.ty - G.los) + yac;
@@ -329,8 +367,11 @@ function gameOver(why, tip) {
   $("overWhy").textContent = why; $("overScore").textContent = G.score; $("overYds").textContent = G.yards; $("overTd").textContent = G.tds; $("overBest").textContent = best;
   $("overTip").innerHTML = newBest && G.score > 0 ? "<b style='color:#ffc72c'>NEW BEST!</b> Post your score and tag a friend to beat it." : tip;
   $("revive").classList.toggle("hidden", revived || !Portal.hasAds || G.score < 30);
-  G.why = why;
+  G.why = why; $("shareMsg").textContent = "";
+  $("share").classList.toggle("hidden", G.score <= 0 || DEMO);
+  if (beat && G.score > beat) $("overTip").innerHTML = `<b style='color:#7dff9a'>YOU BEAT YOUR FRIEND'S ${beat}!</b> Send it back to them.`;
   setTimeout(() => $("over").classList.remove("hidden"), 700);
+  if (DEMO) setTimeout(() => { $("over").classList.add("hidden"); newGame(); }, 2600);
 }
 
 // ---------------------------------------------------------------- drawing
@@ -402,6 +443,18 @@ function draw() {
     cx.fillStyle = "#8a4a1c"; cx.beginPath(); cx.ellipse(0, 0, 11, 6.5, 0, 0, Math.PI * 2); cx.fill();
     cx.strokeStyle = "#fff"; cx.lineWidth = 1.5; cx.beginPath(); cx.moveTo(-3, 0); cx.lineTo(3, 0); cx.stroke(); cx.restore();
   }
+  if (G.frozen && G.tutPick) {                                               // tutorial overlay
+    const x = X(G.tutPick.x), y = Y(G.tutPick.y), pulse = 1 + Math.sin(now * 8) * .12;
+    cx.fillStyle = "#0007"; cx.fillRect(0, 0, W, H);
+    player(G.tutPick, "#ff7a1a", "#39ff7a", G.tutPick.name, 1.25 * pulse);
+    cx.font = "900 40px Impact,Arial Black,sans-serif"; cx.textAlign = "center"; cx.lineWidth = 7; cx.strokeStyle = "#000"; cx.fillStyle = "#39ff7a";
+    const ty = y < H * .45 ? y + 110 : y - 90;
+    cx.fillStyle = "#000c"; cx.fillRect(20, ty - 48, W - 40, 92); cx.fillStyle = "#39ff7a";
+    cx.strokeText("TAP THE OPEN MAN", W / 2, ty); cx.fillText("TAP THE OPEN MAN", W / 2, ty);
+    cx.font = "800 18px system-ui,sans-serif"; cx.fillStyle = "#fff";
+    cx.fillText(`Green ring = open · throw ${4 - G.tut} of 3`, W / 2, ty + 32);
+    const hy = y + 18 + Math.sin(now * 6) * 8; cx.font = "54px system-ui"; cx.fillText("👆", x + 18, hy + 44);
+  }
   // pocket clock
   if (state === "play") {
     const k2 = clamp((now - t0) / G.pocket, 0, 1);
@@ -427,6 +480,7 @@ function draw() {
   cx.textAlign = "center"; cx.fillStyle = "#fff"; cx.font = "900 24px Impact,Arial Black,sans-serif";
   cx.fillText(`${["", "1ST", "2ND", "3RD", "4TH", "4TH"][Math.min(5, G.down)]} & ${toGo}`, W / 2, 26);
   cx.font = "800 12px system-ui,sans-serif"; cx.fillStyle = "#aab6cf"; cx.fillText(`${spot} · TDs ${G.tds} · DEF LV ${G.level + 1}`, W / 2, 48);
+  if (beat) { cx.textAlign = "left"; cx.font = "800 12px system-ui,sans-serif"; cx.fillStyle = G.score > beat ? "#7dff9a" : "#ffc72c"; cx.fillText(G.score > beat ? `BEAT ${beat} ✓` : `BEAT ${beat}`, 86, 50); }
   if (G.combo >= 2) { cx.textAlign = "right"; cx.fillStyle = "#ffc72c"; cx.font = "900 20px Impact,Arial Black,sans-serif"; cx.fillText(`🔥x${G.combo}`, W - 60, 30); }
   // banner
   if ((state === "result" || state === "presnap") && (G.msg || state === "presnap")) {
@@ -452,6 +506,12 @@ function frame(ms) {
 function tap(ev) {
   ev.preventDefault(); Sound.unlock();
   if (state !== "play") return;
+  if (G.frozen) {                                                            // tutorial: any tap near the open man throws it
+    const r0 = cv.getBoundingClientRect(), p0 = ev.touches ? ev.touches[0] : ev;
+    const fx0 = (p0.clientX - r0.left) / r0.width * W / S, fy0 = camY + (H - (p0.clientY - r0.top) / r0.height * H) / S;
+    if (Math.hypot(G.tutPick.x - fx0, G.tutPick.y - fy0) < 6) { G.frozen = false; G.tutThrow = true; throwTo(G.tutPick); }
+    return;
+  }
   const r = cv.getBoundingClientRect(), p = ev.touches ? ev.touches[0] : ev;
   const fx = (p.clientX - r.left) / r.width * W / S, fy = camY + (H - (p.clientY - r.top) / r.height * H) / S;
   let bestR = null, bd = 3.6;                                                    // forgiving tap radius (yards)
@@ -460,7 +520,9 @@ function tap(ev) {
 }
 cv.addEventListener("pointerdown", tap);
 window.addEventListener("keydown", e => {                                       // keys 1-4 throw to X, Y, Z, RB (PC players and streamers)
-  const i = "1234".indexOf(e.key); if (i >= 0 && state === "play") throwTo(G.rec[i]);
+  const i = "1234".indexOf(e.key);
+  if (i >= 0 && state === "play" && G.frozen) { if (G.rec[i] === G.tutPick) { G.frozen = false; G.tutThrow = true; throwTo(G.tutPick); } return; }
+  if (i >= 0 && state === "play") throwTo(G.rec[i]);
   if ((e.key === " " || e.key === "Enter") && !$("menu").classList.contains("hidden")) $("play").click();
 });
 $("play").onclick = () => { Sound.unlock(); $("menu").classList.add("hidden"); newGame(); };
@@ -472,13 +534,26 @@ $("revive").onclick = async () => {
     setupDown();
   }
 };
+$("share").onclick = async () => {
+  const link = await Portal.shareLink({ beat: G.score });
+  const text = `I scored ${G.score} in Pocket Passer 🏈 (${G.tds} TD${G.tds === 1 ? "" : "s"}). Bet you can't beat it.`;
+  if (!link) { $("shareMsg").textContent = "Sharing isn't available here."; return; }
+  try { if (navigator.share) { await navigator.share({ title: "Pocket Passer", text, url: link }); return; } } catch (e) { if (e && e.name === "AbortError") return; }
+  try { await navigator.clipboard.writeText(`${text} ${link}`); $("shareMsg").textContent = "Copied! Paste it to a friend."; }
+  catch (e) { $("shareMsg").textContent = link; }
+};
 $("mute").onclick = e => { e.stopPropagation(); Sound.toggle(); $("mute").textContent = Sound.muted ? "🔇" : "🔊"; };
 $("mute").textContent = Sound.muted ? "🔇" : "🔊";
 $("bestMenu").textContent = best; $("tdMenu").textContent = bestTd;
 document.addEventListener("visibilitychange", () => Sound.pause(document.hidden));
 
 fit(); requestAnimationFrame(frame);
-Portal.ready.then(() => Portal.loaded());
+Portal.ready.then(() => {
+  Portal.loaded();
+  beat = Math.max(0, parseInt(Portal.param("beat") || "0", 10) || 0);
+  if (beat) { $("beatMsg").textContent = `Your friend scored ${beat}. Beat it!`; $("beatMsg").classList.remove("hidden"); }
+  if (DEMO) { $("menu").classList.add("hidden"); newGame(); }
+});
 window.__pp = { get G() { return G; }, get state() { return state; }, throwTo, snap };   // test hook
 </script>
 </body>
