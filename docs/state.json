@@ -2425,7 +2425,7 @@
  },
  "budget": {
   "date": "2026-12-22",
-  "used": 14,
+  "used": 15,
   "daily": 20,
   "used_lite": 6,
   "daily_lite": 20
@@ -3102,7 +3102,9 @@
    "game": "TODAY 04:00 PM ET: Ohio State Buckeyes (7-6) vs Mississippi Valley State Delta Devils (0-11).",
    "pick_team": "Ohio State Buckeyes",
    "pick_score": "85-50",
-   "why": "The Buckeyes hold the clear advantage on paper against an winless MVSU squad."
+   "why": "The Buckeyes hold the clear advantage on paper against an winless MVSU squad.",
+   "result": "W",
+   "final": "Ohio State Buckeyes 74, Mississippi Valley State Delta Devils 55"
   },
   {
    "date": "2026-12-22",
@@ -3118,9 +3120,46 @@
   "401873130",
   "401910152",
   "401910160",
-  "401892980"
+  "401892980",
+  "401916323"
  ],
  "film_today": [
+  {
+   "date": "2026-12-22",
+   "run": "postgame",
+   "title": "Ohio State Cruises Past Mississippi Valley State 74-55",
+   "script": "Buckeyes take care of business, and yeah, add another tick to the win column for the scarlet and gray\u2014and for my picks! I told you Ohio State was taking this one easily, calling an eighty-five to fifty blowout, and while the exact numbers were seventy-four to fifty-five, a win is a win. We move to one and oh on picks this season. A nineteen-point victory is exactly the kind of separation you demand against Mississippi Valley State. The scoreboard tells the whole story here: seventy-four to fifty-five, no drama down the stretch, just handling your assignment on your home floor. Getting to eight and six is crucial right now. Sitting at eight and six keeps this squad above five hundred and gives them some breathing room as the schedule grinds on. It was clean, it was decisive, and it steadies the ship when you simply cannot afford a stumble. How are you feeling about this Buckeye team sitting at eight and six? Drop your thoughts below.",
+   "cards": [
+    {
+     "type": "vs",
+     "when": "exact numbers were seventy-four to",
+     "text": "74, BUCKEYES ; 55, DELTA DEVILS",
+     "label": "FINAL"
+    },
+    {
+     "type": "card",
+     "when": "one and oh on picks",
+     "text": "1-0 PICKS RECORD",
+     "label": "DEV PICKS"
+    },
+    {
+     "type": "card",
+     "when": "to eight and six is",
+     "text": "8-6 OVERALL",
+     "label": "RECORD"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/game/_/gameId/401916323/miss-valley-st-ohio-state"
+   ],
+   "captions": {
+    "tiktok": "Buckeyes handle Mississippi Valley State 74-55! Dev's picks move to 1-0. #OhioState #Buckeyes #CollegeBasketball #GoBucks",
+    "youtube_title": "Ohio State Beats Mississippi Valley State 74-55!",
+    "instagram": "Buckeyes take care of Mississippi Valley State 74-55 to improve to 8-6. We called it! #OhioState #Buckeyes #GoBucks #CollegeHoops",
+    "facebook": "Ohio State secures a 74-55 win over Mississippi Valley State to move to 8-6 on the season."
+   }
+  },
   {
    "date": "2026-12-22",
    "run": "afternoon",
@@ -3246,49 +3285,38 @@
  ],
  "film_this": {
   "date": "2026-12-22",
-  "run": "afternoon",
-  "title": "Blue Jackets Hit .500, Bengals Drama, Bearcats Win",
-  "script": "Ohio sports is moving fast right now, so let me give you the three things that actually matter today.\nFirst up, the Columbus Blue Jackets are finally back at even.\nThey clawed out a 4-3 overtime win over the Flyers to get to 17-17-1.\nFantilli scored his second goal of the night to win it.\nNow tonight at seven, Columbus hosts Montreal.\nThe Canadiens are 18-12-7 and getting Kreider back after missing 18 games.\nColumbus needs these two points bad.\nSecond, Zac Taylor is under pure heat in Cincinnati.\nHe defended keeping his starters in during that blowout loss to Carolina.\nNow Chase Brown has an ankle sprain and might miss the Colts matchup.\nLeaving your guys out there was reckless.\nFinally, huge news for the Cincinnati Bearcats.\nCole Tabb, the nation's yards-per-carry leader, is staying in town.\nHe re-signed to play under new coach Jay Hill for 2027.\nThat is a massive building block for this program.\nWhich story are you tracking closest this week: Jackets, Bengals, or Bearcats?",
+  "run": "postgame",
+  "title": "Ohio State Cruises Past Mississippi Valley State 74-55",
+  "script": "Buckeyes take care of business, and yeah, add another tick to the win column for the scarlet and gray\u2014and for my picks! I told you Ohio State was taking this one easily, calling an eighty-five to fifty blowout, and while the exact numbers were seventy-four to fifty-five, a win is a win. We move to one and oh on picks this season. A nineteen-point victory is exactly the kind of separation you demand against Mississippi Valley State. The scoreboard tells the whole story here: seventy-four to fifty-five, no drama down the stretch, just handling your assignment on your home floor. Getting to eight and six is crucial right now. Sitting at eight and six keeps this squad above five hundred and gives them some breathing room as the schedule grinds on. It was clean, it was decisive, and it steadies the ship when you simply cannot afford a stumble. How are you feeling about this Buckeye team sitting at eight and six? Drop your thoughts below.",
   "cards": [
    {
-    "type": "card",
-    "when": "Blue Jackets are finally back",
-    "text": "17-17-1",
-    "label": "CBJ RECORD"
-   },
-   {
     "type": "vs",
-    "when": "Columbus hosts Montreal",
-    "text": "17-17-1, JACKETS ; 18-12-7, HABS",
-    "label": "TONIGHT 7 PM"
+    "when": "exact numbers were seventy-four to",
+    "text": "74, BUCKEYES ; 55, DELTA DEVILS",
+    "label": "FINAL"
    },
    {
     "type": "card",
-    "when": "Chase Brown has an ankle",
-    "text": "CHASE BROWN",
-    "label": "ANKLE SPRAIN"
+    "when": "one and oh on picks",
+    "text": "1-0 PICKS RECORD",
+    "label": "DEV PICKS"
    },
    {
     "type": "card",
-    "when": "the nation's yards-per-carry leader",
-    "text": "COLE TABB",
-    "label": "RE-SIGNS FOR 2027"
+    "when": "to eight and six is",
+    "text": "8-6 OVERALL",
+    "label": "RECORD"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
-   "https://www.espn.com/nhl/game/_/gameId/401892987/canadiens-blue-jackets",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeFBlckROZFZYSVdMMzY4LWkwYXVzWk44MUhqNTV3WU0wZzROMmdmSi04RXlkVVhiQ0xPajRQUDdkaXVFLVBPUmszRnpnT3pLemVWZUcyV0RWeXgzRDNqbWNYREtJSGRhWWhCNkhtbDZ0bTBxQUVVTXBJbkhfUF9GRTk4bk9uQ256Wmhlc0lXRjZMc0JjaldpR01KR3ZBUHpsR21SeHZiOGkzWU5L?oc=5",
-   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWjJHU01pVDNiT1NLblBDY200eXJzYjhIM1RwazJ2VFFMR3RsUzFsYzNvMnpGaEZoNDQ2V1F0MUJlbUs0MmlEcjQyZWM2eFBGWEpNb3RNSmlDV0Zna1A2RkR0SkZ0Y1BySnh4VGJNVTZCMnY1b3FRVG93Y0F5LVJEUklLRlJlYUw3RWhhN0ZfdEFWZVRJVmpqVDNWOGdFMkl4emdOQl9ISGN0WFM5LWMyUGtoOWZTT1pkczROUkp3amZmV0U0MFh0N19zbkZkNERP?oc=5",
-   "https://www.espn.com/nfl/story/_/id/50861307/taylor-defends-leaving-bengals-starters-blowout-injury",
-   "https://www.espn.com/college-football/story/_/id/50857951/star-rb-cole-tabb-re-signs-cincinnati-new-coach-jay-hill",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxOenlmVDYwX0VMZDdoM2s2X29ZQU9OUTVhUThPQ19KZGhHS3NHeElycHdEa2t3azZxY0VlVFh2SHNlNElKNXY2eHpKQlpLajRHR1VtYjlWSVJsUm5Sd21TNU1XMWVPTzI0OUdQQUZTWG00MFNFeEhHSHQ1c1BZOWRIdkdvLVlqQ2ZRYU5JUHhvLVY?oc=5"
+   "https://www.espn.com/mens-college-basketball/game/_/gameId/401916323/miss-valley-st-ohio-state"
   ],
   "captions": {
-   "tiktok": "Three huge Ohio sports updates you need to know today! Which one has your attention? #CBJ #Bengals #Bearcats #OhioSports",
-   "youtube_title": "Ohio Sports Catch-Up: Blue Jackets, Bengals & Bearcats News",
-   "instagram": "Catching you up on the Blue Jackets' push to .500, Zac Taylor defending starters playing in Carolina, and Cole Tabb re-signing with Cincinnati. Drop your take below! #CBJ #Bengals #CincinnatiBearcats #OhioSports",
-   "facebook": "Rapid Ohio sports update: Blue Jackets face Montreal tonight, Zac Taylor answers for Chase Brown's injury, and Cole Tabb commits to the Bearcats for 2027."
+   "tiktok": "Buckeyes handle Mississippi Valley State 74-55! Dev's picks move to 1-0. #OhioState #Buckeyes #CollegeBasketball #GoBucks",
+   "youtube_title": "Ohio State Beats Mississippi Valley State 74-55!",
+   "instagram": "Buckeyes take care of Mississippi Valley State 74-55 to improve to 8-6. We called it! #OhioState #Buckeyes #GoBucks #CollegeHoops",
+   "facebook": "Ohio State secures a 74-55 win over Mississippi Valley State to move to 8-6 on the season."
   }
  },
  "hooks": {
