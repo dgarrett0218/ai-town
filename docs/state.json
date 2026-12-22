@@ -1975,7 +1975,7 @@
  },
  "budget": {
   "date": "2026-12-21",
-  "used": 15,
+  "used": 17,
   "daily": 20,
   "used_lite": 13,
   "daily_lite": 20
@@ -2649,9 +2649,77 @@
  "postgame_done": [
   "401873129",
   "401873130",
-  "401910152"
+  "401910152",
+  "401910160",
+  "401892980"
  ],
  "film_today": [
+  {
+   "date": "2026-12-21",
+   "run": "postgame",
+   "title": "Blue Jackets Edge Flyers 4-3 to Hit .500",
+   "script": "What a gritty win in Columbus tonight. The Blue Jackets edge out the Philadelphia Flyers 4 to 3, and just like that, they claw all the way back to an even 17-17-1 on the season. Hitting the .500 mark right now is massive for this hockey club. When you're sitting in the middle of December, every single point matters if you want to stay relevant in the playoff conversation. Putting four goals on the board and grinding out a one-goal victory proves this team has the backbone to hang around when things get tight. They are flat-out refusing to fade away. It hasn't been a flawless campaign by any means, but getting back to even through thirty-five games gives this group a legitimate platform to build something real. You take these two points, you celebrate the grit, and you keep pushing forward. Can the Jackets actually make a serious run toward a wild card spot, or are we just watching a team destined for the middle? Drop your thoughts below.",
+   "cards": [
+    {
+     "type": "vs",
+     "when": "Philadelphia Flyers 4 to 3",
+     "text": "4, BLUE JACKETS ; 3, FLYERS",
+     "label": "FINAL"
+    },
+    {
+     "type": "card",
+     "when": "even 17-17-1 on the",
+     "text": "17-17-1",
+     "label": "RECORD"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nhl/game/_/gameId/401892980/blue-jackets-flyers",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXJ4R2VMWUV3MFR5NjNMaGJyRkFLTnBURjZVT2R0Ym5nYmZJdXdTYUloekxIMERPdUxkZHRGOE52cFpOdkxDazRYdVJoYjN0TlVNM2gxWEdtM21uTXgxZHN2Qm9uREVwNXZpMEdqZVdVWVpENkpwY05vaUF0d1paRDlPWEF1R0JVTjhDOWVvN0MzbmZjc2RFNHNucDFwRzl1SXhaeU9faEI?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lZWlQLUZfdWpYS2NzSHNGRWdvczM4ekhVM3d1WUhSak9zZ0pKNHRHY3BrSG1sUnJBSmhaMjlIN0pTOEVJNXpSejUxVWJTYTg1aTJGZWY2Mm9ETGN3cnZWenZRdmFlMjVaMlpMLQ?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4dUxQWHVVSHlTZURtRy1lb0lXYXY5Yk1SOVpwNUlNakJrOXdPdFcybHBoN3NkUzZaWlB1ODhHMXFOTm0tTTZrb1FuWDBWZDB2MnI3eU5pWElCT3d0UVduQ1JwYjQtMHBqeElBUHBB?oc=5"
+   ],
+   "captions": {
+    "tiktok": "Columbus hangs on for a 4-3 win over Philly to reach .500! #CBJ #BlueJackets #NHL #OhioSports #Hockey",
+    "youtube_title": "Blue Jackets Top Flyers 4-3! Back to .500",
+    "instagram": "Gritty 4-3 win for Columbus over the Flyers to get back to 17-17-1. Are the Blue Jackets playoff contenders? #CBJ #BlueJackets #NHL #Columbus #OhioSports",
+    "facebook": "A huge 4-3 victory for the Columbus Blue Jackets over Philadelphia brings them right back to .500 on the season. What was your biggest takeaway tonight?"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "run": "postgame",
+   "title": "Cavaliers Beat Knicks 107-100",
+   "script": "That is a huge win, 107-100 over the Knicks, and we desperately needed that. The turning point was simple execution down the stretch, holding off New York even after Karl-Anthony Towns hit that big three-pointer against us. We fought through every quarter, from the first half highlights all the way to the final buzzer, showing the grit we have been missing lately. With this victory, our record ticks up to 13-17 on the season. It is not time to crown ourselves yet, but this proves we can close out tough games against quality opponents when we lock in defensively. Can the Cavs build some real momentum from this win, or is it just a flash in the pan? Let me know your thoughts in the comments.",
+   "cards": [
+    {
+     "type": "count",
+     "when": "record ticks up to 13-17",
+     "text": "13",
+     "label": "Wins"
+    },
+    {
+     "type": "vs",
+     "when": "107-100 over the Knicks",
+     "text": "107, CAVALIERS ; 100, KNICKS",
+     "label": "Final Score"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nba/game/_/gameId/401910160/knicks-cavaliers",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOajN5TmxWY3J4ZXRQa1o2Zi1EV2VWdW01UzZXWjhfVWxVYU5EQkRobzNyd0JuX1lqcmlhX3VSaUJOT0dLQk1mUDExaFRQc19nY1phQWpKRFlZd1Y2V1hkQmgtazJJRVNBV3FjRDRBZEVCQ3diYU80d18wYWZJSVhrV3NKTkx3OXVYMnNob0g0X3RpMXdFcm41M19JbkNPb1lSMWswX1g1SmIyblBab0tSUDlBYndWVnlGTTU0NzJJMm1jVV9NNHAtaA?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbDFBSklvU2JLWk01cUpzOE1JMzVpUDVHWmtvZzUxejR3Z2UyblJPU051cFgxUk5QNG1HVk9nUjktRnJ5d29zZGZYWE84eFVpU24yRzEzRldPeE4xcHg3TmVTUmJhTTV1Y25NbE5mUkFDU0xvbjM1Wmg5cXNyOGh6VGxoRkoyejVlX2RncnN0Z0FidG0xS05Kc0JvVXFZWmJsQjM4bWxaT3ZpcGM2UVJsdUg2S2hmVm1FcVI1MDIwODFKa0V0?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTHlybkkyTTBxd2VKSXhabmJybEtUS2FCWk50Z2pDRmdmVkNlN25pa21Nc1V6MmMzOUx2WDlqcENPTnBJRHR1MkdXVmptSHV0QkdORjFQdi1uNEVBN3BpOGtaV3d3SElITjNEMXd5OTZ0SEk1NDM3VmJlSXhIOFRlVTBpZThleHN1c3UwOUNpazVLdDJENGdBWmVYcWNVYUlTOEVWTWJWdlF3amhYdU56SDBuUExfQ1lsWE5OOXM3V253NF9wRUM2Sw?oc=5"
+   ],
+   "captions": {
+    "tiktok": "Cavs get the job done against the Knicks! #Cavs #NBA #Cleveland #Knicks #Basketball",
+    "youtube_title": "Cavaliers Take Down Knicks 107-100!",
+    "instagram": "Big win for Cleveland over New York. #Cavs #NBA #ClevelandCavaliers #NewYorkKnicks",
+    "facebook": "Cleveland secures the 107-100 win against the Knicks."
+   }
+  },
   {
    "date": "2026-12-21",
    "run": "afternoon",
@@ -2742,47 +2810,35 @@
  ],
  "film_this": {
   "date": "2026-12-21",
-  "run": "afternoon",
-  "title": "The Cavs Are 12-17 and Running Out of Time",
-  "script": "12 and 17 is not good enough for this roster, period.\nBeating the Utah Jazz 119 to 115 felt good in the moment.\nWe got the victory.\nCoach Kenny Atkinson took the podium with a win.\nBut nobody in Cleveland should be exhaling right now.\nA four-point nail-biter against Utah does not fix a 12 and 17 record.\nThat is why the national noise is suddenly deafening.\nTrade rumors are already swirling around Donovan Mitchell.\nRumors around Evan Mobley.\nRumors around Jarrett Allen.\nAnd yes, hot-seat buzz around Kenny Atkinson.\nWhen expectations are sky-high and you are five games under five hundred, everything gets questioned.\nAnd there is zero breathing room.\nTonight, the New York Knicks come to town sitting at 15 and 13.\nIf the Cavs drop that one, that Utah win is forgotten in two seconds.\nA shakeup might actually happen if this doesn't turn around right now.\nSo tell me honestly in the comments.\nDoes this roster need a major trade, or does Kenny Atkinson just need more time?",
+  "run": "postgame",
+  "title": "Blue Jackets Edge Flyers 4-3 to Hit .500",
+  "script": "What a gritty win in Columbus tonight. The Blue Jackets edge out the Philadelphia Flyers 4 to 3, and just like that, they claw all the way back to an even 17-17-1 on the season. Hitting the .500 mark right now is massive for this hockey club. When you're sitting in the middle of December, every single point matters if you want to stay relevant in the playoff conversation. Putting four goals on the board and grinding out a one-goal victory proves this team has the backbone to hang around when things get tight. They are flat-out refusing to fade away. It hasn't been a flawless campaign by any means, but getting back to even through thirty-five games gives this group a legitimate platform to build something real. You take these two points, you celebrate the grit, and you keep pushing forward. Can the Jackets actually make a serious run toward a wild card spot, or are we just watching a team destined for the middle? Drop your thoughts below.",
   "cards": [
    {
-    "type": "card",
-    "when": "Beating the Utah Jazz 119",
-    "text": "119-115 FINAL",
-    "label": "CAVS WIN"
-   },
-   {
-    "type": "count",
-    "when": "A four-point nail-biter against",
-    "text": "12-17",
-    "label": "CAVS RECORD"
-   },
-   {
-    "type": "list",
-    "when": "Trade rumors are already swirling",
-    "text": "Mitchell;Mobley;Allen",
-    "label": "TRADE RUMORS"
-   },
-   {
     "type": "vs",
-    "when": "New York Knicks come to",
-    "text": "12-17, CAVS ; 15-13, KNICKS",
-    "label": "TONIGHT"
+    "when": "Philadelphia Flyers 4 to 3",
+    "text": "4, BLUE JACKETS ; 3, FLYERS",
+    "label": "FINAL"
+   },
+   {
+    "type": "card",
+    "when": "even 17-17-1 on the",
+    "text": "17-17-1",
+    "label": "RECORD"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
-   "https://www.espn.com/nba/game/_/gameId/401910152/jazz-cavaliers",
-   "https://www.espn.com/nba/game/_/gameId/401910160/knicks-cavaliers",
-   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWHZOZTdxTERvRXNWUHpMRTV3cW8zU0FmeXBmcWcxZ05WUE9idGJnbVpVREdMSTExR1BuWHM4Q0ZYUm4zcG8tMVpVd0c1eXI4M09JVUozQmlzY2ZFMDVZQ1lVRFkzX0FPMXRRM25JQldId0w0Mk5qRmZWNnlyeVZsVEJWdGNvT1N4S1NOWWhTOGRmdEFNQjI5RXlPNWQyeExmZ0dHb1pCS0k5NW9DQ2gwRUUxQzZiWElVMWdLOFZ3VUx1eG9nRGlTb0ZET21EQQ?oc=5",
-   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2xDQ0ppNEVGamJKRUdlajlkYnEwX3o5bjFLUmNrOGdIT2xFQVV3Q0tpV3dLcVRzb0g2VlQ5amNkeW1fQkhUcUNDVVBRUXVUY0V4QkM5VV9ic294WVN6NVlhTzZUU0dmejIxSEJ2VmVSZjRlVnFlTWVaaEZTNzUxd2lCS0F6U1Y1N3ZOclJGakxDbG5Ia3BWYUFrSmZITUlfTkpCNXRrMmdQazQxYng2TDZBQVBzNDB5Rmh3?oc=5"
+   "https://www.espn.com/nhl/game/_/gameId/401892980/blue-jackets-flyers",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXJ4R2VMWUV3MFR5NjNMaGJyRkFLTnBURjZVT2R0Ym5nYmZJdXdTYUloekxIMERPdUxkZHRGOE52cFpOdkxDazRYdVJoYjN0TlVNM2gxWEdtM21uTXgxZHN2Qm9uREVwNXZpMEdqZVdVWVpENkpwY05vaUF0d1paRDlPWEF1R0JVTjhDOWVvN0MzbmZjc2RFNHNucDFwRzl1SXhaeU9faEI?oc=5",
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lZWlQLUZfdWpYS2NzSHNGRWdvczM4ekhVM3d1WUhSak9zZ0pKNHRHY3BrSG1sUnJBSmhaMjlIN0pTOEVJNXpSejUxVWJTYTg1aTJGZWY2Mm9ETGN3cnZWenZRdmFlMjVaMlpMLQ?oc=5",
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4dUxQWHVVSHlTZURtRy1lb0lXYXY5Yk1SOVpwNUlNakJrOXdPdFcybHBoN3NkUzZaWlB1ODhHMXFOTm0tTTZrb1FuWDBWZDB2MnI3eU5pWElCT3d0UVduQ1JwYjQtMHBqeElBUHBB?oc=5"
   ],
   "captions": {
-   "tiktok": "Cavs beat Utah 119-115, but at 12-17 the trade rumors are heating up. Do the Cavs need to make a move? #cavs #clevelandcavs #nba #donovanmitchell",
-   "youtube_title": "Cavs Beat Utah 119-115 But Trade Buzz Won't Stop",
-   "instagram": "The Cavs survive Utah 119-115, but sitting at 12-17, trade rumors are swirling around Mitchell, Mobley, and Allen. Do you stick with this core or make a move? #cavaliers #clevelandcavs #nba #cleveland #atkinson",
-   "facebook": "The Cavs beat the Jazz 119-115, but at 12-17, the pressure on Kenny Atkinson and this roster isn't going away. Are you keeping this group together or is it time for a trade?"
+   "tiktok": "Columbus hangs on for a 4-3 win over Philly to reach .500! #CBJ #BlueJackets #NHL #OhioSports #Hockey",
+   "youtube_title": "Blue Jackets Top Flyers 4-3! Back to .500",
+   "instagram": "Gritty 4-3 win for Columbus over the Flyers to get back to 17-17-1. Are the Blue Jackets playoff contenders? #CBJ #BlueJackets #NHL #Columbus #OhioSports",
+   "facebook": "A huge 4-3 victory for the Columbus Blue Jackets over Philadelphia brings them right back to .500 on the season. What was your biggest takeaway tonight?"
   }
  },
  "hooks": {
