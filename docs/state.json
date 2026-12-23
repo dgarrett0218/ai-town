@@ -18,7 +18,10 @@
    "Ohio State vs Mississippi Valley State",
    "Blue Jackets vs Canadiens",
    "Ohio State vs Mississippi Valley State",
-   "Cavaliers Win Over Knicks"
+   "Cavaliers Win Over Knicks",
+   "Blue Jackets Win",
+   "Ohio State Basketball Win",
+   "Cavs at Wizards"
   ],
   "ideas": [
    {
@@ -118,7 +121,14 @@
    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOenlmVDYwX0VMZDdoM2s2X29ZQU9OUTVhUThPQ19KZGhHS3NHeElycHdEa2t3azZxY0VlVFh2SHNlNElKNXY2eHpKQlpLajRHR1VtYjlWSVJsUm5Sd21TNU1XMWVPTzI0OUdQQUZTWG00MFNFeEhHSHQ1c1BZOWRIdkdvLVlqQ2ZRYU5JUHhvLVY?oc=5",
    "https://www.espn.com/nba/story/_/id/50854132/heat-klay-thompson-reaches-3000-career-3-pointers",
    "https://www.espn.com/nfl/story/_/id/50858296/super-bowl-farfetched-chiefs-vet-says-loss-pats",
-   "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs"
+   "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs",
+   "https://www.espn.com/nhl/game/_/gameId/401892987/canadiens-blue-jackets",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNQ3VSN09DaVM5ajlQM0tKRFg0RnRxUklQQlBuVndfdV9iQ3ExeEFHY0xmbnUzSjQyYXVRdjdZYVBQMEs1TGlMYVpGM1ZQY05kbW1kZllYU3EyUQ?oc=5",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM2djZlVENFBndF9obmZ2VHYtMTJfdjNWRTYxX1dUaGc1bjZWSFVBRklub3FTWTdpTWtaYktIRnRWVi1zVUZ5T2ZsY2dRcVNyN0hmaTBCTFo2d1J4UlpqQXpRU0E3TXBpVWQwbHZpcjFZQ3lfWUM1OFAzYzI1XzZQN1diY3poUk0?oc=5",
+   "https://www.espn.com/mens-college-basketball/game/_/gameId/401916323/miss-valley-st-ohio-state",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mUG1pSDEzamRqSWNYdXQwZkV2NmdPekE5VVR2MG5PWkw1Y0tHZXVwNGdmWGg4NjNUUXVmMFNNM3k0ZmE1UW1iMXNCM2hxVmtXemo5WndHb1o3V2lpOXNibXhxcmpMN3c2SjdOOVlkT1Y5enNhRnc?oc=5",
+   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YajR6bnJ3TTNQNVNSel90a3VDOGJBb0dvNHluMzBnU2hBSGJydHl3cTBWaTV4czFDcC1IdGFfUEFXTW9vV2o4QWFqaHZ0cVBoNFJpa3RSc29OcmhV?oc=5",
+   "https://www.espn.com/nba/game/_/gameId/401910170/pistons-thunder"
   ],
   "manager_last": {
    "must_do": [
@@ -143,7 +153,10 @@
    "Blue Jackets Overtime Thriller vs Flyers",
    "Blue Jackets Hit .500, Bengals Drama, Bearcats Win",
    "Only 3 Players Have Ever Reached 3,000 Threes",
-   "The Chiefs Dynasty Just Admitted It Is Over"
+   "The Chiefs Dynasty Just Admitted It Is Over",
+   "Blue Jackets Fourth Straight Comeback Win",
+   "Buckeyes Quietly Take Care of Business",
+   "Are The Pistons Actually Contenders Now?"
   ],
   "recent_formats": [
    "by_the_numbers",
@@ -159,13 +172,18 @@
    "overreaction",
    "rapid_three",
    "by_the_numbers",
-   "hot_take"
+   "hot_take",
+   "report_card",
+   "nobody_talking",
+   "overreaction"
   ],
   "pitched": [
    "The State House Restaurant",
    "Westside Pancake Company",
    "Luke\u2019s Social Lounge",
-   "Simply South"
+   "Simply South",
+   "Mezcla cocktail bar",
+   "WestHouse"
   ],
   "problems": [
    "Home gym builders struggle to choose safe, durable heavy machines without wastin",
@@ -199,23 +217,18 @@
   "top_model_off_until": "2026-12-27",
   "follower_history": [],
   "doitall_desk": {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "alerts": [
-    "Wednesday: strong wind (Rain)",
-    "Wednesday Night: strong wind (Light Rain)",
-    "Thursday: strong wind (Light Rain Likely then Mostly Cloudy)"
+    "Today: strong wind (Light Rain)",
+    "Tonight: strong wind (Light Rain)",
+    "Thursday: Mostly Cloudy then Chance Light Snow"
    ],
-   "forecast": "Today: Mostly Sunny, 57\u00b0F; Tonight: Partly Cloudy then Light Rain, 45\u00b0F; Wednesday: Rain, 63\u00b0F; Wednesday Night: Light Rain, 34\u00b0F; Thursday: Light Rain Likely then Mostly Cloudy, 39\u00b0F; Thursday Night: Mostly Cloudy, 26\u00b0F",
+   "forecast": "Today: Light Rain, 62\u00b0F; Tonight: Light Rain, 33\u00b0F; Thursday: Mostly Cloudy then Chance Light Snow, 37\u00b0F; Thursday Night: Slight Chance Light Snow then Mostly Cloudy, 26\u00b0F; Christmas Day: Mostly Sunny, 34\u00b0F; Friday Night: Partly Cloudy, 31\u00b0F",
    "push": [
     {
-     "job": "Storm cleanup",
-     "why": "Wednesday: strong wind (Rain) / Wednesday Night: strong wind (Light Rain) / Thursday: strong wind (Light Rain Likely then Mostly Cloudy)",
-     "when": "post your offer tonight, before it hits"
-    },
-    {
      "job": "Snow removal",
-     "why": "in season right now",
-     "when": "this week"
+     "why": "Today: strong wind (Light Rain) / Tonight: strong wind (Light Rain) / Thursday: Mostly Cloudy then Chance Light Snow",
+     "when": "post your offer tonight, before it hits"
     },
     {
      "job": "Christmas lights",
@@ -355,6 +368,46 @@
     "date": "2026-12-21",
     "task": "Source heated stadium seat link, place in bio, and film a 30-second cold bleacher reaction hook.",
     "done": false
+   },
+   {
+    "date": "2026-12-22",
+    "task": "Contact Simply South with the $40 introductory price for a shoutout on the 24K follower page.",
+    "done": false
+   },
+   {
+    "date": "2026-12-22",
+    "task": "Record and post the Cavs vs Knicks and Blue Jackets short takes for the Ohio sports page.",
+    "done": false
+   },
+   {
+    "date": "2026-12-22",
+    "task": "Reach out to Luke\u2019s Social Lounge to pitch the $100 game-night LIVE sponsorship.",
+    "done": false
+   },
+   {
+    "date": "2026-12-22",
+    "task": "Send out local snow removal offers to contacts given the current winter conditions.",
+    "done": false
+   },
+   {
+    "date": "2026-12-22",
+    "task": "Record and publish direct-to-camera short on the Chiefs dynasty ending using the National Sports script, ensuring zero g",
+    "done": false
+   },
+   {
+    "date": "2026-12-22",
+    "task": "Record and publish direct-to-camera short on the Blue Jackets hitting .500 using the Ohio Sports script.",
+    "done": false
+   },
+   {
+    "date": "2026-12-22",
+    "task": "Package Pocket Passer for CrazyGames and Poki SDK submission to secure web portal distribution.",
+    "done": false
+   },
+   {
+    "date": "2026-12-22",
+    "task": "Review current video analytics and draft tomorrow's hook scripts based on top performing topics.",
+    "done": false
    }
   ],
   "film_log": [
@@ -377,6 +430,18 @@
    {
     "date": "2026-12-22",
     "title": "The Chiefs Dynasty Just Admitted It Is Over"
+   },
+   {
+    "date": "2026-12-23",
+    "title": "Blue Jackets Fourth Straight Comeback Win"
+   },
+   {
+    "date": "2026-12-23",
+    "title": "Are The Pistons Actually Contenders Now?"
+   },
+   {
+    "date": "2026-12-23",
+    "title": "New Italian Village Cocktail Bar"
    }
   ],
   "portal_lists": {
@@ -934,9 +999,9 @@
   ],
   "mayor_notes": {
    "Ohio Sports Arena": {
-    "note": "Finish the cut-off sentences so every script is complete before submission.",
+    "note": "Complete the cut-off sentence about the Blue Jackets streak and keep the focus strictly on local teams.",
     "grade": "C",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
    },
    "Merch Studio": {
     "note": "Do not pitch designs without verified traffic or viral catchphrase proof from published videos.",
@@ -952,63 +1017,140 @@
     "note": "Focus exclusively on snow removal offers since the weather conditions match the current winter season.",
     "grade": "B",
     "date": "2026-12-22"
+   },
+   "National Sports Desk": {
+    "note": "Stick to Ohio-specific sports instead of the Pistons to match our 24K local audience.",
+    "grade": "C",
+    "date": "2026-12-23"
    }
+  },
+  "family_plan_date": "2026-12-23",
+  "family_done": [
+   "My First Piano Lesson Ever! Learning My Very First Notes",
+   "First Time Ever On Our New Dirt Bikes! Gear Up and Go",
+   "Building My Ultimate Winter Minecraft Base Before Christmas!"
+  ],
+  "bank_checked": "2026-12-23",
+  "bank_advice": {
+   "best_buy": {
+    "item": "One Printify sample order",
+    "cost": "check the current price (about $15-30 one time)",
+    "unit": "Merch Studio",
+    "makes_money_how": "Lets Dev wear the actual Too Too Much Sauce and Ohio-fan shirts on TikTok videos and LIVEs, increasing physical merchandise sales via TikTok Shop and affiliate links.",
+    "payback": "About 2 to 3 t-shirt sales at standard profit margins.",
+    "buy_when": "The exact moment Dev gets his first three merch sales or TikTok Shop orders using free mockup graphics.",
+    "free_first": "Use free Printify digital mockups and Canva templates to post initial design showcase videos on TikTok and test if fans click the shopping cart before ordering a physical sample.",
+    "cost_usd": 20.0
+   },
+   "ranked": [
+    {
+     "item": "Own domain",
+     "cost": "check the current price (about $12/year)",
+     "unit": "Ad Studio",
+     "makes_money_how": "Gives Ad Studio a professional custom business email and website domain to pitch local Columbus businesses for $300 websites and sponsored shoutouts.",
+     "payback": "Just one local business website deal or sponsored shoutout covers the whole year.",
+     "buy_when": "The exact moment a local Columbus business replies asking for a portfolio link or a custom professional email thread.",
+     "free_first": "Pitch local businesses using a free email provider and free portfolio links to secure the first client meeting.",
+     "cost_usd": 12.0
+    },
+    {
+     "item": "USB microphone",
+     "cost": "check the current price (about $30-60 one time)",
+     "unit": "Ohio Sports + National Sports",
+     "makes_money_how": "Improves audio quality on daily sports commentary videos and TikTok LIVEs, increasing viewer retention and boosting Creator Rewards earnings.",
+     "payback": "Roughly 10,000 to 20,000 total extra views from higher retention on TikTok.",
+     "buy_when": "The exact moment Dev's videos consistently cross 1,000 views and viewer comments mention audio quality.",
+     "free_first": "Record in a small quiet room close to your phone or laptop mic with a blanket draped behind you to absorb echo.",
+     "cost_usd": 45.0
+    },
+    {
+     "item": "HeyGen Creator plan",
+     "cost": "check the current price (about $29/month)",
+     "unit": "Nia (Don't Buy That, Buy This)",
+     "makes_money_how": "Removes watermarks and gives Nia realistic AI presenter video generation for her dedicated channel to sell products through Amazon affiliate links and TikTok Shop.",
+     "payback": "About 4 to 6 product commissions or TikTok Shop sales per month.",
+     "buy_when": "The exact moment Nia's free watermark videos get their first 500 views and generate at least one click-through purchase.",
+     "free_first": "Use the free tier or trial of AI video tools to test three product review scripts with watermarked presenters and check audience click-through rates.",
+     "cost_usd": 29.0
+    },
+    {
+     "item": "TikTok Promote on a proven video",
+     "cost": "check the current price (from about $5)",
+     "unit": "Game Studio",
+     "makes_money_how": "Pushes a video featuring Dev's free web games on CrazyGames/Poki directly to targeted gamers, increasing play minutes and ad revenue share.",
+     "payback": "Hundreds of new game sessions yielding ad revenue shares on CrazyGames/Poki.",
+     "buy_when": "The exact moment one of Dev's organic game videos gets double the normal view count and comments ask where to play.",
+     "free_first": "Post the game video organically with targeted gaming hashtags and direct call-to-actions in the caption.",
+     "cost_usd": 5.0
+    }
+   ],
+   "free_now": [
+    "Set up a free Google Voice number to handle inquiries for Mr. Do-It-All local odd jobs and local business pitches.",
+    "Publish free web game links on CrazyGames or Poki and stitch gameplay footage into short-form TikTok videos.",
+    "Design 5 new Ohio-fan merch items using free Printify templates and post them as TikTok photo carousels to test interest."
+   ],
+   "checked": "2026-12-23",
+   "sources": []
   }
  },
  "totals": {
-  "videos": 26,
+  "videos": 31,
   "ideas": 5,
-  "trends": 18,
-  "runs": 7,
-  "ai_calls": 54,
-  "tokens": 136014
+  "trends": 21,
+  "runs": 8,
+  "ai_calls": 62,
+  "tokens": 159586
  },
  "last_run": {
-  "at": "2026-12-22T21:42:54+00:00",
-  "run": "afternoon",
-  "requests": 4,
-  "allowance": 10,
-  "used_today": 14,
-  "tokens": 23175,
+  "at": "2026-12-23T12:58:07+00:00",
+  "run": "morning",
+  "requests": 8,
+  "allowance": 8,
+  "used_today": 10,
+  "tokens": 23572,
   "practice": false,
   "status": {
-   "trend_scout": "worked",
    "ohio_sports": "worked",
+   "game_day": "worked",
+   "kids_studio": "worked",
+   "family_channel": "worked",
    "national_sports": "worked",
-   "game_studio": "worked",
-   "problem_hunter": "worked",
-   "shirt_studio": "problem",
-   "dropship_lab": "worked"
+   "manager": "resting",
+   "ad_studio": "worked",
+   "trend_scout": "worked",
+   "idea_lab": "resting",
+   "doitall": "worked",
+   "bank": "worked"
   }
  },
  "briefing": {
-  "headline": "Zero revenue logged and $0 budget, so execution speed and free distribution are our only priorities.",
+  "headline": "Zero revenue so far; local ad pitches and a quick Blue Jackets recap are our only immediate cash paths.",
   "picks": [
    {
-    "district": "Game Studio",
-    "pitch": "Implement the official CrazyGames and Poki submission package: bundle all required SDK hooks, verify instant load times under 2 seconds, and finalize the distribution build.",
-    "why": "Web portal distribution yields passive ad revenue without needing upfront ad spend.",
-    "money": "$500",
-    "minutes": 45,
-    "days_to_cash": 14,
+    "district": "Ad Studio",
+    "pitch": "Mezcla cocktail bar shoutout",
+    "why": "First test testimonial at a discounted rate to lock in local sponsor cash.",
+    "money": "$40",
+    "minutes": 15,
+    "days_to_cash": 3,
     "confidence": 8
    },
    {
-    "district": "National Sports Desk",
-    "pitch": "The Chiefs Dynasty Just Admitted It Is Over",
-    "why": "High-interest NFL national angle can be recorded quickly for TikTok and YouTube Shorts ad payouts.",
-    "money": "$100",
-    "minutes": 20,
-    "days_to_cash": 7,
-    "confidence": 7
+    "district": "Ad Studio",
+    "pitch": "WestHouse coffee space shoutout",
+    "why": "Direct local business outreach converting our 24K follower base into fast cash.",
+    "money": "$40",
+    "minutes": 15,
+    "days_to_cash": 3,
+    "confidence": 8
    },
    {
-    "district": "Ohio Sports Arena",
-    "pitch": "Blue Jackets Hit .500, Bengals Drama, Bearcats Win",
-    "why": "Local Ohio sports hooks drive immediate regional engagement and short-form monetization.",
-    "money": "$50",
-    "minutes": 15,
-    "days_to_cash": 7,
+    "district": "Trend Scout",
+    "pitch": "Blue Jackets Win",
+    "why": "Capitalizes on the 4-3 comeback win for TikTok Creator Rewards without using game footage.",
+    "money": "$25",
+    "minutes": 20,
+    "days_to_cash": 14,
     "confidence": 7
    }
   ],
@@ -1016,10 +1158,15 @@
    {
     "district": "Ohio Sports Arena",
     "grade": "C",
-    "fix": "Finish the cut-off sentences so every script is complete before submission."
+    "fix": "Complete the cut-off sentence about the Blue Jackets streak and keep the focus strictly on local teams."
    },
    {
     "district": "National Sports Desk",
+    "grade": "C",
+    "fix": "Stick to Ohio-specific sports instead of the Pistons to match our 24K local audience."
+   },
+   {
+    "district": "Ad Studio",
     "grade": "A",
     "fix": ""
    },
@@ -1027,48 +1174,37 @@
     "district": "Trend Scout",
     "grade": "A",
     "fix": ""
-   },
-   {
-    "district": "Game Studio",
-    "grade": "A",
-    "fix": ""
    }
   ],
   "orders": [
    {
-    "task": "Record and publish direct-to-camera short on the Chiefs dynasty ending using the National Sports script, ensuring zero game footage is used.",
-    "minutes": 20,
-    "why": "Generates short-form platform views that convert to ad revenue quickly."
+    "task": "Send custom DM pitches to Mezcla and WestHouse offering the $40 first-time testimonial shoutout.",
+    "minutes": 30,
+    "why": "Secures our first direct local business revenue with zero ad spend."
    },
    {
-    "task": "Record and publish direct-to-camera short on the Blue Jackets hitting .500 using the Ohio Sports script.",
-    "minutes": 15,
-    "why": "Captures local sports traffic for immediate platform payouts."
+    "task": "Record and publish a direct-to-camera short on the Blue Jackets 4-3 comeback win without game footage.",
+    "minutes": 30,
+    "why": "Builds TikTok view count for Creator Rewards using a clean local sports angle."
    },
    {
-    "task": "Package Pocket Passer for CrazyGames and Poki SDK submission to secure web portal distribution.",
-    "minutes": 45,
-    "why": "Unlocks automated passive ad revenue through web game portals."
-   },
-   {
-    "task": "Review current video analytics and draft tomorrow's hook scripts based on top performing topics.",
-    "minutes": 40,
-    "why": "Keeps the content pipeline active without spending any money."
+    "task": "Record and publish a short on the Ohio State basketball 74-55 blowout win.",
+    "minutes": 30,
+    "why": "Drives additional organic engagement and follower growth on our local sports page."
    }
   ],
   "do_today": [
-   "Record and publish direct-to-camera short on the Chiefs dynasty ending using the National Sports script, ensuring zero game footage is used.",
-   "Record and publish direct-to-camera short on the Blue Jackets hitting .500 using the Ohio Sports script.",
-   "Package Pocket Passer for CrazyGames and Poki SDK submission to secure web portal distribution.",
-   "Review current video analytics and draft tomorrow's hook scripts based on top performing topics."
+   "Send custom DM pitches to Mezcla and WestHouse offering the $40 first-time testimonial shoutout.",
+   "Record and publish a direct-to-camera short on the Blue Jackets 4-3 comeback win without game footage.",
+   "Record and publish a short on the Ohio State basketball 74-55 blowout win."
   ],
-  "minutes": 120,
-  "next_level": "Batch-record three shorts in one sitting to cut setup time in half and maximize hourly output.",
-  "note": "The town focuses entirely on publishing free short-form video and shipping the web game build today.",
+  "minutes": 90,
+  "next_level": "Convert local business chats into recurring monthly shoutout subscriptions instead of one-offs.",
+  "note": "We are pushing direct local business outreach today because ad deals pay out faster than waiting on algorithmic views.",
   "week_review": {
-   "worked": "Initial script generation and trend tracking have solid outputs.",
-   "cut": "Complex physical dropship product tests until we have cash flow.",
-   "double_down": "Fast direct-to-camera sports shorts and portal game publishing."
+   "worked": "Trend scouting local Ohio sports wins and drafting local business shoutout pitches.",
+   "cut": "National sports topics like the Pistons that do not serve our Columbus-focused audience.",
+   "double_down": "Direct Instagram and email outreach to Italian Village and Columbus local businesses for paid shoutouts."
   }
  },
  "ideas": [
@@ -1114,6 +1250,36 @@
   }
  ],
  "trends": [
+  {
+   "name": "Blue Jackets Win",
+   "kind": "ohio_fans",
+   "why_hot": "The Columbus Blue Jackets beat the Montreal Canadiens 4 to 3, bringing their record to 18-17-1.",
+   "angle": "Clipping out that 4-3 win over Montreal to talk about us sneaking back over .500 at 18-17-1.",
+   "format": "reaction",
+   "post_by": "tonight",
+   "source": "",
+   "date": "2026-12-23"
+  },
+  {
+   "name": "Ohio State Basketball Win",
+   "kind": "ohio_fans",
+   "why_hot": "The Ohio State Buckeyes defeated the Mississippi Valley State Delta Devils 74 to 55, moving to 8-6.",
+   "angle": "Taking a minute as a dad of three to just appreciate a stress-free 74-55 blowout win over Mississippi Valley State to get us to 8-6.",
+   "format": "hot take",
+   "post_by": "tonight",
+   "source": "",
+   "date": "2026-12-23"
+  },
+  {
+   "name": "Cavs at Wizards",
+   "kind": "ohio_fans",
+   "why_hot": "The Cleveland Cavaliers play away against the Washington Wizards tonight at 07:00 PM ET, sitting at 13-17.",
+   "angle": "Getting ready for tonight's 7 PM tip against the Wizards and hoping we can claw back from that 13-17 record.",
+   "format": "overreaction or not",
+   "post_by": "before tonight's game",
+   "source": "",
+   "date": "2026-12-23"
+  },
   {
    "name": "Blue Jackets vs Canadiens",
    "kind": "search",
@@ -1163,39 +1329,145 @@
    "post_by": "before tonight's game",
    "source": "",
    "date": "2026-12-22"
-  },
-  {
-   "name": "Ohio State vs Mississippi Valley State",
-   "kind": "ohio_fans",
-   "why_hot": "The Ohio State Buckeyes play the Mississippi Valley State Delta Devils today at 4:00 PM ET, with Ohio State holding a 7-6 record and their opponents at 0-11.",
-   "angle": "Bucknuts are sitting at 7-6 and hosting an 0-11 team this afternoon. If we don't handle business by fifty points, I don't even want to look at the bracket.",
-   "format": "hot take",
-   "post_by": "before 4:00 PM ET today",
-   "source": "",
-   "date": "2026-12-22"
-  },
-  {
-   "name": "Cavs vs Knicks",
-   "kind": "ohio_fans",
-   "why_hot": "The Cleveland Cavaliers play the New York Knicks tonight at 7:00 PM Eastern after beating the Utah Jazz 119-115 to move to 12-17.",
-   "angle": "Coming off that close win against Utah, we need to bring that exact same energy tonight against the Knicks. Let's see if we can string two wins together.",
-   "format": "hot take",
-   "post_by": "tonight before 7:00 PM ET",
-   "source": "",
-   "date": "2026-12-21"
-  },
-  {
-   "name": "Blue Jackets in Philly",
-   "kind": "ohio_fans",
-   "why_hot": "The Columbus Blue Jackets take on the Philadelphia Flyers away at 7:00 PM Eastern tonight with a 16-17-1 record.",
-   "angle": "Blue Jackets hit the road to take on the Flyers tonight. Time to grab a road win and get above that .500 mark.",
-   "format": "reaction",
-   "post_by": "tonight before 7:00 PM ET",
-   "source": "",
-   "date": "2026-12-21"
   }
  ],
  "videos": [
+  {
+   "title": "Blue Jackets Fourth Straight Comeback Win",
+   "district": "ohio_sports",
+   "format": "report_card",
+   "team": "blue_jackets",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-10/2026-12-23-morning-blue-jackets-fourth-straight-comeback-win.mp4",
+   "seconds": 24.0,
+   "caption": "Can this Blue Jackets comeback streak actually last all season? Drop your thoughts below.",
+   "hashtags": [
+    "BlueJackets",
+    "Columbus",
+    "NHL",
+    "Hockey",
+    "CBJ"
+   ],
+   "sources": [
+    "https://www.espn.com/nhl/game/_/gameId/401892987/canadiens-blue-jackets",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNQ3VSN09DaVM5ajlQM0tKRFg0RnRxUklQQlBuVndfdV9iQ3ExeEFHY0xmbnUzSjQyYXVRdjdZYVBQMEs1TGlMYVpGM1ZQY05kbW1kZllYU3EyUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM2djZlVENFBndF9obmZ2VHYtMTJfdjNWRTYxX1dUaGc1bjZWSFVBRklub3FTWTdpTWtaYktIRnRWVi1zVUZ5T2ZsY2dRcVNyN0hmaTBCTFo2d1J4UlpqQXpRU0E3TXBpVWQwbHZpcjFZQ3lfWUM1OFAzYzI1XzZQN1diY3poUk0?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "theScore"
+   ],
+   "date": "2026-12-23",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Buckeyes Quietly Take Care of Business",
+   "district": "ohio_sports",
+   "format": "nobody_talking",
+   "team": "buckeyes",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-10/2026-12-23-morning-buckeyes-quietly-take-care-of-business.mp4",
+   "seconds": 24.3,
+   "caption": "Can Amare Bynum keep this kind of paint dominance going against tougher opponents? Am I wrong?",
+   "hashtags": [
+    "Buckeyes",
+    "OhioState",
+    "CollegeBasketball",
+    "OSU",
+    "NCAAM"
+   ],
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/game/_/gameId/401916323/miss-valley-st-ohio-state",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mUG1pSDEzamRqSWNYdXQwZkV2NmdPekE5VVR2MG5PWkw1Y0tHZXVwNGdmWGg4NjNUUXVmMFNNM3k0ZmE1UW1iMXNCM2hxVmtXemo5WndHb1o3V2lpOXNibXhxcmpMN3c2SjdOOVlkT1Y5enNhRnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YajR6bnJ3TTNQNVNSel90a3VDOGJBb0dvNHluMzBnU2hBSGJydHl3cTBWaTV4czFDcC1IdGFfUEFXTW9vV2o4QWFqaHZ0cVBoNFJpa3RSc29OcmhV?oc=5"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-23",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Are The Pistons Actually Contenders Now?",
+   "district": "national_sports",
+   "format": "overreaction",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-10/2026-12-23-morning-are-the-pistons-actually-contenders-now.mp4",
+   "seconds": 16.2,
+   "caption": "Pistons take down the Thunder 127-117. Is Detroit a real threat in the league now?",
+   "hashtags": [
+    "pistons",
+    "thunder",
+    "nba",
+    "basketball",
+    "sports",
+    "detroit"
+   ],
+   "sources": [
+    "https://www.espn.com/nba/game/_/gameId/401910170/pistons-thunder"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-23",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "New Italian Village Cocktail Bar",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-10/2026-12-23-morning-sample-ad-new-italian-village-cocktail-bar.mp4",
+   "seconds": 14.0,
+   "caption": "New cocktail bar just opened in Italian Village. What are you ordering first?",
+   "hashtags": [
+    "columbusohio",
+    "italianvillage",
+    "columbusdrinks",
+    "cbus",
+    "columbusbars"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWnNDSEpyYUQ5VVNwVHA4V0tDVFpxeVlrZkJjb2RfbkZVWWQzbDgxR0FJV0JMRmgyRzg1WUM0dVBFVTJkUlFmZ1lvaUxPMXFxam44UGg4X1haNU5odk1EdEpudGF4MmIxNWQ4VFdoNTRab19NNWYwb3pNd1Z2Y0tlSlpKYlcxRVR5czZzSFFXSVN5YjlhZ2N3eU9SNVJKU1hlZDFtVGt3?oc=5"
+   ],
+   "source_names": [
+    "The Business Journals"
+   ],
+   "date": "2026-12-23",
+   "run": "morning",
+   "business": "Mezcla cocktail bar",
+   "pitch": "Hey! Saw the news about your new cocktail bar opening in Italian Village. I cover local spots and sports around Columbus with 24K followers. Would love to shout you out. Check out my media kit: https://dgarrett0218.github.io/ai-town/mediakit/"
+  },
+  {
+   "title": "Check Out WestHouse in Columbus",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-10/2026-12-23-morning-sample-ad-check-out-westhouse-in-columbus.mp4",
+   "seconds": 12.4,
+   "caption": "Espresso Air just opened WestHouse in Columbus. Who are you bringing with you?",
+   "hashtags": [
+    "columbusohio",
+    "cbuscoffee",
+    "columbuslocal",
+    "cbus",
+    "cbuseats"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGg4M0IxV3d1VE1XZDF4WWdvYnphTDhTTHZYdWtOSW9kRzhzc2NremhseDdVWnFBWUVLVXljaUNyTkI0T0FwVXdFVXptREZsYW9veFdTQlVrdjU3eXVRaUJmVWJ1RGRPZU9jZFZ2X01jRVV6RWlScXk0bC1ETFhfVG9aNUdJSWhZdHNqcm5NaFFUNF85Q09ZUmxvTkNpSkww?oc=5"
+   ],
+   "source_names": [
+    "Breakfast With Nick"
+   ],
+   "date": "2026-12-23",
+   "run": "morning",
+   "business": "WestHouse",
+   "pitch": "Hey! Saw that Espresso Air just opened WestHouse. I run an Ohio sports and local culture page here in Columbus with 24K followers. Would love to help spread the word. Take a look at my media kit: https://dgarrett0218.github.io/ai-town/mediakit/"
+  },
   {
    "title": "Blue Jackets Hit .500, Bengals Drama, Bearcats Win",
    "district": "ohio_sports",
@@ -1891,6 +2163,114 @@
  ],
  "log": [
   {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Scarlet wrote (report card): Blue Jackets Fourth Straight Comeback Win"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Scarlet wrote (nobody talking): Buckeyes Quietly Take Care of Business"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Game Day: LIVE kit ready for Cavs in DC! Can Cleveland grab a road win?"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Dev's Pick: Cleveland Cavaliers (112-105)"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Kids Studio: no new short today. Episodes come out on Tuesday, Thursday, Saturday so each one gets real time."
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Family Channel planned: My First Piano Lesson Ever! Learning My Very First Notes"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Family Channel planned: First Time Ever On Our New Dirt Bikes! Gear Up and Go"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Family Channel planned: Building My Ultimate Winter Minecraft Base Before Christmas!"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Dash wrote (overreaction): Are The Pistons Actually Contenders Now?"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Manager is resting: this run's share of today's AI budget is used up. Back next run."
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Maddie found Mezcla cocktail bar (Cocktail Bar) for a shoutout"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Maddie found WestHouse (Coffee and Community Space) for a shoutout"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Scout: post on \"Blue Jackets Win\" tonight: Clipping out that 4-3 win over Montreal to talk about us sneaking back over .500 at 18-17-1."
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Scout: post on \"Ohio State Basketball Win\" tonight: Taking a minute as a dad of three to just appreciate a stress-free 74-55 blowout win over Mississippi Valley State to get us to 8-6."
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Scout: post on \"Cavs at Wizards\" before tonight's game: Getting ready for tonight's 7 PM tip against the Wizards and hoping we can claw back from that 13-17 record."
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Idea Lab is resting: this run's share of today's AI budget is used up. Back next run."
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Mr. Do-It-All: weather alert: Today: strong wind (Light Rain)"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Goldie at the Bank ranked the buys (no price search this time): best next buy is One Printify sample order"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Mayor: Zero revenue so far; local ad pitches and a quick Blue Jackets recap are our only immediate cash paths."
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Mayor graded Ohio Sports Arena: C (fix: Complete the cut-off sentence about the Blue Jackets streak and keep the focus strictly on local teams.)"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Mayor graded National Sports Desk: C (fix: Stick to Ohio-specific sports instead of the Pistons to match our 24K local audience.)"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Mayor graded Ad Studio: A"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Mayor graded Trend Scout: A"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Mayor's pick #1 (Ad Studio): Mezcla cocktail bar shoutout"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Mayor's pick #2 (Ad Studio): WestHouse coffee space shoutout"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Mayor's pick #3 (Trend Scout): Blue Jackets Win"
+  },
+  {
+   "at": "2026-12-23T12:58:07+00:00",
+   "text": "Mayor's orders posted to your GitHub app (#3)."
+  },
+  {
    "at": "2026-12-22T21:42:54+00:00",
    "text": "Scout: post on \"Blue Jackets vs Canadiens\" tonight before puck drop at 7 PM: Coming off that close win in Philly, the Jackets need to string some momentum together tonight against Montreal. Let's see if we can get back over .500 for real."
   },
@@ -2406,28 +2786,35 @@
  "spent_dollars": 0,
  "pitches_to_mayor": {
   "Ohio Sports Arena": [
-   "Blue Jackets Hit .500, Bengals Drama, Bearcats Win",
-   "Only 3 Players Have Ever Reached 3,000 Threes"
+   "Blue Jackets Fourth Straight Comeback Win",
+   "Buckeyes Quietly Take Care of Business"
   ],
   "National Sports Desk": [
-   "The Chiefs Dynasty Just Admitted It Is Over"
+   "Are The Pistons Actually Contenders Now?"
+  ],
+  "Ad Studio": [
+   "Mezcla cocktail bar: Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial.",
+   "WestHouse: Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial."
   ],
   "Trend Scout": [
-   "Blue Jackets vs Canadiens",
-   "Ohio State vs Mississippi Valley State",
-   "Cavaliers Win Over Knicks"
+   "Blue Jackets Win",
+   "Ohio State Basketball Win",
+   "Cavs at Wizards"
   ],
-  "Game Studio": [
-   "Upgrade Pocket Passer: Add a daily challenge mode with a unique leaderboard seed and a special daily trophy badge displayed on the main menu.",
-   "Upgrade Pocket Passer: Add unlockable ball trails (fire, lightning, neon) and jersey color swaps purchased using in-game yards gained during matches.",
-   "Upgrade Pocket Passer: Implement the official CrazyGames and Poki submission package: bundle all required SDK hooks, verify instant load times under 2 seconds, and finalize the distribution build."
+  "Mr. Do-It-All": [
+   "Weather: Today: strong wind (Light Rain): post a snow/storm offer tonight",
+   "Push Snow removal this week (Today: strong wind (Light Rain) / Tonight: strong wind (Light Rain) / Thursday: Mostly Cloudy then Chance Light Snow)",
+   "Push Christmas lights this week (in season right now)"
+  ],
+  "Bank": [
+   "Best next buy: One Printify sample order (Merch Studio), worth it The exact moment Dev gets his first three merch sales or TikTok Shop orders using free mockup graphics."
   ]
  },
  "budget": {
   "date": "2026-12-23",
-  "used": 2,
+  "used": 10,
   "daily": 20,
-  "used_lite": 0,
+  "used_lite": 5,
   "daily_lite": 20
  },
  "coach": {
@@ -3115,6 +3502,14 @@
    "why": "After a huge overtime win against the Flyers powered by Fantilli, the Jackets keep the momentum going.",
    "result": "W",
    "final": "Columbus Blue Jackets 4, Montreal Canadiens 3"
+  },
+  {
+   "date": "2026-12-23",
+   "game_id": "401910174",
+   "game": "TODAY 07:00 PM ET: Cleveland Cavaliers (13-17) at Washington Wizards (11-19).",
+   "pick_team": "Cleveland Cavaliers",
+   "pick_score": "112-105",
+   "why": "The Cavs have enough grit to outlast an 11-19 Wizards team on the road."
   }
  ],
  "postgame_done": [
@@ -3127,6 +3522,98 @@
   "401892987"
  ],
  "film_today": [
+  {
+   "date": "2026-12-23",
+   "run": "morning",
+   "title": "Blue Jackets Fourth Straight Comeback Win",
+   "script": "Are we finally noticing what the Blue Jackets are doing right now?\nCharlie Coyle scored in overtime to beat the Montreal Canadiens 4-3.\nThat is their fourth straight comeback win.\nAnd it pushes their record to 18-17-1.\nEveryone is looking everywhere else.\nWhile this team just refuses to quit when they fall behind.\nThey are showing some serious grit on the ice.\nMy pick record is 2-0 right now.\nAnd I called this one too.\nGrade for this squad is an A-plus.\nBecause four straight comeback wins is no accident.\nAre the Blue Jackets actually a playoff team this year?",
+   "cards": [
+    {
+     "type": "card",
+     "when": "Charlie Coyle scored in overtime",
+     "text": "4-3 OT",
+     "label": "FINAL"
+    },
+    {
+     "type": "card",
+     "when": "pushes their record to 18-17-1",
+     "text": "18-17-1",
+     "label": "RECORD"
+    },
+    {
+     "type": "card",
+     "when": "Grade for this squad",
+     "text": "A+",
+     "label": "GRADE"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nhl/game/_/gameId/401892987/canadiens-blue-jackets",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNQ3VSN09DaVM5ajlQM0tKRFg0RnRxUklQQlBuVndfdV9iQ3ExeEFHY0xmbnUzSjQyYXVRdjdZYVBQMEs1TGlMYVpGM1ZQY05kbW1kZllYU3EyUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM2djZlVENFBndF9obmZ2VHYtMTJfdjNWRTYxX1dUaGc1bjZWSFVBRklub3FTWTdpTWtaYktIRnRWVi1zVUZ5T2ZsY2dRcVNyN0hmaTBCTFo2d1J4UlpqQXpRU0E3TXBpVWQwbHZpcjFZQ3lfWUM1OFAzYzI1XzZQN1diY3poUk0?oc=5"
+   ],
+   "captions": {
+    "tiktok": "Are the Blue Jackets actually a playoff team this year? #BlueJackets #Columbus #NHL #Hockey #CBJ",
+    "youtube_title": "Blue Jackets Fourth Straight Comeback Win",
+    "instagram": "Are the Blue Jackets actually a playoff team this year? #BlueJackets #Columbus #NHL #Hockey #CBJ",
+    "facebook": "Are the Blue Jackets actually a playoff team this year?"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "run": "morning",
+   "title": "Are The Pistons Actually Contenders Now?",
+   "script": "Overreaction or not?\nBeating the Oklahoma City Thunder by ten points means the Pistons are a threat right now.\nThey went on the road and put up 127 points.\n127 to 117 was the final score.\nThat is not an accident.\nPeople are sleeping on what Detroit is building.\nIs this a real turning point for the franchise or just a random Tuesday night in December?\nDrop your take in the comments.",
+   "cards": [
+    {
+     "type": "card",
+     "when": "Beating the Oklahoma City Thunder",
+     "text": "127 - 117",
+     "label": "FINAL SCORE"
+    },
+    {
+     "type": "card",
+     "when": "put up 127 points",
+     "text": "PISTONS WIN",
+     "label": "ROAD VICTORY"
+    }
+   ],
+   "desk": "national_sports",
+   "sources": [
+    "https://www.espn.com/nba/game/_/gameId/401910170/pistons-thunder"
+   ],
+   "captions": {
+    "tiktok": "Pistons take down the Thunder 127-117. Is Detroit a real threat now? #pistons #thunder #nba #basketball #detroit",
+    "youtube_title": "Are The Pistons Actually Contenders Now?",
+    "instagram": "Pistons take down the Thunder 127-117. Is Detroit a real threat now? #pistons #thunder #nba #basketball #detroit",
+    "facebook": "Pistons take down the Thunder 127-117. Is Detroit a real threat now?"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "run": "morning",
+   "title": "New Italian Village Cocktail Bar",
+   "script": "Listen up Columbus.\nThe owner of Mezcla is bringing a brand new cocktail bar to Italian Village.\nThis is the exact kind of local spot we need to support.\nFresh drinks, new vibe, right in our backyard.\nI want to know.\nAre you heading over there this weekend?\nDrop your thoughts in the comments.",
+   "cards": [
+    {
+     "type": "card",
+     "when": "brand new cocktail bar",
+     "text": "NOW OPEN",
+     "label": "Italian Village"
+    }
+   ],
+   "desk": "ad_studio",
+   "sources": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWnNDSEpyYUQ5VVNwVHA4V0tDVFpxeVlrZkJjb2RfbkZVWWQzbDgxR0FJV0JMRmgyRzg1WUM0dVBFVTJkUlFmZ1lvaUxPMXFxam44UGg4X1haNU5odk1EdEpudGF4MmIxNWQ4VFdoNTRab19NNWYwb3pNd1Z2Y0tlSlpKYlcxRVR5czZzSFFXSVN5YjlhZ2N3eU9SNVJKU1hlZDFtVGt3?oc=5"
+   ],
+   "captions": {
+    "tiktok": "New cocktail bar in Italian Village! #columbusohio #italianvillage #cbus",
+    "youtube_title": "New Cocktail Bar in Italian Village!",
+    "instagram": "New cocktail bar in Italian Village! #columbusohio #italianvillage #cbus",
+    "facebook": "New cocktail bar just opened in Italian Village."
+   }
+  },
   {
    "date": "2026-12-23",
    "run": "postgame",
@@ -3163,111 +3650,92 @@
  ],
  "film_this": {
   "date": "2026-12-23",
-  "run": "postgame",
-  "title": "Blue Jackets Overtime Thriller",
-  "script": "Charlie Coyle just sealed an overtime winner to lift the Columbus Blue Jackets over the Montreal Canadiens four to three. I said before puck drop the Blue Jackets would take this, bringing my season picks record to a clean three and zero. The moment that decided this one came in extra time when Charlie Coyle found the back of the net to cap off the four to three victory. With this win, Columbus improves their record to eighteen, seventeen, and one on the year. This gritty win gives the team some momentum as they grind through the schedule. How far can this roster climb in the standings? Drop your thoughts in the comments.",
+  "run": "morning",
+  "title": "Blue Jackets Fourth Straight Comeback Win",
+  "script": "Are we finally noticing what the Blue Jackets are doing right now?\nCharlie Coyle scored in overtime to beat the Montreal Canadiens 4-3.\nThat is their fourth straight comeback win.\nAnd it pushes their record to 18-17-1.\nEveryone is looking everywhere else.\nWhile this team just refuses to quit when they fall behind.\nThey are showing some serious grit on the ice.\nMy pick record is 2-0 right now.\nAnd I called this one too.\nGrade for this squad is an A-plus.\nBecause four straight comeback wins is no accident.\nAre the Blue Jackets actually a playoff team this year?",
   "cards": [
    {
-    "type": "count",
-    "when": "three and zero",
-    "text": "3",
-    "label": "Record"
+    "type": "card",
+    "when": "Charlie Coyle scored in overtime",
+    "text": "4-3 OT",
+    "label": "FINAL"
    },
    {
     "type": "card",
-    "when": "overtime winner",
-    "text": "Blue Jackets 4, Canadiens 3 (OT)",
-    "label": "Final Score"
+    "when": "pushes their record to 18-17-1",
+    "text": "18-17-1",
+    "label": "RECORD"
+   },
+   {
+    "type": "card",
+    "when": "Grade for this squad",
+    "text": "A+",
+    "label": "GRADE"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
    "https://www.espn.com/nhl/game/_/gameId/401892987/canadiens-blue-jackets",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LcFBBZ0VpU1VhVmpkV1g1a0Z3QlJSaGhfOHZFSXIta29pN0FHMmVYTmxLMG1IemVsTnlodWNFMHZVSUdxd0dieUpZZHBQM0syVEVqU08td2Q1b2c?oc=5",
-   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YYlRJWnpNbW9ET3dHTThiVFE1TnlfZmJGNmFZQ3l3cGJyTWFCWlhKTHc2RTFUTFB1SWNpc0VGU2ZjMGxHSnM2Q2JKcVRKVGt2RUJZcVd3ZTdnN2VWYWZZ?oc=5",
-   "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsR0VKUEJYbUZuOXQ5YlM3MnQzaWVzdmpWYm50aVlXX216LWlpLVdqNGtRLW9uTnAyNTVUV3JkQ04yUm9acjJyZ2tzZVctMkxoajdLMW16MXV6aWtNYzJ3d3l1aXNUWkFUbThId2J3?oc=5"
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNQ3VSN09DaVM5ajlQM0tKRFg0RnRxUklQQlBuVndfdV9iQ3ExeEFHY0xmbnUzSjQyYXVRdjdZYVBQMEs1TGlMYVpGM1ZQY05kbW1kZllYU3EyUQ?oc=5",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM2djZlVENFBndF9obmZ2VHYtMTJfdjNWRTYxX1dUaGc1bjZWSFVBRklub3FTWTdpTWtaYktIRnRWVi1zVUZ5T2ZsY2dRcVNyN0hmaTBCTFo2d1J4UlpqQXpRU0E3TXBpVWQwbHZpcjFZQ3lfWUM1OFAzYzI1XzZQN1diY3poUk0?oc=5"
   ],
   "captions": {
-   "tiktok": "Blue Jackets take down Montreal in overtime! #CBJ #BlueJackets #NHL #Hockey",
-   "youtube_title": "Blue Jackets Win in OT!",
-   "instagram": "Blue Jackets secure the overtime win over Montreal. #CBJ #NHL #Columbus",
-   "facebook": "Blue Jackets get the overtime win against the Canadiens."
+   "tiktok": "Are the Blue Jackets actually a playoff team this year? #BlueJackets #Columbus #NHL #Hockey #CBJ",
+   "youtube_title": "Blue Jackets Fourth Straight Comeback Win",
+   "instagram": "Are the Blue Jackets actually a playoff team this year? #BlueJackets #Columbus #NHL #Hockey #CBJ",
+   "facebook": "Are the Blue Jackets actually a playoff team this year?"
   }
  },
  "hooks": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "outliers": [
    {
-    "title": "New England Patriots vs Kansas City Chiefs Game Highlights | 2026 NFL Season Week 15",
-    "views": 1529066,
-    "link": "https://www.youtube.com/watch?v=twapPFezhe0",
-    "published": "2026-12-22",
-    "channel": "NFL",
-    "ratio": 72.4
-   },
-   {
-    "title": "The Ice Rink Build Begins for the 2027 Discover NHL Winter Classic",
-    "views": 16836,
-    "link": "https://www.youtube.com/watch?v=pPdyT_BBukM",
-    "published": "2026-12-19",
-    "channel": "NHL Media",
-    "ratio": 50.3
-   },
-   {
-    "title": "Could the Maple Leafs look to move Matthews and Nylander?",
-    "views": 16365,
-    "link": "https://www.youtube.com/watch?v=_FxFzITWxIg",
-    "published": "2026-12-19",
-    "channel": "NHL Media",
-    "ratio": 48.9
-   },
-   {
     "title": "Well he tried #nba #nbacup #wemby #basketball #spurs",
-    "views": 221765,
+    "views": 222565,
     "link": "https://www.youtube.com/shorts/nGhhN_1vQIw",
     "published": "2026-12-12",
     "channel": "B/R Cartoons",
-    "ratio": 45.4
-   },
-   {
-    "title": "Elliotte Friedman talks Quinn Hughes, Bruins' deadline plans and more",
-    "views": 13825,
-    "link": "https://www.youtube.com/watch?v=c-WMJn-XMGw",
-    "published": "2026-12-19",
-    "channel": "NHL Media",
-    "ratio": 41.3
-   },
-   {
-    "title": "What's wrong with William Nylander and the Toronto Maple Leafs?",
-    "views": 11373,
-    "link": "https://www.youtube.com/watch?v=nGVuaG9ynW0",
-    "published": "2026-12-21",
-    "channel": "NHL Media",
-    "ratio": 33.9
+    "ratio": 42.4
    },
    {
     "title": "Mirko Cro Cop vs Fedor Emelianenko PRIDE FC | 2026 MOST WATCHED \ud83c\udfc6",
-    "views": 743755,
+    "views": 947676,
     "link": "https://www.youtube.com/shorts/X7_jV4fXKaY",
     "published": "2026-12-20",
     "channel": "UFC FIGHT PASS",
-    "ratio": 23.7
+    "ratio": 29.2
    },
    {
-    "title": "ManningCast reaction to the Patriots\u2019 late game-winning TD vs. Chiefs",
-    "views": 80217,
-    "link": "https://www.youtube.com/watch?v=L71jctspPyY",
+    "title": "Could the Maple Leafs look to move Matthews and Nylander?",
+    "views": 16726,
+    "link": "https://www.youtube.com/watch?v=_FxFzITWxIg",
+    "published": "2026-12-19",
+    "channel": "NHL Media",
+    "ratio": 26.2
+   },
+   {
+    "title": "Should the Cowboys re-sign George Pickens? \ud83e\udd14 Stephen A. brings up Dak Prescott's deal \ud83d\udc40 | First Take",
+    "views": 124002,
+    "link": "https://www.youtube.com/watch?v=lIJOfuc6vvQ",
     "published": "2026-12-22",
     "channel": "NFL on ESPN",
-    "ratio": 22.8
+    "ratio": 23.2
    },
    {
     "title": "Backup QBs Star in Holiday Romances | Gridiron Heights | S11 E13",
-    "views": 108087,
+    "views": 111937,
     "link": "https://www.youtube.com/watch?v=cOAqk9hYoac",
     "published": "2026-12-15",
     "channel": "B/R Cartoons",
-    "ratio": 22.1
+    "ratio": 21.3
+   },
+   {
+    "title": "What's wrong with William Nylander and the Toronto Maple Leafs?",
+    "views": 13430,
+    "link": "https://www.youtube.com/watch?v=nGVuaG9ynW0",
+    "published": "2026-12-21",
+    "channel": "NHL Media",
+    "ratio": 21.1
    },
    {
     "title": "Kawhi Leonard wouldn\u2019t mesh with LeBron on the Lakers \u2013 Stephen A    First Take",
@@ -3278,20 +3746,44 @@
     "ratio": 19.5
    },
    {
+    "title": "Lions DC Kelvin Sheppard on Detroit's success and eyes on a Super Bowl title \ud83c\udfc6 | The Pat McAfee Show",
+    "views": 93585,
+    "link": "https://www.youtube.com/watch?v=Hm0xsZOpyHQ",
+    "published": "2026-12-22",
+    "channel": "NFL on ESPN",
+    "ratio": 17.5
+   },
+   {
     "title": "Jay Cinco is NASTY \ud83e\udd2f",
-    "views": 1002970,
+    "views": 1003002,
     "link": "https://www.youtube.com/shorts/rKyIee1JzNI",
     "published": "2026-09-11",
     "channel": "Creator League",
     "ratio": 15.3
    },
    {
-    "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
-    "views": 462115,
-    "link": "https://www.youtube.com/watch?v=KI8TazY9YVw",
-    "published": "2026-12-01",
-    "channel": "MLB",
-    "ratio": 12.3
+    "title": "JJ McCarthy Finds the Spirit of New York | Gridiron Heights | S11 E14",
+    "views": 70959,
+    "link": "https://www.youtube.com/watch?v=wfdhYTtXDcM",
+    "published": "2026-12-22",
+    "channel": "B/R Cartoons",
+    "ratio": 13.5
+   },
+   {
+    "title": "MAVERICKS at WARRIORS | FULL GAME HIGHLIGHTS | December 22, 2026",
+    "views": 392452,
+    "link": "https://www.youtube.com/watch?v=73exliMSYmA",
+    "published": "2026-12-23",
+    "channel": "NBA",
+    "ratio": 13.2
+   },
+   {
+    "title": "Mirko Cro Cop vs Fedor Emelianenko | FULL FIGHT | PRIDE FC",
+    "views": 417652,
+    "link": "https://www.youtube.com/watch?v=ZiaDCLcgzgE",
+    "published": "2026-12-19",
+    "channel": "UFC FIGHT PASS",
+    "ratio": 12.8
    }
   ],
   "channels_checked": 11
@@ -3465,23 +3957,18 @@
   }
  ],
  "doitall_desk": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "alerts": [
-   "Wednesday: strong wind (Rain)",
-   "Wednesday Night: strong wind (Light Rain)",
-   "Thursday: strong wind (Light Rain Likely then Mostly Cloudy)"
+   "Today: strong wind (Light Rain)",
+   "Tonight: strong wind (Light Rain)",
+   "Thursday: Mostly Cloudy then Chance Light Snow"
   ],
-  "forecast": "Today: Mostly Sunny, 57\u00b0F; Tonight: Partly Cloudy then Light Rain, 45\u00b0F; Wednesday: Rain, 63\u00b0F; Wednesday Night: Light Rain, 34\u00b0F; Thursday: Light Rain Likely then Mostly Cloudy, 39\u00b0F; Thursday Night: Mostly Cloudy, 26\u00b0F",
+  "forecast": "Today: Light Rain, 62\u00b0F; Tonight: Light Rain, 33\u00b0F; Thursday: Mostly Cloudy then Chance Light Snow, 37\u00b0F; Thursday Night: Slight Chance Light Snow then Mostly Cloudy, 26\u00b0F; Christmas Day: Mostly Sunny, 34\u00b0F; Friday Night: Partly Cloudy, 31\u00b0F",
   "push": [
    {
-    "job": "Storm cleanup",
-    "why": "Wednesday: strong wind (Rain) / Wednesday Night: strong wind (Light Rain) / Thursday: strong wind (Light Rain Likely then Mostly Cloudy)",
-    "when": "post your offer tonight, before it hits"
-   },
-   {
     "job": "Snow removal",
-    "why": "in season right now",
-    "when": "this week"
+    "why": "Today: strong wind (Light Rain) / Tonight: strong wind (Light Rain) / Thursday: Mostly Cloudy then Chance Light Snow",
+    "when": "post your offer tonight, before it hits"
    },
    {
     "job": "Christmas lights",
@@ -3607,8 +4094,8 @@
   ]
  },
  "inspections": {
-  "date": "2026-12-22",
-  "run": "afternoon",
+  "date": "2026-12-23",
+  "run": "morning",
   "findings": []
  },
  "media": {
@@ -3620,7 +4107,7 @@
    "name": "Piano",
    "who": "daughter",
    "start": "2026-12-25",
-   "day": -2,
+   "day": -1,
    "next": 1,
    "next_date": "2026-12-25",
    "video": "Piano Day 1: show how far she's come since day 1"
@@ -3629,7 +4116,7 @@
    "name": "Dirt bikes",
    "who": "both",
    "start": "2026-12-25",
-   "day": -2,
+   "day": -1,
    "next": 1,
    "next_date": "2026-12-25",
    "video": "Dirt Bike Day 1: first ride vs now"
@@ -4007,89 +4494,79 @@
  ],
  "live_kits": [
   {
-   "game": "TODAY 04:00 PM ET: Ohio State Buckeyes (7-6) vs Mississippi Valley State Delta Devils (0-11).",
-   "game_id": "401916323",
-   "title": "Buckeyes vs MVSU Live Chat",
-   "stakes": "Ohio State hosts Mississippi Valley State today at 4:00 PM ET as the Buckeyes look to build momentum.",
+   "game": "TODAY 07:00 PM ET: Cleveland Cavaliers (13-17) at Washington Wizards (11-19).",
+   "game_id": "401910174",
+   "title": "Cavs in DC! Can Cleveland grab a road win?",
+   "stakes": "The Cavaliers sit at 13-17 as they head on the road to take on the 11-19 Washington Wizards tonight at 7 PM ET.",
    "run_of_show": [
     {
      "when": "30 min before",
-     "what": "Set up ring light, pull up stats on phone, greet early chat arrivals."
+     "what": "Go live, break down the Cavs 13-17 record, and talk about recent matchups against teams like the Knicks and Hawks."
     },
     {
      "when": "kickoff / tip-off",
-     "what": "Go live on camera, talk through starting records and expectations."
+     "what": "Put up the stat sheet graphic, react live to chat as the first quarter gets underway."
     },
     {
      "when": "halftime / intermission",
-     "what": "Review first-half stats and read chat reactions."
+     "what": "Review first-half stats, read live chat predictions, and check trade rumor buzz."
     },
     {
      "when": "final",
-     "what": "Wrap up final score and sign off."
+     "what": "Break down the final stats, celebrate the win or vent about the loss, and sign off."
     }
    ],
    "talking_points": [
-    "Ohio State enters today's matchup with a 7-6 record.",
-    "Mississippi Valley State comes in looking for their first win at 0-11.",
-    "The Buckeyes recently played the Stanford Cardinal.",
-    "Ilse de Vries previously hit a notable shot against the Ohio State Buckeyes."
+    "Cleveland comes into the matchup with a 13-17 record on the season.",
+    "The Washington Wizards host the Cavs holding an 11-19 record.",
+    "Recent trade rumors have floated around league circles linking teams like the Cavaliers as potential landing spots.",
+    "Cleveland has faced tough recent stretches including games against the New York Knicks and Atlanta Hawks.",
+    "Tip-off is set for 7:00 PM ET tonight in Washington."
    ],
    "polls": [
-    "Will Ohio State win by 20+? Type 1 for Yes, 2 for No",
-    "Who leads the Buckeyes in scoring today? Type 1 or 2",
-    "Will MVSU get their first win? Type 1 for Yes, 2 for No"
+    "Who leads at the end of the 1st quarter? Type 1 for Cavs, 2 for Wizards",
+    "Will the Cavs hit their season average tonight? Type 1 for Yes, 2 for No",
+    "Are you feeling good about this Cavs squad right now? Type 1 for Yes, 2 for Not really"
    ],
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "pick": {
-    "team": "Ohio State Buckeyes",
-    "score": "85-50",
-    "why": "The Buckeyes hold the clear advantage on paper against an winless MVSU squad."
-   }
-  },
-  {
-   "game": "TODAY 07:00 PM ET: Columbus Blue Jackets (17-17-1) vs Montreal Canadiens (18-12-7).",
-   "game_id": "401892987",
-   "title": "CBJ vs Canadiens Live Watch Party",
-   "stakes": "The Columbus Blue Jackets sit at 17-17-1 and host the Montreal Canadiens tonight at 7:00 PM ET.",
-   "run_of_show": [
-    {
-     "when": "30 min before",
-     "what": "Talk about recent Blue Jackets heroics and check chat."
-    },
-    {
-     "when": "kickoff / tip-off",
-     "what": "Start the live stream, break down the 17-17-1 record."
-    },
-    {
-     "when": "halftime / intermission",
-     "what": "Discuss period one action and chat predictions."
-    },
-    {
-     "when": "final",
-     "what": "Post-game reaction and final score breakdown."
-    }
-   ],
-   "talking_points": [
-    "Columbus comes into tonight with a 17-17-1 record.",
-    "Montreal enters the matchup standing at 18-12-7.",
-    "Adam Fantilli recently scored two goals in a game, including the overtime winner against the Flyers.",
-    "That recent Fantilli heroics gave the Blue Jackets a 4-3 overtime victory over Philadelphia."
-   ],
-   "polls": [
-    "Will this game go to overtime? Type 1 for Yes, 2 for No",
-    "Will Fantilli score tonight? Type 1 for Yes, 2 for No",
-    "Who gets the game-winning goal? Type 1 for CBJ, 2 for Canadiens"
-   ],
-   "date": "2026-12-22",
-   "pick": {
-    "team": "Columbus Blue Jackets",
-    "score": "4-3",
-    "why": "After a huge overtime win against the Flyers powered by Fantilli, the Jackets keep the momentum going."
+    "team": "Cleveland Cavaliers",
+    "score": "112-105",
+    "why": "The Cavs have enough grit to outlast an 11-19 Wizards team on the road."
    }
   }
  ],
  "pitch_book": [
+  {
+   "business": "Mezcla cocktail bar",
+   "city": "Italian Village",
+   "type": "Cocktail Bar",
+   "why": "The owner of Mezcla is opening a new cocktail bar in Italian Village, making it a fresh local spot that needs attention.",
+   "product": "shoutout",
+   "offer": "Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial.",
+   "message": "Hey! Saw the news about your new cocktail bar opening in Italian Village. I cover local spots and sports around Columbus with 24K followers. Would love to shout you out. Check out my media kit: https://dgarrett0218.github.io/ai-town/mediakit/",
+   "followup": "Hey! Just circling back on the Italian Village spot. Let me know if you want to team up.",
+   "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWnNDSEpyYUQ5VVNwVHA4V0tDVFpxeVlrZkJjb2RfbkZVWWQzbDgxR0FJV0JMRmgyRzg1WUM0dVBFVTJkUlFmZ1lvaUxPMXFxam44UGg4X1haNU5odk1EdEpudGF4MmIxNWQ4VFdoNTRab19NNWYwb3pNd1Z2Y0tlSlpKYlcxRVR5czZzSFFXSVN5YjlhZ2N3eU9SNVJKU1hlZDFtVGt3?oc=5",
+   "date": "2026-12-23",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mezcla+cocktail+bar+Italian+Village+Ohio",
+   "insta": "https://www.google.com/search?q=Mezcla+cocktail+bar+Italian+Village+Ohio+instagram",
+   "ad_url": "https://github.com/dgarrett0218/ai-town/releases/download/day-10/2026-12-23-morning-sample-ad-new-italian-village-cocktail-bar.mp4"
+  },
+  {
+   "business": "WestHouse",
+   "city": "Columbus",
+   "type": "Coffee and Community Space",
+   "why": "Espresso Air recently opened WestHouse, and getting a shoutout from a local creator helps drive early neighborhood traffic.",
+   "product": "shoutout",
+   "offer": "Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial.",
+   "message": "Hey! Saw that Espresso Air just opened WestHouse. I run an Ohio sports and local culture page here in Columbus with 24K followers. Would love to help spread the word. Take a look at my media kit: https://dgarrett0218.github.io/ai-town/mediakit/",
+   "followup": "Hey! Just dropping back in about WestHouse. Let me know if you want to chat about a shoutout.",
+   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGg4M0IxV3d1VE1XZDF4WWdvYnphTDhTTHZYdWtOSW9kRzhzc2NremhseDdVWnFBWUVLVXljaUNyTkI0T0FwVXdFVXptREZsYW9veFdTQlVrdjU3eXVRaUJmVWJ1RGRPZU9jZFZ2X01jRVV6RWlScXk0bC1ETFhfVG9aNUdJSWhZdHNqcm5NaFFUNF85Q09ZUmxvTkNpSkww?oc=5",
+   "date": "2026-12-23",
+   "maps": "https://www.google.com/maps/search/?api=1&query=WestHouse+Columbus+Ohio",
+   "insta": "https://www.google.com/search?q=WestHouse+Columbus+Ohio+instagram",
+   "ad_url": "https://github.com/dgarrett0218/ai-town/releases/download/day-10/2026-12-23-morning-sample-ad-check-out-westhouse-in-columbus.mp4"
+  },
   {
    "business": "Luke\u2019s Social Lounge",
    "city": "Columbus",
@@ -4120,5 +4597,132 @@
    "insta": "https://www.google.com/search?q=Simply+South+Polaris+Ohio+instagram",
    "ad_url": "https://github.com/dgarrett0218/ai-town/releases/download/day-8/2026-12-22-morning-sample-ad-simply-south-polaris.mp4"
   }
- ]
+ ],
+ "family_plan": {
+  "date": "2026-12-23",
+  "week_theme": "Holiday excitement and new gear preparation in Ohio",
+  "videos": [
+   {
+    "kid": "daughter",
+    "title": "My First Piano Lesson Ever! Learning My Very First Notes",
+    "thumbnail": "Daughter sitting at the new piano smiling at the keys",
+    "thumb_words": "DAY 1 PIANO",
+    "opening_line": "Today is Christmas and I am getting my very first piano lesson right now!",
+    "length": "8-10 minutes",
+    "type": "long",
+    "made_for_kids": "yes",
+    "safety": "",
+    "shots": [
+     "Unboxing the piano bench and setting up the music stand",
+     "Close up of hands trying out middle C for the first time",
+     "Daughter explaining what song she wants to learn first"
+    ]
+   },
+   {
+    "kid": "both",
+    "title": "First Time Ever On Our New Dirt Bikes! Gear Up and Go",
+    "thumbnail": "Both kids in full helmet and gear standing next to their dirt bikes",
+    "thumb_words": "FIRST DIRT BIKE",
+    "opening_line": "We are fully geared up and about to see our new dirt bikes for the very first time!",
+    "length": "10-12 minutes",
+    "type": "long",
+    "made_for_kids": "yes",
+    "safety": "Full helmet and safety gear in every shot, adult nearby the entire time, no riding yet just sitting and learning controls.",
+    "shots": [
+     "Kids putting on helmets and safety gear with adult help",
+     "Walking out to the driveway to see the bikes",
+     "Sitting on the bikes with feet planted and engines off for safety checks"
+    ]
+   },
+   {
+    "kid": "son",
+    "title": "Building My Ultimate Winter Minecraft Base Before Christmas!",
+    "thumbnail": "Son pointing at a big snowy castle in Minecraft",
+    "thumb_words": "EPIC SNOW BASE",
+    "opening_line": "Today I am building a secret winter base in Minecraft to celebrate winter break!",
+    "length": "45 seconds",
+    "type": "Short",
+    "made_for_kids": "yes",
+    "safety": "",
+    "shots": [
+     "Screen recording of picking the snowy biome location",
+     "Fast-paced building montage of placing blocks for the walls",
+     "Son reacting to a creeper sneaking up on his build"
+    ]
+   }
+  ],
+  "series": {
+   "name": "Skill Check Weekly",
+   "how": "A weekly check-in where the kids try one new skill for five minutes and show their progress from start to finish."
+  },
+  "growth": [
+   "Reply to the top five comments on the latest video within one hour of posting to build community engagement.",
+   "Use clear and bright thumbnail text that is easily readable on mobile phones.",
+   "Keep video intros under three seconds to hook viewers immediately during the holiday break rush."
+  ]
+ },
+ "bank": {
+  "best_buy": {
+   "item": "One Printify sample order",
+   "cost": "check the current price (about $15-30 one time)",
+   "unit": "Merch Studio",
+   "makes_money_how": "Lets Dev wear the actual Too Too Much Sauce and Ohio-fan shirts on TikTok videos and LIVEs, increasing physical merchandise sales via TikTok Shop and affiliate links.",
+   "payback": "About 2 to 3 t-shirt sales at standard profit margins.",
+   "buy_when": "The exact moment Dev gets his first three merch sales or TikTok Shop orders using free mockup graphics.",
+   "free_first": "Use free Printify digital mockups and Canva templates to post initial design showcase videos on TikTok and test if fans click the shopping cart before ordering a physical sample.",
+   "cost_usd": 20.0
+  },
+  "ranked": [
+   {
+    "item": "Own domain",
+    "cost": "check the current price (about $12/year)",
+    "unit": "Ad Studio",
+    "makes_money_how": "Gives Ad Studio a professional custom business email and website domain to pitch local Columbus businesses for $300 websites and sponsored shoutouts.",
+    "payback": "Just one local business website deal or sponsored shoutout covers the whole year.",
+    "buy_when": "The exact moment a local Columbus business replies asking for a portfolio link or a custom professional email thread.",
+    "free_first": "Pitch local businesses using a free email provider and free portfolio links to secure the first client meeting.",
+    "cost_usd": 12.0
+   },
+   {
+    "item": "USB microphone",
+    "cost": "check the current price (about $30-60 one time)",
+    "unit": "Ohio Sports + National Sports",
+    "makes_money_how": "Improves audio quality on daily sports commentary videos and TikTok LIVEs, increasing viewer retention and boosting Creator Rewards earnings.",
+    "payback": "Roughly 10,000 to 20,000 total extra views from higher retention on TikTok.",
+    "buy_when": "The exact moment Dev's videos consistently cross 1,000 views and viewer comments mention audio quality.",
+    "free_first": "Record in a small quiet room close to your phone or laptop mic with a blanket draped behind you to absorb echo.",
+    "cost_usd": 45.0
+   },
+   {
+    "item": "HeyGen Creator plan",
+    "cost": "check the current price (about $29/month)",
+    "unit": "Nia (Don't Buy That, Buy This)",
+    "makes_money_how": "Removes watermarks and gives Nia realistic AI presenter video generation for her dedicated channel to sell products through Amazon affiliate links and TikTok Shop.",
+    "payback": "About 4 to 6 product commissions or TikTok Shop sales per month.",
+    "buy_when": "The exact moment Nia's free watermark videos get their first 500 views and generate at least one click-through purchase.",
+    "free_first": "Use the free tier or trial of AI video tools to test three product review scripts with watermarked presenters and check audience click-through rates.",
+    "cost_usd": 29.0
+   },
+   {
+    "item": "TikTok Promote on a proven video",
+    "cost": "check the current price (from about $5)",
+    "unit": "Game Studio",
+    "makes_money_how": "Pushes a video featuring Dev's free web games on CrazyGames/Poki directly to targeted gamers, increasing play minutes and ad revenue share.",
+    "payback": "Hundreds of new game sessions yielding ad revenue shares on CrazyGames/Poki.",
+    "buy_when": "The exact moment one of Dev's organic game videos gets double the normal view count and comments ask where to play.",
+    "free_first": "Post the game video organically with targeted gaming hashtags and direct call-to-actions in the caption.",
+    "cost_usd": 5.0
+   }
+  ],
+  "free_now": [
+   "Set up a free Google Voice number to handle inquiries for Mr. Do-It-All local odd jobs and local business pitches.",
+   "Publish free web game links on CrazyGames or Poki and stitch gameplay footage into short-form TikTok videos.",
+   "Design 5 new Ohio-fan merch items using free Printify templates and post them as TikTok photo carousels to test interest."
+  ],
+  "checked": "2026-12-23",
+  "sources": [],
+  "verdict": "Wait on all purchases until the town earns its first dollars, and start by testing merch designs and local pitches using free methods.",
+  "locked": false,
+  "tracker": false
+ }
 }
