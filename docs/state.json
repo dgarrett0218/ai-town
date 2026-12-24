@@ -3108,7 +3108,7 @@
  },
  "budget": {
   "date": "2026-12-23",
-  "used": 16,
+  "used": 17,
   "daily": 20,
   "used_lite": 10,
   "daily_lite": 20
@@ -3805,7 +3805,9 @@
    "game": "TODAY 07:00 PM ET: Cleveland Cavaliers (13-17) at Washington Wizards (11-19).",
    "pick_team": "Cleveland Cavaliers",
    "pick_score": "112-105",
-   "why": "The Cavs have enough grit to outlast an 11-19 Wizards team on the road."
+   "why": "The Cavs have enough grit to outlast an 11-19 Wizards team on the road.",
+   "result": "W",
+   "final": "Cleveland Cavaliers 125, Washington Wizards 112"
   }
  ],
  "postgame_done": [
@@ -3815,9 +3817,49 @@
   "401910160",
   "401892980",
   "401916323",
-  "401892987"
+  "401892987",
+  "401910174"
  ],
  "film_today": [
+  {
+   "date": "2026-12-23",
+   "run": "postgame",
+   "title": "Cavs Pull Away From Wizards 125-112",
+   "script": "That is how you close out business in Cleveland! The Wine and Gold put up a 125 to 112 victory over Washington, and yes, your boy called it. I had the Cavs winning 112 to 105, keeping our season pick streak rolling at a perfect three and zero.\n\nThe turning point was obvious: Cleveland created that critical second-half separation. Washington hung around through the early quarters, but Cleveland tightened the screws down the stretch, blew the game open, and refused to let go. That kind of poise is exactly what this roster needed.\n\nSitting at 14 and 17, this team is still digging out of an early hole, but nights like this prove they have the offensive firepower to climb right back into the mix. When this squad controls tempo and pushes the pace after halftime, they look like a dangerous unit capable of stringing together real momentum before the new year.\n\nCan this second-half surge spark a genuine playoff push, or are there still too many defensive holes to fix? Drop your thoughts below!",
+   "cards": [
+    {
+     "type": "vs",
+     "when": "125 to 112 victory over",
+     "text": "125, CAVS ; 112, WIZARDS",
+     "label": "Final Score"
+    },
+    {
+     "type": "count",
+     "when": "perfect three and zero",
+     "text": "3",
+     "label": "Dev Picks"
+    },
+    {
+     "type": "card",
+     "when": "Sitting at 14 and 17",
+     "text": "14-17 Record",
+     "label": "Standings"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nba/game/_/gameId/401910174/cavaliers-wizards",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV1hfWk9Ha1BNbndta2FDWExWUVI2QndUQm1KNkhLSEJENS1SUmhkYTRacU9IbHJhNlFzWVFCckZOV1FNM2dXdV9lWHVYa1hCWU55SVUzZFktSnRjbWNmQWsySHpzelB2bklEcEM0U2pYQ1BSMU9LbXlCdl82ODZFQ3FhM0g4aklPeW1FX0pwM3k?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSzZ6SkY3MlZMMTR5VkwwaF8wX1ZSaXJzb0pZUEhRWVlpLVZLYUs1M0U3SzJjdDZELWlDRlVYNDhoNkFiODQ2ZlB5aTQ5dXlpTTV3Y3lua28zOWVuTzN1VGxjWDA3VVQ4YUxSTlhpZGhzZ2J4OFdzZzBsS2xPbmJHX3lzNXdWVEpfWGJTXzlFczg0eUlrVThZZkFwdVc2dGhaTUJVb3dEMDNGM0xlTDlfcldpRi1JUGc?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTG9fYVdScGM3MzJDUTU2RHktT21mWGNQOXB4SkNwTExZXzBPbFlqRVNmUGJnRUZQUEpoWER4UFduN19nWFk5MlRITFNQNFZQYVdtdFZWeDBLMWVVLVVxcVl6M1lFT2NiRHkzTkZyTTlHZ1JTaFRxSVpCY2h5RG96dXVtVnZGYVV5TFRhbTMyUFFZM1hoRVlTQk1Fb2xYVDA?oc=5"
+   ],
+   "captions": {
+    "tiktok": "Dev moves to 3-0! Cavs handle Washington 125-112 behind second-half separation. #Cavs #LetEmKnow #Cleveland #NBA",
+    "youtube_title": "Cavs Pull Away From Wizards 125-112!",
+    "instagram": "Cavs create second-half separation to drop the Wizards 125-112! Dev stays perfect at 3-0 on picks. #Cavs #LetEmKnow #Cleveland #NBA",
+    "facebook": "The Cleveland Cavaliers pull away in the second half to beat the Washington Wizards 125-112, moving to 14-17 on the year. Dev stays undefeated on picks this season!"
+   }
+  },
   {
    "date": "2026-12-23",
    "run": "afternoon",
@@ -3957,40 +3999,41 @@
  ],
  "film_this": {
   "date": "2026-12-23",
-  "run": "afternoon",
-  "title": "Blue Jackets pull off another wild comeback win",
-  "script": "Are we just going to ignore what the Columbus Blue Jackets are doing right now?\nThey just beat the Montreal Canadiens four to three.\nThat is their fourth straight comeback win.\nCharlie Coyle called game in overtime.\nI picked them to win again, and I was right.\nMy picks are rolling at three and zero.\nThis team is now eighteen-seventeen-and-one.\nThey refuse to quit when they fall behind.\nAre these late-game comebacks sustainable or are they playing with fire?",
+  "run": "postgame",
+  "title": "Cavs Pull Away From Wizards 125-112",
+  "script": "That is how you close out business in Cleveland! The Wine and Gold put up a 125 to 112 victory over Washington, and yes, your boy called it. I had the Cavs winning 112 to 105, keeping our season pick streak rolling at a perfect three and zero.\n\nThe turning point was obvious: Cleveland created that critical second-half separation. Washington hung around through the early quarters, but Cleveland tightened the screws down the stretch, blew the game open, and refused to let go. That kind of poise is exactly what this roster needed.\n\nSitting at 14 and 17, this team is still digging out of an early hole, but nights like this prove they have the offensive firepower to climb right back into the mix. When this squad controls tempo and pushes the pace after halftime, they look like a dangerous unit capable of stringing together real momentum before the new year.\n\nCan this second-half surge spark a genuine playoff push, or are there still too many defensive holes to fix? Drop your thoughts below!",
   "cards": [
    {
-    "type": "card",
-    "when": "four to three",
-    "text": "4-3 FINAL",
-    "label": "SCORE"
+    "type": "vs",
+    "when": "125 to 112 victory over",
+    "text": "125, CAVS ; 112, WIZARDS",
+    "label": "Final Score"
+   },
+   {
+    "type": "count",
+    "when": "perfect three and zero",
+    "text": "3",
+    "label": "Dev Picks"
    },
    {
     "type": "card",
-    "when": "fourth straight comeback",
-    "text": "4 IN A ROW",
-    "label": "COMEBACKS"
-   },
-   {
-    "type": "card",
-    "when": "eighteen-seventeen-and-one",
-    "text": "18-17-1",
-    "label": "RECORD"
+    "when": "Sitting at 14 and 17",
+    "text": "14-17 Record",
+    "label": "Standings"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
-   "https://www.espn.com/nhl/game/_/gameId/401892987/canadiens-blue-jackets",
-   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfdTBLbXRzS1RLWFZhQ2xwNVJHelBzT1Bjal82N0tWSWJCTzNXeG1wZ2dpbGJYMlEzMGJRSFlzbW51SHV5Y1FkOC1Yb1VHTDNDdzhkOHRwOWtCZw?oc=5",
-   "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX0ZHQ0g3YnYzZ3ZQbGptYjJkdy1GTi1iaGx2UV9uTFZhOGU1UnRkMnNPRDJNV0NRNmJ1TWtOTVFsZHptMDQ5QkNEVTZYMHpmVEY4RGtkNUlKb1FJVXk4cFdtSlNzRzcwWDQyNjhNdTNKbmxnZzNxV1NMd0FBbkZEMkFhZ19rQlJaUm80eFYyYmEtTW5ZSmhDR2xWNUFwQVgtc1E4dlBPUy1FalNaclAtMjcwLXpUMF96RW5oLURUTGN1MDI3T2V3eUR4ZWxPMV9QWmF4RUpLYkpUVTdtbnZYWnRuWFdQdXc?oc=5"
+   "https://www.espn.com/nba/game/_/gameId/401910174/cavaliers-wizards",
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV1hfWk9Ha1BNbndta2FDWExWUVI2QndUQm1KNkhLSEJENS1SUmhkYTRacU9IbHJhNlFzWVFCckZOV1FNM2dXdV9lWHVYa1hCWU55SVUzZFktSnRjbWNmQWsySHpzelB2bklEcEM0U2pYQ1BSMU9LbXlCdl82ODZFQ3FhM0g4aklPeW1FX0pwM3k?oc=5",
+   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSzZ6SkY3MlZMMTR5VkwwaF8wX1ZSaXJzb0pZUEhRWVlpLVZLYUs1M0U3SzJjdDZELWlDRlVYNDhoNkFiODQ2ZlB5aTQ5dXlpTTV3Y3lua28zOWVuTzN1VGxjWDA3VVQ4YUxSTlhpZGhzZ2J4OFdzZzBsS2xPbmJHX3lzNXdWVEpfWGJTXzlFczg0eUlrVThZZkFwdVc2dGhaTUJVb3dEMDNGM0xlTDlfcldpRi1JUGc?oc=5",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTG9fYVdScGM3MzJDUTU2RHktT21mWGNQOXB4SkNwTExZXzBPbFlqRVNmUGJnRUZQUEpoWER4UFduN19nWFk5MlRITFNQNFZQYVdtdFZWeDBLMWVVLVVxcVl6M1lFT2NiRHkzTkZyTTlHZ1JTaFRxSVpCY2h5RG96dXVtVnZGYVV5TFRhbTMyUFFZM1hoRVlTQk1Fb2xYVDA?oc=5"
   ],
   "captions": {
-   "tiktok": "Blue Jackets pull off another comeback win! Can they keep this streak rolling? #ColumbusBlueJackets #NHL #Hockey #CBJ #OhioSports",
-   "youtube_title": "Blue Jackets Pull Off Another Comeback Win",
-   "instagram": "Blue Jackets pull off another comeback win! Can they keep this streak rolling? #ColumbusBlueJackets #NHL #Hockey #CBJ #OhioSports",
-   "facebook": "Blue Jackets pull off another comeback win! Can they keep this streak rolling?"
+   "tiktok": "Dev moves to 3-0! Cavs handle Washington 125-112 behind second-half separation. #Cavs #LetEmKnow #Cleveland #NBA",
+   "youtube_title": "Cavs Pull Away From Wizards 125-112!",
+   "instagram": "Cavs create second-half separation to drop the Wizards 125-112! Dev stays perfect at 3-0 on picks. #Cavs #LetEmKnow #Cleveland #NBA",
+   "facebook": "The Cleveland Cavaliers pull away in the second half to beat the Washington Wizards 125-112, moving to 14-17 on the year. Dev stays undefeated on picks this season!"
   }
  },
  "hooks": {
