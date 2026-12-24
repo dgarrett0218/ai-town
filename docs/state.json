@@ -21,7 +21,10 @@
    "Cavaliers Win Over Knicks",
    "Blue Jackets Win",
    "Ohio State Basketball Win",
-   "Cavs at Wizards"
+   "Cavs at Wizards",
+   "Cavs Win Over Wizards",
+   "Christmas Eve Weather Travel",
+   "Sports On Today Connections"
   ],
   "ideas": [
    {
@@ -75,7 +78,8 @@
    "honey",
    "flamingos",
    "cows",
-   "butterflies"
+   "butterflies",
+   "fish"
   ],
   "covered_links": [
    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYnNHVjB6VS04bUtxQVVRVUlFOVltQXlLd2RWbzRfdklIcWhPbk1SMlNCb29RQjJmbHpxdmNBbHp1ek9tSEJCUjZjU245eXNVRUZPTjlFT1hNUDA?oc=5",
@@ -136,16 +140,18 @@
    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcEZxSE9nTHY0SkVBSWUyT2hBZmtYaU5CbWphS1ozejhVYnhjX2o4VDMwTzVkTUhpdkUyNnk4c0lma3lsYzlQLS1NZmhSYk5JczhaQlFub0xFOE1kYnJJLTFkTHVhaEVBc3dwdndXRkI2QWUtMVVFaHg2aE5QeDRMeUdGOWd0cTAyWk9pZkQxcUxUbHRFaXFidWd1SQ?oc=5",
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE96dm1vQmpDc2V5ZTBPOFozdl9YVDVhQlBSMW9YaWRjcmJRMXN2ZjVQSDdVcW0tN2MzRkthZE83MDQ2R3A1cGJueGZGTUtIMlU3S2JacFl0MzJqX3BNdXp2UTk5VEJaUjhKaDgtRGlsU2JiX0VhSlQ3bE5rMA?oc=5",
    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUU1Fa1dnVTIyRzdrT0xxUC1HclNqd3hsWUZPUFQyZThzN0VRRmlmaHpIalRIS3FpaWd4X192XzVxOG54aVN1QTdZNWFnQW5zMFhYaVdpeEVaSkNSejdVOTQ3cTQ0SnlWTHlQTWtWTVFnRTZmVS1HRTAyNV9yRWZaVi1UQUtEcHowSzR2NGpFVlJUcjNiUDlpY0hmNA?oc=5",
-   "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1VRZnNibU5FMlYtTmlfODZRYmZobDZVdEl0SEV2VEs2cDJncWtTTldHRWFDOFlvODVKeGt1cTVmOXFxcXBRLTlvOXNDR0pwOXN5Tng2eTZGQ0JqbFZsT0hhMFBicnBsRTZ3QTU0ZXBtRUdMelhUakFCNU1BWEhNeTAyYUlKOHlVdzBIenhUWWtDZE9vbmlGdA?oc=5"
+   "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1VRZnNibU5FMlYtTmlfODZRYmZobDZVdEl0SEV2VEs2cDJncWtTTldHRWFDOFlvODVKeGt1cTVmOXFxcXBRLTlvOXNDR0pwOXN5Tng2eTZGQ0JqbFZsT0hhMFBicnBsRTZ3QTU0ZXBtRUdMelhUakFCNU1BWEhNeTAyYUlKOHlVdzBIenhUWWtDZE9vbmlGdA?oc=5",
+   "https://www.espn.com/nba/game/_/gameId/401910174/cavaliers-wizards",
+   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KZEVSRFJud2hvS2hlUGNydDZ0bGtKTHY4TG53aENPSUlVYWQyOVczVHhYT28tdDRzSkZJQmJMV3dMa2pBVEI0UXdBSlpXeHN1YmtXTnprbw?oc=5",
+   "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZFlPbFgwclY0V1ZRUDM0RGtleFlHUkdNaWNKcGFnOEk3Ry1nMmNLcVlSbmtKdFFMczhaRHRDQmVneElfbjFpNFY3amdac2VJT0pnMlJId1p3alJkNU5YM1k1LU9PejRPSmo5NEpvRlBETE5OQVdCM1N4b0hnZ2lEOERTUlhlUFpCV0o1ZkxmeHZWV1JZRHhrcXZ0ZDduSTJjZ2JCVkkzQUs?oc=5",
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUTN5QWZsZWhFWlpZclc5NWprbU93TkQxUjJ5YkJjWmM2ZWF1WnpTUEJSdDJqelcya1lKTXZYeWxucmRXaDYyb25vNlBBci1EUFJLN3gxTzhWS0ZpTzRCOTZ6c2NEc3djYmh6MTJRVVlzNkZXUFkxcTR0OEZKTTFEekdYVzBVcjA0ZmFHMWg2SkhfaDgtdEVz?oc=5",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM0Nyc3JrOW1WclF5RFJQMEEtTU94eWk1NzNxUGVJUElwVVN3X3BTQVZHZW9HV1dVOGs3VUJNcFppQ3plVElITmFyM3l1MkFTaW5QRFBfclpKMHE2VnJkalduX25paFdfQ0YweVJhejZkOXZVc2djSUM5dDdVeXZSTTNJWXd1cmh6N2dJMFZfLWxRX1dM?oc=5",
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxNQkdwdExjQ1E2QTRqc3VCY3Qxb3V5T2ZaUzhlLWRxRXhkOWoyN1poWTZHbEdUdjZ3NHdpTlAyX09HZUhBc3RPM2h1RXI0bHRfU0NJWmR5NWxYTWJ1ZUxodWtjXzdpRWoySndFWEFQbUVFLU1EX2h1SThFTEl0WV92c1BiVm9JZWItWlVCVVVnT0xBZVdobkZ4eE5oSVBxdw?oc=5"
   ],
   "manager_last": {
-   "must_do": [
-    "Record and post the Cavs hot take video using your own voice and game stats written on a handheld whiteboard.",
-    "Clear out and review your 11 unposted drafts: delete what is stale, polish the best one, and log the status.",
-    "Schedule a 30-minute safe watch-along LIVE for tonight with your camera front-facing only, zero TV or game audio in the room, and chat on screen."
-   ],
    "results_count": 0,
-   "days_quiet": 1
+   "days_quiet": 2
   },
   "covered_titles": [
    "The Columbus Blue Jackets Just Won a 6-5 Wild One",
@@ -167,7 +173,10 @@
    "Are The Pistons Actually Contenders Now?",
    "Blue Jackets pull off another wild comeback win",
    "Bengals and Browns news update",
-   "Steelers Adding QB Rush Changes Nothing"
+   "Steelers Adding QB Rush Changes Nothing",
+   "Harden Paces Cavs Past Wizards",
+   "Sanders Rebound and Fannin Praise",
+   "Donte DiVincenzo Christmas Return: Overreaction or Not?"
   ],
   "recent_formats": [
    "by_the_numbers",
@@ -189,7 +198,10 @@
    "overreaction",
    "by_the_numbers",
    "rapid_three",
-   "hot_take"
+   "hot_take",
+   "report_card",
+   "nobody_talking",
+   "overreaction"
   ],
   "pitched": [
    "The State House Restaurant",
@@ -197,7 +209,9 @@
    "Luke\u2019s Social Lounge",
    "Simply South",
    "Mezcla cocktail bar",
-   "WestHouse"
+   "WestHouse",
+   "Coldbar",
+   "Harvest Pizzeria"
   ],
   "problems": [
    "Home gym builders struggle to choose safe, durable heavy machines without wastin",
@@ -233,17 +247,17 @@
   "top_model_off_until": "2026-12-27",
   "follower_history": [],
   "doitall_desk": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "alerts": [
-    "Today: strong wind (Light Rain)",
-    "Tonight: strong wind (Light Rain)",
-    "Thursday: Mostly Cloudy then Chance Light Snow"
+    "Today: Mostly Cloudy then Slight Chance Snow Showers",
+    "Tonight: Slight Chance Snow Showers then Mostly Cloudy",
+    "Christmas Day: Slight Chance Light Snow then Partly Sunny"
    ],
-   "forecast": "Today: Light Rain, 62\u00b0F; Tonight: Light Rain, 33\u00b0F; Thursday: Mostly Cloudy then Chance Light Snow, 37\u00b0F; Thursday Night: Slight Chance Light Snow then Mostly Cloudy, 26\u00b0F; Christmas Day: Mostly Sunny, 34\u00b0F; Friday Night: Partly Cloudy, 31\u00b0F",
+   "forecast": "Today: Mostly Cloudy then Slight Chance Snow Showers, 34\u00b0F; Tonight: Slight Chance Snow Showers then Mostly Cloudy, 25\u00b0F; Christmas Day: Slight Chance Light Snow then Partly Sunny, 34\u00b0F; Friday Night: Mostly Clear, 30\u00b0F; Saturday: Partly Sunny, 46\u00b0F; Saturday Night: Mostly Cloudy then Chance Rain And Snow, 34\u00b0F",
    "push": [
     {
      "job": "Snow removal",
-     "why": "Today: strong wind (Light Rain) / Tonight: strong wind (Light Rain) / Thursday: Mostly Cloudy then Chance Light Snow",
+     "why": "Today: Mostly Cloudy then Slight Chance Snow Showers / Tonight: Slight Chance Snow Showers then Mostly Cloudy / Christmas Day: Slight Chance Light Snow then Partly Sunny",
      "when": "post your offer tonight, before it hits"
     },
     {
@@ -424,6 +438,41 @@
     "date": "2026-12-22",
     "task": "Review current video analytics and draft tomorrow's hook scripts based on top performing topics.",
     "done": false
+   },
+   {
+    "date": "2026-12-23",
+    "task": "Send custom DM pitches to Mezcla and WestHouse offering the $40 first-time testimonial shoutout.",
+    "done": false
+   },
+   {
+    "date": "2026-12-23",
+    "task": "Record and publish a direct-to-camera short on the Blue Jackets 4-3 comeback win without game footage.",
+    "done": false
+   },
+   {
+    "date": "2026-12-23",
+    "task": "Record and publish a short on the Ohio State basketball 74-55 blowout win.",
+    "done": false
+   },
+   {
+    "date": "2026-12-23",
+    "task": "Package Pocket Passer for CrazyGames and Poki SDK submission to secure web portal distribution.",
+    "done": false
+   },
+   {
+    "date": "2026-12-23",
+    "task": "Record and publish direct-to-camera short on the Blue Jackets hitting .500 using the Ohio Sports script.",
+    "done": false
+   },
+   {
+    "date": "2026-12-23",
+    "task": "Contact Simply South with the $40 introductory price for a shoutout on the 24K follower page.",
+    "done": false
+   },
+   {
+    "date": "2026-12-23",
+    "task": "Review current video analytics and draft tomorrow's hook scripts based on top performing topics.",
+    "done": false
    }
   ],
   "film_log": [
@@ -466,6 +515,18 @@
    {
     "date": "2026-12-23",
     "title": "Steelers Adding QB Rush Changes Nothing"
+   },
+   {
+    "date": "2026-12-24",
+    "title": "Harden Paces Cavs Past Wizards"
+   },
+   {
+    "date": "2026-12-24",
+    "title": "Donte DiVincenzo Christmas Return: Overreaction or Not?"
+   },
+   {
+    "date": "2026-12-24",
+    "title": "New Italian Village Spot Coldbar"
    }
   ],
   "portal_lists": {
@@ -1225,163 +1286,257 @@
    ],
    "checked": "2026-12-23",
    "sources": []
-  }
+  },
+  "idea_board": [
+   {
+    "name": "Niche Digital Guide and Checklist Storefront",
+    "how": "Package practical, high-utility digital resources like organization checklists, budgeting guides, or prompt cheat-sheets created with Claude. Sell them as instant downloads via zero-cost digital product hosting platforms where customers pay directly at checkout.",
+    "proof": "Yahoo Finance published a breakdown on digital product profitability tracking the timeline to reach $1,000 (N12), paired with the launch of Ecomzy for selling digital goods (N9).",
+    "cost_to_start": "$0",
+    "town_can_do": "Research high-demand practical templates and write out the full guide text and checklists.",
+    "risk": "Digital store platforms provide the checkout system but no built-in traffic; sales depend entirely on external links.",
+    "money_in": "1 to 7 days after sharing the link with an existing audience or active community",
+    "effort": "low",
+    "steps": [
+     "Pick a practical routine or organizational challenge and have Claude draft a complete step-by-step checklist or template.",
+     "Format the text into a clean PDF using a free online document designer.",
+     "List the download on a free digital store platform like Ecomzy and place the link in social profiles and bio links."
+    ],
+    "first_step": "Pick a practical routine or organizational challenge and have Claude draft a complete step-by-step checklist or template.",
+    "scores": {
+     "easy": 5,
+     "speed": 4,
+     "buyers": 4,
+     "competition": 2,
+     "long_term": 4
+    },
+    "score": 19,
+    "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX0VhUzJxVHU3TzUzQjdtNGRMWU5LNGhnMnR1akZkYlNqMkxvS3ZCalJ2STFiT2xoRFZQc3QyVEU0TTlrcXU5bkdaYWxOZzdwTS1PejE3NDFUTTlPelZBMkZHNnljS3VHMVhZdkJDZmh5TFFmZ21yaVUxSm02THlXZDRQZ0ozNkNVU0UyWFVSaEppSmt4VGV1NUlVZmhHaE9pbGVTMGRFcVljSlU?oc=5",
+    "date": "2026-12-24"
+   },
+   {
+    "name": "AI Virtual Room Redesign Mockups",
+    "how": "Offer homeowners and renters visual concept redesigns of their living rooms, bedrooms, or patios. Clients send a photo of their current space, AI generates redesigned visual styles (such as modern or rustic), and Dev delivers a visual mockup package for a flat fee.",
+    "proof": "Julian Goldie Agency's demonstration of AI home redesign tools is pulling 4.6x standard channel views (Y10).",
+    "cost_to_start": "$0",
+    "town_can_do": "Create prompt recipes for specific interior decor styles and write customer intake templates.",
+    "risk": "AI renders can create impossible architectural layouts, so deliverables must be framed strictly as aesthetic inspiration.",
+    "money_in": "3 to 7 days upon landing the first client request",
+    "effort": "medium",
+    "steps": [
+     "Generate 3 sample room before-and-after redesign images using free AI tools to build a one-page digital portfolio.",
+     "Post an offer in local neighborhood classifieds or homeowner forums offering visual room redesign boards for $20.",
+     "Receive the client's photo, run it through the AI tool to create three style options, and deliver the final images with a digital payment link."
+    ],
+    "first_step": "Generate 3 sample room before-and-after redesign images using free AI tools to build a one-page digital portfolio.",
+    "scores": {
+     "easy": 3,
+     "speed": 4,
+     "buyers": 3,
+     "competition": 4,
+     "long_term": 3
+    },
+    "score": 17,
+    "source": "https://www.youtube.com/watch?v=ZHzEbuIFajc",
+    "date": "2026-12-24"
+   },
+   {
+    "name": "Claude AI Short-Form Fiction Series",
+    "how": "Write episodic micro-drama scripts using Claude AI, turn them into dramatic short videos using free AI voiceover and image tools, and publish them as serialized vertical reels. Revenue comes from creator reward programs on short-form platforms or paid serial hubs where viewers binge episodic stories.",
+    "proof": "Joshua Mayo tutorial on creating AI short drama videos is trending at 6.1x normal views (Y7).",
+    "cost_to_start": "$0",
+    "town_can_do": "Draft multi-part episodic storylines, cliffhangers, visual image prompts, and narration pacing.",
+    "risk": "Requires reaching monetization watch-time thresholds on video platforms before direct payouts begin.",
+    "money_in": "30 to 60 days once platform creator fund watch metrics are reached",
+    "effort": "medium",
+    "steps": [
+     "Use Claude to write a suspenseful 3-episode vertical drama script with strong cliffhangers.",
+     "Generate character images and voice narration using free AI generators, then edit into 60-second vertical clips.",
+     "Post episodes 1 through 3 to video platforms with serialized playlist tags to begin building viewer watch-time."
+    ],
+    "first_step": "Use Claude to write a suspenseful 3-episode vertical drama script with strong cliffhangers.",
+    "scores": {
+     "easy": 4,
+     "speed": 2,
+     "buyers": 3,
+     "competition": 3,
+     "long_term": 4
+    },
+    "score": 16,
+    "source": "https://www.youtube.com/watch?v=FX1ER3RJEaU",
+    "date": "2026-12-24"
+   }
+  ],
+  "ideas_seen": [
+   "Claude AI Short-Form Fiction Series",
+   "Niche Digital Guide and Checklist Storefront",
+   "AI Virtual Room Redesign Mockups"
+  ]
  },
  "totals": {
-  "videos": 34,
-  "ideas": 5,
-  "trends": 21,
-  "runs": 9,
-  "ai_calls": 68,
-  "tokens": 186229
+  "videos": 40,
+  "ideas": 8,
+  "trends": 24,
+  "runs": 10,
+  "ai_calls": 78,
+  "tokens": 214389
  },
  "last_run": {
-  "at": "2026-12-23T21:43:23+00:00",
-  "run": "afternoon",
-  "requests": 6,
+  "at": "2026-12-24T12:57:09+00:00",
+  "run": "morning",
+  "requests": 10,
   "allowance": 10,
-  "used_today": 16,
-  "tokens": 26643,
+  "used_today": 10,
+  "tokens": 28160,
   "practice": false,
   "status": {
-   "trend_scout": "problem",
    "ohio_sports": "worked",
+   "game_day": "worked",
+   "kids_studio": "worked",
+   "family_channel": "worked",
    "national_sports": "worked",
-   "game_studio": "worked",
-   "problem_hunter": "worked",
-   "shirt_studio": "worked",
-   "dropship_lab": "worked"
+   "manager": "worked",
+   "ad_studio": "worked",
+   "trend_scout": "worked",
+   "idea_lab": "worked",
+   "doitall": "worked",
+   "bank": "worked"
   }
  },
  "briefing": {
-  "headline": "Zero revenue so far; need to push recorded short takes and game distribution immediately.",
+  "headline": "6 new videos this morning.",
+  "do_today": [],
   "picks": [
    {
     "district": "Ohio Sports Arena",
-    "pitch": "Blue Jackets pull off another wild comeback win",
-    "why": "Local sports shorts drive quick organic views and affiliate clicks.",
-    "money": "$50",
-    "minutes": 15,
-    "days_to_cash": 3,
-    "confidence": 7
+    "pitch": "Harden Paces Cavs Past Wizards",
+    "why": "Top find from this district (picked without AI to save budget)."
    },
    {
     "district": "National Sports Desk",
-    "pitch": "Steelers Adding QB Rush Changes Nothing",
-    "why": "National NFL content captures high-volume search traffic.",
-    "money": "$50",
-    "minutes": 15,
-    "days_to_cash": 3,
-    "confidence": 7
+    "pitch": "Donte DiVincenzo Christmas Return: Overreaction or Not?",
+    "why": "Top find from this district (picked without AI to save budget)."
    },
    {
-    "district": "Game Studio",
-    "pitch": "Package Pocket Passer for CrazyGames and Poki SDK submission",
-    "why": "Web portal distribution turns existing code into passive ad revenue.",
-    "money": "$200",
-    "minutes": 30,
-    "days_to_cash": 7,
-    "confidence": 8
+    "district": "Kids Studio",
+    "pitch": "Nana and Berry: Do fish sleep?",
+    "why": "Top find from this district (picked without AI to save budget)."
    }
   ],
-  "grades": [
-   {
-    "district": "Ohio Sports Arena",
-    "grade": "C",
-    "fix": "Finish the cut-off Blue Jackets script and completely fill out the Bengals and Browns news update instead of leaving it blank."
-   },
-   {
-    "district": "National Sports Desk",
-    "grade": "A",
-    "fix": ""
-   },
-   {
-    "district": "Problem Hunter",
-    "grade": "A",
-    "fix": ""
-   },
-   {
-    "district": "Merch Studio",
-    "grade": "C",
-    "fix": "Actually post the merch designs instead of leaving them at zero posts."
-   }
-  ],
-  "orders": [
-   {
-    "task": "Package Pocket Passer for CrazyGames and Poki SDK submission to secure web portal distribution.",
-    "minutes": 30,
-    "why": "Web game distribution unlocks passive ad revenue outside social media."
-   },
-   {
-    "task": "Record and publish direct-to-camera short on the Blue Jackets hitting .500 using the Ohio Sports script.",
-    "minutes": 15,
-    "why": "Quick video output captures immediate local sports engagement."
-   },
-   {
-    "task": "Contact Simply South with the $40 introductory price for a shoutout on the 24K follower page.",
-    "minutes": 15,
-    "why": "Direct paid sponsorship secures upfront cash."
-   },
-   {
-    "task": "Review current video analytics and draft tomorrow's hook scripts based on top performing topics.",
-    "minutes": 20,
-    "why": "Data-driven hooks improve retention and ad payouts."
-   }
-  ],
-  "do_today": [
-   "Package Pocket Passer for CrazyGames and Poki SDK submission to secure web portal distribution.",
-   "Record and publish direct-to-camera short on the Blue Jackets hitting .500 using the Ohio Sports script.",
-   "Contact Simply South with the $40 introductory price for a shoutout on the 24K follower page.",
-   "Review current video analytics and draft tomorrow's hook scripts based on top performing topics."
-  ],
-  "minutes": 80,
-  "next_level": "Automate game asset packaging so code updates reach distribution portals without manual friction.",
-  "note": "We must convert completed scripts and game builds into actual published assets to generate our first dollar.",
-  "week_review": null
+  "next_level": "",
+  "note": "The Mayor rested to save AI budget; this briefing was written without AI."
  },
  "ideas": [
   {
-   "name": "Ohio Sports Substack Newsletter",
-   "how": "Launch a free-to-paid Substack covering Ohio sports culture and original commentary, capturing the platform's 87% revenue split. Use 100% original YouTube Shorts sharing personal fan reflections and discussion prompts to drive viewers directly to paid subscriptions.",
-   "first_step": "Create a free Substack publication titled for Ohio sports fans and draft an introductory post.",
-   "money_in": "3 weeks",
-   "effort": "medium",
-   "score": 94
-  },
-  {
-   "name": "Original Kids Drawing Shorts with Printables",
-   "how": "Produce 100% original Shorts demonstrating simple character drawings and storytelling to maximize reach under YouTube's originality update. Offer digital download packs of printable coloring sheets on Ko-fi or Gumroad with a pay-what-you-want model linked in the channel description.",
-   "first_step": "Film a 45-second original drawing tutorial of a cute Ohio buckeye or cardinal character using paper and a phone camera.",
-   "money_in": "2 weeks",
-   "effort": "medium",
-   "score": 91
-  },
-  {
-   "name": "Direct Ohio Small Business Video Sponsorships",
-   "how": "Partner directly with local Ohio family businesses or sports shops to include a 15-second host-read shoutout in original videos, bypassing YouTube's increased ad monetization hurdles. Charge a modest flat fee per mention to deliver direct local audience exposure without relying on platform ad splits.",
-   "first_step": "Compile a contact list of 10 local family-friendly Ohio businesses and draft a polite, one-paragraph sponsorship pitch email.",
-   "money_in": "4 weeks",
-   "effort": "high",
-   "score": 87
-  },
-  {
-   "name": "Original Sports Fan Digital Party Packs",
-   "how": "Create digital, printable game-day trivia and fan activity cards for Ohio sports gatherings using free design tools. Promote these party packs through quick original trivia Shorts on YouTube, selling the downloadable files for a few dollars on a free storefront.",
-   "first_step": "Design a single-page Ohio sports trivia challenge sheet using free templates on Canva.",
-   "money_in": "2 weeks",
+   "name": "Niche Digital Guide and Checklist Storefront",
+   "how": "Package practical, high-utility digital resources like organization checklists, budgeting guides, or prompt cheat-sheets created with Claude. Sell them as instant downloads via zero-cost digital product hosting platforms where customers pay directly at checkout.",
+   "proof": "Yahoo Finance published a breakdown on digital product profitability tracking the timeline to reach $1,000 (N12), paired with the launch of Ecomzy for selling digital goods (N9).",
+   "cost_to_start": "$0",
+   "town_can_do": "Research high-demand practical templates and write out the full guide text and checklists.",
+   "risk": "Digital store platforms provide the checkout system but no built-in traffic; sales depend entirely on external links.",
+   "money_in": "1 to 7 days after sharing the link with an existing audience or active community",
    "effort": "low",
-   "score": 84
+   "steps": [
+    "Pick a practical routine or organizational challenge and have Claude draft a complete step-by-step checklist or template.",
+    "Format the text into a clean PDF using a free online document designer.",
+    "List the download on a free digital store platform like Ecomzy and place the link in social profiles and bio links."
+   ],
+   "first_step": "Pick a practical routine or organizational challenge and have Claude draft a complete step-by-step checklist or template.",
+   "scores": {
+    "easy": 5,
+    "speed": 4,
+    "buyers": 4,
+    "competition": 2,
+    "long_term": 4
+   },
+   "score": 19,
+   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX0VhUzJxVHU3TzUzQjdtNGRMWU5LNGhnMnR1akZkYlNqMkxvS3ZCalJ2STFiT2xoRFZQc3QyVEU0TTlrcXU5bkdaYWxOZzdwTS1PejE3NDFUTTlPelZBMkZHNnljS3VHMVhZdkJDZmh5TFFmZ21yaVUxSm02THlXZDRQZ0ozNkNVU0UyWFVSaEppSmt4VGV1NUlVZmhHaE9pbGVTMGRFcVljSlU?oc=5",
+   "date": "2026-12-24"
   },
   {
-   "name": "Personalized Audio Messages for Kids and Fans",
-   "how": "Offer custom, creator-voiced birthday greetings, hype messages, or short bedtime stories for parents and sports fans to order directly. Showcase voice acting and storytelling skills through original kid-friendly Shorts, directing viewers to a free order form in the channel bio.",
-   "first_step": "Set up a free Google Form detailing audio greeting options, delivery turnarounds, and pricing.",
-   "money_in": "1 week",
-   "effort": "low",
-   "score": 80
+   "name": "AI Virtual Room Redesign Mockups",
+   "how": "Offer homeowners and renters visual concept redesigns of their living rooms, bedrooms, or patios. Clients send a photo of their current space, AI generates redesigned visual styles (such as modern or rustic), and Dev delivers a visual mockup package for a flat fee.",
+   "proof": "Julian Goldie Agency's demonstration of AI home redesign tools is pulling 4.6x standard channel views (Y10).",
+   "cost_to_start": "$0",
+   "town_can_do": "Create prompt recipes for specific interior decor styles and write customer intake templates.",
+   "risk": "AI renders can create impossible architectural layouts, so deliverables must be framed strictly as aesthetic inspiration.",
+   "money_in": "3 to 7 days upon landing the first client request",
+   "effort": "medium",
+   "steps": [
+    "Generate 3 sample room before-and-after redesign images using free AI tools to build a one-page digital portfolio.",
+    "Post an offer in local neighborhood classifieds or homeowner forums offering visual room redesign boards for $20.",
+    "Receive the client's photo, run it through the AI tool to create three style options, and deliver the final images with a digital payment link."
+   ],
+   "first_step": "Generate 3 sample room before-and-after redesign images using free AI tools to build a one-page digital portfolio.",
+   "scores": {
+    "easy": 3,
+    "speed": 4,
+    "buyers": 3,
+    "competition": 4,
+    "long_term": 3
+   },
+   "score": 17,
+   "source": "https://www.youtube.com/watch?v=ZHzEbuIFajc",
+   "date": "2026-12-24"
+  },
+  {
+   "name": "Claude AI Short-Form Fiction Series",
+   "how": "Write episodic micro-drama scripts using Claude AI, turn them into dramatic short videos using free AI voiceover and image tools, and publish them as serialized vertical reels. Revenue comes from creator reward programs on short-form platforms or paid serial hubs where viewers binge episodic stories.",
+   "proof": "Joshua Mayo tutorial on creating AI short drama videos is trending at 6.1x normal views (Y7).",
+   "cost_to_start": "$0",
+   "town_can_do": "Draft multi-part episodic storylines, cliffhangers, visual image prompts, and narration pacing.",
+   "risk": "Requires reaching monetization watch-time thresholds on video platforms before direct payouts begin.",
+   "money_in": "30 to 60 days once platform creator fund watch metrics are reached",
+   "effort": "medium",
+   "steps": [
+    "Use Claude to write a suspenseful 3-episode vertical drama script with strong cliffhangers.",
+    "Generate character images and voice narration using free AI generators, then edit into 60-second vertical clips.",
+    "Post episodes 1 through 3 to video platforms with serialized playlist tags to begin building viewer watch-time."
+   ],
+   "first_step": "Use Claude to write a suspenseful 3-episode vertical drama script with strong cliffhangers.",
+   "scores": {
+    "easy": 4,
+    "speed": 2,
+    "buyers": 3,
+    "competition": 3,
+    "long_term": 4
+   },
+   "score": 16,
+   "source": "https://www.youtube.com/watch?v=FX1ER3RJEaU",
+   "date": "2026-12-24"
   }
  ],
  "trends": [
+  {
+   "name": "Cavs Win Over Wizards",
+   "kind": "search",
+   "why_hot": "The Cleveland Cavaliers beat the Washington Wizards 125-112, bringing their record to 14-17.",
+   "angle": "At 14-17 after handling the Wizards, I'm just trying to figure out if this is the start of a real climb back. Let's see some consistency before I get too hyped.",
+   "format": "overreaction or not",
+   "post_by": "tonight",
+   "source": "https://www.basketballnetwork.net/latest-news/kendrick-perkins-reveals-lamelo-ball-covered-funeral-expenses-for-fallen-police-chief",
+   "date": "2026-12-24"
+  },
+  {
+   "name": "Christmas Eve Weather Travel",
+   "kind": "search",
+   "why_hot": "Christmas Eve travelers can expect heavy rain and snow across the eastern US with over 500,000 searches.",
+   "angle": "Dealing with three kids on Christmas Eve is already chaos, now we got heavy rain and snow across the eastern US. Good luck to everyone trying to drive anywhere today.",
+   "format": "reaction",
+   "post_by": "tonight",
+   "source": "https://apnews.com/article/holiday-travel-storms-christmas-eve-b48c71ef0edba911f00fdfa9872fbc1f",
+   "date": "2026-12-24"
+  },
+  {
+   "name": "Sports On Today Connections",
+   "kind": "search",
+   "why_hot": "People are searching for today's NYT Connections hints and answers for Thursday, December 24, 2026.",
+   "angle": "Trying to knock out the NYT Connections before the kids wake up and unwrap presents is the real holiday pressure test.",
+   "format": "reaction",
+   "post_by": "tonight",
+   "source": "https://lifehacker.com/entertainment/nyt-connections-answer-today-december-24-2026",
+   "date": "2026-12-24"
+  },
   {
    "name": "Blue Jackets Win",
    "kind": "ohio_fans",
@@ -1431,39 +1586,169 @@
    "post_by": "tonight",
    "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikmans-sports-broadcasting-hall-of-fame-speech-snubs-joe-buck",
    "date": "2026-12-22"
-  },
-  {
-   "name": "Cavaliers Win Over Knicks",
-   "kind": "search",
-   "why_hot": "The Cleveland Cavaliers defeated the New York Knicks 107-100 on Monday to move to 13-17.",
-   "angle": "Taking down the Knicks on the road is always sweet, and at 13-17 we desperately needed that kind of bounce-back win.",
-   "format": "overreaction or not",
-   "post_by": "tonight",
-   "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikmans-sports-broadcasting-hall-of-fame-speech-snubs-joe-buck",
-   "date": "2026-12-22"
-  },
-  {
-   "name": "Cavs vs Knicks",
-   "kind": "ohio_fans",
-   "why_hot": "The Cleveland Cavaliers beat the New York Knicks 107-100 on Monday, bringing their record to 13-17.",
-   "angle": "I don't care if we are sitting at 13-17 right now, taking down the Knicks always feels fantastic. If we keep playing like this, nobody in New York wants to see us in January.",
-   "format": "hot take",
-   "post_by": "tonight",
-   "source": "",
-   "date": "2026-12-22"
-  },
-  {
-   "name": "Blue Jackets vs Canadiens",
-   "kind": "ohio_fans",
-   "why_hot": "The Columbus Blue Jackets beat the Philadelphia Flyers 4-3 to reach 17-17-1 and face the Montreal Canadiens today at 7:00 PM ET.",
-   "angle": "We just edged out Philly and now we are staring down Montreal at 17-17-1. Time to prove this squad can actually string some real momentum together tonight.",
-   "format": "overreaction or not",
-   "post_by": "before tonight's game",
-   "source": "",
-   "date": "2026-12-22"
   }
  ],
  "videos": [
+  {
+   "title": "Harden Paces Cavs Past Wizards",
+   "district": "ohio_sports",
+   "format": "report_card",
+   "team": "cavaliers",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-harden-paces-cavs-past-wizards.mp4",
+   "seconds": 25.4,
+   "caption": "James Harden carried the Cavs past Washington. Can they keep it going?",
+   "hashtags": [
+    "Cavs",
+    "ClevelandCavaliers",
+    "JamesHarden",
+    "NBA",
+    "Basketball",
+    "OhioSports"
+   ],
+   "sources": [
+    "https://www.espn.com/nba/game/_/gameId/401910174/cavaliers-wizards",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KZEVSRFJud2hvS2hlUGNydDZ0bGtKTHY4TG53aENPSUlVYWQyOVczVHhYT28tdDRzSkZJQmJMV3dMa2pBVEI0UXdBSlpXeHN1YmtXTnprbw?oc=5"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-24",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Sanders Rebound and Fannin Praise",
+   "district": "ohio_sports",
+   "format": "nobody_talking",
+   "team": "browns",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-sanders-rebound-and-fannin-praise.mp4",
+   "seconds": 23.0,
+   "caption": "Browns are gearing up for Baltimore with playoff hopes on the line. Am I wrong?",
+   "hashtags": [
+    "Browns",
+    "ClevelandBrowns",
+    "NFL",
+    "Football",
+    "OhioSports"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZFlPbFgwclY0V1ZRUDM0RGtleFlHUkdNaWNKcGFnOEk3Ry1nMmNLcVlSbmtKdFFMczhaRHRDQmVneElfbjFpNFY3amdac2VJT0pnMlJId1p3alJkNU5YM1k1LU9PejRPSmo5NEpvRlBETE5OQVdCM1N4b0hnZ2lEOERTUlhlUFpCV0o1ZkxmeHZWV1JZRHhrcXZ0ZDduSTJjZ2JCVkkzQUs?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUTN5QWZsZWhFWlpZclc5NWprbU93TkQxUjJ5YkJjWmM2ZWF1WnpTUEJSdDJqelcya1lKTXZYeWxucmRXaDYyb25vNlBBci1EUFJLN3gxTzhWS0ZpTzRCOTZ6c2NEc3djYmh6MTJRVVlzNkZXUFkxcTR0OEZKTTFEekdYVzBVcjA0ZmFHMWg2SkhfaDgtdEVz?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "NFL.com",
+    "theScore"
+   ],
+   "date": "2026-12-24",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Donte DiVincenzo Christmas Return: Overreaction or Not?",
+   "district": "national_sports",
+   "format": "overreaction",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-donte-divincenzo-christmas-return-overreaction-or-.mp4",
+   "seconds": 32.8,
+   "caption": "Donte DiVincenzo is set to return on Christmas in one of the fastest Achilles comebacks ever. Would you let him play or hold him out?",
+   "hashtags": [
+    "nba",
+    "timberwolves",
+    "dontedivincenzo",
+    "nbachristmas",
+    "basketball",
+    "sportsnews"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM0Nyc3JrOW1WclF5RFJQMEEtTU94eWk1NzNxUGVJUElwVVN3X3BTQVZHZW9HV1dVOGs3VUJNcFppQ3plVElITmFyM3l1MkFTaW5QRFBfclpKMHE2VnJkalduX25paFdfQ0YweVJhejZkOXZVc2djSUM5dDdVeXZSTTNJWXd1cmh6N2dJMFZfLWxRX1dM?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNQkdwdExjQ1E2QTRqc3VCY3Qxb3V5T2ZaUzhlLWRxRXhkOWoyN1poWTZHbEdUdjZ3NHdpTlAyX09HZUhBc3RPM2h1RXI0bHRfU0NJWmR5NWxYTWJ1ZUxodWtjXzdpRWoySndFWEFQbUVFLU1EX2h1SThFTEl0WV92c1BiVm9JZWItWlVCVVVnT0xBZVdobkZ4eE5oSVBxdw?oc=5"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-24",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "New Italian Village Spot Coldbar",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-sample-ad-new-italian-village-spot-coldbar.mp4",
+   "seconds": 13.8,
+   "caption": "New spot alert in Italian Village. Have you checked out Coldbar yet?",
+   "hashtags": [
+    "columbusohio",
+    "italianvillage",
+    "columbusspots",
+    "cbusfood",
+    "columbuseats"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fQTNIbHNQUjBucnVUblM5aV9UcFNCQ0Z3YmxFU3dzZThIaEg1S21pNzR0bWg3aUY3MjFjZ2Jhd28yNUIxUzVxNGZweUJMT1VKdW51YmpKSGZNQlo3c1BOdVV2U3hjYlRLai1Hal9uNWxlYkxHWkZoQw?oc=5"
+   ],
+   "source_names": [
+    "Columbus Underground"
+   ],
+   "date": "2026-12-24",
+   "run": "morning",
+   "business": "Coldbar",
+   "pitch": "Hey! Saw Coldbar just opened up in Italian Village. Huge fan of spots popping up right around game day. I run @devgot2muchsauce covering Ohio sports with 24K local followers. Would love to shout you guys out. Here is my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ \u2014 no pressure at all!"
+  },
+  {
+   "title": "Harvest Pizzeria New Albany Coming Soon",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-sample-ad-harvest-pizzeria-new-albany-coming-soon.mp4",
+   "seconds": 15.4,
+   "caption": "Harvest Pizzeria is heading to New Albany. Are you ready for it?",
+   "hashtags": [
+    "columbuspizza",
+    "newalbanyohio",
+    "columbuseats",
+    "cbusfood",
+    "pizzalovers"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkcyYzdTN1U2TVhSQllHUWtMcUNpT3ZWQUdQaGxzdFFzc0dCV3N2d2pzaUFsQVZiZWlueVBSVS1ORUZaVTdoV2ZncDI4NFBfUVRvUFdVcHFEYzJIMEQzU3NRU1NmRHBrSVRKZWY4a21zN0Vnbk9xUEQ1N21FMWNSNWFYM0hVazNRWFM5cG1ab0JtNE8tQ1RKb0k0dDN1MDljTUV2M2RrSEpUOFVtOVNJYQ?oc=5"
+   ],
+   "source_names": [
+    "Whatnow"
+   ],
+   "date": "2026-12-24",
+   "run": "morning",
+   "business": "Harvest Pizzeria",
+   "pitch": "Hey Harvest Pizzeria team! Saw you are targeting an early opening for the new New Albany location. I build clean, fast mobile websites for local spots so customers can find your menu and hours instantly. Here is an example of my work: https://dgarrett0218.github.io/ai-town/sites/demo/ and my media kit: https://dgarrett0218.github.io/ai-town/mediakit/. Let's chat!"
+  },
+  {
+   "title": "Nana and Berry: Do fish sleep?",
+   "district": "kids_studio",
+   "format": "kids_short",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-nana-and-berry-do-fish-sleep-short.mp4",
+   "seconds": 71.8,
+   "caption": "Nana and Berry discover how fish sleep with their eyes open.",
+   "hashtags": [
+    "NanaAndBerry",
+    "KidsScience",
+    "FishFacts",
+    "CuriousKids",
+    "AnimalFacts"
+   ],
+   "sources": [],
+   "fact_check": "Fish rest with their eyes wide open because they do not have any eyelids.",
+   "date": "2026-12-24",
+   "run": "morning",
+   "footage": [
+    "Pixabay"
+   ]
+  },
   {
    "title": "Blue Jackets pull off another wild comeback win",
    "district": "ohio_sports",
@@ -2382,6 +2667,82 @@
  ],
  "log": [
   {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Scarlet wrote (report card): Harden Paces Cavs Past Wizards"
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Scarlet wrote (nobody talking): Sanders Rebound and Fannin Praise"
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Game Day: no Ohio games today, so no LIVE kit."
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Nana made a new episode (brainstormed, written, reviewed and rewritten): Nana and Berry: Do fish sleep?"
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Family Channel: this week's plan is already made."
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Dash wrote (overreaction): Donte DiVincenzo Christmas Return: Overreaction or Not?"
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Coach Sauce: Two days of silence on results means you are driving blind, Dev\u2014drop your numbers in Sunday's check-in so we know what is actually working."
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Maddie found Coldbar (bar / restaurant) for a shoutout"
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Maddie found Harvest Pizzeria (pizzeria) for a website"
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Scout: post on \"Cavs Win Over Wizards\" tonight: At 14-17 after handling the Wizards, I'm just trying to figure out if this is the start of a real climb back. Let's see some consistency before I get too hyped."
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Scout: post on \"Christmas Eve Weather Travel\" tonight: Dealing with three kids on Christmas Eve is already chaos, now we got heavy rain and snow across the eastern US. Good luck to everyone trying to drive anywhere today."
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Scout: post on \"Sports On Today Connections\" tonight: Trying to knock out the NYT Connections before the kids wake up and unwrap presents is the real holiday pressure test."
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Idea Lab found: Claude AI Short-Form Fiction Series (16/25)"
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Idea Lab found: Niche Digital Guide and Checklist Storefront (19/25)"
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Idea Lab found: AI Virtual Room Redesign Mockups (17/25)"
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Mr. Do-It-All: weather alert: Today: Mostly Cloudy then Slight Chance Snow Showers"
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Goldie at the Bank: no new price check today (weekly on Sundays)."
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Mayor: 6 new videos this morning. (written without AI: OutOfRequests this run's share of today's AI budget is used up)"
+  },
+  {
+   "at": "2026-12-24T12:57:09+00:00",
+   "text": "Mayor's orders: nothing new to post."
+  },
+  {
    "at": "2026-12-23T21:43:23+00:00",
    "text": "Trend Scout hit a problem: gemini-2.5-flash-lite: Google server error 404"
   },
@@ -3085,32 +3446,48 @@
  "spent_dollars": 0,
  "pitches_to_mayor": {
   "Ohio Sports Arena": [
-   "Blue Jackets pull off another wild comeback win",
-   "Bengals and Browns news update"
+   "Harden Paces Cavs Past Wizards",
+   "Sanders Rebound and Fannin Praise"
   ],
   "National Sports Desk": [
-   "Steelers Adding QB Rush Changes Nothing"
+   "Donte DiVincenzo Christmas Return: Overreaction or Not?"
   ],
-  "Problem Hunter": [
-   "Smart kitchen gadgets and AI cooking tools carry hidden security vulnerabilities and unreliable guidance that can ruin meals.",
-   "Mass-market retail appliances and gadgets present major buying disadvantages and hidden risks in home kitchens."
+  "Kids Studio": [
+   "Nana and Berry: Do fish sleep?"
   ],
-  "Game Studio": [
-   "Upgrade Pocket Passer: Add a daily challenge mode with a unique seed and a shareable score string for social media.",
-   "Upgrade Pocket Passer: Implement a scramble mechanic by holding the 5 key or a screen button, allowing the QB to run past the line of scrimmage before getting tackled.",
-   "Upgrade Pocket Passer: Add cosmetic unlockables for the football and jersey styles earned by reaching specific score milestones."
+  "Ad Studio": [
+   "Coldbar: Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial.",
+   "Harvest Pizzeria: A clean, mobile-friendly website for a new business (home, menu or services, hours, map, contact, photos): $300 to build, they pay about $12 a year for their own domain name. Optional $25 a month for updates. Best for new businesses with no website or only a Facebook page. Example to show them: https://dgarrett0218.github.io/ai-town/sites/demo/"
   ],
-  "Merch Studio": [
-   "Merch idea: \"TOO MUCH SAUCE\" heavyweight tee (sauce)",
-   "Merch idea: \"SAUCE DIFFERENT\" oversized tee (sauce)",
-   "Merch idea: \"FOURTH STRAIGHT\" hoodie (slogan)"
+  "Trend Scout": [
+   "Cavs Win Over Wizards",
+   "Christmas Eve Weather Travel",
+   "Sports On Today Connections"
+  ],
+  "Idea Lab": [
+   "Niche Digital Guide and Checklist Storefront",
+   "AI Virtual Room Redesign Mockups",
+   "Claude AI Short-Form Fiction Series"
+  ],
+  "Manager": [
+   "Two days of silence on results means you are driving blind, Dev\u2014drop your numbers in Sunday's check-in so we know what is actually working.",
+   "Post: Harden Paces Cavs Past Wizards (report_card) (12:15 PM EST)",
+   "Post: Sanders Rebound and Fannin Praise (nobody_talking) (5:45 PM EST)"
+  ],
+  "Mr. Do-It-All": [
+   "Weather: Today: Mostly Cloudy then Slight Chance Snow Showers: post a snow/storm offer tonight",
+   "Push Snow removal this week (Today: Mostly Cloudy then Slight Chance Snow Showers / Tonight: Slight Chance Snow Showers then Mostly Cloudy / Christmas Day: Slight Chance Light Snow then Partly Sunny)",
+   "Push Christmas lights this week (in season right now)"
+  ],
+  "Bank": [
+   "Best next buy: One Printify sample order (Merch Studio), worth it The exact moment Dev gets his first three merch sales or TikTok Shop orders using free mockup graphics."
   ]
  },
  "budget": {
-  "date": "2026-12-23",
-  "used": 17,
+  "date": "2026-12-24",
+  "used": 10,
   "daily": 20,
-  "used_lite": 10,
+  "used_lite": 2,
   "daily_lite": 20
  },
  "coach": {
@@ -3121,28 +3498,31 @@
   "format_avg": {}
  },
  "game_plan": {
-  "tough_love": "You have 11 drafts sitting in the vault and zero logged numbers yesterday\u2014talent does not cash out until you hit publish.",
+  "tough_love": "Two days of silence on results means you are driving blind, Dev\u2014drop your numbers in Sunday's check-in so we know what is actually working.",
   "post_today": [
    {
-    "what": "The Cavs Giving Up 118 to Detroit Should Sound Alarms (hot take reaction)",
-    "when": "12:30 PM Eastern",
-    "hook": "If you watched the Cavs give up 118 to Detroit and thought everything was fine, we need to have a serious talk right now."
+    "what": "Harden Paces Cavs Past Wizards (report_card)",
+    "when": "12:15 PM EST",
+    "hook": "Give James Harden his flowers right now because Cleveland just saw something special.",
+    "why": "Cavs momentum is your bread and butter, and a fast grade format hooks Ohio fans instantly on their lunch break."
    },
    {
-    "what": "The Columbus Blue Jackets Just Won a 6-5 Wild One (by the numbers breakdown)",
-    "when": "5:30 PM Eastern",
-    "hook": "Six to five in Columbus\u2014here are the exact numbers behind the craziest game on the ice this week."
+    "what": "Sanders Rebound and Fannin Praise (nobody_talking)",
+    "when": "5:45 PM EST",
+    "hook": "Nobody is talking about this Browns turnaround detail, but they definitely should be.",
+    "why": "Football reaction gets debate rolling before dinner, giving you heavy comment section arguments to drive Creator Rewards reach."
    }
   ],
-  "must_do": [
-   "Record and post the Cavs hot take video using your own voice and game stats written on a handheld whiteboard.",
-   "Clear out and review your 11 unposted drafts: delete what is stale, polish the best one, and log the status.",
-   "Schedule a 30-minute safe watch-along LIVE for tonight with your camera front-facing only, zero TV or game audio in the room, and chat on screen."
-  ],
-  "experiment": "Run a 45-minute NBA 2K stream playing with an all-time Cavs roster while talking Ohio hoops in the chat, and track whether it brings in at least 50 new followers without triggering any copyright flags.",
-  "avoid": "Having any television screen, monitor, or broadcast audio running in your room while filming or going LIVE\u2014keep the camera strictly on your face and your whiteboard.",
-  "days_quiet": 1,
-  "date": "2026-12-20"
+  "live": "",
+  "fix": "First three seconds hook clarity: stop easing in, say your boldest take before you even breathe, and show your face right up close.",
+  "experiment": "Test an opening question stamped on screen in bold yellow text; target a 30% retention rate past the 3-second mark on both posts.",
+  "avoid": "Zero broadcast screens or TV background audio in the room\u2014keep the camera strictly on your face and your whiteboard to protect against a second strike.",
+  "days_quiet": 2,
+  "followers": 24400,
+  "likes": 1100000,
+  "growth": "",
+  "must_do": [],
+  "date": "2026-12-24"
  },
  "doitall": {
   "name": "Mr. Do-It-All",
@@ -3822,270 +4202,173 @@
  ],
  "film_today": [
   {
-   "date": "2026-12-23",
-   "run": "postgame",
-   "title": "Cavs Pull Away From Wizards 125-112",
-   "script": "That is how you close out business in Cleveland! The Wine and Gold put up a 125 to 112 victory over Washington, and yes, your boy called it. I had the Cavs winning 112 to 105, keeping our season pick streak rolling at a perfect three and zero.\n\nThe turning point was obvious: Cleveland created that critical second-half separation. Washington hung around through the early quarters, but Cleveland tightened the screws down the stretch, blew the game open, and refused to let go. That kind of poise is exactly what this roster needed.\n\nSitting at 14 and 17, this team is still digging out of an early hole, but nights like this prove they have the offensive firepower to climb right back into the mix. When this squad controls tempo and pushes the pace after halftime, they look like a dangerous unit capable of stringing together real momentum before the new year.\n\nCan this second-half surge spark a genuine playoff push, or are there still too many defensive holes to fix? Drop your thoughts below!",
+   "date": "2026-12-24",
+   "run": "morning",
+   "title": "Harden Paces Cavs Past Wizards",
+   "script": "Are the Cavs actually figuring this out or what?\nJames Harden just dropped twenty-six points and eleven rebounds.\nHe paced Cleveland to a one hundred twenty-five to one hundred twelve win over the Washington Wizards.\nThat puts our record at fourteen and seventeen.\nSecond-half separation is what finally put them away.\nKenny Atkinson got his guys playing.\nDonovan Mitchell and Jarrett Allen put in work too.\nWe needed this win badly.\nDo not let this fool you into thinking we are title contenders yet though.\nGive me your honest thoughts.\nIs this team back or is it fool's gold?",
    "cards": [
     {
-     "type": "vs",
-     "when": "125 to 112 victory over",
-     "text": "125, CAVS ; 112, WIZARDS",
-     "label": "Final Score"
-    },
-    {
-     "type": "count",
-     "when": "perfect three and zero",
-     "text": "3",
-     "label": "Dev Picks"
+     "type": "card",
+     "when": "twenty-six points and eleven rebounds",
+     "text": "26 PTS, 11 REB",
+     "label": "HARDEN"
     },
     {
      "type": "card",
-     "when": "Sitting at 14 and 17",
-     "text": "14-17 Record",
-     "label": "Standings"
+     "when": "one hundred twenty-five to one hundred twelve",
+     "text": "125 - 112",
+     "label": "FINAL SCORE"
+    },
+    {
+     "type": "card",
+     "when": "fourteen and seventeen",
+     "text": "14 - 17",
+     "label": "RECORD"
     }
    ],
    "desk": "ohio_sports",
    "sources": [
     "https://www.espn.com/nba/game/_/gameId/401910174/cavaliers-wizards",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV1hfWk9Ha1BNbndta2FDWExWUVI2QndUQm1KNkhLSEJENS1SUmhkYTRacU9IbHJhNlFzWVFCckZOV1FNM2dXdV9lWHVYa1hCWU55SVUzZFktSnRjbWNmQWsySHpzelB2bklEcEM0U2pYQ1BSMU9LbXlCdl82ODZFQ3FhM0g4aklPeW1FX0pwM3k?oc=5",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSzZ6SkY3MlZMMTR5VkwwaF8wX1ZSaXJzb0pZUEhRWVlpLVZLYUs1M0U3SzJjdDZELWlDRlVYNDhoNkFiODQ2ZlB5aTQ5dXlpTTV3Y3lua28zOWVuTzN1VGxjWDA3VVQ4YUxSTlhpZGhzZ2J4OFdzZzBsS2xPbmJHX3lzNXdWVEpfWGJTXzlFczg0eUlrVThZZkFwdVc2dGhaTUJVb3dEMDNGM0xlTDlfcldpRi1JUGc?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTG9fYVdScGM3MzJDUTU2RHktT21mWGNQOXB4SkNwTExZXzBPbFlqRVNmUGJnRUZQUEpoWER4UFduN19nWFk5MlRITFNQNFZQYVdtdFZWeDBLMWVVLVVxcVl6M1lFT2NiRHkzTkZyTTlHZ1JTaFRxSVpCY2h5RG96dXVtVnZGYVV5TFRhbTMyUFFZM1hoRVlTQk1Fb2xYVDA?oc=5"
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KZEVSRFJud2hvS2hlUGNydDZ0bGtKTHY4TG53aENPSUlVYWQyOVczVHhYT28tdDRzSkZJQmJMV3dMa2pBVEI0UXdBSlpXeHN1YmtXTnprbw?oc=5"
    ],
    "captions": {
-    "tiktok": "Dev moves to 3-0! Cavs handle Washington 125-112 behind second-half separation. #Cavs #LetEmKnow #Cleveland #NBA",
-    "youtube_title": "Cavs Pull Away From Wizards 125-112!",
-    "instagram": "Cavs create second-half separation to drop the Wizards 125-112! Dev stays perfect at 3-0 on picks. #Cavs #LetEmKnow #Cleveland #NBA",
-    "facebook": "The Cleveland Cavaliers pull away in the second half to beat the Washington Wizards 125-112, moving to 14-17 on the year. Dev stays undefeated on picks this season!"
+    "tiktok": "Cavs get the win over Washington behind Harden. Are we back? #Cavs #ClevelandCavaliers #JamesHarden #NBA #Basketball",
+    "youtube_title": "Cavs Take Down Wizards Behind Harden's Big Night",
+    "instagram": "Cavs get the win over Washington behind Harden. Are we back? #Cavs #ClevelandCavaliers #JamesHarden #NBA #Basketball",
+    "facebook": "Cavs get the win over Washington behind Harden. Are we back?"
    }
   },
   {
-   "date": "2026-12-23",
-   "run": "afternoon",
-   "title": "Blue Jackets pull off another wild comeback win",
-   "script": "Are we just going to ignore what the Columbus Blue Jackets are doing right now?\nThey just beat the Montreal Canadiens four to three.\nThat is their fourth straight comeback win.\nCharlie Coyle called game in overtime.\nI picked them to win again, and I was right.\nMy picks are rolling at three and zero.\nThis team is now eighteen-seventeen-and-one.\nThey refuse to quit when they fall behind.\nAre these late-game comebacks sustainable or are they playing with fire?",
+   "date": "2026-12-24",
+   "run": "morning",
+   "title": "Donte DiVincenzo Christmas Return: Overreaction or Not?",
+   "script": "Overreaction or not: Donte DiVincenzo stepping on the court on Christmas Day is a massive gamble.\nFans are screaming that Minnesota is rushing him back way too fast.\nHere is the reality.\nDiVincenzo went down with a torn Achilles.\nNow, reports confirm he is slated to return for the Timberwolves on Christmas.\nESPN is already calling this one of the fastest Achilles recoveries in NBA history.\nThink about that for a second.\nWe have seen Achilles tears wipe out entire seasons and steal guys' explosiveness forever.\nNow DiVincenzo is beating every standard timeline known to modern basketball.\nSo is it an overreaction to worry?\nNo. You should hold your breath every time he cuts hard off that back foot.\nHe gives Minnesota elite spacing and bulldog perimeter defense that every contender desperately needs.\nIf he is truly healthy, this completely changes Minnesota's ceiling in the Western Conference.\nBut coming back this fast under the national Christmas spotlight is wild.\nOverreaction or not: would you let him play on Christmas, or hold him out until January?",
    "cards": [
     {
      "type": "card",
-     "when": "four to three",
-     "text": "4-3 FINAL",
-     "label": "SCORE"
+     "when": "slated to return for the Timberwolves",
+     "text": "CHRISTMAS RETURN",
+     "label": "TIMBERWOLVES"
     },
     {
      "type": "card",
-     "when": "fourth straight comeback",
-     "text": "4 IN A ROW",
-     "label": "COMEBACKS"
+     "when": "fastest Achilles recoveries in NBA history",
+     "text": "HISTORIC RETURN",
+     "label": "TORN ACHILLES"
     },
     {
-     "type": "card",
-     "when": "eighteen-seventeen-and-one",
-     "text": "18-17-1",
-     "label": "RECORD"
-    }
-   ],
-   "desk": "ohio_sports",
-   "sources": [
-    "https://www.espn.com/nhl/game/_/gameId/401892987/canadiens-blue-jackets",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfdTBLbXRzS1RLWFZhQ2xwNVJHelBzT1Bjal82N0tWSWJCTzNXeG1wZ2dpbGJYMlEzMGJRSFlzbW51SHV5Y1FkOC1Yb1VHTDNDdzhkOHRwOWtCZw?oc=5",
-    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX0ZHQ0g3YnYzZ3ZQbGptYjJkdy1GTi1iaGx2UV9uTFZhOGU1UnRkMnNPRDJNV0NRNmJ1TWtOTVFsZHptMDQ5QkNEVTZYMHpmVEY4RGtkNUlKb1FJVXk4cFdtSlNzRzcwWDQyNjhNdTNKbmxnZzNxV1NMd0FBbkZEMkFhZ19rQlJaUm80eFYyYmEtTW5ZSmhDR2xWNUFwQVgtc1E4dlBPUy1FalNaclAtMjcwLXpUMF96RW5oLURUTGN1MDI3T2V3eUR4ZWxPMV9QWmF4RUpLYkpUVTdtbnZYWnRuWFdQdXc?oc=5"
-   ],
-   "captions": {
-    "tiktok": "Blue Jackets pull off another comeback win! Can they keep this streak rolling? #ColumbusBlueJackets #NHL #Hockey #CBJ #OhioSports",
-    "youtube_title": "Blue Jackets Pull Off Another Comeback Win",
-    "instagram": "Blue Jackets pull off another comeback win! Can they keep this streak rolling? #ColumbusBlueJackets #NHL #Hockey #CBJ #OhioSports",
-    "facebook": "Blue Jackets pull off another comeback win! Can they keep this streak rolling?"
-   }
-  },
-  {
-   "date": "2026-12-23",
-   "run": "afternoon",
-   "title": "Steelers Adding QB Rush Changes Nothing",
-   "script": "The Steelers just signed veteran quarterback Rush to the practice squad.\nAnd they placed defensive lineman Benton on injured reserve.\nPeople are making a huge deal out of it.\nIt is a practice squad move.\nIt does not fix the trenches.\nIt does not fix the offense.\nIt is just noise.\nAre we really pretending this saves their season?\nDrop a comment and tell me if I am wrong.",
-   "cards": [
-    {
-     "type": "card",
-     "when": "signed veteran quarterback Rush",
-     "text": "QB RUSH",
-     "label": "PRACTICE SQUAD"
-    },
-    {
-     "type": "card",
-     "when": "placed defensive lineman Benton",
-     "text": "DT BENTON",
-     "label": "INJURED RESERVE"
+     "type": "list",
+     "when": "spacing and bulldog perimeter defense",
+     "text": "Elite Spacing;Perimeter Defense;Playoff Depth",
+     "label": "IMPACT"
     }
    ],
    "desk": "national_sports",
    "sources": [
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1VRZnNibU5FMlYtTmlfODZRYmZobDZVdEl0SEV2VEs2cDJncWtTTldHRWFDOFlvODVKeGt1cTVmOXFxcXBRLTlvOXNDR0pwOXN5Tng2eTZGQ0JqbFZsT0hhMFBicnBsRTZ3QTU0ZXBtRUdMelhUakFCNU1BWEhNeTAyYUlKOHlVdzBIenhUWWtDZE9vbmlGdA?oc=5"
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM0Nyc3JrOW1WclF5RFJQMEEtTU94eWk1NzNxUGVJUElwVVN3X3BTQVZHZW9HV1dVOGs3VUJNcFppQ3plVElITmFyM3l1MkFTaW5QRFBfclpKMHE2VnJkalduX25paFdfQ0YweVJhejZkOXZVc2djSUM5dDdVeXZSTTNJWXd1cmh6N2dJMFZfLWxRX1dM?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNQkdwdExjQ1E2QTRqc3VCY3Qxb3V5T2ZaUzhlLWRxRXhkOWoyN1poWTZHbEdUdjZ3NHdpTlAyX09HZUhBc3RPM2h1RXI0bHRfU0NJWmR5NWxYTWJ1ZUxodWtjXzdpRWoySndFWEFQbUVFLU1EX2h1SThFTEl0WV92c1BiVm9JZWItWlVCVVVnT0xBZVdobkZ4eE5oSVBxdw?oc=5"
    ],
    "captions": {
-    "tiktok": "The Steelers just signed veteran quarterback Rush to the practice squad and placed Benton on IR. Are we really pretending this saves their season? #steelers #nfl #afcnorth #football #sports",
-    "youtube_title": "Steelers Adding QB Rush Changes Nothing",
-    "instagram": "The Steelers just signed veteran quarterback Rush to the practice squad and placed Benton on IR. Are we really pretending this saves their season? #steelers #nfl #afcnorth #football #sports",
-    "facebook": "The Steelers just signed veteran quarterback Rush to the practice squad and placed Benton on IR. Are we really pretending this saves their season?"
+    "tiktok": "Donte DiVincenzo returning on Christmas from a torn Achilles? Overreaction or not: is this too fast? #nba #timberwolves #basketball #sports #christmasnba",
+    "youtube_title": "Donte DiVincenzo Christmas Return: Overreaction or Not?",
+    "instagram": "Donte DiVincenzo is set to return on Christmas Day in one of the fastest Achilles recoveries in NBA history. Are the Timberwolves rushing him, or is this a green light? Let me know in the comments. #nba #timberwolves #basketball #espn",
+    "facebook": "Donte DiVincenzo is reportedly returning on Christmas from a torn Achilles, marking one of the fastest recoveries in NBA history. Would you let him play on Christmas, or is it too risky?"
    }
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "run": "morning",
-   "title": "Blue Jackets Fourth Straight Comeback Win",
-   "script": "Are we finally noticing what the Blue Jackets are doing right now?\nCharlie Coyle scored in overtime to beat the Montreal Canadiens 4-3.\nThat is their fourth straight comeback win.\nAnd it pushes their record to 18-17-1.\nEveryone is looking everywhere else.\nWhile this team just refuses to quit when they fall behind.\nThey are showing some serious grit on the ice.\nMy pick record is 2-0 right now.\nAnd I called this one too.\nGrade for this squad is an A-plus.\nBecause four straight comeback wins is no accident.\nAre the Blue Jackets actually a playoff team this year?",
+   "title": "New Italian Village Spot Coldbar",
+   "script": "Listen up Columbus.\nIf you are trying to find where to hang out in Italian Village this weekend.\nColdbar just opened their doors.\nNew spots in the neighborhood always bring a crowd.\nEspecially when everyone is looking for a place to watch the games.\nGo check them out.\nWhat is your go-to neighborhood spot in Cbus?",
    "cards": [
     {
      "type": "card",
-     "when": "Charlie Coyle scored in overtime",
-     "text": "4-3 OT",
-     "label": "FINAL"
+     "when": "Coldbar just opened their doors",
+     "text": "COLDBAR OPEN",
+     "label": "NEW SPOT"
     },
     {
      "type": "card",
-     "when": "pushes their record to 18-17-1",
-     "text": "18-17-1",
-     "label": "RECORD"
-    },
-    {
-     "type": "card",
-     "when": "Grade for this squad",
-     "text": "A+",
-     "label": "GRADE"
+     "when": "Italian Village",
+     "text": "ITALIAN VILLAGE",
+     "label": "COLUMBUS"
     }
    ],
-   "desk": "ohio_sports",
+   "desk": "ad_studio",
    "sources": [
-    "https://www.espn.com/nhl/game/_/gameId/401892987/canadiens-blue-jackets",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNQ3VSN09DaVM5ajlQM0tKRFg0RnRxUklQQlBuVndfdV9iQ3ExeEFHY0xmbnUzSjQyYXVRdjdZYVBQMEs1TGlMYVpGM1ZQY05kbW1kZllYU3EyUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM2djZlVENFBndF9obmZ2VHYtMTJfdjNWRTYxX1dUaGc1bjZWSFVBRklub3FTWTdpTWtaYktIRnRWVi1zVUZ5T2ZsY2dRcVNyN0hmaTBCTFo2d1J4UlpqQXpRU0E3TXBpVWQwbHZpcjFZQ3lfWUM1OFAzYzI1XzZQN1diY3poUk0?oc=5"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fQTNIbHNQUjBucnVUblM5aV9UcFNCQ0Z3YmxFU3dzZThIaEg1S21pNzR0bWg3aUY3MjFjZ2Jhd28yNUIxUzVxNGZweUJMT1VKdW51YmpKSGZNQlo3c1BOdVV2U3hjYlRLai1Hal9uNWxlYkxHWkZoQw?oc=5"
    ],
    "captions": {
-    "tiktok": "Are the Blue Jackets actually a playoff team this year? #BlueJackets #Columbus #NHL #Hockey #CBJ",
-    "youtube_title": "Blue Jackets Fourth Straight Comeback Win",
-    "instagram": "Are the Blue Jackets actually a playoff team this year? #BlueJackets #Columbus #NHL #Hockey #CBJ",
-    "facebook": "Are the Blue Jackets actually a playoff team this year?"
-   }
-  },
-  {
-   "date": "2026-12-23",
-   "run": "morning",
-   "title": "Are The Pistons Actually Contenders Now?",
-   "script": "Overreaction or not?\nBeating the Oklahoma City Thunder by ten points means the Pistons are a threat right now.\nThey went on the road and put up 127 points.\n127 to 117 was the final score.\nThat is not an accident.\nPeople are sleeping on what Detroit is building.\nIs this a real turning point for the franchise or just a random Tuesday night in December?\nDrop your take in the comments.",
-   "cards": [
-    {
-     "type": "card",
-     "when": "Beating the Oklahoma City Thunder",
-     "text": "127 - 117",
-     "label": "FINAL SCORE"
-    },
-    {
-     "type": "card",
-     "when": "put up 127 points",
-     "text": "PISTONS WIN",
-     "label": "ROAD VICTORY"
-    }
-   ],
-   "desk": "national_sports",
-   "sources": [
-    "https://www.espn.com/nba/game/_/gameId/401910170/pistons-thunder"
-   ],
-   "captions": {
-    "tiktok": "Pistons take down the Thunder 127-117. Is Detroit a real threat now? #pistons #thunder #nba #basketball #detroit",
-    "youtube_title": "Are The Pistons Actually Contenders Now?",
-    "instagram": "Pistons take down the Thunder 127-117. Is Detroit a real threat now? #pistons #thunder #nba #basketball #detroit",
-    "facebook": "Pistons take down the Thunder 127-117. Is Detroit a real threat now?"
+    "tiktok": "New spot alert in Italian Village. Have you checked out Coldbar yet? #columbusohio #italianvillage #columbusspots #cbusfood #columbuseats",
+    "youtube_title": "New Italian Village Spot Coldbar Open Now",
+    "instagram": "New spot alert in Italian Village. Have you checked out Coldbar yet? #columbusohio #italianvillage #columbusspots #cbusfood #columbuseats",
+    "facebook": "New spot alert in Italian Village. Have you checked out Coldbar yet?"
    }
   }
  ],
  "film_this": {
-  "date": "2026-12-23",
-  "run": "postgame",
-  "title": "Cavs Pull Away From Wizards 125-112",
-  "script": "That is how you close out business in Cleveland! The Wine and Gold put up a 125 to 112 victory over Washington, and yes, your boy called it. I had the Cavs winning 112 to 105, keeping our season pick streak rolling at a perfect three and zero.\n\nThe turning point was obvious: Cleveland created that critical second-half separation. Washington hung around through the early quarters, but Cleveland tightened the screws down the stretch, blew the game open, and refused to let go. That kind of poise is exactly what this roster needed.\n\nSitting at 14 and 17, this team is still digging out of an early hole, but nights like this prove they have the offensive firepower to climb right back into the mix. When this squad controls tempo and pushes the pace after halftime, they look like a dangerous unit capable of stringing together real momentum before the new year.\n\nCan this second-half surge spark a genuine playoff push, or are there still too many defensive holes to fix? Drop your thoughts below!",
+  "date": "2026-12-24",
+  "run": "morning",
+  "title": "Harden Paces Cavs Past Wizards",
+  "script": "Are the Cavs actually figuring this out or what?\nJames Harden just dropped twenty-six points and eleven rebounds.\nHe paced Cleveland to a one hundred twenty-five to one hundred twelve win over the Washington Wizards.\nThat puts our record at fourteen and seventeen.\nSecond-half separation is what finally put them away.\nKenny Atkinson got his guys playing.\nDonovan Mitchell and Jarrett Allen put in work too.\nWe needed this win badly.\nDo not let this fool you into thinking we are title contenders yet though.\nGive me your honest thoughts.\nIs this team back or is it fool's gold?",
   "cards": [
    {
-    "type": "vs",
-    "when": "125 to 112 victory over",
-    "text": "125, CAVS ; 112, WIZARDS",
-    "label": "Final Score"
-   },
-   {
-    "type": "count",
-    "when": "perfect three and zero",
-    "text": "3",
-    "label": "Dev Picks"
+    "type": "card",
+    "when": "twenty-six points and eleven rebounds",
+    "text": "26 PTS, 11 REB",
+    "label": "HARDEN"
    },
    {
     "type": "card",
-    "when": "Sitting at 14 and 17",
-    "text": "14-17 Record",
-    "label": "Standings"
+    "when": "one hundred twenty-five to one hundred twelve",
+    "text": "125 - 112",
+    "label": "FINAL SCORE"
+   },
+   {
+    "type": "card",
+    "when": "fourteen and seventeen",
+    "text": "14 - 17",
+    "label": "RECORD"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
    "https://www.espn.com/nba/game/_/gameId/401910174/cavaliers-wizards",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV1hfWk9Ha1BNbndta2FDWExWUVI2QndUQm1KNkhLSEJENS1SUmhkYTRacU9IbHJhNlFzWVFCckZOV1FNM2dXdV9lWHVYa1hCWU55SVUzZFktSnRjbWNmQWsySHpzelB2bklEcEM0U2pYQ1BSMU9LbXlCdl82ODZFQ3FhM0g4aklPeW1FX0pwM3k?oc=5",
-   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSzZ6SkY3MlZMMTR5VkwwaF8wX1ZSaXJzb0pZUEhRWVlpLVZLYUs1M0U3SzJjdDZELWlDRlVYNDhoNkFiODQ2ZlB5aTQ5dXlpTTV3Y3lua28zOWVuTzN1VGxjWDA3VVQ4YUxSTlhpZGhzZ2J4OFdzZzBsS2xPbmJHX3lzNXdWVEpfWGJTXzlFczg0eUlrVThZZkFwdVc2dGhaTUJVb3dEMDNGM0xlTDlfcldpRi1JUGc?oc=5",
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTG9fYVdScGM3MzJDUTU2RHktT21mWGNQOXB4SkNwTExZXzBPbFlqRVNmUGJnRUZQUEpoWER4UFduN19nWFk5MlRITFNQNFZQYVdtdFZWeDBLMWVVLVVxcVl6M1lFT2NiRHkzTkZyTTlHZ1JTaFRxSVpCY2h5RG96dXVtVnZGYVV5TFRhbTMyUFFZM1hoRVlTQk1Fb2xYVDA?oc=5"
+   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KZEVSRFJud2hvS2hlUGNydDZ0bGtKTHY4TG53aENPSUlVYWQyOVczVHhYT28tdDRzSkZJQmJMV3dMa2pBVEI0UXdBSlpXeHN1YmtXTnprbw?oc=5"
   ],
   "captions": {
-   "tiktok": "Dev moves to 3-0! Cavs handle Washington 125-112 behind second-half separation. #Cavs #LetEmKnow #Cleveland #NBA",
-   "youtube_title": "Cavs Pull Away From Wizards 125-112!",
-   "instagram": "Cavs create second-half separation to drop the Wizards 125-112! Dev stays perfect at 3-0 on picks. #Cavs #LetEmKnow #Cleveland #NBA",
-   "facebook": "The Cleveland Cavaliers pull away in the second half to beat the Washington Wizards 125-112, moving to 14-17 on the year. Dev stays undefeated on picks this season!"
+   "tiktok": "Cavs get the win over Washington behind Harden. Are we back? #Cavs #ClevelandCavaliers #JamesHarden #NBA #Basketball",
+   "youtube_title": "Cavs Take Down Wizards Behind Harden's Big Night",
+   "instagram": "Cavs get the win over Washington behind Harden. Are we back? #Cavs #ClevelandCavaliers #JamesHarden #NBA #Basketball",
+   "facebook": "Cavs get the win over Washington behind Harden. Are we back?"
   }
  },
  "hooks": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "outliers": [
    {
-    "title": "Well he tried #nba #nbacup #wemby #basketball #spurs",
-    "views": 222565,
-    "link": "https://www.youtube.com/shorts/nGhhN_1vQIw",
-    "published": "2026-12-12",
-    "channel": "B/R Cartoons",
-    "ratio": 42.4
-   },
-   {
     "title": "Mirko Cro Cop vs Fedor Emelianenko PRIDE FC | 2026 MOST WATCHED \ud83c\udfc6",
-    "views": 947676,
+    "views": 1368479,
     "link": "https://www.youtube.com/shorts/X7_jV4fXKaY",
     "published": "2026-12-20",
     "channel": "UFC FIGHT PASS",
-    "ratio": 29.2
+    "ratio": 67.4
    },
    {
-    "title": "Could the Maple Leafs look to move Matthews and Nylander?",
-    "views": 16726,
-    "link": "https://www.youtube.com/watch?v=_FxFzITWxIg",
-    "published": "2026-12-19",
-    "channel": "NHL Media",
-    "ratio": 26.2
-   },
-   {
-    "title": "Should the Cowboys re-sign George Pickens? \ud83e\udd14 Stephen A. brings up Dak Prescott's deal \ud83d\udc40 | First Take",
-    "views": 124002,
-    "link": "https://www.youtube.com/watch?v=lIJOfuc6vvQ",
-    "published": "2026-12-22",
-    "channel": "NFL on ESPN",
-    "ratio": 23.2
-   },
-   {
-    "title": "Backup QBs Star in Holiday Romances | Gridiron Heights | S11 E13",
-    "views": 111937,
-    "link": "https://www.youtube.com/watch?v=cOAqk9hYoac",
-    "published": "2026-12-15",
+    "title": "Well he tried #nba #nbacup #wemby #basketball #spurs",
+    "views": 222976,
+    "link": "https://www.youtube.com/shorts/nGhhN_1vQIw",
+    "published": "2026-12-12",
     "channel": "B/R Cartoons",
-    "ratio": 21.3
+    "ratio": 36.1
    },
    {
-    "title": "What's wrong with William Nylander and the Toronto Maple Leafs?",
-    "views": 13430,
-    "link": "https://www.youtube.com/watch?v=nGVuaG9ynW0",
-    "published": "2026-12-21",
-    "channel": "NHL Media",
-    "ratio": 21.1
+    "title": "Mirko Cro Cop vs Fedor Emelianenko | FULL FIGHT | PRIDE FC",
+    "views": 493784,
+    "link": "https://www.youtube.com/watch?v=ZiaDCLcgzgE",
+    "published": "2026-12-19",
+    "channel": "UFC FIGHT PASS",
+    "ratio": 24.3
    },
    {
     "title": "Kawhi Leonard wouldn\u2019t mesh with LeBron on the Lakers \u2013 Stephen A    First Take",
@@ -4096,44 +4379,68 @@
     "ratio": 19.5
    },
    {
-    "title": "Lions DC Kelvin Sheppard on Detroit's success and eyes on a Super Bowl title \ud83c\udfc6 | The Pat McAfee Show",
-    "views": 93585,
-    "link": "https://www.youtube.com/watch?v=Hm0xsZOpyHQ",
+    "title": "JJ McCarthy Finds the Spirit of New York | Gridiron Heights | S11 E14",
+    "views": 113473,
+    "link": "https://www.youtube.com/watch?v=wfdhYTtXDcM",
     "published": "2026-12-22",
-    "channel": "NFL on ESPN",
-    "ratio": 17.5
+    "channel": "B/R Cartoons",
+    "ratio": 18.4
+   },
+   {
+    "title": "Backup QBs Star in Holiday Romances | Gridiron Heights | S11 E13",
+    "views": 113885,
+    "link": "https://www.youtube.com/watch?v=cOAqk9hYoac",
+    "published": "2026-12-15",
+    "channel": "B/R Cartoons",
+    "ratio": 18.4
    },
    {
     "title": "Jay Cinco is NASTY \ud83e\udd2f",
-    "views": 1003002,
+    "views": 1003035,
     "link": "https://www.youtube.com/shorts/rKyIee1JzNI",
     "published": "2026-09-11",
     "channel": "Creator League",
     "ratio": 15.3
    },
    {
-    "title": "JJ McCarthy Finds the Spirit of New York | Gridiron Heights | S11 E14",
-    "views": 70959,
-    "link": "https://www.youtube.com/watch?v=wfdhYTtXDcM",
-    "published": "2026-12-22",
-    "channel": "B/R Cartoons",
-    "ratio": 13.5
-   },
-   {
-    "title": "MAVERICKS at WARRIORS | FULL GAME HIGHLIGHTS | December 22, 2026",
-    "views": 392452,
-    "link": "https://www.youtube.com/watch?v=73exliMSYmA",
-    "published": "2026-12-23",
-    "channel": "NBA",
-    "ratio": 13.2
-   },
-   {
-    "title": "Mirko Cro Cop vs Fedor Emelianenko | FULL FIGHT | PRIDE FC",
-    "views": 417652,
-    "link": "https://www.youtube.com/watch?v=ZiaDCLcgzgE",
+    "title": "Could the Maple Leafs look to move Matthews and Nylander?",
+    "views": 17025,
+    "link": "https://www.youtube.com/watch?v=_FxFzITWxIg",
     "published": "2026-12-19",
-    "channel": "UFC FIGHT PASS",
-    "ratio": 12.8
+    "channel": "NHL Media",
+    "ratio": 12.6
+   },
+   {
+    "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
+    "views": 469969,
+    "link": "https://www.youtube.com/watch?v=KI8TazY9YVw",
+    "published": "2026-12-01",
+    "channel": "MLB",
+    "ratio": 12.0
+   },
+   {
+    "title": "NUGGETS at LAKERS | FULL GAME HIGHLIGHTS | December 23, 2026",
+    "views": 357045,
+    "link": "https://www.youtube.com/watch?v=VMRihtoiFz8",
+    "published": "2026-12-24",
+    "channel": "NBA",
+    "ratio": 11.6
+   },
+   {
+    "title": "Japanese superstar Teruaki Sato signs with the Cubs! (World Baseball Classic highlights) | \u4f50\u85e4\u8f1d\u660e\u30cf\u30a4\u30e9\u30a4\u30c8",
+    "views": 434068,
+    "link": "https://www.youtube.com/watch?v=3U9EM7ewB88",
+    "published": "2026-11-28",
+    "channel": "MLB",
+    "ratio": 11.1
+   },
+   {
+    "title": "Is the Packers\u2019 season on the line in Christmas matchup vs. Bears? \ud83d\udc40 Week 16 preview | NFL Live",
+    "views": 44996,
+    "link": "https://www.youtube.com/watch?v=bm8zJGc--Bw",
+    "published": "2026-12-23",
+    "channel": "NFL on ESPN",
+    "ratio": 10.8
    }
   ],
   "channels_checked": 11
@@ -4387,17 +4694,17 @@
   }
  ],
  "doitall_desk": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "alerts": [
-   "Today: strong wind (Light Rain)",
-   "Tonight: strong wind (Light Rain)",
-   "Thursday: Mostly Cloudy then Chance Light Snow"
+   "Today: Mostly Cloudy then Slight Chance Snow Showers",
+   "Tonight: Slight Chance Snow Showers then Mostly Cloudy",
+   "Christmas Day: Slight Chance Light Snow then Partly Sunny"
   ],
-  "forecast": "Today: Light Rain, 62\u00b0F; Tonight: Light Rain, 33\u00b0F; Thursday: Mostly Cloudy then Chance Light Snow, 37\u00b0F; Thursday Night: Slight Chance Light Snow then Mostly Cloudy, 26\u00b0F; Christmas Day: Mostly Sunny, 34\u00b0F; Friday Night: Partly Cloudy, 31\u00b0F",
+  "forecast": "Today: Mostly Cloudy then Slight Chance Snow Showers, 34\u00b0F; Tonight: Slight Chance Snow Showers then Mostly Cloudy, 25\u00b0F; Christmas Day: Slight Chance Light Snow then Partly Sunny, 34\u00b0F; Friday Night: Mostly Clear, 30\u00b0F; Saturday: Partly Sunny, 46\u00b0F; Saturday Night: Mostly Cloudy then Chance Rain And Snow, 34\u00b0F",
   "push": [
    {
     "job": "Snow removal",
-    "why": "Today: strong wind (Light Rain) / Tonight: strong wind (Light Rain) / Thursday: Mostly Cloudy then Chance Light Snow",
+    "why": "Today: Mostly Cloudy then Slight Chance Snow Showers / Tonight: Slight Chance Snow Showers then Mostly Cloudy / Christmas Day: Slight Chance Light Snow then Partly Sunny",
     "when": "post your offer tonight, before it hits"
    },
    {
@@ -4524,8 +4831,8 @@
   ]
  },
  "inspections": {
-  "date": "2026-12-23",
-  "run": "afternoon",
+  "date": "2026-12-24",
+  "run": "morning",
   "findings": []
  },
  "media": {
@@ -4537,7 +4844,7 @@
    "name": "Piano",
    "who": "daughter",
    "start": "2026-12-25",
-   "day": -1,
+   "day": 0,
    "next": 1,
    "next_date": "2026-12-25",
    "video": "Piano Day 1: show how far she's come since day 1"
@@ -4546,7 +4853,7 @@
    "name": "Dirt bikes",
    "who": "both",
    "start": "2026-12-25",
-   "day": -1,
+   "day": 0,
    "next": 1,
    "next_date": "2026-12-25",
    "video": "Dirt Bike Day 1: first ride vs now"
@@ -5088,6 +5395,36 @@
  ],
  "pitch_book": [
   {
+   "business": "Coldbar",
+   "city": "Italian Village",
+   "type": "bar / restaurant",
+   "why": "They just opened in Italian Village and need local attention right before the weekend sports slate.",
+   "product": "shoutout",
+   "offer": "Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial.",
+   "message": "Hey! Saw Coldbar just opened up in Italian Village. Huge fan of spots popping up right around game day. I run @devgot2muchsauce covering Ohio sports with 24K local followers. Would love to shout you guys out. Here is my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ \u2014 no pressure at all!",
+   "followup": "Hey! Just circling back on this. Would love to get Coldbar some love on my page this week. Let me know if you want to chat!",
+   "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fQTNIbHNQUjBucnVUblM5aV9UcFNCQ0Z3YmxFU3dzZThIaEg1S21pNzR0bWg3aUY3MjFjZ2Jhd28yNUIxUzVxNGZweUJMT1VKdW51YmpKSGZNQlo3c1BOdVV2U3hjYlRLai1Hal9uNWxlYkxHWkZoQw?oc=5",
+   "date": "2026-12-24",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Coldbar+Italian+Village+Ohio",
+   "insta": "https://www.google.com/search?q=Coldbar+Italian+Village+Ohio+instagram",
+   "ad_url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-sample-ad-new-italian-village-spot-coldbar.mp4"
+  },
+  {
+   "business": "Harvest Pizzeria",
+   "city": "New Albany",
+   "type": "pizzeria",
+   "why": "They are targeting an early 2027 opening in New Albany and need a clean mobile website to capture early search traffic.",
+   "product": "website",
+   "offer": "A clean, mobile-friendly website for a new business (home, menu or services, hours, map, contact, photos): $300 to build, they pay about $12 a year for their own domain name. Optional $25 a month for updates. Best for new businesses with no website or only a Facebook page. Example to show them: https://dgarrett0218.github.io/ai-town/sites/demo/",
+   "message": "Hey Harvest Pizzeria team! Saw you are targeting an early opening for the new New Albany location. I build clean, fast mobile websites for local spots so customers can find your menu and hours instantly. Here is an example of my work: https://dgarrett0218.github.io/ai-town/sites/demo/ and my media kit: https://dgarrett0218.github.io/ai-town/mediakit/. Let's chat!",
+   "followup": "Hey! Just following up about getting a slick mobile site set up for the new New Albany Harvest Pizzeria location. Let me know if you want to see a quick demo.",
+   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkcyYzdTN1U2TVhSQllHUWtMcUNpT3ZWQUdQaGxzdFFzc0dCV3N2d2pzaUFsQVZiZWlueVBSVS1ORUZaVTdoV2ZncDI4NFBfUVRvUFdVcHFEYzJIMEQzU3NRU1NmRHBrSVRKZWY4a21zN0Vnbk9xUEQ1N21FMWNSNWFYM0hVazNRWFM5cG1ab0JtNE8tQ1RKb0k0dDN1MDljTUV2M2RrSEpUOFVtOVNJYQ?oc=5",
+   "date": "2026-12-24",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Harvest+Pizzeria+New+Albany+Ohio",
+   "insta": "https://www.google.com/search?q=Harvest+Pizzeria+New+Albany+Ohio+instagram",
+   "ad_url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-sample-ad-harvest-pizzeria-new-albany-coming-soon.mp4"
+  },
+  {
    "business": "Mezcla cocktail bar",
    "city": "Italian Village",
    "type": "Cocktail Bar",
@@ -5271,8 +5608,88 @@
   ],
   "checked": "2026-12-23",
   "sources": [],
-  "verdict": "Wait on all purchases until the town earns its first dollars, and start by testing merch designs and local pitches using free methods.",
+  "verdict": null,
   "locked": false,
   "tracker": false
- }
+ },
+ "ideas_new": [
+  {
+   "name": "Claude AI Short-Form Fiction Series",
+   "how": "Write episodic micro-drama scripts using Claude AI, turn them into dramatic short videos using free AI voiceover and image tools, and publish them as serialized vertical reels. Revenue comes from creator reward programs on short-form platforms or paid serial hubs where viewers binge episodic stories.",
+   "proof": "Joshua Mayo tutorial on creating AI short drama videos is trending at 6.1x normal views (Y7).",
+   "cost_to_start": "$0",
+   "town_can_do": "Draft multi-part episodic storylines, cliffhangers, visual image prompts, and narration pacing.",
+   "risk": "Requires reaching monetization watch-time thresholds on video platforms before direct payouts begin.",
+   "money_in": "30 to 60 days once platform creator fund watch metrics are reached",
+   "effort": "medium",
+   "steps": [
+    "Use Claude to write a suspenseful 3-episode vertical drama script with strong cliffhangers.",
+    "Generate character images and voice narration using free AI generators, then edit into 60-second vertical clips.",
+    "Post episodes 1 through 3 to video platforms with serialized playlist tags to begin building viewer watch-time."
+   ],
+   "first_step": "Use Claude to write a suspenseful 3-episode vertical drama script with strong cliffhangers.",
+   "scores": {
+    "easy": 4,
+    "speed": 2,
+    "buyers": 3,
+    "competition": 3,
+    "long_term": 4
+   },
+   "score": 16,
+   "source": "https://www.youtube.com/watch?v=FX1ER3RJEaU",
+   "date": "2026-12-24"
+  },
+  {
+   "name": "Niche Digital Guide and Checklist Storefront",
+   "how": "Package practical, high-utility digital resources like organization checklists, budgeting guides, or prompt cheat-sheets created with Claude. Sell them as instant downloads via zero-cost digital product hosting platforms where customers pay directly at checkout.",
+   "proof": "Yahoo Finance published a breakdown on digital product profitability tracking the timeline to reach $1,000 (N12), paired with the launch of Ecomzy for selling digital goods (N9).",
+   "cost_to_start": "$0",
+   "town_can_do": "Research high-demand practical templates and write out the full guide text and checklists.",
+   "risk": "Digital store platforms provide the checkout system but no built-in traffic; sales depend entirely on external links.",
+   "money_in": "1 to 7 days after sharing the link with an existing audience or active community",
+   "effort": "low",
+   "steps": [
+    "Pick a practical routine or organizational challenge and have Claude draft a complete step-by-step checklist or template.",
+    "Format the text into a clean PDF using a free online document designer.",
+    "List the download on a free digital store platform like Ecomzy and place the link in social profiles and bio links."
+   ],
+   "first_step": "Pick a practical routine or organizational challenge and have Claude draft a complete step-by-step checklist or template.",
+   "scores": {
+    "easy": 5,
+    "speed": 4,
+    "buyers": 4,
+    "competition": 2,
+    "long_term": 4
+   },
+   "score": 19,
+   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX0VhUzJxVHU3TzUzQjdtNGRMWU5LNGhnMnR1akZkYlNqMkxvS3ZCalJ2STFiT2xoRFZQc3QyVEU0TTlrcXU5bkdaYWxOZzdwTS1PejE3NDFUTTlPelZBMkZHNnljS3VHMVhZdkJDZmh5TFFmZ21yaVUxSm02THlXZDRQZ0ozNkNVU0UyWFVSaEppSmt4VGV1NUlVZmhHaE9pbGVTMGRFcVljSlU?oc=5",
+   "date": "2026-12-24"
+  },
+  {
+   "name": "AI Virtual Room Redesign Mockups",
+   "how": "Offer homeowners and renters visual concept redesigns of their living rooms, bedrooms, or patios. Clients send a photo of their current space, AI generates redesigned visual styles (such as modern or rustic), and Dev delivers a visual mockup package for a flat fee.",
+   "proof": "Julian Goldie Agency's demonstration of AI home redesign tools is pulling 4.6x standard channel views (Y10).",
+   "cost_to_start": "$0",
+   "town_can_do": "Create prompt recipes for specific interior decor styles and write customer intake templates.",
+   "risk": "AI renders can create impossible architectural layouts, so deliverables must be framed strictly as aesthetic inspiration.",
+   "money_in": "3 to 7 days upon landing the first client request",
+   "effort": "medium",
+   "steps": [
+    "Generate 3 sample room before-and-after redesign images using free AI tools to build a one-page digital portfolio.",
+    "Post an offer in local neighborhood classifieds or homeowner forums offering visual room redesign boards for $20.",
+    "Receive the client's photo, run it through the AI tool to create three style options, and deliver the final images with a digital payment link."
+   ],
+   "first_step": "Generate 3 sample room before-and-after redesign images using free AI tools to build a one-page digital portfolio.",
+   "scores": {
+    "easy": 3,
+    "speed": 4,
+    "buyers": 3,
+    "competition": 4,
+    "long_term": 3
+   },
+   "score": 17,
+   "source": "https://www.youtube.com/watch?v=ZHzEbuIFajc",
+   "date": "2026-12-24"
+  }
+ ]
 }
