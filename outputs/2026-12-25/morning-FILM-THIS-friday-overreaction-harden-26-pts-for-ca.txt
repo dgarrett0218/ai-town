@@ -1,0 +1,26 @@
+FILM THIS YOURSELF (60-75 seconds, talk to the camera)
+FRIDAY OVERREACTION: Harden 26 Pts For Cavs
+
+Are we finally seeing what this Cavs team is supposed to look like?
+James Harden dropped 26 points and 11 rebounds.
+He paced the Cavs to a 125-112 win over the Wizards.
+My picks record is 3-0 this season.
+And I called it.
+Is this 14-17 team actually turning the corner?
+Or was it just Washington?
+Drop your take in the comments.
+
+Facts come from these stories (check one before you post):
+- https://www.espn.com/nba/game/_/gameId/401910196/wizards-cavaliers
+- https://news.google.com/rss/articles/CBMirgFBVV95cUxQbUdCU1M2SXhWUnNPQXhYSEllMnhrbnFUYTVCZm9rbTUtN19SNGRpQUFKYkxIclFnLU54Ym5WQmpsRTBEcllrTkxOd3pRM2FvcUJ5N0p5elZyY09ObmNXSjNweWZiNWpNX2djeFdpYVFVWW5YN2lwa2hCV09UZXhrakUzZVpCalhFY1l1c3dEdHktcmQ2RlVvbEdZeE9hVVEzLWdJYnVUd0dFMURiNXc?oc=5
+
+Captions for every platform (post the same video everywhere):
+  TIKTOK: James Harden carried the Cavs with 26 and 11. Is this squad turning the corner? #cavaliers #clevelandcavaliers #jamesharden #nbabasketball #ohiosports
+  YOUTUBE TITLE: FRIDAY OVERREACTION: Harden 26 Pts For Cavs
+  INSTAGRAM: James Harden carried the Cavs past the Wizards with 26 and 11. Is this squad turning the corner? #cavaliers #clevelandcavaliers #jamesharden #nbabasketball #ohiosports
+  FACEBOOK: James Harden carried the Cavs past the Wizards with 26 and 11. Is this squad turning the corner?
+
+--- For the AI Editor: save this file next to your clip with the same name (or as script.txt) ---
+COUNT: James Harden dropped 26 points | 26 | POINTS
+VS: pased the Cavs to a 125-112 win | 125, CAVS ; 112, WIZARDS | FINAL
+CARD: My picks record is 3-0 | 3-0 | RECORD
