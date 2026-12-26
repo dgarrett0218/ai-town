@@ -30,7 +30,10 @@
    "Dijon Lee Jr Transfer Portal",
    "Packers Bears Christmas Game",
    "AFC Playoff Picture",
-   "Bo Nix and Jaylen Waddle"
+   "Bo Nix and Jaylen Waddle",
+   "Bengals at Colts",
+   "Blue Jackets at Capitals",
+   "Ford SUV Gas Leak"
   ],
   "ideas": [
    {
@@ -173,7 +176,12 @@
    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnZiSzNYQkU3Y1pqbVY1RHdhUF8wTUhxclNDbFJfeEJZUWl4UFBfNV9qSXY0bl9VMXlCTWdqd09QMnp6a2dsVVZHeGk0RExWTlRUNzZoYm9SRE94eHlDQl9YVlk2UjJQNE5LRTNsUjAwRWMyX0pSaWxtbFN3Rkd0ZXdSOU9CRDJmOXBPOUNBSE9od3UzZnNJd0doMmE5MHlUQmRXaElFOVExZVlTUEcycUQzRHNxZw?oc=5",
    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQXdHNHExLWJLTkIyYlNvN0x3eXdlY2NGeHpJdXZoa3pOLU1TZ1MzMm1JZndUVVJWVWVma0hQZExIMlB6c3lVeGhJeWRxcGNya0hHR1RybGw2UFlMbjJHdWQ0Y1FXYndfS0I3c0FMcFFoY0lTcjJ6SFNZNC0wQTJuWDV1TEdTblZBS0RfaEg0QXdKQQ?oc=5",
    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWHRvd1JzSnlja19LR1NwVWM0aVRTdjUwMTN2TU9PN1hJTjRSZTlnejRlNC1UWVphQUlkUzFqSXoyc2dTYzl3am1wWkxZSXpVN3JULUtncXpveDN5NUNLMnNOM2VteGFiaWtBemJDMGdlaGdEajR2RUl3SmhpWFluNVU0eXJJMmMybm5KTXg5SS10OUVRbXVLUzZ0a01nU0JxV2huRHFHM016dU9NWjlYbVZoOER4cTB1U19V?oc=5",
-   "https://www.espn.com/nba/game/_/gameId/401909097/spurs-knicks"
+   "https://www.espn.com/nba/game/_/gameId/401909097/spurs-knicks",
+   "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVC0xaG8wVGp6WXIwWFJxcEdyNnpuc2hFYkFGRDI3R1BRcGVXejJfYTlsenBLSWZZamVxTThxLXJ0bE1lVE1HZVJzSlhheVZjUmZDMkpLMU5raHlVTHhjdzJjZkttbERzZVlPVHZJQS1vVW90emNsWXRfZ3MyMlRQenRPd2Z3ZXNVOW95ZWpUU3RkZExlbWh1cHFwVXRqRlFXMHdSNzBnMTdGOUNXMWZocWVqSUhuM09tTU81NlA1RQ?oc=5",
+   "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XVklEVHByb2RNb3plbElYa0hXYzlaQmhxTGh5bTFsbjBTVmpCWFpDRl9FZ04ydmJoUU9BTUVwemtjT1Zjd2c1RG9oazFMTmxPeWRPUjBUYTNEZUI0M2phSjU0Tmw0RXRZdGtlaHJvNEZJNUtPQXNmMm4zeWZxUQ?oc=5",
+   "https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM3pJZDVkd2JjVzhaUlFBQ0NMOW0zRXp5YnpuMEtPWVhrbjdOdUlraGpKVTlLUndIZ2xpbVp4bUVDeXNfRE5WVFVvV3o2VDNmajIzZ3A2MmxmZTBfX1hhR3VwRnU2SEJlVEp4RTN2TXZ2YllJSVlGNlFGcjVwNGdBNTJROTNQTmxaN1FQQ0tR?oc=5"
   ],
   "manager_last": {
    "results_count": 0,
@@ -211,11 +219,11 @@
    "Are The Eagles Done After Scoring 13 Against Houston?",
    "Huge AFC North Injury News Changes Everything",
    "Why 4-10 Is Cincinnati's Most Dangerous Game",
-   "Wemby Just Did Something Nobody Else Did on Christmas"
+   "Wemby Just Did Something Nobody Else Did on Christmas",
+   "Bengals Trap Game Warning",
+   "Cavaliers Trade Reality Check"
   ],
   "recent_formats": [
-   "nobody_talking",
-   "overreaction",
    "report_card",
    "rapid_three",
    "by_the_numbers",
@@ -243,7 +251,9 @@
    "overreaction",
    "rapid_three",
    "by_the_numbers",
-   "hot_take"
+   "hot_take",
+   "report_card",
+   "nobody_talking"
   ],
   "pitched": [
    "The State House Restaurant",
@@ -255,7 +265,9 @@
    "Coldbar",
    "Harvest Pizzeria",
    "HangOverEasy",
-   "The State House Restaurant"
+   "The State House Restaurant",
+   "Alokate Sports Bar",
+   "Espresso Air"
   ],
   "problems": [
    "Home gym builders struggle to choose safe, durable heavy machines without wastin",
@@ -293,18 +305,14 @@
   "top_model_off_until": "2026-12-27",
   "follower_history": [],
   "doitall_desk": {
-   "date": "2026-12-25",
-   "alerts": [
-    "Christmas Day: Chance Snow Showers then Partly Sunny",
-    "Saturday Night: Mostly Cloudy then Chance Rain And Snow",
-    "Sunday: Rain And Snow"
-   ],
-   "forecast": "Christmas Day: Chance Snow Showers then Partly Sunny, 34\u00b0F; Tonight: Mostly Clear, 30\u00b0F; Saturday: Mostly Cloudy, 45\u00b0F; Saturday Night: Mostly Cloudy then Chance Rain And Snow, 33\u00b0F; Sunday: Rain And Snow, 39\u00b0F; Sunday Night: Rain And Snow Likely then Partly Cloudy, 29\u00b0F",
+   "date": "2026-12-26",
+   "alerts": [],
+   "forecast": "Today: Partly Sunny, 47\u00b0F; Tonight: Mostly Cloudy, 32\u00b0F; Sunday: Mostly Cloudy then Chance Light Rain, 42\u00b0F; Sunday Night: Chance Light Rain, 33\u00b0F; Monday: Partly Sunny, 41\u00b0F; Monday Night: Mostly Cloudy, 28\u00b0F",
    "push": [
     {
      "job": "Snow removal",
-     "why": "Christmas Day: Chance Snow Showers then Partly Sunny / Saturday Night: Mostly Cloudy then Chance Rain And Snow / Sunday: Rain And Snow",
-     "when": "post your offer tonight, before it hits"
+     "why": "in season right now",
+     "when": "this week"
     },
     {
      "job": "Christmas lights",
@@ -539,6 +547,46 @@
     "date": "2026-12-24",
     "task": "Draft a 30-second problem-solution affiliate script for the Desktop Cable Management Box.",
     "done": false
+   },
+   {
+    "date": "2026-12-25",
+    "task": "Send custom DM pitches to Mezcla and WestHouse offering the $40 first-time testimonial shoutout.",
+    "done": false
+   },
+   {
+    "date": "2026-12-25",
+    "task": "Record and publish a direct-to-camera short on the Blue Jackets 4-3 comeback win without game footage.",
+    "done": false
+   },
+   {
+    "date": "2026-12-25",
+    "task": "Contact Simply South with the $40 introductory price for a shoutout on the 24K follower page.",
+    "done": false
+   },
+   {
+    "date": "2026-12-25",
+    "task": "Review current video analytics and draft tomorrow's hook scripts based on top performing topics.",
+    "done": false
+   },
+   {
+    "date": "2026-12-25",
+    "task": "Record and publish direct-to-camera short on the Blue Jackets hitting .500 using the Ohio Sports script.",
+    "done": false
+   },
+   {
+    "date": "2026-12-25",
+    "task": "Record and post the magnetic heated cushion pitch for TikTok and YouTube Shorts.",
+    "done": false
+   },
+   {
+    "date": "2026-12-25",
+    "task": "Package Pocket Passer for CrazyGames and Poki SDK submission to secure web portal distribution.",
+    "done": false
+   },
+   {
+    "date": "2026-12-25",
+    "task": "Draft a 30-second problem-solution affiliate script for the Desktop Cable Management Box.",
+    "done": false
    }
   ],
   "film_log": [
@@ -625,6 +673,14 @@
    {
     "date": "2026-12-25",
     "title": "Wemby Just Did Something Nobody Else Did on Christmas"
+   },
+   {
+    "date": "2026-12-26",
+    "title": "Bengals Trap Game Warning"
+   },
+   {
+    "date": "2026-12-26",
+    "title": "Alokate Sports Bar Columbus Game Night"
    }
   ],
   "portal_lists": {
@@ -1792,135 +1848,57 @@
   ]
  },
  "totals": {
-  "videos": 51,
+  "videos": 55,
   "ideas": 11,
-  "trends": 30,
-  "runs": 13,
-  "ai_calls": 103,
-  "tokens": 297947
+  "trends": 33,
+  "runs": 14,
+  "ai_calls": 113,
+  "tokens": 310115
  },
  "last_run": {
-  "at": "2026-12-25T21:41:36+00:00",
-  "run": "afternoon",
+  "at": "2026-12-26T12:49:28+00:00",
+  "run": "morning",
   "requests": 10,
   "allowance": 10,
-  "used_today": 19,
-  "tokens": 30836,
+  "used_today": 10,
+  "tokens": 12168,
   "practice": false,
   "status": {
-   "trend_scout": "worked",
    "ohio_sports": "worked",
-   "national_sports": "worked",
-   "game_studio": "worked",
-   "problem_hunter": "worked",
-   "shirt_studio": "worked",
-   "dropship_lab": "worked"
+   "game_day": "worked",
+   "kids_studio": "resting",
+   "family_channel": "worked",
+   "national_sports": "resting",
+   "manager": "resting",
+   "ad_studio": "worked",
+   "trend_scout": "worked",
+   "idea_lab": "resting",
+   "doitall": "worked",
+   "bank": "worked"
   }
  },
  "briefing": {
-  "headline": "Zero revenue so far; need to push affiliate links and dropshipping immediately to generate cash.",
+  "headline": "4 new videos this morning.",
+  "do_today": [],
   "picks": [
    {
-    "district": "Dropship Lab",
-    "pitch": "Sell Magnetic Heated Stadium Seat Cushion at $49.99",
-    "why": "High margin and appeals directly to cold Ohio sports fans watching outdoor games.",
-    "money": "$140",
-    "minutes": 15,
-    "days_to_cash": 7,
-    "confidence": 8
-   },
-   {
-    "district": "Problem Hunter",
-    "pitch": "Ornot Alpha Gloves affiliate recommendation",
-    "why": "Solves a real winter problem with a direct affiliate link and zero inventory cost.",
-    "money": "$50",
-    "minutes": 10,
-    "days_to_cash": 14,
-    "confidence": 7
-   },
-   {
-    "district": "National Sports Desk",
-    "pitch": "Wemby Just Did Something Nobody Else Did on Christmas",
-    "why": "Capitalizes on viral sports holiday performance with broad national search appeal.",
-    "money": "$30",
-    "minutes": 20,
-    "days_to_cash": 30,
-    "confidence": 6
-   }
-  ],
-  "grades": [
-   {
     "district": "Ohio Sports Arena",
-    "grade": "C",
-    "fix": "Finish the second draft and record the audio script for the Cincinnati game."
+    "pitch": "Bengals Trap Game Warning",
+    "why": "Top find from this district (picked without AI to save budget)."
    },
    {
-    "district": "National Sports Desk",
-    "grade": "A",
-    "fix": ""
-   },
-   {
-    "district": "Problem Hunter",
-    "grade": "A",
-    "fix": ""
-   },
-   {
-    "district": "Merch Studio",
-    "grade": "F",
-    "fix": "Post at least one mockup or drop the dead designs to save time."
+    "district": "Ad Studio",
+    "pitch": "Alokate Sports Bar: Game-night LIVE sponsor: 'tonight's LIVE is brought to you by...' with 3 mentions during an Ohio game-night LIVE. $100 a game.",
+    "why": "Top find from this district (picked without AI to save budget)."
    },
    {
     "district": "Trend Scout",
-    "grade": "A",
-    "fix": ""
-   },
-   {
-    "district": "Dropship Lab",
-    "grade": "A",
-    "fix": ""
-   },
-   {
-    "district": "Game Studio",
-    "grade": "C",
-    "fix": "Finalize the HTML5 build zip file for CrazyGames and Poki submission."
+    "pitch": "Bengals at Colts",
+    "why": "Top find from this district (picked without AI to save budget)."
    }
   ],
-  "orders": [
-   {
-    "task": "Record and publish direct-to-camera short on the Blue Jackets hitting .500 using the Ohio Sports script.",
-    "minutes": 30,
-    "why": "Drives immediate organic video views and affiliate click-throughs."
-   },
-   {
-    "task": "Record and post the magnetic heated cushion pitch for TikTok and YouTube Shorts.",
-    "minutes": 30,
-    "why": "Directly promotes our highest-margin physical product for quick sales."
-   },
-   {
-    "task": "Package Pocket Passer for CrazyGames and Poki SDK submission to secure web portal distribution.",
-    "minutes": 40,
-    "why": "Unlocks passive ad revenue from HTML5 casual game portals."
-   },
-   {
-    "task": "Draft a 30-second problem-solution affiliate script for the Desktop Cable Management Box.",
-    "minutes": 20,
-    "why": "Sets up low-effort recurring affiliate commissions for work-from-home parents."
-   }
-  ],
-  "do_today": [
-   "Record and publish direct-to-camera short on the Blue Jackets hitting .500 using the Ohio Sports script.",
-   "Record and post the magnetic heated cushion pitch for TikTok and YouTube Shorts.",
-   "Package Pocket Passer for CrazyGames and Poki SDK submission to secure web portal distribution.",
-   "Draft a 30-second problem-solution affiliate script for the Desktop Cable Management Box."
-  ],
-  "minutes": 120,
-  "next_level": "Automate affiliate link generation directly inside the video production workflow to cut preparation time in half.",
-  "note": "We are tightening focus exclusively on high-margin physical items and fast-turnaround video shorts until cash hits the bank.",
-  "week_review": {
-   "worked": "Trend scout and problem hunter generated solid content ideas.",
-   "cut": "Merch studio dropped items with zero promotional posts.",
-   "double_down": "High-margin dropshipping and quick affiliate recommendations."
-  }
+  "next_level": "",
+  "note": "The Mayor rested to save AI budget; this briefing was written without AI."
  },
  "ideas": [
   {
@@ -2056,6 +2034,36 @@
  ],
  "trends": [
   {
+   "name": "Bengals at Colts",
+   "kind": "ohio_fans",
+   "why_hot": "The Cincinnati Bengals play the Indianapolis Colts today at 04:30 PM ET.",
+   "angle": "Time to see if the Bengals can take care of business against a 4-10 Colts team this afternoon.",
+   "format": "hot take",
+   "post_by": "today before 4:30 PM ET",
+   "source": "",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "Blue Jackets at Capitals",
+   "kind": "ohio_fans",
+   "why_hot": "The Columbus Blue Jackets play the Washington Capitals tonight at 08:00 PM ET.",
+   "angle": "Blue Jackets hit the road to take on Washington tonight, let's grab two points in the capital.",
+   "format": "reaction",
+   "post_by": "today before 8:00 PM ET",
+   "source": "",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "Ford SUV Gas Leak",
+   "kind": "search",
+   "why_hot": "Ford warns a gas leak tied to 2 deaths on Bronco and Escape SUVs can also occur while moving.",
+   "angle": "Crazy news for anyone driving a Bronco or Escape, definitely worth checking if you've got one in the driveway.",
+   "format": "overreaction or not",
+   "post_by": "tonight",
+   "source": "https://www.reuters.com/legal/litigation/ford-warns-gas-leak-tied-2-deaths-bronco-escape-suvs-can-also-occur-while-moving-2026-12-24/",
+   "date": "2026-12-26"
+  },
+  {
    "name": "Packers Bears Christmas Game",
    "kind": "search",
    "why_hot": "The Packers play the Bears in a Christmas game where Micah Parsons arrived in a Grinch costume, and the Bears are starting rookie Logan Jones at center.",
@@ -2104,39 +2112,120 @@
    "post_by": "tonight",
    "source": "",
    "date": "2026-12-24"
-  },
-  {
-   "name": "Dijon Lee Jr Transfer Portal",
-   "kind": "search",
-   "why_hot": "Dijon Lee Jr is pulling 1000+ searches after news that the Alabama CB plans to enter the transfer portal.",
-   "angle": "Another big name hitting the transfer portal in college football, and you know everyone's going to be watching where he lands. Let's see if anyone from Ohio makes a push for him.",
-   "format": "reaction",
-   "post_by": "tonight",
-   "source": "https://www.al.com/alabamafootball/2026/12/alabama-cb-dijon-lee-plans-to-enter-transfer-portal.html",
-   "date": "2026-12-24"
-  },
-  {
-   "name": "Cavs Win Over Wizards",
-   "kind": "search",
-   "why_hot": "The Cleveland Cavaliers beat the Washington Wizards 125-112, bringing their record to 14-17.",
-   "angle": "At 14-17 after handling the Wizards, I'm just trying to figure out if this is the start of a real climb back. Let's see some consistency before I get too hyped.",
-   "format": "overreaction or not",
-   "post_by": "tonight",
-   "source": "https://www.basketballnetwork.net/latest-news/kendrick-perkins-reveals-lamelo-ball-covered-funeral-expenses-for-fallen-police-chief",
-   "date": "2026-12-24"
-  },
-  {
-   "name": "Christmas Eve Weather Travel",
-   "kind": "search",
-   "why_hot": "Christmas Eve travelers can expect heavy rain and snow across the eastern US with over 500,000 searches.",
-   "angle": "Dealing with three kids on Christmas Eve is already chaos, now we got heavy rain and snow across the eastern US. Good luck to everyone trying to drive anywhere today.",
-   "format": "reaction",
-   "post_by": "tonight",
-   "source": "https://apnews.com/article/holiday-travel-storms-christmas-eve-b48c71ef0edba911f00fdfa9872fbc1f",
-   "date": "2026-12-24"
   }
  ],
  "videos": [
+  {
+   "title": "Bengals Trap Game Warning",
+   "district": "ohio_sports",
+   "format": "report_card",
+   "team": "bengals",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-16/2026-12-26-morning-bengals-trap-game-warning.mp4",
+   "seconds": 26.6,
+   "caption": "Is today's matchup against Indianapolis a trap game for the Bengals? Let me know your score predictions below.",
+   "hashtags": [
+    "bengals",
+    "cincinnati",
+    "nfl",
+    "football",
+    "colts"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVC0xaG8wVGp6WXIwWFJxcEdyNnpuc2hFYkFGRDI3R1BRcGVXejJfYTlsenBLSWZZamVxTThxLXJ0bE1lVE1HZVJzSlhheVZjUmZDMkpLMU5raHlVTHhjdzJjZkttbERzZVlPVHZJQS1vVW90emNsWXRfZ3MyMlRQenRPd2Z3ZXNVOW95ZWpUU3RkZExlbWh1cHFwVXRqRlFXMHdSNzBnMTdGOUNXMWZocWVqSUhuM09tTU81NlA1RQ?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XVklEVHByb2RNb3plbElYa0hXYzlaQmhxTGh5bTFsbjBTVmpCWFpDRl9FZ04ydmJoUU9BTUVwemtjT1Zjd2c1RG9oazFMTmxPeWRPUjBUYTNEZUI0M2phSjU0Tmw0RXRZdGtlaHJvNEZJNUtPQXNmMm4zeWZxUQ?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "NFL.com"
+   ],
+   "date": "2026-12-26",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Cavaliers Trade Reality Check",
+   "district": "ohio_sports",
+   "format": "nobody_talking",
+   "team": "cavaliers",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-16/2026-12-26-morning-cavaliers-trade-reality-check.mp4",
+   "seconds": 18.6,
+   "caption": "What does the Dwyane Wade trade mean for the rest of the Cavaliers season? Am I wrong?",
+   "hashtags": [
+    "cavaliers",
+    "cleveland",
+    "nba",
+    "basketball",
+    "celtics"
+   ],
+   "sources": [
+    "https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM3pJZDVkd2JjVzhaUlFBQ0NMOW0zRXp5YnpuMEtPWVhrbjdOdUlraGpKVTlLUndIZ2xpbVp4bUVDeXNfRE5WVFVvV3o2VDNmajIzZ3A2MmxmZTBfX1hhR3VwRnU2SEJlVEp4RTN2TXZ2YllJSVlGNlFGcjVwNGdBNTJROTNQTmxaN1FQQ0tR?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "NBA.com"
+   ],
+   "date": "2026-12-26",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Alokate Sports Bar Columbus Game Night",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-16/2026-12-26-morning-sample-ad-alokate-sports-bar-columbus-game-night.mp4",
+   "seconds": 15.2,
+   "caption": "Where are you watching the Bengals tonight?",
+   "hashtags": [
+    "columbus",
+    "columbusohio",
+    "columbussports",
+    "bengals",
+    "ohiosports",
+    "sportsbar"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPckxfcUlXTlA2aWpOVnUzTmd4MlJtdWhfZWlrUnF1OWJ1dmZfUnVxclVNU2E3dURpczJ5SEQ2RE9zN2hIeXVUTmV6Rm85Rmtudi1jTDBSd0NoaUQxWkxJUW9Hc3U3aE8tV1hsN0lSMWFqY2REMXVKbEpueHZzX1RrSlkxWENwV3pxRjg1Tk9Ja0h2a3djVVVsYjgyMjkyRHJrMUwtSEI3N2V1Mm9RWXc0?oc=5"
+   ],
+   "source_names": [
+    "Hoodline"
+   ],
+   "date": "2026-12-26",
+   "run": "morning",
+   "business": "Alokate Sports Bar",
+   "pitch": "Hey! Saw the news on Alokate. Let's get some noise back in the building for the Bengals game tonight. Check my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ - let's run a live sponsor slot."
+  },
+  {
+   "title": "Espresso Air WestHouse Columbus",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-16/2026-12-26-morning-sample-ad-espresso-air-westhouse-columbus.mp4",
+   "seconds": 12.1,
+   "caption": "Where are you grabbing your morning coffee in Columbus?",
+   "hashtags": [
+    "columbus",
+    "columbusohio",
+    "614eats",
+    "columbusfood",
+    "ohio",
+    "coffee"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGg4M0IxV3d1VE1XZDF4WWdvYnphTDhTTHZYdWtOSW9kRzhzc2NremhseDdVWnFBWUVLVXljaUNyTkI0T0FwVXdFVXptREZsYW9veFdTQlVrdjU3eXVRaUJmVWJ1RGRPZU9jZFZ2X01jRVV6RWlScXk0bC1ETFhfVG9aNUdJSWhZdHNqcm5NaFFUNF85Q09ZUmxvTkNpSkww?oc=5"
+   ],
+   "source_names": [
+    "Breakfast With Nick"
+   ],
+   "date": "2026-12-26",
+   "run": "morning",
+   "business": "Espresso Air",
+   "pitch": "Hey! Huge congrats on the Espresso Air opening at WestHouse. Let's get some local traction on my TikTok. Check my media kit here: https://dgarrett0218.github.io/ai-town/mediakit/ - let's set up a Sauce Shoutout."
+  },
   {
    "title": "Huge AFC North Injury News Changes Everything",
    "district": "ohio_sports",
@@ -3161,127 +3250,93 @@
    "run": "afternoon",
    "business": "",
    "pitch": ""
-  },
-  {
-   "title": "Grading the Browns After Brutal Loss to Giants",
-   "district": "ohio_sports",
-   "format": "report_card",
-   "team": "browns",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-4/2026-12-20-afternoon-grading-the-browns-after-brutal-loss-to-giants.mp4",
-   "seconds": 27.6,
-   "caption": "Browns fall 21-13 to the Giants and drop to 8-6. What grade do you give Cleveland for that performance?",
-   "hashtags": [
-    "browns",
-    "clevelandbrowns",
-    "brownsnation",
-    "dawgpound",
-    "nfl",
-    "cleveland"
-   ],
-   "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873130/browns-giants",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVW11aWs2dW5BN252alUzeExCdUtieXNLZ1FycXFqbGdkMUd5Ujhmc3NZYm5yeGRTdHkwT1JBT1J2LU9vUWJka0xBU3VhaTdXSnAtUVdSYk5FTHRmb3d0QkNyWm1LMkpIU29MeFQxOG8yUFlZVUtKT3poanRwVFZoWGczZVRHc2hWUXdfY3Bva2x5S2c?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE94Y2dxSl9FRW8ySHlrXzFrdjBCRDdNNVozbVR5aF9qc2dvaVJaZUdqdkY5SzFPTE83bDV4OTZrU3B0V1hkXzdqOWFHYVJBS0FDS3daay1xRUE4V1p5dTUtQTY2T2paVmtXcTFndlVmOGVsVUc3bGJ3?oc=5",
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYXFfN2FYdTlXLVpCWjdka2ktVWp5ZVBmbjU2cTZ1N3g2bnp1VnExNldRQ3VvMVNWenFzTU9GYnFQS19MQnlTdXRBVkwwUG8zdVMtQUNyVFZRQjlObC1xRXFHY1RITnVnbWlPeTNwNkhTSHpnOUlwVVU1b0JPVlhIaFNWV0loRzVseW5EQUppTEVmdDVfNHdaUWtrcENpTWNyRzI1UzIxUG5veVkwNWY5U3Z4cTI2SFNtekQwckR0MVpPOFhDNHpVTmN1QkVCUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSko1bEIxXzNULWtuZHdTckNKa0NIdFgySnlteDRaZzRjZjVpLU1yejJ5d19aVGY3NHRRdkMyemFGblJOekVlVE5lTnhlZU9zTTFnaGdnOEZpTFJtYk5xQkYteDhYbks0cXZ4YUl0TVhzMDZTVGZldEhoVWF6MDNfakJ4Q1NXYnpoYzF5cUdPYXg4TkxrbEgzWFFyZFk?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRGhxbjVUMjdKU2JOUGJ4RV9meUtfNU1DZ3puUDVySXJWRzdYWjU2eHFkU0oxS3c1SGtpNDh2cndrNldfY2taTUxUUG16M0szNjVrNGF4Z1dSYlVHUXdUSHZXcWx4Q1plallTc2U2d0RXSUw3V3NoUHdXMjh1NlZuWU1raXdmRzQzcTNMWHNvTndUWEFZMS1wQkl3?oc=5"
-   ],
-   "source_names": [
-    "Bleacher Report",
-    "ESPN",
-    "NFL.com"
-   ],
-   "date": "2026-12-20",
-   "run": "afternoon",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "Browns Rookie Breaks Out, Bengals Blown Out, Jags Clinch",
-   "district": "national_sports",
-   "format": "rapid_three",
-   "team": "national",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-4/2026-12-20-afternoon-browns-rookie-breaks-out-bengals-blown-out-jags-cl.mp4",
-   "seconds": 38.4,
-   "caption": "Week 15 delivered pure chaos across the NFL. Are the Bengals completely finished after getting blown out by Carolina?",
-   "hashtags": [
-    "nfl",
-    "clevelandbrowns",
-    "bengals",
-    "jaguars",
-    "nflplayoffs",
-    "brownsnation"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYkE3RWh0RWs3NUFtLW4zYnhoTXkwUnYwSGR3ZjJSeDhTZFoyc2U4RUg3al9aSVBaYUpsczZFS0RXUTRkcjZyQzdpZTBubFVsX1BpUWF4cC1jc0ZIMmVodThXalJSak9pV1EtOGxTcnU2SlFnMFNLSW44bExScVJibk5tTWk5ZmZZdk5EcF82NjlHT3dPckpuSg?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQkZKZmhYNzhsYmh1QTd3alJ3cXNfZnBwUlctZVVuaHBSMW9SOWUtek42Uk44QUpuTThhOFNfb3dKVFlSTy1IVWE2V3gyeVZ5XzlZanQyQk9DeXZPTDViWWVaRnB4RURDYUZwMTI2b3NLMEJtM3ZpclBkdTZzd0lqSnRNeUxLZ0N5cHZZbVBpTTRqaWVKdnRv?oc=5",
-    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLWtTSHRMWTV1MzNOYUJBNXgtV182MkZWZXJzdkxxTzR4QkNOMXlmMnpUMDdwZ2tIR1Z2NGM0TXpUTS1xQkZuWGd1MGdHOFpCaEtHVnpteXcxeFR5WWM0NmE5NXVLVTBTcUVSUUlSU3ZEQ2Q4bEtUOVBCbkt1cE14ZXd3dkR0MG0yOHpTamN1SVZfTklTaU5pUFhQeWtwZDI5azdPdG9BcHlta2Riakc2LTVqSnVXWG1LNFc5VDA3dEFTcld1Z2M5eGdsZ1hPdjc3NDBleXBOMmJFQU0?oc=5"
-   ],
-   "source_names": [
-    "Bleacher Report",
-    "NFL.com"
-   ],
-   "date": "2026-12-20",
-   "run": "afternoon",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "Nana and Berry: How Do Butterflies Taste Food?",
-   "district": "kids_studio",
-   "format": "kids_short",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-4/2026-12-20-afternoon-nana-and-berry-how-do-butterflies-taste-food-short.mp4",
-   "seconds": 53.2,
-   "caption": "Join Nana and Berry to discover the surprising way butterflies taste their garden snacks!",
-   "hashtags": [
-    "kidslearning",
-    "butterflies",
-    "nanaandberry",
-    "naturefacts",
-    "toddlerlearning",
-    "curiouskids"
-   ],
-   "sources": [],
-   "fact_check": "Butterflies have chemoreceptors on their tarsi (feet) that detect sweet liquids and plant chemicals when they land, allowing them to taste food before eating.",
-   "date": "2026-12-20",
-   "run": "afternoon",
-   "footage": [
-    "Pixabay"
-   ]
-  },
-  {
-   "title": "The Columbus Blue Jackets Just Won a 6-5 Wild One",
-   "district": "ohio_sports",
-   "format": "by_the_numbers",
-   "team": "blue_jackets",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-3/2026-12-20-morning-the-columbus-blue-jackets-just-won-a-6-5-wild-one.mp4",
-   "seconds": 29.0,
-   "caption": "The Blue Jackets hold on for a wild 6-5 victory against the Kings behind goals from Mateychuk and Coyle. Are high-scoring shootouts like this sustainable for Columbus?",
-   "hashtags": [
-    "CBJ",
-    "BlueJackets",
-    "NHL",
-    "ColumbusBlueJackets",
-    "HockeyTwitter",
-    "OhioSports"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYnNHVjB6VS04bUtxQVVRVUlFOVltQXlLd2RWbzRfdklIcWhPbk1SMlNCb29RQjJmbHpxdmNBbHp1ek9tSEJCUjZjU245eXNVRUZPTjlFT1hNUDA?oc=5",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWmRuWG1ET2Jva0tKcUVUWWRUdW1DV1NJb3M4VWZaeW9ZQXNJdW1HYmpsNjZXbnZrTzR1NFhfTWRRZWFUdk1jYjFENDF3aFdlQUU2cWVnVFlEYWdRLXN6NXFuakdFVmlhdXZTeVR6QlZkMTEzWXoxb0ZUR0g2QTZZbG5lVWFhNU4tTGVpdUFhSzRIUFE?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbTlaa0lmaFV2WWhFUXBBU0Zya3FXTk1BY3lhSlNXdDN4V0pkNVZVWFpMZ0UtOGV1UHBiNFpiTVNnWmJFN0FyTHFRQXhrem5pU1JPcjIweUk1S1lZdUMzLUs0WjB3N19kWkJsWmNwUXBBM1pEX1RaRHZKT2dJcFFfSWtIa3liLVZtMUI5WQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRjdYaWRuRzltaVBxVFB5bWVnOTdVT1QwaTJFLWxVUlllZ0o4WHA5Mm5CaUs0R1VGRnIzNWNWYzBEaHM2Tk1fUEZ6Q2RjdmpvbExacFNERmxHSE5FNVdiMU5acjM5UGNTaFdpU19QRWdNdW43M2haSUI1QUFnWlVoSlhRY2xxMVJxTVpNYWFn?oc=5",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxORVhCOGpVSzkzcVVUaVkyelk5b1R0T0huUkVUWF93ZmZIb1k0X1NVSnZ6c1QtOTlUWGJ2Y25GdS15ZkdvWXlhU3lUQUJ3QkZpTlBaeUZsYjlrc2t1LU9wVjF5TmlmMnIxSEhPM195dWZad0FYS1pWb0RtRl9qRWJTekJRcUdOVjBPMTZyQ1RpMFBzVV9N?oc=5"
-   ],
-   "source_names": [
-    "ESPN"
-   ],
-   "date": "2026-12-20",
-   "run": "morning",
-   "business": "",
-   "pitch": ""
   }
  ],
  "log": [
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Scarlet wrote (report card): Bengals Trap Game Warning"
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Scarlet wrote (nobody talking): Cavaliers Trade Reality Check"
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Game Day: LIVE kit ready for BENGALS V COLTS LIVE: PLAYOFF DRIVE STARTS NOW"
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Game Day: LIVE kit ready for CBJ V CAPITALS LIVE: BLUE JACKETS ON THE HUNT"
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Dev's Pick: Cincinnati Bengals (27-20)"
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Dev's Pick: Columbus Blue Jackets (4-2)"
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Kids Studio is resting: this run's share of today's AI budget is used up. Back next run."
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Family Channel: this week's plan is already made."
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "National Sports Desk is resting: this run's share of today's AI budget is used up. Back next run."
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Manager is resting: this run's share of today's AI budget is used up. Back next run."
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Maddie found Alokate Sports Bar (Sports Bar) for a live sponsor"
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Maddie found Espresso Air (Cafe) for a shoutout"
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Scout: post on \"Bengals at Colts\" today before 4:30 PM ET: Time to see if the Bengals can take care of business against a 4-10 Colts team this afternoon."
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Scout: post on \"Blue Jackets at Capitals\" today before 8:00 PM ET: Blue Jackets hit the road to take on Washington tonight, let's grab two points in the capital."
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Scout: post on \"Ford SUV Gas Leak\" tonight: Crazy news for anyone driving a Bronco or Escape, definitely worth checking if you've got one in the driveway."
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Idea Lab is resting: this run's share of today's AI budget is used up. Back next run."
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Mr. Do-It-All: no storms coming; pushing in-season jobs."
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Goldie at the Bank: no new price check today (weekly on Sundays)."
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Mayor's inspector pulled 2 item(s) that broke your rules: Game Day: LIVE plan mentions showing the game broadcast; Game Day: LIVE plan mentions showing the game broadcast"
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Mayor: 4 new videos this morning. (written without AI: OutOfRequests this run's share of today's AI budget is used up)"
+  },
+  {
+   "at": "2026-12-26T12:49:28+00:00",
+   "text": "Mayor's orders: nothing new to post."
+  },
   {
    "at": "2026-12-25T21:41:36+00:00",
    "text": "Scout: post on \"Packers Bears Christmas Game\" tonight: Look, as an Ohio guy who watches plenty of divisional slugfests, seeing Micah Parsons show up in a Grinch costume on Christmas is peak holiday theater. Good luck to rookie Logan Jones trying to block that while the whole country is watching."
@@ -3997,131 +4052,36 @@
   {
    "at": "2026-12-22T12:57:35+00:00",
    "text": "The Bank couldn't give advice this run: gemini-2.5-flash-lite: Google server error 404"
-  },
-  {
-   "at": "2026-12-22T12:57:35+00:00",
-   "text": "Mayor: Zero revenue logged and the bank has problems, so we focus strictly on cash-generating local sponsors and direct sports takes."
-  },
-  {
-   "at": "2026-12-22T12:57:35+00:00",
-   "text": "Mayor graded Ohio Sports Arena: C (fix: Finish the Blue Jackets script fully instead of leaving it half-done.)"
-  },
-  {
-   "at": "2026-12-22T12:57:35+00:00",
-   "text": "Mayor graded Ad Studio: A"
-  },
-  {
-   "at": "2026-12-22T12:57:35+00:00",
-   "text": "Mayor graded Trend Scout: A"
-  },
-  {
-   "at": "2026-12-22T12:57:35+00:00",
-   "text": "Mayor graded Mr. Do-It-All: B (fix: Focus exclusively on snow removal offers since the weather conditions match the current winter season.)"
-  },
-  {
-   "at": "2026-12-22T12:57:35+00:00",
-   "text": "Mayor's pick #1 (Ad Studio): Simply South Sauce Shoutout"
-  },
-  {
-   "at": "2026-12-22T12:57:35+00:00",
-   "text": "Mayor's pick #2 (Ad Studio): Luke\u2019s Social Lounge Game-night LIVE sponsor"
-  },
-  {
-   "at": "2026-12-22T12:57:35+00:00",
-   "text": "Mayor's pick #3 (Mr. Do-It-All): Snow removal push this week"
-  },
-  {
-   "at": "2026-12-22T12:57:35+00:00",
-   "text": "Mayor's orders posted to your GitHub app (#2)."
-  },
-  {
-   "at": "2026-12-21T21:45:09+00:00",
-   "text": "Scout: post on \"Cavs vs Knicks\" tonight before 7:00 PM ET: Coming off that close win against Utah, we need to bring that exact same energy tonight against the Knicks. Let's see if we can string two wins together."
-  },
-  {
-   "at": "2026-12-21T21:45:09+00:00",
-   "text": "Scout: post on \"Blue Jackets in Philly\" tonight before 7:00 PM ET: Blue Jackets hit the road to take on the Flyers tonight. Time to grab a road win and get above that .500 mark."
-  },
-  {
-   "at": "2026-12-21T21:45:09+00:00",
-   "text": "Scout: post on \"Browns and Bengals Losses\" tonight: Tough weekend for Ohio football with both the Browns and Bengals taking losses. Browns fall to 8-6 and Bengals drop to 9-5, time to reset for next week."
-  },
-  {
-   "at": "2026-12-21T21:45:09+00:00",
-   "text": "Scarlet wrote (by the numbers): The Cavs Are 12-17 and Running Out of Time"
-  },
-  {
-   "at": "2026-12-21T21:45:09+00:00",
-   "text": "Scarlet wrote (hot take): Jaloni Cambridge Can't Be Stopped Right Now"
-  },
-  {
-   "at": "2026-12-21T21:45:09+00:00",
-   "text": "Dash wrote (nobody talking): Nobody is Talking About the Ravens-Steelers Tie"
-  },
-  {
-   "at": "2026-12-21T21:45:09+00:00",
-   "text": "Portal Scout read 6 portal page(s)"
-  },
-  {
-   "at": "2026-12-21T21:45:09+00:00",
-   "text": "Arcade Ace checked 1 game(s) and found 3 upgrade(s)"
-  },
-  {
-   "at": "2026-12-21T21:45:09+00:00",
-   "text": "Arcade Ace planned a new stream game: Gridiron Kickoff"
-  },
-  {
-   "at": "2026-12-21T21:45:09+00:00",
-   "text": "Hunter: don't buy bulky home gym setups with required mont, buy AEKE S1 Pro"
-  },
-  {
-   "at": "2026-12-21T21:45:09+00:00",
-   "text": "Hunter: don't buy random home gym gear that fails to deliv, buy Legion Fitness Equipment LELC Leg Extens"
-  },
-  {
-   "at": "2026-12-21T21:45:09+00:00",
-   "text": "Merch Studio found 4 idea(s): TOO MUCH SAUCE (sauce, heavyweight tee); RUNNING OUT OF TIME (slogan, oversized tee); EXTRA SAUCE (sauce, trucker hat); CAN'T BE STOPPED (slogan, crewneck)"
   }
  ],
  "spent_dollars": 0,
  "pitches_to_mayor": {
   "Ohio Sports Arena": [
-   "Huge AFC North Injury News Changes Everything",
-   "Why 4-10 Is Cincinnati's Most Dangerous Game"
+   "Bengals Trap Game Warning",
+   "Cavaliers Trade Reality Check"
   ],
-  "National Sports Desk": [
-   "Wemby Just Did Something Nobody Else Did on Christmas"
+  "Ad Studio": [
+   "Alokate Sports Bar: Game-night LIVE sponsor: 'tonight's LIVE is brought to you by...' with 3 mentions during an Ohio game-night LIVE. $100 a game.",
+   "Espresso Air: Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial."
   ],
   "Trend Scout": [
-   "Packers Bears Christmas Game",
-   "AFC Playoff Picture",
-   "Bo Nix and Jaylen Waddle"
+   "Bengals at Colts",
+   "Blue Jackets at Capitals",
+   "Ford SUV Gas Leak"
   ],
-  "Problem Hunter": [
-   "Winter gloves that fail to keep hands warm while maintaining dexterity",
-   "Winter gloves that fail to work properly with touchscreen devices"
+  "Mr. Do-It-All": [
+   "Push Snow removal this week (in season right now)",
+   "Push Christmas lights this week (in season right now)"
   ],
-  "Dropship Lab": [
-   "Sell Magnetic Heated Stadium Seat Cushion at $49.99: about $28 profit each, Ohio sports fans and dads sitting in cold December bleachers",
-   "Sell Rechargeable Neck Reading Light at $24.99: about $15 profit each, Gamers and late-night parents",
-   "Sell Desktop Cable Management Box Organizer at $29.99: about $17 profit each, Gamers and work-from-home parents"
-  ],
-  "Game Studio": [
-   "Upgrade Pocket Passer: Add an instant submission package for CrazyGames and Poki portals by finalizing the HTML5 build zip file, ensuring all touch and keyboard listeners map correctly, and inserting official SDK ad hooks for drive-end video breaks and rewarded continues.",
-   "Upgrade Pocket Passer: Implement a daily challenge mode featuring a fixed 5-throw preset sequence with a unique seed and a dedicated share button copying a daily challenge code to clipboard.",
-   "Upgrade Pocket Passer: Add unlockable ball trails, stadium weather filters, and custom receiver jersey colors unlocked by reaching score milestones or watching a rewarded ad."
-  ],
-  "Merch Studio": [
-   "Drop: \"TOO MUCH SAUCE\" heavyweight tee",
-   "Drop: \"EXTRA SAUCE\" trucker hat",
-   "Drop: \"TOO MUCH SAUCE\" heavyweight tee"
+  "Bank": [
+   "Best next buy: One Printify sample order (Merch Studio), worth it The exact moment Dev gets his first three merch sales or TikTok Shop orders using free mockup graphics."
   ]
  },
  "budget": {
-  "date": "2026-12-25",
-  "used": 19,
+  "date": "2026-12-26",
+  "used": 10,
   "daily": 20,
-  "used_lite": 8,
+  "used_lite": 3,
   "daily_lite": 20
  },
  "coach": {
@@ -4793,6 +4753,124 @@
  },
  "archive": [
   {
+   "title": "Grading the Browns After Brutal Loss to Giants",
+   "district": "ohio_sports",
+   "format": "report_card",
+   "team": "browns",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-4/2026-12-20-afternoon-grading-the-browns-after-brutal-loss-to-giants.mp4",
+   "seconds": 27.6,
+   "caption": "Browns fall 21-13 to the Giants and drop to 8-6. What grade do you give Cleveland for that performance?",
+   "hashtags": [
+    "browns",
+    "clevelandbrowns",
+    "brownsnation",
+    "dawgpound",
+    "nfl",
+    "cleveland"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873130/browns-giants",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVW11aWs2dW5BN252alUzeExCdUtieXNLZ1FycXFqbGdkMUd5Ujhmc3NZYm5yeGRTdHkwT1JBT1J2LU9vUWJka0xBU3VhaTdXSnAtUVdSYk5FTHRmb3d0QkNyWm1LMkpIU29MeFQxOG8yUFlZVUtKT3poanRwVFZoWGczZVRHc2hWUXdfY3Bva2x5S2c?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE94Y2dxSl9FRW8ySHlrXzFrdjBCRDdNNVozbVR5aF9qc2dvaVJaZUdqdkY5SzFPTE83bDV4OTZrU3B0V1hkXzdqOWFHYVJBS0FDS3daay1xRUE4V1p5dTUtQTY2T2paVmtXcTFndlVmOGVsVUc3bGJ3?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYXFfN2FYdTlXLVpCWjdka2ktVWp5ZVBmbjU2cTZ1N3g2bnp1VnExNldRQ3VvMVNWenFzTU9GYnFQS19MQnlTdXRBVkwwUG8zdVMtQUNyVFZRQjlObC1xRXFHY1RITnVnbWlPeTNwNkhTSHpnOUlwVVU1b0JPVlhIaFNWV0loRzVseW5EQUppTEVmdDVfNHdaUWtrcENpTWNyRzI1UzIxUG5veVkwNWY5U3Z4cTI2SFNtekQwckR0MVpPOFhDNHpVTmN1QkVCUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSko1bEIxXzNULWtuZHdTckNKa0NIdFgySnlteDRaZzRjZjVpLU1yejJ5d19aVGY3NHRRdkMyemFGblJOekVlVE5lTnhlZU9zTTFnaGdnOEZpTFJtYk5xQkYteDhYbks0cXZ4YUl0TVhzMDZTVGZldEhoVWF6MDNfakJ4Q1NXYnpoYzF5cUdPYXg4TkxrbEgzWFFyZFk?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRGhxbjVUMjdKU2JOUGJ4RV9meUtfNU1DZ3puUDVySXJWRzdYWjU2eHFkU0oxS3c1SGtpNDh2cndrNldfY2taTUxUUG16M0szNjVrNGF4Z1dSYlVHUXdUSHZXcWx4Q1plallTc2U2d0RXSUw3V3NoUHdXMjh1NlZuWU1raXdmRzQzcTNMWHNvTndUWEFZMS1wQkl3?oc=5"
+   ],
+   "source_names": [
+    "Bleacher Report",
+    "ESPN",
+    "NFL.com"
+   ],
+   "date": "2026-12-20",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Browns Rookie Breaks Out, Bengals Blown Out, Jags Clinch",
+   "district": "national_sports",
+   "format": "rapid_three",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-4/2026-12-20-afternoon-browns-rookie-breaks-out-bengals-blown-out-jags-cl.mp4",
+   "seconds": 38.4,
+   "caption": "Week 15 delivered pure chaos across the NFL. Are the Bengals completely finished after getting blown out by Carolina?",
+   "hashtags": [
+    "nfl",
+    "clevelandbrowns",
+    "bengals",
+    "jaguars",
+    "nflplayoffs",
+    "brownsnation"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYkE3RWh0RWs3NUFtLW4zYnhoTXkwUnYwSGR3ZjJSeDhTZFoyc2U4RUg3al9aSVBaYUpsczZFS0RXUTRkcjZyQzdpZTBubFVsX1BpUWF4cC1jc0ZIMmVodThXalJSak9pV1EtOGxTcnU2SlFnMFNLSW44bExScVJibk5tTWk5ZmZZdk5EcF82NjlHT3dPckpuSg?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQkZKZmhYNzhsYmh1QTd3alJ3cXNfZnBwUlctZVVuaHBSMW9SOWUtek42Uk44QUpuTThhOFNfb3dKVFlSTy1IVWE2V3gyeVZ5XzlZanQyQk9DeXZPTDViWWVaRnB4RURDYUZwMTI2b3NLMEJtM3ZpclBkdTZzd0lqSnRNeUxLZ0N5cHZZbVBpTTRqaWVKdnRv?oc=5",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLWtTSHRMWTV1MzNOYUJBNXgtV182MkZWZXJzdkxxTzR4QkNOMXlmMnpUMDdwZ2tIR1Z2NGM0TXpUTS1xQkZuWGd1MGdHOFpCaEtHVnpteXcxeFR5WWM0NmE5NXVLVTBTcUVSUUlSU3ZEQ2Q4bEtUOVBCbkt1cE14ZXd3dkR0MG0yOHpTamN1SVZfTklTaU5pUFhQeWtwZDI5azdPdG9BcHlta2Riakc2LTVqSnVXWG1LNFc5VDA3dEFTcld1Z2M5eGdsZ1hPdjc3NDBleXBOMmJFQU0?oc=5"
+   ],
+   "source_names": [
+    "Bleacher Report",
+    "NFL.com"
+   ],
+   "date": "2026-12-20",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Nana and Berry: How Do Butterflies Taste Food?",
+   "district": "kids_studio",
+   "format": "kids_short",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-4/2026-12-20-afternoon-nana-and-berry-how-do-butterflies-taste-food-short.mp4",
+   "seconds": 53.2,
+   "caption": "Join Nana and Berry to discover the surprising way butterflies taste their garden snacks!",
+   "hashtags": [
+    "kidslearning",
+    "butterflies",
+    "nanaandberry",
+    "naturefacts",
+    "toddlerlearning",
+    "curiouskids"
+   ],
+   "sources": [],
+   "fact_check": "Butterflies have chemoreceptors on their tarsi (feet) that detect sweet liquids and plant chemicals when they land, allowing them to taste food before eating.",
+   "date": "2026-12-20",
+   "run": "afternoon",
+   "footage": [
+    "Pixabay"
+   ]
+  },
+  {
+   "title": "The Columbus Blue Jackets Just Won a 6-5 Wild One",
+   "district": "ohio_sports",
+   "format": "by_the_numbers",
+   "team": "blue_jackets",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-3/2026-12-20-morning-the-columbus-blue-jackets-just-won-a-6-5-wild-one.mp4",
+   "seconds": 29.0,
+   "caption": "The Blue Jackets hold on for a wild 6-5 victory against the Kings behind goals from Mateychuk and Coyle. Are high-scoring shootouts like this sustainable for Columbus?",
+   "hashtags": [
+    "CBJ",
+    "BlueJackets",
+    "NHL",
+    "ColumbusBlueJackets",
+    "HockeyTwitter",
+    "OhioSports"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYnNHVjB6VS04bUtxQVVRVUlFOVltQXlLd2RWbzRfdklIcWhPbk1SMlNCb29RQjJmbHpxdmNBbHp1ek9tSEJCUjZjU245eXNVRUZPTjlFT1hNUDA?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWmRuWG1ET2Jva0tKcUVUWWRUdW1DV1NJb3M4VWZaeW9ZQXNJdW1HYmpsNjZXbnZrTzR1NFhfTWRRZWFUdk1jYjFENDF3aFdlQUU2cWVnVFlEYWdRLXN6NXFuakdFVmlhdXZTeVR6QlZkMTEzWXoxb0ZUR0g2QTZZbG5lVWFhNU4tTGVpdUFhSzRIUFE?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbTlaa0lmaFV2WWhFUXBBU0Zya3FXTk1BY3lhSlNXdDN4V0pkNVZVWFpMZ0UtOGV1UHBiNFpiTVNnWmJFN0FyTHFRQXhrem5pU1JPcjIweUk1S1lZdUMzLUs0WjB3N19kWkJsWmNwUXBBM1pEX1RaRHZKT2dJcFFfSWtIa3liLVZtMUI5WQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRjdYaWRuRzltaVBxVFB5bWVnOTdVT1QwaTJFLWxVUlllZ0o4WHA5Mm5CaUs0R1VGRnIzNWNWYzBEaHM2Tk1fUEZ6Q2RjdmpvbExacFNERmxHSE5FNVdiMU5acjM5UGNTaFdpU19QRWdNdW43M2haSUI1QUFnWlVoSlhRY2xxMVJxTVpNYWFn?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxORVhCOGpVSzkzcVVUaVkyelk5b1R0T0huUkVUWF93ZmZIb1k0X1NVSnZ6c1QtOTlUWGJ2Y25GdS15ZkdvWXlhU3lUQUJ3QkZpTlBaeUZsYjlrc2t1LU9wVjF5TmlmMnIxSEhPM195dWZad0FYS1pWb0RtRl9qRWJTekJRcUdOVjBPMTZyQ1RpMFBzVV9N?oc=5"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-20",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
    "title": "The Cavs Giving Up 118 to Detroit Should Sound Alarms",
    "district": "ohio_sports",
    "format": "hot_take",
@@ -5071,6 +5149,22 @@
    "why": "The Cavs have enough grit to outlast an 11-19 Wizards team on the road.",
    "result": "W",
    "final": "Cleveland Cavaliers 125, Washington Wizards 112"
+  },
+  {
+   "date": "2026-12-26",
+   "game_id": "401873145",
+   "game": "TODAY 04:30 PM ET: Cincinnati Bengals (9-5) at Indianapolis Colts (4-10).",
+   "pick_team": "Cincinnati Bengals",
+   "pick_score": "27-20",
+   "why": "The Bengals are treating this as the start of their playoff push and have the momentum to handle the Colts."
+  },
+  {
+   "date": "2026-12-26",
+   "game_id": "401892998",
+   "game": "TODAY 08:00 PM ET: Columbus Blue Jackets (18-17-1) at Washington Capitals (19-15-0).",
+   "pick_team": "Columbus Blue Jackets",
+   "pick_score": "4-2",
+   "why": "Columbus has been clicking lately and will secure another hard-fought road victory."
   }
  ],
  "postgame_done": [
@@ -5085,225 +5179,130 @@
  ],
  "film_today": [
   {
-   "date": "2026-12-25",
-   "run": "afternoon",
-   "title": "Huge AFC North Injury News Changes Everything",
-   "script": "Week sixteen just got flipped completely upside down in Ohio.\nHere are three massive injury updates you need right now.\nFirst up, Cleveland gets running back Judkins back on the field against Baltimore.\nHe missed two straight games.\nGetting your lead back on the field changes the entire offense.\nStory two is on the other sideline.\nThe Ravens just officially ruled out their sack leader Green with a foot injury.\nBaltimore is four nine and one, and now their top pass rusher is stuck in street clothes.\nThat gives Cleveland huge breathing room up front.\nStory three takes us down seventy-one to Cincinnati.\nBengals running back Chase Brown is dealing with an ankle issue.\nHe is officially questionable, but the report says he is trending toward playing against the Colts.\nCincinnati is nine and five and fighting for playoff position.\nThey need Brown active on Saturday afternoon.\nThree huge updates in twenty-four hours.\nBe honest in the comments.\nWhich injury news swings Sunday's Browns-Ravens matchup more: Judkins returning or Green sitting out?",
-   "cards": [
-    {
-     "type": "list",
-     "when": "Three massive injury updates you",
-     "text": "Judkins Returns ; Green Out ; Brown Questionable",
-     "label": "INJURY REPORT"
-    },
-    {
-     "type": "card",
-     "when": "He missed two straight games",
-     "text": "JUDKINS RETURNS",
-     "label": "BROWNS"
-    },
-    {
-     "type": "card",
-     "when": "sack leader Green with a",
-     "text": "GREEN OUT",
-     "label": "RAVENS"
-    },
-    {
-     "type": "card",
-     "when": "trending toward playing against the",
-     "text": "CHASE BROWN",
-     "label": "QUESTIONABLE"
-    }
-   ],
-   "desk": "ohio_sports",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkdmb20zWHctSDNaWHJPeTFoUW5DdDRXNnBPMElJTlB1RnNnTy1INC1IalJFdExJM196cExxb3NQdlpUemVHZ2RwaWR5ZXk5YzcwVnBiYUQtcHVVbVFzNkFuREluOTgxaC1LMkVzLWkwQjZVOXRIS0NRWWJnTG9WQkRFckN6aEt2UGRwTDFoYzl4VGZWU2F4UHU2cw?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS19uQzVrS1BsZGRxWUhvR2xsVklKS2NSM0xJX2k3Q3JpTXBRLU02Q3RQTFBIcjhUcGdJY05ucU5CTkdFcDhJMFFRdFJKNkZuXzhkQk5OWTRfeEZtbHJqUk9DazgwZTI2MktyeUdpQmptSlRqYjZTZUJnY1pVNkIxTG9WVUpPc0NkdWliSFFFVFZYVS1oa0VaNG01SjBNLWZBYUE?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcTl2X2ZwNEg1SEpvZ05EU2NObHp1LVpqZmtROV9ZbmNabmFlTUhuaHF3djMyN3pKeE9qdkNybzJNS2JyT3RCcmxLMzlIU3RJblliUnJmc3l5SWhQdVk5MFZhNzdhY3JYd3p3a2w2OVFRUzBaam5uc1J1SFplVTZXa2gycktJWFVOalhka1V4dGFCeE9QYURINW9UNA?oc=5"
-   ],
-   "captions": {
-    "tiktok": "Three massive injury updates just dropped for the Browns and Bengals ahead of Week 16. #Browns #Bengals #NFL #Ravens",
-    "youtube_title": "Week 16 Injury Shocker for Browns and Bengals",
-    "instagram": "Huge roster news in Ohio: Browns get Judkins back, Ravens lose Green, and Bengals wait on Chase Brown. Who has the edge? #Browns #Bengals #NFL #DawgPound #WhoDey",
-    "facebook": "Three huge injury updates just shook up Week 16 for the Browns and Bengals. Judkins is back, Green is out, and Chase Brown is trending to play. Which news swings Sunday's game more?"
-   }
-  },
-  {
-   "date": "2026-12-25",
-   "run": "afternoon",
-   "title": "Wemby Just Did Something Nobody Else Did on Christmas",
-   "script": "Victor Wembanyama just joined an exclusive NBA club with a forty-point game on Christmas Day.\nAnd nobody wants to admit how terrifying that is.\nThe Spurs walked into New York and beat the Knicks ninety-three to ninety-one.\nWemby didn't just play well.\nHe dominated the entire floor.\nForty points on Christmas is a statement.\nWhile everyone else was opening presents, he was building an exclusive club.\nIs he already a top-five player in the NBA right now?\nTell me who is stopping him.",
-   "cards": [
-    {
-     "type": "card",
-     "when": "forty-point game on Christmas Day",
-     "text": "40 POINTS",
-     "label": "CHRISTMAS"
-    },
-    {
-     "type": "card",
-     "when": "ninety-three to ninety-one",
-     "text": "93 - 91",
-     "label": "FINAL"
-    }
-   ],
-   "desk": "national_sports",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQXdHNHExLWJLTkIyYlNvN0x3eXdlY2NGeHpJdXZoa3pOLU1TZ1MzMm1JZndUVVJWVWVma0hQZExIMlB6c3lVeGhJeWRxcGNya0hHR1RybGw2UFlMbjJHdWQ0Y1FXYndfS0I3c0FMcFFoY0lTcjJ6SFNZNC0wQTJuWDV1TEdTblZBS0RfaEg0QXdKQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWHRvd1JzSnlja19LR1NwVWM0aVRTdjUwMTN2TU9PN1hJTjRSZTlnejRlNC1UWVphQUlkUzFqSXoyc2dTYzl3am1wWkxZSXpVN3JULUtncXpveDN5NUNLMnNOM2VteGFiaWtBemJDMGdlaGdEajR2RUl3SmhpWFluNVU0eXJJMmMybm5KTXg5SS10OUVRbXVLUzZ0a01nU0JxV2huRHFHM016dU9NWjlYbVZoOER4cTB1U19V?oc=5",
-    "https://www.espn.com/nba/game/_/gameId/401909097/spurs-knicks"
-   ],
-   "captions": {
-    "tiktok": "Wemby just did something nobody else did on Christmas. Is he already top-five? #wemby #spurs #nba #knicks #basketball",
-    "youtube_title": "Wemby Just Did Something Nobody Else Did on Christmas",
-    "instagram": "Wemby put on a show in New York on Christmas Day. Is he already top-five in the NBA? #wemby #spurs #nba #knicks #basketball #christmas",
-    "facebook": "Wemby put on a show in New York on Christmas Day. Is he already top-five in the NBA?"
-   }
-  },
-  {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "run": "morning",
-   "title": "FRIDAY OVERREACTION: Harden 26 Pts For Cavs",
-   "script": "Are we finally seeing what this Cavs team is supposed to look like?\nJames Harden dropped 26 points and 11 rebounds.\nHe paced the Cavs to a 125-112 win over the Wizards.\nMy picks record is 3-0 this season.\nAnd I called it.\nIs this 14-17 team actually turning the corner?\nOr was it just Washington?\nDrop your take in the comments.",
+   "title": "Bengals Trap Game Warning",
+   "script": "Are we walking right into a trap against a four and ten team today?\nThe Cincinnati Bengals sit at nine and five heading into Indianapolis.\nReal doubt surrounds Chase Brown's availability for the matchup.\nThat comes straight from Wolfe on Good Morning Football.\nWe cannot afford to sleep on this game.\nMy pick record is three and zero this season.\nI am giving our focus today a D grade if we overlook them.\nAre we going to take care of business on the road or drop one we should win?",
    "cards": [
     {
-     "type": "count",
-     "when": "James Harden dropped 26 points",
-     "text": "26",
-     "label": "POINTS"
-    },
-    {
-     "type": "vs",
-     "when": "pased the Cavs to a 125-112 win",
-     "text": "125, CAVS ; 112, WIZARDS",
-     "label": "FINAL"
-    },
-    {
      "type": "card",
-     "when": "My picks record is 3-0",
-     "text": "3-0",
+     "when": "nine and five",
+     "text": "9-5",
      "label": "RECORD"
+    },
+    {
+     "type": "card",
+     "when": "four and ten",
+     "text": "4-10",
+     "label": "COLTS"
+    },
+    {
+     "type": "card",
+     "when": "three and zero",
+     "text": "3-0",
+     "label": "MY PICKS"
     }
    ],
    "desk": "ohio_sports",
    "sources": [
-    "https://www.espn.com/nba/game/_/gameId/401910196/wizards-cavaliers",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbUdCU1M2SXhWUnNPQXhYSEllMnhrbnFUYTVCZm9rbTUtN19SNGRpQUFKYkxIclFnLU54Ym5WQmpsRTBEcllrTkxOd3pRM2FvcUJ5N0p5elZyY09ObmNXSjNweWZiNWpNX2djeFdpYVFVWW5YN2lwa2hCV09UZXhrakUzZVpCalhFY1l1c3dEdHktcmQ2RlVvbEdZeE9hVVEzLWdJYnVUd0dFMURiNXc?oc=5"
+    "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVC0xaG8wVGp6WXIwWFJxcEdyNnpuc2hFYkFGRDI3R1BRcGVXejJfYTlsenBLSWZZamVxTThxLXJ0bE1lVE1HZVJzSlhheVZjUmZDMkpLMU5raHlVTHhjdzJjZkttbERzZVlPVHZJQS1vVW90emNsWXRfZ3MyMlRQenRPd2Z3ZXNVOW95ZWpUU3RkZExlbWh1cHFwVXRqRlFXMHdSNzBnMTdGOUNXMWZocWVqSUhuM09tTU81NlA1RQ?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XVklEVHByb2RNb3plbElYa0hXYzlaQmhxTGh5bTFsbjBTVmpCWFpDRl9FZ04ydmJoUU9BTUVwemtjT1Zjd2c1RG9oazFMTmxPeWRPUjBUYTNEZUI0M2phSjU0Tmw0RXRZdGtlaHJvNEZJNUtPQXNmMm4zeWZxUQ?oc=5"
    ],
    "captions": {
-    "tiktok": "James Harden carried the Cavs with 26 and 11. Is this squad turning the corner? #cavaliers #clevelandcavaliers #jamesharden #nbabasketball #ohiosports",
-    "youtube_title": "FRIDAY OVERREACTION: Harden 26 Pts For Cavs",
-    "instagram": "James Harden carried the Cavs past the Wizards with 26 and 11. Is this squad turning the corner? #cavaliers #clevelandcavaliers #jamesharden #nbabasketball #ohiosports",
-    "facebook": "James Harden carried the Cavs past the Wizards with 26 and 11. Is this squad turning the corner?"
+    "tiktok": "Are we walking right into a trap against a four and ten team today? #bengals #cincinnati #nfl #football #colts",
+    "youtube_title": "Bengals Trap Game Warning vs Colts",
+    "instagram": "Are we walking right into a trap against a four and ten team today? #bengals #cincinnati #nfl #football #colts",
+    "facebook": "Are we walking right into a trap against a four and ten team today?"
    }
   },
   {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "run": "morning",
-   "title": "Are The Eagles Done After Scoring 13 Against Houston?",
-   "script": "The Philadelphia Eagles are in serious trouble, and thirteen points against Houston just proved it.\nOverreaction or not?\nNot an overreaction at all.\nHouston went into Philly on Christmas Eve and walked out with a seventeen to thirteen win.\nSeventeen to thirteen.\nEverybody spent all week talking about playoff seedings and bye weeks.\nThen Philly comes out and puts up thirteen total points.\nThirteen.\nNow listen, Houston\u2019s defense showed up and made plays. Give them credit.\nThey kept the game ugly and took the win.\nBut if you want to win a championship in this league, thirteen points at home in late December does not cut it.\nEvery fan watching this in Ohio knows what happens when your offense stalls out right before January.\nYou get bounced immediately.\nPhilly fans are screaming right now, and for once, they actually have every right to panic.\nWhen your offense can only muster thirteen points in Week sixteen, you aren't coasting.\nYou're stumbling into the postseason.\nSo tell me in the comments.\nAre the Eagles done, or is Houston just that good?",
+   "title": "Alokate Sports Bar Columbus Game Night",
+   "script": "Alokate Sports Bar is back in the mix in Columbus.\nAnd if you want a spot to watch the Bengals tonight, this is where you need to be.\nGrab your crew.\nGet a table.\nWatch every single snap on the big screens.\nNo corporate nonsense.\nJust good food, cold drinks, and real fans.\nWhere are you watching kickoff tonight?",
    "cards": [
     {
      "type": "card",
-     "when": "Not an overreaction at all",
-     "text": "NOT AN OVERREACTION",
-     "label": "VERDICT"
+     "when": "Alokate Sports Bar is back",
+     "text": "ALOKATE SPORTS BAR",
+     "label": "COLUMBUS"
     },
     {
      "type": "card",
-     "when": "seventeen to thirteen win",
-     "text": "17-13 FINAL",
-     "label": "FINAL SCORE"
-    },
-    {
-     "type": "count",
-     "when": "thirteen total points",
-     "text": "13",
-     "label": "EAGLES PTS"
+     "when": "Watch the Bengals tonight",
+     "text": "BENGALS GAME",
+     "label": "TODAY"
     }
    ],
-   "desk": "national_sports",
+   "desk": "ad_studio",
    "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles"
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPckxfcUlXTlA2aWpOVnUzTmd4MlJtdWhfZWlrUnF1OWJ1dmZfUnVxclVNU2E3dURpczJ5SEQ2RE9zN2hIeXVUTmV6Rm85Rmtudi1jTDBSd0NoaUQxWkxJUW9Hc3U3aE8tV1hsN0lSMWFqY2REMXVKbEpueHZzX1RrSlkxWENwV3pxRjg1Tk9Ja0h2a3djVVVsYjgyMjkyRHJrMUwtSEI3N2V1Mm9RWXc0?oc=5"
    ],
    "captions": {
-    "tiktok": "Are the Eagles in serious trouble after scoring 13 points? #NFL #Eagles #Texans #NFLPlayoffs",
-    "youtube_title": "Are The Eagles Cooked After Scoring 13 Points?",
-    "instagram": "Philly drops one 17-13 to Houston on Christmas Eve. Are you buying the panic? #NFL #Eagles #Texans",
-    "facebook": "Houston holds Philadelphia to 13 points on Christmas Eve. Is it time for Philly to panic or not?"
+    "tiktok": "Alokate Sports Bar is back in the mix in Columbus #columbus #ohiosports #bengals #sportsbar",
+    "youtube_title": "Watch the Bengals at Alokate Sports Bar Columbus",
+    "instagram": "Alokate Sports Bar is back in the mix in Columbus #columbus #ohiosports #bengals #sportsbar",
+    "facebook": "Alokate Sports Bar is back in the mix in Columbus"
    }
   }
  ],
  "film_this": {
-  "date": "2026-12-25",
-  "run": "afternoon",
-  "title": "Huge AFC North Injury News Changes Everything",
-  "script": "Week sixteen just got flipped completely upside down in Ohio.\nHere are three massive injury updates you need right now.\nFirst up, Cleveland gets running back Judkins back on the field against Baltimore.\nHe missed two straight games.\nGetting your lead back on the field changes the entire offense.\nStory two is on the other sideline.\nThe Ravens just officially ruled out their sack leader Green with a foot injury.\nBaltimore is four nine and one, and now their top pass rusher is stuck in street clothes.\nThat gives Cleveland huge breathing room up front.\nStory three takes us down seventy-one to Cincinnati.\nBengals running back Chase Brown is dealing with an ankle issue.\nHe is officially questionable, but the report says he is trending toward playing against the Colts.\nCincinnati is nine and five and fighting for playoff position.\nThey need Brown active on Saturday afternoon.\nThree huge updates in twenty-four hours.\nBe honest in the comments.\nWhich injury news swings Sunday's Browns-Ravens matchup more: Judkins returning or Green sitting out?",
+  "date": "2026-12-26",
+  "run": "morning",
+  "title": "Bengals Trap Game Warning",
+  "script": "Are we walking right into a trap against a four and ten team today?\nThe Cincinnati Bengals sit at nine and five heading into Indianapolis.\nReal doubt surrounds Chase Brown's availability for the matchup.\nThat comes straight from Wolfe on Good Morning Football.\nWe cannot afford to sleep on this game.\nMy pick record is three and zero this season.\nI am giving our focus today a D grade if we overlook them.\nAre we going to take care of business on the road or drop one we should win?",
   "cards": [
    {
-    "type": "list",
-    "when": "Three massive injury updates you",
-    "text": "Judkins Returns ; Green Out ; Brown Questionable",
-    "label": "INJURY REPORT"
+    "type": "card",
+    "when": "nine and five",
+    "text": "9-5",
+    "label": "RECORD"
    },
    {
     "type": "card",
-    "when": "He missed two straight games",
-    "text": "JUDKINS RETURNS",
-    "label": "BROWNS"
+    "when": "four and ten",
+    "text": "4-10",
+    "label": "COLTS"
    },
    {
     "type": "card",
-    "when": "sack leader Green with a",
-    "text": "GREEN OUT",
-    "label": "RAVENS"
-   },
-   {
-    "type": "card",
-    "when": "trending toward playing against the",
-    "text": "CHASE BROWN",
-    "label": "QUESTIONABLE"
+    "when": "three and zero",
+    "text": "3-0",
+    "label": "MY PICKS"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
-   "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkdmb20zWHctSDNaWHJPeTFoUW5DdDRXNnBPMElJTlB1RnNnTy1INC1IalJFdExJM196cExxb3NQdlpUemVHZ2RwaWR5ZXk5YzcwVnBiYUQtcHVVbVFzNkFuREluOTgxaC1LMkVzLWkwQjZVOXRIS0NRWWJnTG9WQkRFckN6aEt2UGRwTDFoYzl4VGZWU2F4UHU2cw?oc=5",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS19uQzVrS1BsZGRxWUhvR2xsVklKS2NSM0xJX2k3Q3JpTXBRLU02Q3RQTFBIcjhUcGdJY05ucU5CTkdFcDhJMFFRdFJKNkZuXzhkQk5OWTRfeEZtbHJqUk9DazgwZTI2MktyeUdpQmptSlRqYjZTZUJnY1pVNkIxTG9WVUpPc0NkdWliSFFFVFZYVS1oa0VaNG01SjBNLWZBYUE?oc=5",
-   "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcTl2X2ZwNEg1SEpvZ05EU2NObHp1LVpqZmtROV9ZbmNabmFlTUhuaHF3djMyN3pKeE9qdkNybzJNS2JyT3RCcmxLMzlIU3RJblliUnJmc3l5SWhQdVk5MFZhNzdhY3JYd3p3a2w2OVFRUzBaam5uc1J1SFplVTZXa2gycktJWFVOalhka1V4dGFCeE9QYURINW9UNA?oc=5"
+   "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVC0xaG8wVGp6WXIwWFJxcEdyNnpuc2hFYkFGRDI3R1BRcGVXejJfYTlsenBLSWZZamVxTThxLXJ0bE1lVE1HZVJzSlhheVZjUmZDMkpLMU5raHlVTHhjdzJjZkttbERzZVlPVHZJQS1vVW90emNsWXRfZ3MyMlRQenRPd2Z3ZXNVOW95ZWpUU3RkZExlbWh1cHFwVXRqRlFXMHdSNzBnMTdGOUNXMWZocWVqSUhuM09tTU81NlA1RQ?oc=5",
+   "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XVklEVHByb2RNb3plbElYa0hXYzlaQmhxTGh5bTFsbjBTVmpCWFpDRl9FZ04ydmJoUU9BTUVwemtjT1Zjd2c1RG9oazFMTmxPeWRPUjBUYTNEZUI0M2phSjU0Tmw0RXRZdGtlaHJvNEZJNUtPQXNmMm4zeWZxUQ?oc=5"
   ],
   "captions": {
-   "tiktok": "Three massive injury updates just dropped for the Browns and Bengals ahead of Week 16. #Browns #Bengals #NFL #Ravens",
-   "youtube_title": "Week 16 Injury Shocker for Browns and Bengals",
-   "instagram": "Huge roster news in Ohio: Browns get Judkins back, Ravens lose Green, and Bengals wait on Chase Brown. Who has the edge? #Browns #Bengals #NFL #DawgPound #WhoDey",
-   "facebook": "Three huge injury updates just shook up Week 16 for the Browns and Bengals. Judkins is back, Green is out, and Chase Brown is trending to play. Which news swings Sunday's game more?"
+   "tiktok": "Are we walking right into a trap against a four and ten team today? #bengals #cincinnati #nfl #football #colts",
+   "youtube_title": "Bengals Trap Game Warning vs Colts",
+   "instagram": "Are we walking right into a trap against a four and ten team today? #bengals #cincinnati #nfl #football #colts",
+   "facebook": "Are we walking right into a trap against a four and ten team today?"
   }
  },
  "hooks": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "outliers": [
    {
     "title": "Mirko Cro Cop vs Fedor Emelianenko PRIDE FC | 2026 MOST WATCHED \ud83c\udfc6",
-    "views": 1489066,
+    "views": 1576346,
     "link": "https://www.youtube.com/shorts/X7_jV4fXKaY",
     "published": "2026-12-20",
     "channel": "UFC FIGHT PASS",
-    "ratio": 52.9
+    "ratio": 45.9
    },
    {
-    "title": "Houston Texans vs Philadelphia Eagles Game Highlights | 2026 NFL Season Week 16",
-    "views": 935073,
-    "link": "https://www.youtube.com/watch?v=RgYkDUNpU20",
-    "published": "2026-12-25",
+    "title": "Los Angeles Rams vs Seattle Seahawks Game Highlights | 2026 NFL Season Week 16 Christmas Day",
+    "views": 1041835,
+    "link": "https://www.youtube.com/watch?v=4S-OBlE3pSU",
+    "published": "2026-12-26",
     "channel": "NFL",
-    "ratio": 39.1
-   },
-   {
-    "title": "CHRISTMAS EVE FOOTBALL GOT CRAZY.. | Texans vs Eagles Week 16 CRAZY Ending",
-    "views": 528945,
-    "link": "https://www.youtube.com/watch?v=R7bBpw--Ikw",
-    "published": "2026-12-25",
-    "channel": "NFL",
-    "ratio": 22.1
+    "ratio": 32.1
    },
    {
     "title": "Kawhi Leonard wouldn\u2019t mesh with LeBron on the Lakers \u2013 Stephen A    First Take",
@@ -5315,7 +5314,7 @@
    },
    {
     "title": "Jay Cinco is NASTY \ud83e\udd2f",
-    "views": 1003067,
+    "views": 1003098,
     "link": "https://www.youtube.com/shorts/rKyIee1JzNI",
     "published": "2026-09-11",
     "channel": "Creator League",
@@ -5323,7 +5322,7 @@
    },
    {
     "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
-    "views": 473504,
+    "views": 477343,
     "link": "https://www.youtube.com/watch?v=KI8TazY9YVw",
     "published": "2026-12-01",
     "channel": "MLB",
@@ -5331,51 +5330,59 @@
    },
    {
     "title": "Japanese superstar Teruaki Sato signs with the Cubs! (World Baseball Classic highlights) | \u4f50\u85e4\u8f1d\u660e\u30cf\u30a4\u30e9\u30a4\u30c8",
-    "views": 434800,
+    "views": 435450,
     "link": "https://www.youtube.com/watch?v=3U9EM7ewB88",
     "published": "2026-11-28",
     "channel": "MLB",
-    "ratio": 11.0
+    "ratio": 10.8
    },
    {
-    "title": "Could the Maple Leafs look to move Matthews and Nylander?",
-    "views": 17095,
-    "link": "https://www.youtube.com/watch?v=_FxFzITWxIg",
-    "published": "2026-12-19",
-    "channel": "NHL Media",
-    "ratio": 9.5
+    "title": "Can The Rams Keep Their Playoff Hopes ALIVE?! Rams vs Seahawks Week 16 CRAZY Ending",
+    "views": 349230,
+    "link": "https://www.youtube.com/watch?v=TZLSpczrq8o",
+    "published": "2026-12-26",
+    "channel": "NFL",
+    "ratio": 10.7
    },
    {
     "title": "Who Is the Best Golfer in MLB?",
-    "views": 363807,
+    "views": 364338,
     "link": "https://www.youtube.com/watch?v=B76vYHy1-Yw",
     "published": "2026-11-30",
     "channel": "MLB",
-    "ratio": 9.2
+    "ratio": 9.1
    },
    {
     "title": "JJ McCarthy Finds the Spirit of New York | Gridiron Heights | S11 E14",
-    "views": 134955,
+    "views": 143022,
     "link": "https://www.youtube.com/watch?v=wfdhYTtXDcM",
     "published": "2026-12-22",
     "channel": "B/R Cartoons",
-    "ratio": 8.5
+    "ratio": 8.6
    },
    {
-    "title": "Aaron Gordon and Steph Curry were laughing over this shot \ud83d\ude02 (\ud83d\udcf9: joeylinn_/X)",
-    "views": 282346,
-    "link": "https://www.youtube.com/shorts/Sm77CqjB2ZM",
-    "published": "2026-12-24",
-    "channel": "NBA",
+    "title": "PLAYOFF STAKES during NFL Week 16 action \ud83d\udc40 | Get Up",
+    "views": 45212,
+    "link": "https://www.youtube.com/watch?v=MG-cghKgffE",
+    "published": "2026-12-25",
+    "channel": "NFL on ESPN",
     "ratio": 8.1
    },
    {
-    "title": "Who will have a bigger impact in Packers vs. Bears: Micah Parsons or Jeffery Simmons? | First Take",
-    "views": 63922,
-    "link": "https://www.youtube.com/watch?v=gzg7so1OgZs",
-    "published": "2026-12-24",
-    "channel": "NFL on ESPN",
-    "ratio": 7.9
+    "title": "NUGGETS at WARRIORS | FULL GAME HIGHLIGHTS | December 25, 2026",
+    "views": 329507,
+    "link": "https://www.youtube.com/watch?v=IScVljQGVzg",
+    "published": "2026-12-26",
+    "channel": "NBA",
+    "ratio": 8.0
+   },
+   {
+    "title": "Could the Maple Leafs look to move Matthews and Nylander?",
+    "views": 17206,
+    "link": "https://www.youtube.com/watch?v=_FxFzITWxIg",
+    "published": "2026-12-19",
+    "channel": "NHL Media",
+    "ratio": 7.7
    }
   ],
   "channels_checked": 11
@@ -5735,18 +5742,14 @@
   }
  ],
  "doitall_desk": {
-  "date": "2026-12-25",
-  "alerts": [
-   "Christmas Day: Chance Snow Showers then Partly Sunny",
-   "Saturday Night: Mostly Cloudy then Chance Rain And Snow",
-   "Sunday: Rain And Snow"
-  ],
-  "forecast": "Christmas Day: Chance Snow Showers then Partly Sunny, 34\u00b0F; Tonight: Mostly Clear, 30\u00b0F; Saturday: Mostly Cloudy, 45\u00b0F; Saturday Night: Mostly Cloudy then Chance Rain And Snow, 33\u00b0F; Sunday: Rain And Snow, 39\u00b0F; Sunday Night: Rain And Snow Likely then Partly Cloudy, 29\u00b0F",
+  "date": "2026-12-26",
+  "alerts": [],
+  "forecast": "Today: Partly Sunny, 47\u00b0F; Tonight: Mostly Cloudy, 32\u00b0F; Sunday: Mostly Cloudy then Chance Light Rain, 42\u00b0F; Sunday Night: Chance Light Rain, 33\u00b0F; Monday: Partly Sunny, 41\u00b0F; Monday Night: Mostly Cloudy, 28\u00b0F",
   "push": [
    {
     "job": "Snow removal",
-    "why": "Christmas Day: Chance Snow Showers then Partly Sunny / Saturday Night: Mostly Cloudy then Chance Rain And Snow / Sunday: Rain And Snow",
-    "when": "post your offer tonight, before it hits"
+    "why": "in season right now",
+    "when": "this week"
    },
    {
     "job": "Christmas lights",
@@ -5872,9 +5875,22 @@
   ]
  },
  "inspections": {
-  "date": "2026-12-25",
-  "run": "afternoon",
-  "findings": []
+  "date": "2026-12-26",
+  "run": "morning",
+  "findings": [
+   {
+    "district": "Game Day",
+    "item": "TODAY 04:30 PM ET: Cincinnati Bengals (9-5) at Indianapolis Colts (4-10).",
+    "problem": "LIVE plan mentions showing the game broadcast",
+    "severity": "hard"
+   },
+   {
+    "district": "Game Day",
+    "item": "TODAY 08:00 PM ET: Columbus Blue Jackets (18-17-1) at Washington Capitals (19-15",
+    "problem": "LIVE plan mentions showing the game broadcast",
+    "severity": "hard"
+   }
+  ]
  },
  "media": {
   "followers": 24400,
@@ -5885,19 +5901,19 @@
    "name": "Piano",
    "who": "daughter",
    "start": "2026-12-25",
-   "day": 1,
-   "next": 1,
-   "next_date": "2026-12-25",
-   "video": "Piano Day 1: show how far she's come since day 1"
+   "day": 2,
+   "next": 7,
+   "next_date": "2026-12-31",
+   "video": "Piano Day 7: show how far she's come since day 1"
   },
   {
    "name": "Dirt bikes",
    "who": "both",
    "start": "2026-12-25",
-   "day": 1,
-   "next": 1,
-   "next_date": "2026-12-25",
-   "video": "Dirt Bike Day 1: first ride vs now"
+   "day": 2,
+   "next": 7,
+   "next_date": "2026-12-31",
+   "video": "Dirt Bike Day 7: first ride vs now"
   }
  ],
  "dropship": {
@@ -6717,49 +6733,121 @@
  ],
  "live_kits": [
   {
-   "game": "TODAY 07:00 PM ET: Cleveland Cavaliers (13-17) at Washington Wizards (11-19).",
-   "game_id": "401910174",
-   "title": "Cavs in DC! Can Cleveland grab a road win?",
-   "stakes": "The Cavaliers sit at 13-17 as they head on the road to take on the 11-19 Washington Wizards tonight at 7 PM ET.",
+   "game": "TODAY 04:30 PM ET: Cincinnati Bengals (9-5) at Indianapolis Colts (4-10).",
+   "game_id": "401873145",
+   "title": "BENGALS V COLTS LIVE: PLAYOFF DRIVE STARTS NOW",
+   "stakes": "The 9-5 Bengals view this Week 16 matchup against the 4-10 Colts as the official start of their playoff drive.",
    "run_of_show": [
     {
      "when": "30 min before",
-     "what": "Go live, break down the Cavs 13-17 record, and talk about recent matchups against teams like the Knicks and Hawks."
+     "what": "Break down the latest injury news on Chase Brown and talk playoff drive stakes with chat."
     },
     {
      "when": "kickoff / tip-off",
-     "what": "Put up the stat sheet graphic, react live to chat as the first quarter gets underway."
+     "what": "Reaction to opening drives, keep chat updated on stats without showing any broadcast video."
     },
     {
      "when": "halftime / intermission",
-     "what": "Review first-half stats, read live chat predictions, and check trade rumor buzz."
+     "what": "Review first-half performance and check live poll results."
     },
     {
      "when": "final",
-     "what": "Break down the final stats, celebrate the win or vent about the loss, and sign off."
+     "what": "Post-game wrap up and celebrate the 3-0 pick streak."
     }
    ],
    "talking_points": [
-    "Cleveland comes into the matchup with a 13-17 record on the season.",
-    "The Washington Wizards host the Cavs holding an 11-19 record.",
-    "Recent trade rumors have floated around league circles linking teams like the Cavaliers as potential landing spots.",
-    "Cleveland has faced tough recent stretches including games against the New York Knicks and Atlanta Hawks.",
-    "Tip-off is set for 7:00 PM ET tonight in Washington."
+    "Bengals enter this matchup with a 9-5 record while the Colts sit at 4-10.",
+    "The team views this Week 16 game against Indianapolis as the start of their playoff drive.",
+    "Chase Brown (ankle) was listed as questionable but trending toward playing.",
+    "There was real doubt reported regarding Chase Brown's availability for Saturday's matchup.",
+    "Safety Bryan Cook recently secured a Week 14 win with an interception against Mahomes."
    ],
    "polls": [
-    "Who leads at the end of the 1st quarter? Type 1 for Cavs, 2 for Wizards",
-    "Will the Cavs hit their season average tonight? Type 1 for Yes, 2 for No",
-    "Are you feeling good about this Cavs squad right now? Type 1 for Yes, 2 for Not really"
+    "Will the Bengals win this game? Type 1 for Yes, 2 for No",
+    "Does Chase Brown play today? Type 1 for Yes, 2 for No",
+    "Will the Bengals score over 24 points? Type 1 for Yes, 2 for No"
    ],
-   "date": "2026-12-23",
+   "date": "2026-12-26",
    "pick": {
-    "team": "Cleveland Cavaliers",
-    "score": "112-105",
-    "why": "The Cavs have enough grit to outlast an 11-19 Wizards team on the road."
+    "team": "Cincinnati Bengals",
+    "score": "27-20",
+    "why": "The Bengals are treating this as the start of their playoff push and have the momentum to handle the Colts."
+   }
+  },
+  {
+   "game": "TODAY 08:00 PM ET: Columbus Blue Jackets (18-17-1) at Washington Capitals (19-15-0).",
+   "game_id": "401892998",
+   "title": "CBJ V CAPITALS LIVE: BLUE JACKETS ON THE HUNT",
+   "stakes": "The 18-17-1 Blue Jackets hit the road to take on the 19-15-0 Capitals in a tight Eastern Conference matchup.",
+   "run_of_show": [
+    {
+     "when": "30 min before",
+     "what": "Discuss the Blue Jackets 18-17-1 record and recent strong form with the chat."
+    },
+    {
+     "when": "kickoff / tip-off",
+     "what": "React to the opening period action and track shots on goal live."
+    },
+    {
+     "when": "halftime / intermission",
+     "what": "Break down the first two periods and run chat polls."
+    },
+    {
+     "when": "final",
+     "what": "Final score reaction and looking ahead to the next matchup."
+    }
+   ],
+   "talking_points": [
+    "Columbus enters the game with an 18-17-1 record.",
+    "Washington hosts the matchup with a 19-15-0 record.",
+    "Dev is coming off a correct pick streak including a recent Blue Jackets 4-3 win over the Montreal Canadiens.",
+    "The chat can keep track of score updates right here on screen while Dev reacts live.",
+    "No game footage will be shown, keeping the channel safe from copyright warnings."
+   ],
+   "polls": [
+    "Who scores the first goal? Type 1 for CBJ, 2 for Caps",
+    "Will this game go to overtime? Type 1 for Yes, 2 for No",
+    "Will Columbus get a power play goal? Type 1 for Yes, 2 for No"
+   ],
+   "date": "2026-12-26",
+   "pick": {
+    "team": "Columbus Blue Jackets",
+    "score": "4-2",
+    "why": "Columbus has been clicking lately and will secure another hard-fought road victory."
    }
   }
  ],
  "pitch_book": [
+  {
+   "business": "Alokate Sports Bar",
+   "city": "Columbus",
+   "type": "Sports Bar",
+   "why": "They need a crowd back through the doors and Dev's live stream audience loves game nights.",
+   "product": "live_sponsor",
+   "offer": "Game-night LIVE sponsor: 'tonight's LIVE is brought to you by...' with 3 mentions during an Ohio game-night LIVE. $100 a game.",
+   "message": "Hey! Saw the news on Alokate. Let's get some noise back in the building for the Bengals game tonight. Check my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ - let's run a live sponsor slot.",
+   "followup": "Still want to pack the place for the next big game? Let me know if you want to run that live sponsor slot.",
+   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPckxfcUlXTlA2aWpOVnUzTmd4MlJtdWhfZWlrUnF1OWJ1dmZfUnVxclVNU2E3dURpczJ5SEQ2RE9zN2hIeXVUTmV6Rm85Rmtudi1jTDBSd0NoaUQxWkxJUW9Hc3U3aE8tV1hsN0lSMWFqY2REMXVKbEpueHZzX1RrSlkxWENwV3pxRjg1Tk9Ja0h2a3djVVVsYjgyMjkyRHJrMUwtSEI3N2V1Mm9RWXc0?oc=5",
+   "date": "2026-12-26",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Alokate+Sports+Bar+Columbus+Ohio",
+   "insta": "https://www.google.com/search?q=Alokate+Sports+Bar+Columbus+Ohio+instagram",
+   "ad_url": "https://github.com/dgarrett0218/ai-town/releases/download/day-16/2026-12-26-morning-sample-ad-alokate-sports-bar-columbus-game-night.mp4"
+  },
+  {
+   "business": "Espresso Air",
+   "city": "WestHouse Columbus",
+   "type": "Cafe",
+   "why": "They just opened at WestHouse and a quick shoutout from Dev will get local coffee lovers through the door.",
+   "product": "shoutout",
+   "offer": "Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial.",
+   "message": "Hey! Huge congrats on the Espresso Air opening at WestHouse. Let's get some local traction on my TikTok. Check my media kit here: https://dgarrett0218.github.io/ai-town/mediakit/ - let's set up a Sauce Shoutout.",
+   "followup": "Ready to get more locals into Espresso Air? Hit me back whenever you want that shoutout.",
+   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGg4M0IxV3d1VE1XZDF4WWdvYnphTDhTTHZYdWtOSW9kRzhzc2NremhseDdVWnFBWUVLVXljaUNyTkI0T0FwVXdFVXptREZsYW9veFdTQlVrdjU3eXVRaUJmVWJ1RGRPZU9jZFZ2X01jRVV6RWlScXk0bC1ETFhfVG9aNUdJSWhZdHNqcm5NaFFUNF85Q09ZUmxvTkNpSkww?oc=5",
+   "date": "2026-12-26",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Espresso+Air+WestHouse+Columbus+Ohio",
+   "insta": "https://www.google.com/search?q=Espresso+Air+WestHouse+Columbus+Ohio+instagram",
+   "ad_url": "https://github.com/dgarrett0218/ai-town/releases/download/day-16/2026-12-26-morning-sample-ad-espresso-air-westhouse-columbus.mp4"
+  },
   {
    "business": "HangOverEasy",
    "city": "Downtown Columbus",
