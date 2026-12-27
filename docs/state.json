@@ -36,7 +36,10 @@
    "Ford SUV Gas Leak",
    "Cincinnati Bengals Game Today",
    "Anthony Richardson Work Habits",
-   "Blue Jackets at Capitals"
+   "Blue Jackets at Capitals",
+   "Bengals Win Over Colts",
+   "Blue Jackets vs Oilers",
+   "Cleveland Browns at Baltimore Ravens"
   ],
   "ideas": [
    {
@@ -91,7 +94,8 @@
    "flamingos",
    "cows",
    "butterflies",
-   "fish"
+   "fish",
+   "squirrels"
   ],
   "covered_links": [
    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYnNHVjB6VS04bUtxQVVRVUlFOVltQXlLd2RWbzRfdklIcWhPbk1SMlNCb29RQjJmbHpxdmNBbHp1ek9tSEJCUjZjU245eXNVRUZPTjlFT1hNUDA?oc=5",
@@ -191,11 +195,21 @@
    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeVFjLTdvOS1nSVowOEMxWmtQZEo5aTI0RklCOVFvdEg4dzZYaGxRMzJabTZzS0ZVS2pBbjVhTUVmUnVPSm9VUXRTWU9OZGNyNVdBQzNMX3hxYkJDSS1mMHhjdGljaWRLc1ZtUzB4OTh3UzNBN19LNHRlakFnOENMQWpsVGNtcHU5dU9IemJwNnRNVVhjTVE?oc=5",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxeXhkOE9CeUpzRGd2Q0lDTEZ1QUVVUUhVc1Q1X2k5dVRoTXU2elNobHRvSVQzTEN6SU1ZMEpUejlLc2pQSHRvZTZrdVcyQWt2Y3VMNGJzNjlhX19qSVZvN3ZTWjNMbE5EQ3lJ?oc=5",
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT2dRMXpldDNNMWstYkVnZXNmRVlzYk1TTEJEbEJtcjB0N3NhcGVpSHlxWjU5S0dTYi0xeElick80Wi1UNlNJT3lfX1NpVXExZWF5UGhTb090aFppRDFTMF9wejZtVEtIMWszYUVoWDExSHlCNmplbXJfREZfWlhsa0NyekE0WkYxNzFMQ3hWZFh2clg0anhmWA?oc=5",
-   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX2pzOVZvd1hJSmtxZnRrd1ZOcTJ4YUlEV2YtNDRuTkdwMUFaY21KTS1fUzNjYWJENnFzd0dZUFZSdUFBUUU3M2tJQXJfVmtURmdxTDlHZGo1ekFNU3VMR3JZM1E2TVJIanJUVXdmZ1VBSXBWODctcS02MEpiNlpDbHN1YThqYWNUQUZ1d3hwakZneXgtNm00bkdJTHE4c0taQ0JuNE1nMVZoeko2VUJIZnUtU3RBTkJMSERGcnI4WU5yNlk?oc=5"
+   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX2pzOVZvd1hJSmtxZnRrd1ZOcTJ4YUlEV2YtNDRuTkdwMUFaY21KTS1fUzNjYWJENnFzd0dZUFZSdUFBUUU3M2tJQXJfVmtURmdxTDlHZGo1ekFNU3VMR3JZM1E2TVJIanJUVXdmZ1VBSXBWODctcS02MEpiNlpDbHN1YThqYWNUQUZ1d3hwakZneXgtNm00bkdJTHE4c0taQ0JuNE1nMVZoeko2VUJIZnUtU3RBTkJMSERGcnI4WU5yNlk?oc=5",
+   "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY2hTamJIczE3dTcyUGJtVnNmUDJtVjR0V0h1RG1KWXNyMzFIM3hKLUc3Nm1kSF95UWd2NGNOSnpkRDNNS19kdzItNHhJZmQzTG9oMUxIRGtodnV0R1VBYzdHRGxkWXZHN3ZJQWdMaGlYejM4M1Z4M2hoVG5DLUF0N3BJRXhqeTVmVGN4Q0FEdTY5ajI5SXUzSWhuN20zZFQwVUlycVFCZUZIZDhSeEE?oc=5",
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1RJUEhvanBIQkVRajEwWG40aWg4OVhWbWVXM0R4WUx4b3pNWXd1SzhHREVfcXpmWXp3eW9iRnlWRmRNTjdhUkp5V3pibFVjWnQyZk15LUNia2prc2VWY25hVTljODRiaXRTa2xCa2ZlcHQ5YU9jX0t3OVM3VHdTYTgtX3ZsNGpoQjJwZXNmcDh5bnpwS1NoZFhocFMxQQ?oc=5",
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS1kxT2hSbGpkckhNRE1WRTl4TUlleXhFRUUxdEJ0ZV9ZcW9HWExyemZ0c3lLeFVQNTFYTTZFTnJzS0NQbG83cFRRcm92VGdpSDNiem5wZE5MUlNZZUEyTHQwUXJkd2ZTSnFvWVc0N28yWS1SWmpHTE1qbVhVQkNhMEpnWldBWV9VQTZQNDk1ZDNXdTA3endUUkw4em9JX2xy?oc=5",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1doaGUwbF9vWVBwR1N0MHhCN1VlMHhsa2VwWDlxaVVFZXMySTFMbTRCTUtWbk1CUzdpYkE1MldFakJQbW5wcHRrWmk1cm9OLVRpd20xSTliWGdMQ2hjdnBjRmY4VVRsS1lBRHMxaVN2M3VsZzAwVGx1TTQ1OU0xb0N3cw?oc=5",
+   "https://www.espn.com/nhl/game/_/gameId/401892998/blue-jackets-capitals",
+   "https://www.espn.com/nhl/game/_/gameId/401893006/oilers-blue-jackets",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU3dWUEpXUU5SVXN1NjB2VThobmI3anVnMWNaS1BJVnVlVEhOSjlDTVprR1cxOGN2U2FxU0JncFBBYld2anRveFZrN25ZUTgtOU5Jc2NIZDdocWpIeV9ZV211Y1M2alJkaXVzN2NzOUdNZ0tpLTR3N1lJZWhtd2xJVGNTOXVzNnNkTFB4RnUyY0hFTS11dVdNYTJEUTR6a2h0RGFB?oc=5",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeTZTLUpfbDlDOTlfVVhrekpsM3JzNmZwT2c2MFFhWXFwaUdHRG5Pejh2SWZLV3BIam9RTEg1TnNUUHpYanZQdEZKOTZTLW8xN3BjYktfM2dlaGdZalZZUlJuS21oS3BWcXNHMDdibmc5OTdiNTV3VEx1T2MyNmVCNDVFNnV5LS1ob1l2cG1qdGtwY293RHpTYnptM0Z0Nkp4bEhvXzcwMnRMU0ZUUlRBdmtpMGpjX1hIYnk0?oc=5",
+   "https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings"
   ],
   "manager_last": {
    "results_count": 0,
-   "days_quiet": 3
+   "days_quiet": 4
   },
   "covered_titles": [
    "The Columbus Blue Jackets Just Won a 6-5 Wild One",
@@ -234,12 +248,12 @@
    "Cavaliers Trade Reality Check",
    "Bengals lose Chase Brown, Browns get Judkins back",
    "Perine taking over for Brown is huge",
-   "Karl-Anthony Towns $220M Extension Reality Check"
+   "Karl-Anthony Towns $220M Extension Reality Check",
+   "Bengals Drop 41 on Colts: Week 16 Report Card",
+   "Can Columbus Survive Edmonton After Capitals Meltdown?",
+   "What Nobody's Saying About Commanders vs Vikings 17-10"
   ],
   "recent_formats": [
-   "hot_take",
-   "nobody_talking",
-   "report_card",
    "overreaction",
    "rapid_three",
    "by_the_numbers",
@@ -266,7 +280,10 @@
    "nobody_talking",
    "rapid_three",
    "overreaction",
-   "by_the_numbers"
+   "by_the_numbers",
+   "report_card",
+   "hot_take",
+   "nobody_talking"
   ],
   "pitched": [
    "The State House Restaurant",
@@ -280,7 +297,9 @@
    "HangOverEasy",
    "The State House Restaurant",
    "Alokate Sports Bar",
-   "Espresso Air"
+   "Espresso Air",
+   "Chef Hiro Food Truck",
+   "Knot & Vine Mercantile"
   ],
   "problems": [
    "Home gym builders struggle to choose safe, durable heavy machines without wastin",
@@ -309,18 +328,18 @@
    "@DuncanRogoff": "UC37JpWP5PxLSma2lh79HU9A",
    "@JoshuaMayo": "UCJZ7zr9a6AT6STkyOFztgiQ"
   },
-  "platform_check": "2026-12-20",
+  "platform_check": "2026-12-27",
   "shirts_done": [
    "SURVIVED ANOTHER COLD ONE",
    "JUST HERE FOR THE DIP",
    "SUFFERING BUILDS CHARACTER"
   ],
-  "top_model_off_until": "2026-12-27",
+  "top_model_off_until": "2027-01-03",
   "follower_history": [],
   "doitall_desk": {
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "alerts": [],
-   "forecast": "Today: Partly Sunny, 47\u00b0F; Tonight: Mostly Cloudy, 32\u00b0F; Sunday: Mostly Cloudy then Chance Light Rain, 42\u00b0F; Sunday Night: Chance Light Rain, 33\u00b0F; Monday: Partly Sunny, 41\u00b0F; Monday Night: Mostly Cloudy, 28\u00b0F",
+   "forecast": "Today: Mostly Cloudy, 45\u00b0F; Tonight: Slight Chance Light Rain then Mostly Cloudy, 35\u00b0F; Monday: Partly Sunny, 43\u00b0F; Monday Night: Mostly Cloudy, 32\u00b0F; Tuesday: Mostly Cloudy, 41\u00b0F; Tuesday Night: Partly Cloudy, 28\u00b0F",
    "push": [
     {
      "job": "Snow removal",
@@ -702,6 +721,18 @@
    {
     "date": "2026-12-26",
     "title": "Karl-Anthony Towns $220M Extension Reality Check"
+   },
+   {
+    "date": "2026-12-27",
+    "title": "Bengals Drop 41 on Colts: Week 16 Report Card"
+   },
+   {
+    "date": "2026-12-27",
+    "title": "What Nobody's Saying About Commanders vs Vikings 17-10"
+   },
+   {
+    "date": "2026-12-27",
+    "title": "Chef Hiro serving up the best on Parsons Avenue"
    }
   ],
   "portal_lists": {
@@ -1729,9 +1760,9 @@
     "date": "2026-12-25"
    },
    "Mr. Do-It-All": {
-    "note": "Focus local service pitches strictly on immediate snow removal inquiries for quick cash.",
+    "note": "Secure local seasonal clients with direct door-to-door or phone outreach.",
     "grade": "B",
-    "date": "2026-12-25"
+    "date": "2026-12-27"
    },
    "Game Studio": {
     "note": "Finalize the HTML5 build zip file for CrazyGames and Poki submission.",
@@ -1739,14 +1770,24 @@
     "date": "2026-12-25"
    },
    "Idea Lab": {
-    "note": "Focus exclusively on digital product templates that can be listed instantly without setup overhead.",
+    "note": "Stop producing theoretical SOP templates and focus on services that generate immediate cash.",
     "grade": "C",
-    "date": "2026-12-25"
+    "date": "2026-12-27"
    },
-   "Ohio Sports Arena": {
-    "note": "Finish the second draft and record the audio script for the Cincinnati game.",
+   "National Sports Desk": {
+    "note": "Focus exclusively on Ohio sports teams to match the 24K follower audience.",
+    "grade": "B",
+    "date": "2026-12-27"
+   },
+   "Kids Studio": {
+    "note": "Hold off on posting until Dev personally reviews and approves the final edit.",
+    "grade": "B",
+    "date": "2026-12-27"
+   },
+   "Manager": {
+    "note": "Respond immediately to the Sunday check-in comment to re-engage the 24,000 followers.",
     "grade": "C",
-    "date": "2026-12-25"
+    "date": "2026-12-27"
    }
   },
   "family_plan_date": "2026-12-23",
@@ -1755,66 +1796,56 @@
    "First Time Ever On Our New Dirt Bikes! Gear Up and Go",
    "Building My Ultimate Winter Minecraft Base Before Christmas!"
   ],
-  "bank_checked": "2026-12-23",
+  "bank_checked": "2026-12-27",
   "bank_advice": {
    "best_buy": {
     "item": "One Printify sample order",
-    "cost": "check the current price (about $15-30 one time)",
+    "cost": "about $15-30 one time, check the current price",
     "unit": "Merch Studio",
-    "makes_money_how": "Lets Dev wear the actual Too Too Much Sauce and Ohio-fan shirts on TikTok videos and LIVEs, increasing physical merchandise sales via TikTok Shop and affiliate links.",
-    "payback": "About 2 to 3 t-shirt sales at standard profit margins.",
-    "buy_when": "The exact moment Dev gets his first three merch sales or TikTok Shop orders using free mockup graphics.",
-    "free_first": "Use free Printify digital mockups and Canva templates to post initial design showcase videos on TikTok and test if fans click the shopping cart before ordering a physical sample.",
+    "makes_money_how": "wearing a real Ohio-fan t-shirt on camera directly boosts TikTok Shop and Amazon affiliate merch sales per order",
+    "payback": "selling 2 to 3 shirts pays for the sample completely",
+    "buy_when": "the exact moment Dev has a live TikTok Shop video ready to feature the physical shirt",
+    "free_first": "use Printify mockups in current videos to see if followers comment on or ask about the design before buying a sample",
     "cost_usd": 20.0
    },
    "ranked": [
     {
      "item": "Own domain",
-     "cost": "check the current price (about $12/year)",
+     "cost": "about $12/year, check the current price",
      "unit": "Ad Studio",
-     "makes_money_how": "Gives Ad Studio a professional custom business email and website domain to pitch local Columbus businesses for $300 websites and sponsored shoutouts.",
-     "payback": "Just one local business website deal or sponsored shoutout covers the whole year.",
-     "buy_when": "The exact moment a local Columbus business replies asking for a portfolio link or a custom professional email thread.",
-     "free_first": "Pitch local businesses using a free email provider and free portfolio links to secure the first client meeting.",
+     "makes_money_how": "gives a professional business email and domain to pitch Columbus businesses for $300 website deals",
+     "payback": "signing just one local business website deal pays for the domain for decades",
+     "buy_when": "the exact moment a local business like Knot & Vine Mercantile replies and asks for a portfolio or email proof",
+     "free_first": "pitch local businesses using a free email handle and existing TikTok videos as proof of work",
      "cost_usd": 12.0
     },
     {
-     "item": "USB microphone",
-     "cost": "check the current price (about $30-60 one time)",
-     "unit": "Ohio Sports + National Sports",
-     "makes_money_how": "Improves audio quality on daily sports commentary videos and TikTok LIVEs, increasing viewer retention and boosting Creator Rewards earnings.",
-     "payback": "Roughly 10,000 to 20,000 total extra views from higher retention on TikTok.",
-     "buy_when": "The exact moment Dev's videos consistently cross 1,000 views and viewer comments mention audio quality.",
-     "free_first": "Record in a small quiet room close to your phone or laptop mic with a blanket draped behind you to absorb echo.",
-     "cost_usd": 45.0
+     "item": "Google Voice / second number",
+     "cost": "often free, check the current price",
+     "unit": "Mr. Do-It-All",
+     "makes_money_how": "gives a dedicated phone line to field local odd jobs and calls from Columbus clients",
+     "payback": "landing a single local odd job covers any setup effort instantly",
+     "buy_when": "the exact moment a local homeowner or business asks for a phone number to schedule a job",
+     "free_first": "use a free Google Voice number right now to test local job call-handling",
+     "cost_usd": 0.0
     },
     {
      "item": "HeyGen Creator plan",
-     "cost": "check the current price (about $29/month)",
+     "cost": "about $29/month, check the current price",
      "unit": "Nia (Don't Buy That, Buy This)",
-     "makes_money_how": "Removes watermarks and gives Nia realistic AI presenter video generation for her dedicated channel to sell products through Amazon affiliate links and TikTok Shop.",
-     "payback": "About 4 to 6 product commissions or TikTok Shop sales per month.",
-     "buy_when": "The exact moment Nia's free watermark videos get their first 500 views and generate at least one click-through purchase.",
-     "free_first": "Use the free tier or trial of AI video tools to test three product review scripts with watermarked presenters and check audience click-through rates.",
+     "makes_money_how": "removes watermarks and unlocks realistic AI presenter videos for TikTok Shop affiliate commissions",
+     "payback": "earning enough affiliate commissions to cover the monthly software fee",
+     "buy_when": "the exact moment Nia's free test videos consistently generate views and clicks",
+     "free_first": "use the free trial or tier to generate watermarked test videos and gauge viewer response",
      "cost_usd": 29.0
-    },
-    {
-     "item": "TikTok Promote on a proven video",
-     "cost": "check the current price (from about $5)",
-     "unit": "Game Studio",
-     "makes_money_how": "Pushes a video featuring Dev's free web games on CrazyGames/Poki directly to targeted gamers, increasing play minutes and ad revenue share.",
-     "payback": "Hundreds of new game sessions yielding ad revenue shares on CrazyGames/Poki.",
-     "buy_when": "The exact moment one of Dev's organic game videos gets double the normal view count and comments ask where to play.",
-     "free_first": "Post the game video organically with targeted gaming hashtags and direct call-to-actions in the caption.",
-     "cost_usd": 5.0
     }
    ],
    "free_now": [
-    "Set up a free Google Voice number to handle inquiries for Mr. Do-It-All local odd jobs and local business pitches.",
-    "Publish free web game links on CrazyGames or Poki and stitch gameplay footage into short-form TikTok videos.",
-    "Design 5 new Ohio-fan merch items using free Printify templates and post them as TikTok photo carousels to test interest."
+    "Post the 'Bengals Win Over Colts' update to drive immediate engagement and test Ohio sports angles.",
+    "Draft email pitches for Maddie's leads (Chef Hiro Food Truck and Knot & Vine Mercantile) using free channels.",
+    "Check results.csv to track which video angles bring in the highest views before spending any money."
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-27",
    "sources": []
   },
   "idea_board": [
@@ -1845,6 +1876,84 @@
     "date": "2026-12-24"
    },
    {
+    "name": "Boring Business Operations SOP Templates",
+    "how": "Dev drafts standardized operational procedure and routine checklist templates for everyday service tasks using free AI text generators. He exports them as pre-formatted Google Docs or Sheets templates and lists them online for immediate download by solo operators.",
+    "proof": "Ali Abdaal's video Y2 logged 16.6x normal views showing that unglamorous, boring operational systems generate reliable business revenue.",
+    "cost_to_start": "$0",
+    "town_can_do": "Draft the template sections, format tables, and produce summary preview cards.",
+    "risk": "Boring administrative templates face quiet demand, requiring steady outbound posting in niche business groups rather than relying on viral discovery.",
+    "money_in": "3 to 7 days after sharing sample templates in relevant communities.",
+    "effort": "low",
+    "steps": [
+     "Select three repetitive operational tasks like weekly inventory checks or client onboarding and generate structured document templates in free AI tools.",
+     "Format the text cleanly inside free Google Docs, set sharing permissions to 'Make a copy', and create an instant checkout link.",
+     "Share template previews and sample checklists in solo business forums and social channels to secure the first purchase."
+    ],
+    "first_step": "Select three repetitive operational tasks like weekly inventory checks or client onboarding and generate structured document templates in free AI tools.",
+    "scores": {
+     "easy": 5,
+     "speed": 4,
+     "buyers": 3,
+     "competition": 3,
+     "long_term": 4
+    },
+    "score": 19,
+    "source": "https://www.youtube.com/watch?v=6EBe_MSXDKw",
+    "date": "2026-12-27"
+   },
+   {
+    "name": "Five-Slot Digital Utility Store Templates",
+    "how": "Dev uses free AI to build functional utility documents such as subscription audit sheets and dispute notification templates. He lists up to five digital items immediately on Big Cartel's free storefront tier with zero hosting overhead or subscription bills.",
+    "proof": "Money Crashers confirms in N14 that Big Cartel provides a storefront tier that is 100% free for up to 5 products without monthly platform fees.",
+    "cost_to_start": "$0",
+    "town_can_do": "Generate the letter phrasing, structure the checklist layouts, and write product descriptions for all five slots.",
+    "risk": "The platform offers zero organic discovery on the free tier, meaning Dev must direct his own traffic from outside channels.",
+    "money_in": "1 to 5 days once followers click the direct storefront link.",
+    "effort": "low",
+    "steps": [
+     "Open a free Big Cartel account using the five-product zero-cost tier.",
+     "Use free AI to draft five ready-to-fill digital consumer templates, such as cancellation request letters and expense audit logs.",
+     "Link the store URL in Dev's existing social bio and post a quick practical breakdown of how the template saves household money."
+    ],
+    "first_step": "Open a free Big Cartel account using the five-product zero-cost tier.",
+    "scores": {
+     "easy": 5,
+     "speed": 4,
+     "buyers": 4,
+     "competition": 3,
+     "long_term": 3
+    },
+    "score": 19,
+    "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpMTN2cmJCUXFCMDVDSjE5YUM2ODVqR0g2dktzUXVyZlJJWVRvMkhXaE1SdktRampOTFJwZUlRUlRnNnE3UmFSOUotS29fb3pRUHNjX3k0TVhpbmd1?oc=5",
+    "date": "2026-12-27"
+   },
+   {
+    "name": "Long-Form Article Layout and Drafting Templates",
+    "how": "Dev creates structured long-form writing frameworks, section headers, and hook-to-conclusion templates tailored for creators who now have access to free long-form publishing. He packages the frameworks as downloadable text files and distributes them through free instant links.",
+    "proof": "WeRSM reports in N11 that X opened long-form Articles publishing to all free users, creating an immediate need for formatting structures among accounts with zero budget.",
+    "cost_to_start": "$0",
+    "town_can_do": "Produce the template frameworks, write headline options, and format the step-by-step layout guides.",
+    "risk": "Creators often prefer drafting freely without rigid outlines, so templates must show obvious time-saving value immediately.",
+    "money_in": "3 to 6 days after posting sample framework breakdowns.",
+    "effort": "low",
+    "steps": [
+     "Generate three distinct article skeletons with free AI: an analytical breakdown, an instructional guide, and a personal case study.",
+     "Package each framework into a ready-to-fill Google Doc with placeholder brackets and instructional commentary.",
+     "Publish a long-form article on the platform explaining how to structure long posts, embedding the direct download link for the full template bundle."
+    ],
+    "first_step": "Generate three distinct article skeletons with free AI: an analytical breakdown, an instructional guide, and a personal case study.",
+    "scores": {
+     "easy": 5,
+     "speed": 3,
+     "buyers": 3,
+     "competition": 4,
+     "long_term": 4
+    },
+    "score": 19,
+    "source": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTT09taGxJX2dPMWc1VnNqYlFSdkVCb3ZHcnpTUWRGTjJDR00wNFREZVhlZC1vVXU0UnFGeklCNEtMOFNTREcxZm93UlJuZ2xUa2RYMG8zMmFEUE9wZjh6MQ?oc=5",
+    "date": "2026-12-27"
+   },
+   {
     "name": "AI Virtual Room Redesign Mockups",
     "how": "Offer homeowners and renters visual concept redesigns of their living rooms, bedrooms, or patios. Clients send a photo of their current space, AI generates redesigned visual styles (such as modern or rustic), and Dev delivers a visual mockup package for a flat fee.",
     "proof": "Julian Goldie Agency's demonstration of AI home redesign tools is pulling 4.6x standard channel views (Y10).",
@@ -1869,84 +1978,6 @@
     "score": 17,
     "source": "https://www.youtube.com/watch?v=ZHzEbuIFajc",
     "date": "2026-12-24"
-   },
-   {
-    "name": "Ecomzy Digital Products Shop",
-    "how": "Sell downloadable digital goods using the Ecomzy platform, which officially launched a simpler way to start selling digital products. Customers buy your digital items directly and the revenue goes straight to you.",
-    "proof": "Ecomzy officially launched a simpler way to start selling digital products as covered in Tallahassee Democrat.",
-    "cost_to_start": "$0",
-    "town_can_do": "AI agents can generate the text content, formatting outlines, and promotional copy for the digital goods.",
-    "risk": "Requires finding buyers who actually need your specific digital file, and platform adoption is still growing.",
-    "money_in": "1 to 2 weeks",
-    "effort": "medium",
-    "steps": [
-     "Brainstorm a simple digital product like a PDF checklist, planner, or template.",
-     "Use free AI tools on your Windows PC to generate the text and design the layout.",
-     "Upload your digital file to Ecomzy to set up your storefront and share the link to get your first sale."
-    ],
-    "first_step": "Brainstorm a simple digital product like a PDF checklist, planner, or template.",
-    "scores": {
-     "easy": 4,
-     "speed": 3,
-     "buyers": 3,
-     "competition": 3,
-     "long_term": 4
-    },
-    "score": 17,
-    "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX0g0U3U3Z2xhRWNVeUliWDU2RkJZM3pfdmZsOUU0bTNVLTR2aXpHTzZXQmtQblJNVEdWempLbm9zNUhPTkFoOFpiRDhFRDA0b3dXMHBmcS03M21EenNUTk4teTdDRzZBRWVncWhVbjRFbkgzNndwSXdxVUk3cHdKU3FzZ2Y1T0o2ZGEzdTlvRE5iWVlPZmhMM0VCQk9rMGdQc0U3S0xxa0hiOUlMeUdXam5oSndxRElLRjVIaTk0NXFPM0hST2lrQ0V3?oc=5",
-    "date": "2026-12-25"
-   },
-   {
-    "name": "Claude AI Side Hustle Bundles",
-    "how": "Package and sell specialized outputs, prompts, or workflows created using Claude AI based on the method highlighted in Joshua Mayo's viral video. Clients or customers pay you for the finished utility files or automated workflows.",
-    "proof": "Joshua Mayo's YouTube video on the easiest Claude AI side hustle everyone is overlooking is getting 13.7x normal views.",
-    "cost_to_start": "$0",
-    "town_can_do": "AI agents can draft the promotional text, outline the bundle structure, and organize the output files.",
-    "risk": "Many creators are looking at AI side hustles right now, so standing out requires a very specific niche use case.",
-    "money_in": "Within a week",
-    "effort": "low",
-    "steps": [
-     "Watch the trending workflow concepts from the Claude AI side hustle video.",
-     "Use Claude AI on your PC to build a specific, highly useful prompt bundle or text template collection.",
-     "List your digital bundle online or pitch it directly to people looking for AI automation help."
-    ],
-    "first_step": "Watch the trending workflow concepts from the Claude AI side hustle video.",
-    "scores": {
-     "easy": 5,
-     "speed": 4,
-     "buyers": 3,
-     "competition": 2,
-     "long_term": 3
-    },
-    "score": 17,
-    "source": "https://www.youtube.com/watch?v=Sa_1q6cJHeQ",
-    "date": "2026-12-25"
-   },
-   {
-    "name": "AI-Assisted Arcade Operations Management",
-    "how": "Provide administrative, logistical, or management support services to local businesses or entertainment spaces using AI to keep things running smoothly, mirroring the successful model featured on Inc.com.",
-    "proof": "An Inc.com article details how an arcade side hustle made nearly $300,000 in its first year while AI kept things running behind the scenes.",
-    "cost_to_start": "$0",
-    "town_can_do": "AI agents can draft schedule templates, manage operational checklists, and write communication scripts for business owners.",
-    "risk": "Local business owners can be hard to pitch remotely and may prefer face-to-face meetings.",
-    "money_in": "2 to 4 weeks",
-    "effort": "high",
-    "steps": [
-     "Identify local businesses or small-scale entertainment operators who spend hours on scheduling, inventory tracking, or customer FAQs.",
-     "Set up free AI tools on your Windows PC to draft automated templates, response logs, and operational schedules.",
-     "Offer your AI-backed operational management services to a local business for a monthly flat fee."
-    ],
-    "first_step": "Identify local businesses or small-scale entertainment operators who spend hours on scheduling, inventory tracking, or customer FAQs.",
-    "scores": {
-     "easy": 3,
-     "speed": 2,
-     "buyers": 4,
-     "competition": 4,
-     "long_term": 4
-    },
-    "score": 17,
-    "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORTVCeS1jX1lqc2xkNUlyOTlXeTB4UkJYX1Z0V1hsbWZjckpLXzBlVk1tQzZkZU1FdjZGTUFMOEoxZXR3V19mSTRQZVRjOGU3SElCa2dzcHRWbmdhUUZhYTVxWjcxaTNrbnplUGNra2VsbjRJYkNNb1VJT0psSU92WUNhaTVLMEdWc0ZrOWhNVTdPYTRydjB4Vkg2TVVhTWxsdnRGSGY1N1Jnbkt3eGVfMQ?oc=5",
-    "date": "2026-12-25"
    }
   ],
   "ideas_seen": [
@@ -1955,57 +1986,157 @@
    "AI Virtual Room Redesign Mockups",
    "Ecomzy Digital Products Shop",
    "Claude AI Side Hustle Bundles",
-   "AI-Assisted Arcade Operations Management"
-  ]
+   "AI-Assisted Arcade Operations Management",
+   "Boring Business Operations SOP Templates",
+   "Five-Slot Digital Utility Store Templates",
+   "Long-Form Article Layout and Drafting Templates"
+  ],
+  "checkin_posted": "2026-12-27"
  },
  "totals": {
-  "videos": 58,
-  "ideas": 11,
-  "trends": 36,
-  "runs": 15,
-  "ai_calls": 122,
-  "tokens": 326723
+  "videos": 65,
+  "ideas": 14,
+  "trends": 39,
+  "runs": 16,
+  "ai_calls": 130,
+  "tokens": 373462
  },
  "last_run": {
-  "at": "2026-12-26T21:38:00+00:00",
-  "run": "afternoon",
-  "requests": 9,
+  "at": "2026-12-27T12:51:46+00:00",
+  "run": "morning",
+  "requests": 8,
   "allowance": 10,
-  "used_today": 19,
-  "tokens": 16608,
+  "used_today": 8,
+  "tokens": 46739,
   "practice": false,
   "status": {
-   "trend_scout": "worked",
    "ohio_sports": "worked",
+   "game_day": "worked",
+   "kids_studio": "worked",
+   "family_channel": "worked",
    "national_sports": "worked",
-   "game_studio": "worked",
-   "problem_hunter": "worked",
-   "shirt_studio": "worked",
-   "dropship_lab": "worked"
+   "manager": "worked",
+   "ad_studio": "worked",
+   "trend_scout": "worked",
+   "idea_lab": "worked",
+   "doitall": "worked",
+   "bank": "worked"
   }
  },
  "briefing": {
-  "headline": "3 new videos this afternoon.",
-  "do_today": [],
+  "headline": "No revenue recorded yet, so we focus exclusively on direct-to-camera local outreach and quick-turn content.",
   "picks": [
    {
+    "district": "Ad Studio",
+    "pitch": "Chef Hiro Food Truck: Sauce Shoutout",
+    "why": "Direct outreach to a local business using Dev's 24K audience for an initial testimonial cash payment.",
+    "money": "$40",
+    "minutes": 15,
+    "days_to_cash": 2,
+    "confidence": 8
+   },
+   {
     "district": "Ohio Sports Arena",
-    "pitch": "Bengals lose Chase Brown, Browns get Judkins back",
-    "why": "Top find from this district (picked without AI to save budget)."
+    "pitch": "Bengals Drop 41 on Colts: Week 16 Report Card",
+    "why": "Leverages current local sports excitement to drive organic follower growth and audience retention.",
+    "money": "$0",
+    "minutes": 20,
+    "days_to_cash": 7,
+    "confidence": 7
+   },
+   {
+    "district": "Manager",
+    "pitch": "Answer Sunday check-in comment",
+    "why": "Re-engages the stagnant 24,000 follower base to prepare them for upcoming monetization offers.",
+    "money": "$0",
+    "minutes": 5,
+    "days_to_cash": 1,
+    "confidence": 9
+   }
+  ],
+  "grades": [
+   {
+    "district": "Ohio Sports Arena",
+    "grade": "A",
+    "fix": ""
    },
    {
     "district": "National Sports Desk",
-    "pitch": "Karl-Anthony Towns $220M Extension Reality Check",
-    "why": "Top find from this district (picked without AI to save budget)."
+    "grade": "B",
+    "fix": "Focus exclusively on Ohio sports teams to match the 24K follower audience."
+   },
+   {
+    "district": "Kids Studio",
+    "grade": "B",
+    "fix": "Hold off on posting until Dev personally reviews and approves the final edit."
+   },
+   {
+    "district": "Ad Studio",
+    "grade": "A",
+    "fix": ""
    },
    {
     "district": "Trend Scout",
-    "pitch": "Cincinnati Bengals Game Today",
-    "why": "Top find from this district (picked without AI to save budget)."
+    "grade": "A",
+    "fix": ""
+   },
+   {
+    "district": "Idea Lab",
+    "grade": "C",
+    "fix": "Stop producing theoretical SOP templates and focus on services that generate immediate cash."
+   },
+   {
+    "district": "Manager",
+    "grade": "C",
+    "fix": "Respond immediately to the Sunday check-in comment to re-engage the 24,000 followers."
+   },
+   {
+    "district": "Mr. Do-It-All",
+    "grade": "B",
+    "fix": "Secure local seasonal clients with direct door-to-door or phone outreach."
+   },
+   {
+    "district": "Bank",
+    "grade": "A",
+    "fix": ""
    }
   ],
-  "next_level": "",
-  "note": "The Mayor rested to save AI budget; this briefing was written without AI."
+  "orders": [
+   {
+    "task": "Answer Sunday's check-in comment on the 24K follower page to re-engage the audience.",
+    "minutes": 5,
+    "why": "Brings ghosted followers back into active status so monetization pitches get seen."
+   },
+   {
+    "task": "Send custom DM pitch to Chef Hiro Food Truck offering the $40 first-time testimonial shoutout.",
+    "minutes": 15,
+    "why": "Directly targets local businesses to secure our very first dollar of town revenue."
+   },
+   {
+    "task": "Record and publish direct-to-camera short on the Bengals 41-point win without game footage.",
+    "minutes": 20,
+    "why": "Produces safe, compliant local sports content to keep the audience growing."
+   },
+   {
+    "task": "Push Snow removal and Christmas lights local offers for immediate seasonal cash.",
+    "minutes": 30,
+    "why": "In-season physical services yield the fastest cash return for zero upfront ad budget."
+   }
+  ],
+  "do_today": [
+   "Answer Sunday's check-in comment on the 24K follower page to re-engage the audience.",
+   "Send custom DM pitch to Chef Hiro Food Truck offering the $40 first-time testimonial shoutout.",
+   "Record and publish direct-to-camera short on the Bengals 41-point win without game footage.",
+   "Push Snow removal and Christmas lights local offers for immediate seasonal cash."
+  ],
+  "minutes": 70,
+  "next_level": "Convert a local business DM pitch into a paid $40 testimonial shoutout to break the zero-revenue streak.",
+  "note": "The town is pausing theoretical product creation and focusing entirely on direct local outreach and safe sports commentary to land our first dollar.",
+  "week_review": {
+   "worked": "Trend scouted local sports topics accurately and generated clean content angles.",
+   "cut": "Theoretical digital utility store templates and abstract idea lab prompts that do not make money.",
+   "double_down": "Direct DM pitches to local Columbus businesses for paid social shoutouts."
+  }
  },
  "ideas": [
   {
@@ -2035,6 +2166,84 @@
    "date": "2026-12-24"
   },
   {
+   "name": "Boring Business Operations SOP Templates",
+   "how": "Dev drafts standardized operational procedure and routine checklist templates for everyday service tasks using free AI text generators. He exports them as pre-formatted Google Docs or Sheets templates and lists them online for immediate download by solo operators.",
+   "proof": "Ali Abdaal's video Y2 logged 16.6x normal views showing that unglamorous, boring operational systems generate reliable business revenue.",
+   "cost_to_start": "$0",
+   "town_can_do": "Draft the template sections, format tables, and produce summary preview cards.",
+   "risk": "Boring administrative templates face quiet demand, requiring steady outbound posting in niche business groups rather than relying on viral discovery.",
+   "money_in": "3 to 7 days after sharing sample templates in relevant communities.",
+   "effort": "low",
+   "steps": [
+    "Select three repetitive operational tasks like weekly inventory checks or client onboarding and generate structured document templates in free AI tools.",
+    "Format the text cleanly inside free Google Docs, set sharing permissions to 'Make a copy', and create an instant checkout link.",
+    "Share template previews and sample checklists in solo business forums and social channels to secure the first purchase."
+   ],
+   "first_step": "Select three repetitive operational tasks like weekly inventory checks or client onboarding and generate structured document templates in free AI tools.",
+   "scores": {
+    "easy": 5,
+    "speed": 4,
+    "buyers": 3,
+    "competition": 3,
+    "long_term": 4
+   },
+   "score": 19,
+   "source": "https://www.youtube.com/watch?v=6EBe_MSXDKw",
+   "date": "2026-12-27"
+  },
+  {
+   "name": "Five-Slot Digital Utility Store Templates",
+   "how": "Dev uses free AI to build functional utility documents such as subscription audit sheets and dispute notification templates. He lists up to five digital items immediately on Big Cartel's free storefront tier with zero hosting overhead or subscription bills.",
+   "proof": "Money Crashers confirms in N14 that Big Cartel provides a storefront tier that is 100% free for up to 5 products without monthly platform fees.",
+   "cost_to_start": "$0",
+   "town_can_do": "Generate the letter phrasing, structure the checklist layouts, and write product descriptions for all five slots.",
+   "risk": "The platform offers zero organic discovery on the free tier, meaning Dev must direct his own traffic from outside channels.",
+   "money_in": "1 to 5 days once followers click the direct storefront link.",
+   "effort": "low",
+   "steps": [
+    "Open a free Big Cartel account using the five-product zero-cost tier.",
+    "Use free AI to draft five ready-to-fill digital consumer templates, such as cancellation request letters and expense audit logs.",
+    "Link the store URL in Dev's existing social bio and post a quick practical breakdown of how the template saves household money."
+   ],
+   "first_step": "Open a free Big Cartel account using the five-product zero-cost tier.",
+   "scores": {
+    "easy": 5,
+    "speed": 4,
+    "buyers": 4,
+    "competition": 3,
+    "long_term": 3
+   },
+   "score": 19,
+   "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpMTN2cmJCUXFCMDVDSjE5YUM2ODVqR0g2dktzUXVyZlJJWVRvMkhXaE1SdktRampOTFJwZUlRUlRnNnE3UmFSOUotS29fb3pRUHNjX3k0TVhpbmd1?oc=5",
+   "date": "2026-12-27"
+  },
+  {
+   "name": "Long-Form Article Layout and Drafting Templates",
+   "how": "Dev creates structured long-form writing frameworks, section headers, and hook-to-conclusion templates tailored for creators who now have access to free long-form publishing. He packages the frameworks as downloadable text files and distributes them through free instant links.",
+   "proof": "WeRSM reports in N11 that X opened long-form Articles publishing to all free users, creating an immediate need for formatting structures among accounts with zero budget.",
+   "cost_to_start": "$0",
+   "town_can_do": "Produce the template frameworks, write headline options, and format the step-by-step layout guides.",
+   "risk": "Creators often prefer drafting freely without rigid outlines, so templates must show obvious time-saving value immediately.",
+   "money_in": "3 to 6 days after posting sample framework breakdowns.",
+   "effort": "low",
+   "steps": [
+    "Generate three distinct article skeletons with free AI: an analytical breakdown, an instructional guide, and a personal case study.",
+    "Package each framework into a ready-to-fill Google Doc with placeholder brackets and instructional commentary.",
+    "Publish a long-form article on the platform explaining how to structure long posts, embedding the direct download link for the full template bundle."
+   ],
+   "first_step": "Generate three distinct article skeletons with free AI: an analytical breakdown, an instructional guide, and a personal case study.",
+   "scores": {
+    "easy": 5,
+    "speed": 3,
+    "buyers": 3,
+    "competition": 4,
+    "long_term": 4
+   },
+   "score": 19,
+   "source": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTT09taGxJX2dPMWc1VnNqYlFSdkVCb3ZHcnpTUWRGTjJDR00wNFREZVhlZC1vVXU0UnFGeklCNEtMOFNTREcxZm93UlJuZ2xUa2RYMG8zMmFEUE9wZjh6MQ?oc=5",
+   "date": "2026-12-27"
+  },
+  {
    "name": "AI Virtual Room Redesign Mockups",
    "how": "Offer homeowners and renters visual concept redesigns of their living rooms, bedrooms, or patios. Clients send a photo of their current space, AI generates redesigned visual styles (such as modern or rustic), and Dev delivers a visual mockup package for a flat fee.",
    "proof": "Julian Goldie Agency's demonstration of AI home redesign tools is pulling 4.6x standard channel views (Y10).",
@@ -2059,87 +2268,39 @@
    "score": 17,
    "source": "https://www.youtube.com/watch?v=ZHzEbuIFajc",
    "date": "2026-12-24"
-  },
-  {
-   "name": "Ecomzy Digital Products Shop",
-   "how": "Sell downloadable digital goods using the Ecomzy platform, which officially launched a simpler way to start selling digital products. Customers buy your digital items directly and the revenue goes straight to you.",
-   "proof": "Ecomzy officially launched a simpler way to start selling digital products as covered in Tallahassee Democrat.",
-   "cost_to_start": "$0",
-   "town_can_do": "AI agents can generate the text content, formatting outlines, and promotional copy for the digital goods.",
-   "risk": "Requires finding buyers who actually need your specific digital file, and platform adoption is still growing.",
-   "money_in": "1 to 2 weeks",
-   "effort": "medium",
-   "steps": [
-    "Brainstorm a simple digital product like a PDF checklist, planner, or template.",
-    "Use free AI tools on your Windows PC to generate the text and design the layout.",
-    "Upload your digital file to Ecomzy to set up your storefront and share the link to get your first sale."
-   ],
-   "first_step": "Brainstorm a simple digital product like a PDF checklist, planner, or template.",
-   "scores": {
-    "easy": 4,
-    "speed": 3,
-    "buyers": 3,
-    "competition": 3,
-    "long_term": 4
-   },
-   "score": 17,
-   "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX0g0U3U3Z2xhRWNVeUliWDU2RkJZM3pfdmZsOUU0bTNVLTR2aXpHTzZXQmtQblJNVEdWempLbm9zNUhPTkFoOFpiRDhFRDA0b3dXMHBmcS03M21EenNUTk4teTdDRzZBRWVncWhVbjRFbkgzNndwSXdxVUk3cHdKU3FzZ2Y1T0o2ZGEzdTlvRE5iWVlPZmhMM0VCQk9rMGdQc0U3S0xxa0hiOUlMeUdXam5oSndxRElLRjVIaTk0NXFPM0hST2lrQ0V3?oc=5",
-   "date": "2026-12-25"
-  },
-  {
-   "name": "Claude AI Side Hustle Bundles",
-   "how": "Package and sell specialized outputs, prompts, or workflows created using Claude AI based on the method highlighted in Joshua Mayo's viral video. Clients or customers pay you for the finished utility files or automated workflows.",
-   "proof": "Joshua Mayo's YouTube video on the easiest Claude AI side hustle everyone is overlooking is getting 13.7x normal views.",
-   "cost_to_start": "$0",
-   "town_can_do": "AI agents can draft the promotional text, outline the bundle structure, and organize the output files.",
-   "risk": "Many creators are looking at AI side hustles right now, so standing out requires a very specific niche use case.",
-   "money_in": "Within a week",
-   "effort": "low",
-   "steps": [
-    "Watch the trending workflow concepts from the Claude AI side hustle video.",
-    "Use Claude AI on your PC to build a specific, highly useful prompt bundle or text template collection.",
-    "List your digital bundle online or pitch it directly to people looking for AI automation help."
-   ],
-   "first_step": "Watch the trending workflow concepts from the Claude AI side hustle video.",
-   "scores": {
-    "easy": 5,
-    "speed": 4,
-    "buyers": 3,
-    "competition": 2,
-    "long_term": 3
-   },
-   "score": 17,
-   "source": "https://www.youtube.com/watch?v=Sa_1q6cJHeQ",
-   "date": "2026-12-25"
-  },
-  {
-   "name": "AI-Assisted Arcade Operations Management",
-   "how": "Provide administrative, logistical, or management support services to local businesses or entertainment spaces using AI to keep things running smoothly, mirroring the successful model featured on Inc.com.",
-   "proof": "An Inc.com article details how an arcade side hustle made nearly $300,000 in its first year while AI kept things running behind the scenes.",
-   "cost_to_start": "$0",
-   "town_can_do": "AI agents can draft schedule templates, manage operational checklists, and write communication scripts for business owners.",
-   "risk": "Local business owners can be hard to pitch remotely and may prefer face-to-face meetings.",
-   "money_in": "2 to 4 weeks",
-   "effort": "high",
-   "steps": [
-    "Identify local businesses or small-scale entertainment operators who spend hours on scheduling, inventory tracking, or customer FAQs.",
-    "Set up free AI tools on your Windows PC to draft automated templates, response logs, and operational schedules.",
-    "Offer your AI-backed operational management services to a local business for a monthly flat fee."
-   ],
-   "first_step": "Identify local businesses or small-scale entertainment operators who spend hours on scheduling, inventory tracking, or customer FAQs.",
-   "scores": {
-    "easy": 3,
-    "speed": 2,
-    "buyers": 4,
-    "competition": 4,
-    "long_term": 4
-   },
-   "score": 17,
-   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORTVCeS1jX1lqc2xkNUlyOTlXeTB4UkJYX1Z0V1hsbWZjckpLXzBlVk1tQzZkZU1FdjZGTUFMOEoxZXR3V19mSTRQZVRjOGU3SElCa2dzcHRWbmdhUUZhYTVxWjcxaTNrbnplUGNra2VsbjRJYkNNb1VJT0psSU92WUNhaTVLMEdWc0ZrOWhNVTdPYTRydjB4Vkg2TVVhTWxsdnRGSGY1N1Jnbkt3eGVfMQ?oc=5",
-   "date": "2026-12-25"
   }
  ],
  "trends": [
+  {
+   "name": "Bengals Win Over Colts",
+   "kind": "search",
+   "why_hot": "Cincinnati Bengals defeated the Indianapolis Colts 41-23 to improve to 10-5.",
+   "angle": "Dropping 41 points to move to 10-5 is massive. Time to talk about how this offense is clicking right when we need it.",
+   "format": "hot take",
+   "post_by": "tonight",
+   "source": "https://beyondtheflag.com/5-possible-additions-2027-daytona-500-entry-list-01mag86rdn0z",
+   "date": "2026-12-27"
+  },
+  {
+   "name": "Blue Jackets vs Oilers",
+   "kind": "search",
+   "why_hot": "Columbus Blue Jackets play the Edmonton Oilers today at 06:00 PM ET, sitting at 18-18-1.",
+   "angle": "Oilers coming to town with a 27-8-4 record is a massive test for Columbus tonight. Let's see if we can pull off the upset.",
+   "format": "overreaction or not",
+   "post_by": "before Sunday's game",
+   "source": "https://beyondtheflag.com/5-possible-additions-2027-daytona-500-entry-list-01mag86rdn0z",
+   "date": "2026-12-27"
+  },
+  {
+   "name": "Cleveland Browns at Baltimore Ravens",
+   "kind": "search",
+   "why_hot": "Cleveland Browns (8-6) play away at the Baltimore Ravens (4-9-1) today at 01:00 PM ET.",
+   "angle": "An 8-6 Browns squad heading to Baltimore for a 1:00 PM kickoff means I need to grab a coffee and get ready to sweat out another AFC North battle.",
+   "format": "reaction",
+   "post_by": "before Sunday's game",
+   "source": "https://beyondtheflag.com/5-possible-additions-2027-daytona-500-entry-list-01mag86rdn0z",
+   "date": "2026-12-27"
+  },
   {
    "name": "Cincinnati Bengals Game Today",
    "kind": "search",
@@ -2189,39 +2350,187 @@
    "post_by": "today before 8:00 PM ET",
    "source": "",
    "date": "2026-12-26"
-  },
-  {
-   "name": "Ford SUV Gas Leak",
-   "kind": "search",
-   "why_hot": "Ford warns a gas leak tied to 2 deaths on Bronco and Escape SUVs can also occur while moving.",
-   "angle": "Crazy news for anyone driving a Bronco or Escape, definitely worth checking if you've got one in the driveway.",
-   "format": "overreaction or not",
-   "post_by": "tonight",
-   "source": "https://www.reuters.com/legal/litigation/ford-warns-gas-leak-tied-2-deaths-bronco-escape-suvs-can-also-occur-while-moving-2026-12-24/",
-   "date": "2026-12-26"
-  },
-  {
-   "name": "Packers Bears Christmas Game",
-   "kind": "search",
-   "why_hot": "The Packers play the Bears in a Christmas game where Micah Parsons arrived in a Grinch costume, and the Bears are starting rookie Logan Jones at center.",
-   "angle": "Look, as an Ohio guy who watches plenty of divisional slugfests, seeing Micah Parsons show up in a Grinch costume on Christmas is peak holiday theater. Good luck to rookie Logan Jones trying to block that while the whole country is watching.",
-   "format": "reaction",
-   "post_by": "tonight",
-   "source": "https://bleacherreport.com/articles/25548863-watch-micah-parsons-arrive-grinch-costume-packers-christmas-game-vs-bears-new-video",
-   "date": "2026-12-25"
-  },
-  {
-   "name": "AFC Playoff Picture",
-   "kind": "search",
-   "why_hot": "The AFC playoff picture features wild card contenders being ranked in Week 16 after the Patriots stunned the Chiefs.",
-   "angle": "If you're sitting in Ohio trying to figure out the AFC wild card chaos after the Patriots took down the Chiefs, you know every single tiebreaker is going to stress us out before New Year's.",
-   "format": "overreaction or not",
-   "post_by": "before Sunday's games",
-   "source": "https://www.cbssports.com/nfl/news/afc-playoff-picture-ranking-wild-card-contenders-week-16/",
-   "date": "2026-12-25"
   }
  ],
  "videos": [
+  {
+   "title": "Bengals Drop 41 on Colts: Week 16 Report Card",
+   "district": "ohio_sports",
+   "format": "report_card",
+   "team": "bengals",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-bengals-drop-41-on-colts-week-16-report-card.mp4",
+   "seconds": 33.8,
+   "caption": "Cincinnati rolls to 10-5 with a 41-23 win over the Colts behind 4 Burrow TDs and 5 forced turnovers. What grade do you give this squad?",
+   "hashtags": [
+    "Bengals",
+    "WhoDey",
+    "RuleTheJungle",
+    "NFL",
+    "JoeBurrow",
+    "BengalsNation"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY2hTamJIczE3dTcyUGJtVnNmUDJtVjR0V0h1RG1KWXNyMzFIM3hKLUc3Nm1kSF95UWd2NGNOSnpkRDNNS19kdzItNHhJZmQzTG9oMUxIRGtodnV0R1VBYzdHRGxkWXZHN3ZJQWdMaGlYejM4M1Z4M2hoVG5DLUF0N3BJRXhqeTVmVGN4Q0FEdTY5ajI5SXUzSWhuN20zZFQwVUlycVFCZUZIZDhSeEE?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1RJUEhvanBIQkVRajEwWG40aWg4OVhWbWVXM0R4WUx4b3pNWXd1SzhHREVfcXpmWXp3eW9iRnlWRmRNTjdhUkp5V3pibFVjWnQyZk15LUNia2prc2VWY25hVTljODRiaXRTa2xCa2ZlcHQ5YU9jX0t3OVM3VHdTYTgtX3ZsNGpoQjJwZXNmcDh5bnpwS1NoZFhocFMxQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS1kxT2hSbGpkckhNRE1WRTl4TUlleXhFRUUxdEJ0ZV9ZcW9HWExyemZ0c3lLeFVQNTFYTTZFTnJzS0NQbG83cFRRcm92VGdpSDNiem5wZE5MUlNZZUEyTHQwUXJkd2ZTSnFvWVc0N28yWS1SWmpHTE1qbVhVQkNhMEpnWldBWV9VQTZQNDk1ZDNXdTA3endUUkw4em9JX2xy?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1doaGUwbF9vWVBwR1N0MHhCN1VlMHhsa2VwWDlxaVVFZXMySTFMbTRCTUtWbk1CUzdpYkE1MldFakJQbW5wcHRrWmk1cm9OLVRpd20xSTliWGdMQ2hjdnBjRmY4VVRsS1lBRHMxaVN2M3VsZzAwVGx1TTQ1OU0xb0N3cw?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "theScore"
+   ],
+   "date": "2026-12-27",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Can Columbus Survive Edmonton After Capitals Meltdown?",
+   "district": "ohio_sports",
+   "format": "hot_take",
+   "team": "blue_jackets",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-can-columbus-survive-edmonton-after-capitals-meltd.mp4",
+   "seconds": 36.0,
+   "caption": "Alex Tuch's hat trick sends Columbus to 18-18-1, and the 27-8-4 Oilers visit tonight. Can the Blue Jackets shock Edmonton?",
+   "hashtags": [
+    "BlueJackets",
+    "CBJ",
+    "NHL",
+    "EdmontonOilers",
+    "HockeyTikTok",
+    "Columbus"
+   ],
+   "sources": [
+    "https://www.espn.com/nhl/game/_/gameId/401892998/blue-jackets-capitals",
+    "https://www.espn.com/nhl/game/_/gameId/401893006/oilers-blue-jackets",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU3dWUEpXUU5SVXN1NjB2VThobmI3anVnMWNaS1BJVnVlVEhOSjlDTVprR1cxOGN2U2FxU0JncFBBYld2anRveFZrN25ZUTgtOU5Jc2NIZDdocWpIeV9ZV211Y1M2alJkaXVzN2NzOUdNZ0tpLTR3N1lJZWhtd2xJVGNTOXVzNnNkTFB4RnUyY0hFTS11dVdNYTJEUTR6a2h0RGFB?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeTZTLUpfbDlDOTlfVVhrekpsM3JzNmZwT2c2MFFhWXFwaUdHRG5Pejh2SWZLV3BIam9RTEg1TnNUUHpYanZQdEZKOTZTLW8xN3BjYktfM2dlaGdZalZZUlJuS21oS3BWcXNHMDdibmc5OTdiNTV3VEx1T2MyNmVCNDVFNnV5LS1ob1l2cG1qdGtwY293RHpTYnptM0Z0Nkp4bEhvXzcwMnRMU0ZUUlRBdmtpMGpjX1hIYnk0?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "theScore"
+   ],
+   "date": "2026-12-27",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "What Nobody's Saying About Commanders vs Vikings 17-10",
+   "district": "national_sports",
+   "format": "nobody_talking",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-what-nobody-s-saying-about-commanders-vs-vikings-1.mp4",
+   "seconds": 30.0,
+   "caption": "Washington walked out of Saturday with a 17-10 win over Minnesota. Does gritty defense still beat high-flying offense when it counts?",
+   "hashtags": [
+    "NFL",
+    "Commanders",
+    "Vikings",
+    "NFLSaturday",
+    "FootballTalk",
+    "NFLHighlights"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-27",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Chef Hiro serving up the best on Parsons Avenue",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-sample-ad-chef-hiro-serving-up-the-best-on-parsons-avenue.mp4",
+   "seconds": 12.3,
+   "caption": "Best food truck in Columbus right on Parsons Avenue. Have you guys tried Chef Hiro yet?",
+   "hashtags": [
+    "columbusfood",
+    "columbuseats",
+    "foodtrucks",
+    "parsonsave",
+    "614eats"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPakVOTktHNElieFpuUU1TaHlqM0JuYWFBc3gwdklwbVYxYnZqb0o3QUp1bDhzbFJCbEs1cTZORDk3NHplYmhRcjI1YzJNUjlXSGF1Y1QzWS1kRG5XOEVSaUNRNHhiQUU2VDNsUVIyQTl4dFA2cGRlejVTMFJzWHdDNDZGNXREYzF5WlFhOUswNVh4RFVYRlkxeGIza0pDVjFKV2hyUG1qTGJCdlJ0cnNNdGpIR1pJRzdNV2FTUXJrdVRpUGpkVUVpLVJSNXlFWjhwMUNKY2lfQQ?oc=5"
+   ],
+   "source_names": [
+    "NewsBreak: Local News & Alerts"
+   ],
+   "date": "2026-12-27",
+   "run": "morning",
+   "business": "Chef Hiro Food Truck",
+   "pitch": "Saw you were out on Parsons Avenue serving free meals on Christmas, Chef Hiro. Mad respect for what you do. I'm Dev, I run a 24K follower Columbus sports and local food page. Let's get more eyes on your truck. Check out my media kit: https://dgarrett0218.github.io/ai-town/mediakit/"
+  },
+  {
+   "title": "Knot and Vine Mercantile is officially in Columbus",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-sample-ad-knot-and-vine-mercantile-is-officially-in-columbus.mp4",
+   "seconds": 11.1,
+   "caption": "Knot and Vine Mercantile is open in Columbus. Have you checked out their new spot yet?",
+   "hashtags": [
+    "columbuslocal",
+    "columbusretail",
+    "shoplocal614",
+    "mercantile",
+    "columbusohio"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPamRsQUEyNnVGcnY3LW01eVQ4c3l0VFRKN0xGMDNzMzIzLXN2UFBJQ2YzR2JPZXFaOVM5aWlQcWxYb05lZjN4emhPTGpEc0FURVNmZTZyY2pTaFpWUWxWMWdmN0dyMVRjbEVmNmE2VUFvYjMtams0cVJZVGZhTG9TbHEtT01tTEgtYmQ2NWVTX2xqSVgtTEhla3o3MkhZOXROOENaanZnMWxaTHdVTm13?oc=5"
+   ],
+   "source_names": [
+    "The Republic News"
+   ],
+   "date": "2026-12-27",
+   "run": "morning",
+   "business": "Knot & Vine Mercantile",
+   "pitch": "Saw Knot & Vine Mercantile just expanded and made the move to Columbus. Huge congrats. I build clean, mobile-friendly sites for local spots starting at $300 if you need an online home. Here is my media kit and info: https://dgarrett0218.github.io/ai-town/mediakit/"
+  },
+  {
+   "title": "Nana and Berry: Who Planted That Tiny Tree? (full episode)",
+   "district": "kids_studio",
+   "format": "kids_long",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-nana-and-berry-who-planted-that-tiny-tree-full-episode.mp4",
+   "seconds": 226.9,
+   "caption": "Nana and Berry discover how forgetful little squirrels accidentally plant giant oak trees in our gardens and forests.",
+   "hashtags": [
+    "squirrels",
+    "natureforkids",
+    "scienceforkids",
+    "kidsshow",
+    "earlylearning",
+    "preschoolfun",
+    "wildlifefacts"
+   ],
+   "sources": [],
+   "fact_check": "Squirrels bury thousands of nuts every autumn to prepare for winter. Because they do not find every buried acorn, the forgotten seeds sprout and grow into new oak trees, making squirrels key forest planters.",
+   "date": "2026-12-27",
+   "run": "morning",
+   "footage": [
+    "Pixabay"
+   ]
+  },
+  {
+   "title": "Nana and Berry: 3 episodes in one (weekly compilation)",
+   "district": "kids_studio",
+   "format": "kids_compilation",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-nana-and-berry-weekly-compilation.mp4",
+   "seconds": 173,
+   "caption": "",
+   "hashtags": [],
+   "sources": [],
+   "date": "2026-12-27",
+   "run": "morning"
+  },
   {
    "title": "Bengals lose Chase Brown, Browns get Judkins back",
    "district": "ohio_sports",
@@ -3150,212 +3459,173 @@
    "run": "afternoon",
    "business": "",
    "pitch": ""
-  },
-  {
-   "title": "Only 3 Players Have Ever Reached 3,000 Threes",
-   "district": "ohio_sports",
-   "format": "by_the_numbers",
-   "team": "cavaliers",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-9/2026-12-22-afternoon-only-3-players-have-ever-reached-3-000-threes.mp4",
-   "seconds": 33.9,
-   "caption": "Klay Thompson joins Stephen Curry and Cavs guard James Harden as the only players in NBA history with 3,000 career threes. Will anyone else join them?",
-   "hashtags": [
-    "Cavs",
-    "LetEmKnow",
-    "NBA",
-    "JamesHarden",
-    "KlayThompson",
-    "StephenCurry"
-   ],
-   "sources": [
-    "https://www.espn.com/nba/story/_/id/50854132/heat-klay-thompson-reaches-3000-career-3-pointers"
-   ],
-   "source_names": [
-    "ESPN"
-   ],
-   "date": "2026-12-22",
-   "run": "afternoon",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "The Chiefs Dynasty Just Admitted It Is Over",
-   "district": "national_sports",
-   "format": "hot_take",
-   "team": "national",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-9/2026-12-22-afternoon-the-chiefs-dynasty-just-admitted-it-is-over.mp4",
-   "seconds": 29.4,
-   "caption": "Chris Jones says a Super Bowl is far-fetched after Kansas City dropped 3 of their last 4. Is the Chiefs run officially over?",
-   "hashtags": [
-    "chiefs",
-    "chiefskingdom",
-    "nfl",
-    "nflplayoffs",
-    "patriots",
-    "nflfootball"
-   ],
-   "sources": [
-    "https://www.espn.com/nfl/story/_/id/50858296/super-bowl-farfetched-chiefs-vet-says-loss-pats",
-    "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs"
-   ],
-   "source_names": [
-    "ESPN"
-   ],
-   "date": "2026-12-22",
-   "run": "afternoon",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "Cavs Hold Off Knicks To Go 13-17",
-   "district": "ohio_sports",
-   "format": "report_card",
-   "team": "cavaliers",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-8/2026-12-22-morning-cavs-hold-off-knicks-to-go-13-17.mp4",
-   "seconds": 21.5,
-   "caption": "Sam Merrill came up huge against New York. Can we carry this momentum to Washington?",
-   "hashtags": [
-    "Cavaliers",
-    "Cavs",
-    "NBA",
-    "SamMerrill",
-    "Cleveland",
-    "Basketball",
-    "Knicks"
-   ],
-   "sources": [
-    "https://www.espn.com/nba/game/_/gameId/401910160/knicks-cavaliers",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUnM1OWxYSGlpLVcxRzZmaDh3VEpKd0pwc21sUlNyRDlRRG1EV3VkcmtBV1RnWlduVlpoZVZrbHlXRUFFYXJkemgwdUtUOEQwbFlMZ3hodGd4a016X0ZicXZmZzJnUTZQU0NFVlNzMnV6cFBlQ3hBS1VhQVg2bHNmczhTMU0yQml2Yk84WFBvd19hUGJsaklJd3JnZWhTdGNDd3JRZEk2aFd2bE5uWmRHcllwTlU0bHUwY1E?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fQTlFM01JLTFSX2owcXdsR1R3cDBJTFpmMW1JZ1RMRThaNUZ6ZVBjNnJkOGdUaVJtd3owT3RiVlN3X0lpZWN2YVp2dEFJUkFWRHZQVGg3b3l4VEVTQlRhaFBtOGR4bjctMUs4d3FnM2NLQkVNRkxHUg?oc=5"
-   ],
-   "source_names": [
-    "ESPN",
-    "NBA.com",
-    "theScore"
-   ],
-   "date": "2026-12-22",
-   "run": "morning",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "Blue Jackets Overtime Thriller vs Flyers",
-   "district": "ohio_sports",
-   "format": "overreaction",
-   "team": "blue_jackets",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-8/2026-12-22-morning-blue-jackets-overtime-thriller-vs-flyers.mp4",
-   "seconds": 21.5,
-   "caption": "Adam Fantilli calls game in overtime! Are we buying stock in the Blue Jackets right now?",
-   "hashtags": [
-    "BlueJackets",
-    "CBJ",
-    "Columbus",
-    "NHL",
-    "Hockey",
-    "Fantilli",
-    "Flyers"
-   ],
-   "sources": [
-    "https://www.espn.com/nhl/game/_/gameId/401892980/blue-jackets-flyers",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1NGhLalZEejNZcENZSnFYalI5SF9tdjlvY2lRNUJqMGhUazhWNkFDQkN4cTNVc20yMWV0SEN1LVdaamh3QzZkT0NkdXdtR1A2Zld0SVR2TW1GWUk?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOUlDSVprUU55NE0tc3V6ckZQWjlvMkloMEVGclNUNlRHMXBmaUNxT09aSE5FU0Z0VWdnTXB0MERDMEsyTWNCcGgwNlBodERJTTlnY1Jkb281WlVObUpZNXNLZFZLNnIyWkVTN1dmLXhsOGt0SlNtcXVTYmoxLUZxVkNwLW1hdWluenZqWjBnaTlPV3drYmZxZ2dJNU82ZlJWNGc?oc=5"
-   ],
-   "source_names": [
-    "ESPN"
-   ],
-   "date": "2026-12-22",
-   "run": "morning",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "Luke's Social Lounge in Columbus",
-   "district": "ad_studio",
-   "format": "sample_ad",
-   "team": "ad",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-8/2026-12-22-morning-sample-ad-luke-s-social-lounge-in-columbus.mp4",
-   "seconds": 11.5,
-   "caption": "Have you checked out Luke's Social Lounge yet? What is your go-to drink?",
-   "hashtags": [
-    "LukesSocialLounge",
-    "ColumbusBars",
-    "ColumbusOH",
-    "OhioSports",
-    "ColumbusFood",
-    "Nightlife"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KUjFfLTJjdFpvWThUZEtqSXMtMjdMcHhybTlXbW5lN1ZSWlNDTzNxbzQ1TzJjVkJ0ZkVuVTRCSXBwRV9LNVdxQVFYZkNyOW9iLWpaR182MnlTMmFYXzZta0JFVUNPN3lRakI2Q2hSYkhxNkVuTGc?oc=5"
-   ],
-   "source_names": [
-    "Columbus Underground"
-   ],
-   "date": "2026-12-22",
-   "run": "morning",
-   "business": "Luke\u2019s Social Lounge",
-   "pitch": "Hey! Saw the first look at Luke\u2019s Social Lounge. Looks like a solid spot. I run an Ohio sports TikTok with 24K followers and we got the Blue Jackets game tonight. Would love to run a live sponsor mention for you. Here is my media kit if you want to look: https://dgarrett0218.github.io/ai-town/mediakit/"
-  },
-  {
-   "title": "Simply South Polaris",
-   "district": "ad_studio",
-   "format": "sample_ad",
-   "team": "ad",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-8/2026-12-22-morning-sample-ad-simply-south-polaris.mp4",
-   "seconds": 9.0,
-   "caption": "Simply South is coming to Polaris. What is your favorite dish?",
-   "hashtags": [
-    "SimplySouth",
-    "PolarisColumbus",
-    "ColumbusEats",
-    "ColumbusFoodie",
-    "OhioFood",
-    "NewRestaurant"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMnBMU1JKQ2pnSDZ2SHpCa3pReC1XOFQ1TnZTQlROc1J6cmJhaFZnRGFMb1dBQ1Z4dXR0MHc3OG9IVG9CeVlRaGU3M1VLRUFEc3ZxUFFyeUJRVGEwOUdLcDNNa3V4dU5mV3JNS3lXUUx5emJhRWFjNFZYQXpuWU1fcU80a2V5QW5Va2hZMUlscU1nNDdObXItdkpTc2hRWkU4Z1VKeE5RS3BlRzg?oc=5"
-   ],
-   "source_names": [
-    "The Business Journals"
-   ],
-   "date": "2026-12-22",
-   "run": "morning",
-   "business": "Simply South",
-   "pitch": "Hey! Saw Simply South is setting its soft opening date up in Polaris. Congrats! I run an Ohio sports and local food page with 24K followers. Would love to shout you out. Take a look at my media kit: https://dgarrett0218.github.io/ai-town/mediakit/"
-  },
-  {
-   "title": "The Cavs Are 12-17 and Running Out of Time",
-   "district": "ohio_sports",
-   "format": "by_the_numbers",
-   "team": "cavaliers",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-7/2026-12-21-afternoon-the-cavs-are-12-17-and-running-out-of-time.mp4",
-   "seconds": 35.8,
-   "caption": "Cleveland scrapes by Utah 119-115, but at 12-17, the trade rumors are everywhere. Does this team need a trade, or do they just need time?",
-   "hashtags": [
-    "cavs",
-    "clevelandcavs",
-    "nba",
-    "donovanmitchell",
-    "kennyatkinson",
-    "cleveland"
-   ],
-   "sources": [
-    "https://www.espn.com/nba/game/_/gameId/401910152/jazz-cavaliers",
-    "https://www.espn.com/nba/game/_/gameId/401910160/knicks-cavaliers",
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWHZOZTdxTERvRXNWUHpMRTV3cW8zU0FmeXBmcWcxZ05WUE9idGJnbVpVREdMSTExR1BuWHM4Q0ZYUm4zcG8tMVpVd0c1eXI4M09JVUozQmlzY2ZFMDVZQ1lVRFkzX0FPMXRRM25JQldId0w0Mk5qRmZWNnlyeVZsVEJWdGNvT1N4S1NOWWhTOGRmdEFNQjI5RXlPNWQyeExmZ0dHb1pCS0k5NW9DQ2gwRUUxQzZiWElVMWdLOFZ3VUx1eG9nRGlTb0ZET21EQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2xDQ0ppNEVGamJKRUdlajlkYnEwX3o5bjFLUmNrOGdIT2xFQVV3Q0tpV3dLcVRzb0g2VlQ5amNkeW1fQkhUcUNDVVBRUXVUY0V4QkM5VV9ic294WVN6NVlhTzZUU0dmejIxSEJ2VmVSZjRlVnFlTWVaaEZTNzUxd2lCS0F6U1Y1N3ZOclJGakxDbG5Ia3BWYUFrSmZITUlfTkpCNXRrMmdQazQxYng2TDZBQVBzNDB5Rmh3?oc=5"
-   ],
-   "source_names": [
-    "Bleacher Report",
-    "ESPN",
-    "NBA.com"
-   ],
-   "date": "2026-12-21",
-   "run": "afternoon",
-   "business": "",
-   "pitch": ""
   }
  ],
  "log": [
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Dev's Pick graded: called it, picked Cincinnati Bengals (Cincinnati Bengals 41, Indianapolis Colts 23)"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Dev's Pick graded: missed, picked Columbus Blue Jackets (Columbus Blue Jackets 4, Washington Capitals 6)"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Scarlet wrote (report card): Bengals Drop 41 on Colts: Week 16 Report Card"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Scarlet wrote (hot take): Can Columbus Survive Edmonton After Capitals Meltdown?"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Game Day: LIVE kit ready for Browns at Ravens LIVE Watch Party"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Game Day: LIVE kit ready for Cavaliers vs Wizards LIVE"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Game Day: LIVE kit ready for Blue Jackets vs Oilers LIVE"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Dev's Pick: Cleveland Browns (24-17)"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Dev's Pick: Cleveland Cavaliers (125-112)"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Dev's Pick: Columbus Blue Jackets (4-3)"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Kids Studio: no new short today. Episodes come out on Tuesday, Thursday, Saturday so each one gets real time."
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Nana made this week's long episode: Nana and Berry: Who Planted That Tiny Tree?"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Family Channel: this week's plan is already made."
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Dash wrote (nobody talking): What Nobody's Saying About Commanders vs Vikings 17-10"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Coach Sauce: You have 24,000 followers waiting on you, but you went ghost on results for four days\u2014answer Sunday's check-in with one comment right now so we know what is actually working."
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Maddie found Chef Hiro Food Truck (Food Truck) for a shoutout"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Maddie found Knot & Vine Mercantile (Mercantile / Retail) for a website"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Scout: post on \"Bengals Win Over Colts\" tonight: Dropping 41 points to move to 10-5 is massive. Time to talk about how this offense is clicking right when we need it."
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Scout: post on \"Blue Jackets vs Oilers\" before Sunday's game: Oilers coming to town with a 27-8-4 record is a massive test for Columbus tonight. Let's see if we can pull off the upset."
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Scout: post on \"Cleveland Browns at Baltimore Ravens\" before Sunday's game: An 8-6 Browns squad heading to Baltimore for a 1:00 PM kickoff means I need to grab a coffee and get ready to sweat out another AFC North battle."
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Idea Lab found: Boring Business Operations SOP Templates (19/25)"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Idea Lab found: Five-Slot Digital Utility Store Templates (19/25)"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Idea Lab found: Long-Form Article Layout and Drafting Templates (19/25)"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Mr. Do-It-All: no storms coming; pushing in-season jobs."
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Goldie at the Bank ranked the buys (no price search this time): best next buy is One Printify sample order"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Mayor's inspector pulled 1 item(s) that broke your rules: Game Day: LIVE plan mentions showing the game broadcast"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Nana stitched 3 episodes into this week's 3-minute compilation."
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Mayor: No revenue recorded yet, so we focus exclusively on direct-to-camera local outreach and quick-turn content."
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Mayor graded Ohio Sports Arena: A"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Mayor graded National Sports Desk: B (fix: Focus exclusively on Ohio sports teams to match the 24K follower audience.)"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Mayor graded Kids Studio: B (fix: Hold off on posting until Dev personally reviews and approves the final edit.)"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Mayor graded Ad Studio: A"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Mayor graded Trend Scout: A"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Mayor graded Idea Lab: C (fix: Stop producing theoretical SOP templates and focus on services that generate immediate cash.)"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Mayor graded Manager: C (fix: Respond immediately to the Sunday check-in comment to re-engage the 24,000 followers.)"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Mayor graded Mr. Do-It-All: B (fix: Secure local seasonal clients with direct door-to-door or phone outreach.)"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Mayor graded Bank: A"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Mayor's pick #1 (Ad Studio): Chef Hiro Food Truck: Sauce Shoutout"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Mayor's pick #2 (Ohio Sports Arena): Bengals Drop 41 on Colts: Week 16 Report Card"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Mayor's pick #3 (Manager): Answer Sunday check-in comment"
+  },
+  {
+   "at": "2026-12-27T12:51:46+00:00",
+   "text": "Mayor's orders posted to your GitHub app (#6)."
+  },
   {
    "at": "2026-12-26T21:38:00+00:00",
    "text": "Scout: post on \"Cincinnati Bengals Game Today\" tonight: We are right in the middle of this Colts game right now, so let's see who steps up with those inactives. Time to lock in and watch how this offense handles business."
@@ -3991,207 +4261,53 @@
   {
    "at": "2026-12-23T12:58:07+00:00",
    "text": "Manager is resting: this run's share of today's AI budget is used up. Back next run."
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Maddie found Mezcla cocktail bar (Cocktail Bar) for a shoutout"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Maddie found WestHouse (Coffee and Community Space) for a shoutout"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Scout: post on \"Blue Jackets Win\" tonight: Clipping out that 4-3 win over Montreal to talk about us sneaking back over .500 at 18-17-1."
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Scout: post on \"Ohio State Basketball Win\" tonight: Taking a minute as a dad of three to just appreciate a stress-free 74-55 blowout win over Mississippi Valley State to get us to 8-6."
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Scout: post on \"Cavs at Wizards\" before tonight's game: Getting ready for tonight's 7 PM tip against the Wizards and hoping we can claw back from that 13-17 record."
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Idea Lab is resting: this run's share of today's AI budget is used up. Back next run."
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Mr. Do-It-All: weather alert: Today: strong wind (Light Rain)"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Goldie at the Bank ranked the buys (no price search this time): best next buy is One Printify sample order"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Mayor: Zero revenue so far; local ad pitches and a quick Blue Jackets recap are our only immediate cash paths."
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Mayor graded Ohio Sports Arena: C (fix: Complete the cut-off sentence about the Blue Jackets streak and keep the focus strictly on local teams.)"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Mayor graded National Sports Desk: C (fix: Stick to Ohio-specific sports instead of the Pistons to match our 24K local audience.)"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Mayor graded Ad Studio: A"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Mayor graded Trend Scout: A"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Mayor's pick #1 (Ad Studio): Mezcla cocktail bar shoutout"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Mayor's pick #2 (Ad Studio): WestHouse coffee space shoutout"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Mayor's pick #3 (Trend Scout): Blue Jackets Win"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Mayor's orders posted to your GitHub app (#3)."
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Scout: post on \"Blue Jackets vs Canadiens\" tonight before puck drop at 7 PM: Coming off that close win in Philly, the Jackets need to string some momentum together tonight against Montreal. Let's see if we can get back over .500 for real."
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Scout: post on \"Ohio State vs Mississippi Valley State\" tonight: Buckeyes basketball is on right now, and I'm just watching to see how we handle business early against Mississippi Valley State."
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Scout: post on \"Cavaliers Win Over Knicks\" tonight: Taking down the Knicks on the road is always sweet, and at 13-17 we desperately needed that kind of bounce-back win."
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Scarlet wrote (rapid three): Blue Jackets Hit .500, Bengals Drama, Bearcats Win"
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Scarlet wrote (by the numbers): Only 3 Players Have Ever Reached 3,000 Threes"
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Dash wrote (hot take): The Chiefs Dynasty Just Admitted It Is Over"
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Arcade Ace checked 1 game(s) and found 3 upgrade(s)"
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Hunter couldn't read Reddit or the news this run."
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Merch Studio hit a problem: gemini-2.5-flash-lite: Google server error 404"
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Dropship Lab found 0 product(s): "
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Dropship Lab threw out 3: no proof, or too little profit after costs."
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Mayor: Zero revenue logged and $0 budget, so execution speed and free distribution are our only priorities."
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Mayor graded Ohio Sports Arena: C (fix: Finish the cut-off sentences so every script is complete before submission.)"
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Mayor graded National Sports Desk: A"
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Mayor graded Trend Scout: A"
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Mayor graded Game Studio: A"
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Mayor's pick #1 (Game Studio): Implement the official CrazyGames and Poki submission package: bundle all required SDK hooks, verify instant load times under 2 seconds, and finalize the distribution build."
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Mayor's pick #2 (National Sports Desk): The Chiefs Dynasty Just Admitted It Is Over"
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Mayor's pick #3 (Ohio Sports Arena): Blue Jackets Hit .500, Bengals Drama, Bearcats Win"
-  },
-  {
-   "at": "2026-12-22T21:42:54+00:00",
-   "text": "Mayor's orders: added to today's list in the GitHub app (#2)."
-  },
-  {
-   "at": "2026-12-22T12:57:35+00:00",
-   "text": "Scarlet wrote (report card): Cavs Hold Off Knicks To Go 13-17"
-  },
-  {
-   "at": "2026-12-22T12:57:35+00:00",
-   "text": "Scarlet wrote (overreaction): Blue Jackets Overtime Thriller vs Flyers"
-  },
-  {
-   "at": "2026-12-22T12:57:35+00:00",
-   "text": "Game Day: LIVE kit ready for Buckeyes vs MVSU Live Chat"
-  },
-  {
-   "at": "2026-12-22T12:57:35+00:00",
-   "text": "Game Day: LIVE kit ready for CBJ vs Canadiens Live Watch Party"
   }
  ],
  "spent_dollars": 0,
  "pitches_to_mayor": {
   "Ohio Sports Arena": [
-   "Bengals lose Chase Brown, Browns get Judkins back",
-   "Perine taking over for Brown is huge"
+   "Bengals Drop 41 on Colts: Week 16 Report Card",
+   "Can Columbus Survive Edmonton After Capitals Meltdown?"
   ],
   "National Sports Desk": [
-   "Karl-Anthony Towns $220M Extension Reality Check"
+   "What Nobody's Saying About Commanders vs Vikings 17-10"
+  ],
+  "Kids Studio": [
+   "Nana and Berry: Who Planted That Tiny Tree? (full episode)",
+   "Nana and Berry: 3 episodes in one (weekly compilation)"
+  ],
+  "Ad Studio": [
+   "Chef Hiro Food Truck: Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial.",
+   "Knot & Vine Mercantile: A clean, mobile-friendly website for a new business (home, menu or services, hours, map, contact, photos): $300 to build, they pay about $12 a year for their own domain name. Optional $25 a month for updates. Best for new businesses with no website or only a Facebook page. Example to show them: https://dgarrett0218.github.io/ai-town/sites/demo/"
   ],
   "Trend Scout": [
-   "Cincinnati Bengals Game Today",
-   "Anthony Richardson Work Habits",
-   "Blue Jackets at Capitals"
+   "Bengals Win Over Colts",
+   "Blue Jackets vs Oilers",
+   "Cleveland Browns at Baltimore Ravens"
   ],
-  "Dropship Lab": [
-   "Sell Heated Stadium Seat Cushion at $39.99: about $22 profit each, Ohio sports fans and dads sitting outside in the cold",
-   "Sell LED Ambient TV Backlight at $24.99: about $14 profit each, Gamers and parents setting up basement entertainment rooms",
-   "Sell Desktop Cable Management Box at $21.99: about $13 profit each, Gamers and dads cleaning up messy desk and console wires"
+  "Idea Lab": [
+   "Boring Business Operations SOP Templates",
+   "Five-Slot Digital Utility Store Templates",
+   "Long-Form Article Layout and Drafting Templates"
   ],
-  "Game Studio": [
-   "Upgrade Pocket Passer: Add an endless 'Two-Minute Drill' arcade mode unlocked after scoring 3 touchdowns in standard mode, featuring a countdown timer that adds 15 seconds per successful completion and speeds up the pass rush every 5 completions.",
-   "Upgrade Pocket Passer: Implement a daily challenge seed system with a unique stadium weather condition (snow/rain visual particles) and a global daily seed shared via the ?daily=YYYYMMDD link to encourage return visits.",
-   "Upgrade Pocket Passer: Add unlockable cosmetic ball trails (fire, neon, gold) earned by accumulating total passing yards across all sessions, displayed directly on the selection screen."
+  "Manager": [
+   "You have 24,000 followers waiting on you, but you went ghost on results for four days\u2014answer Sunday's check-in with one comment right now so we know what is actually working.",
+   "Post: Bengals Drop 41 on Colts: Week 16 Report Card (11:30 AM ET)",
+   "Post: Can Columbus Survive Edmonton After Capitals Meltdown? (4:30 PM ET)"
   ],
-  "Merch Studio": [
-   "Merch idea: \"TOO MUCH SAUCE\" heavyweight tee (sauce)",
-   "Merch idea: \"SAUCE DIFFERENT\" crewneck (sauce)",
-   "Merch idea: \"PERINE TAKING OVER\" hoodie (slogan)"
+  "Mr. Do-It-All": [
+   "Push Snow removal this week (in season right now)",
+   "Push Christmas lights this week (in season right now)"
+  ],
+  "Bank": [
+   "Best next buy: One Printify sample order (Merch Studio), worth it the exact moment Dev has a live TikTok Shop video ready to feature the physical shirt"
   ]
  },
  "budget": {
-  "date": "2026-12-26",
-  "used": 19,
+  "date": "2026-12-27",
+  "used": 8,
   "daily": 20,
-  "used_lite": 8,
+  "used_lite": 4,
   "daily_lite": 20
  },
  "coach": {
@@ -4202,31 +4318,31 @@
   "format_avg": {}
  },
  "game_plan": {
-  "tough_love": "You are sitting on 24K followers with three days of unrecorded numbers\u2014drop that one comment on Sunday's check-in so we stop flying blind.",
+  "tough_love": "You have 24,000 followers waiting on you, but you went ghost on results for four days\u2014answer Sunday's check-in with one comment right now so we know what is actually working.",
   "post_today": [
    {
-    "what": "FRIDAY OVERREACTION: Harden 26 Pts For Cavs",
-    "when": "12:30 PM Eastern",
-    "hook": "Give me James Harden in wine and gold right now and do not look back.",
-    "why": "Cavs buzz fires up the Ohio core during lunch breaks and forces an instant debate in your comments."
+    "what": "Bengals Drop 41 on Colts: Week 16 Report Card",
+    "when": "11:30 AM ET",
+    "hook": "Giving out Bengals report cards after hanging 41 on Indy, and somebody is getting benched.",
+    "why": "Catches the Sunday Ohio football crowd scrolling right before the Browns kick off at 1:00 PM."
    },
    {
-    "what": "Browns And Ravens Roles Reversed",
-    "when": "6:15 PM Eastern",
-    "hook": "Nobody is talking about how the Browns and Ravens completely flipped identities this season.",
-    "why": "AFC North rivalry arguments peak on Friday evenings right before the weekend football slate."
+    "what": "Can Columbus Survive Edmonton After Capitals Meltdown?",
+    "when": "4:30 PM ET",
+    "hook": "If Columbus plays defense tonight like they did against Washington, Edmonton is running them out of their own barn.",
+    "why": "Taps into Blue Jackets fans an hour and a half before their 6:00 PM puck drop against the Oilers."
    }
   ],
-  "live": "",
-  "fix": "Stop leaving your video performance unmeasured: log your view counts with one quick reply to Sunday's check-in.",
-  "experiment": "Deliver your opinion in the very first three seconds before saying your name; measure if watch time holds past 50% on a 60-second clip.",
-  "avoid": "Pointing your camera at any TV screen or streaming game audio\u2014keep your face and your own graphics on screen to protect the account from strike two.",
-  "days_quiet": 3,
+  "live": "Start at 12:45 PM ET for Browns at Ravens. Keep camera strictly on your face with a handheld whiteboard for the score. No TV in the frame, zero broadcast audio. Ask the chat to drop team gifts for Browns touchdown predictions and hit follow every change of possession.",
+  "fix": "Check in with your view counts from this week today so we stop guessing, and cut out the 2-second setup delay before your hook.",
+  "experiment": "Use a physical handheld dry-erase board to show grades instead of graphic overlays: target 10,000 views and 50+ comments arguing with your grades.",
+  "avoid": "Having any TV or computer screen visible in the room behind you during your watch-along LIVE.",
+  "days_quiet": 4,
   "followers": 24400,
   "likes": 1100000,
   "growth": "",
   "must_do": [],
-  "date": "2026-12-25"
+  "date": "2026-12-27"
  },
  "doitall": {
   "name": "Mr. Do-It-All",
@@ -4863,6 +4979,209 @@
  },
  "archive": [
   {
+   "title": "Only 3 Players Have Ever Reached 3,000 Threes",
+   "district": "ohio_sports",
+   "format": "by_the_numbers",
+   "team": "cavaliers",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-9/2026-12-22-afternoon-only-3-players-have-ever-reached-3-000-threes.mp4",
+   "seconds": 33.9,
+   "caption": "Klay Thompson joins Stephen Curry and Cavs guard James Harden as the only players in NBA history with 3,000 career threes. Will anyone else join them?",
+   "hashtags": [
+    "Cavs",
+    "LetEmKnow",
+    "NBA",
+    "JamesHarden",
+    "KlayThompson",
+    "StephenCurry"
+   ],
+   "sources": [
+    "https://www.espn.com/nba/story/_/id/50854132/heat-klay-thompson-reaches-3000-career-3-pointers"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-22",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "The Chiefs Dynasty Just Admitted It Is Over",
+   "district": "national_sports",
+   "format": "hot_take",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-9/2026-12-22-afternoon-the-chiefs-dynasty-just-admitted-it-is-over.mp4",
+   "seconds": 29.4,
+   "caption": "Chris Jones says a Super Bowl is far-fetched after Kansas City dropped 3 of their last 4. Is the Chiefs run officially over?",
+   "hashtags": [
+    "chiefs",
+    "chiefskingdom",
+    "nfl",
+    "nflplayoffs",
+    "patriots",
+    "nflfootball"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/story/_/id/50858296/super-bowl-farfetched-chiefs-vet-says-loss-pats",
+    "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-22",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Cavs Hold Off Knicks To Go 13-17",
+   "district": "ohio_sports",
+   "format": "report_card",
+   "team": "cavaliers",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-8/2026-12-22-morning-cavs-hold-off-knicks-to-go-13-17.mp4",
+   "seconds": 21.5,
+   "caption": "Sam Merrill came up huge against New York. Can we carry this momentum to Washington?",
+   "hashtags": [
+    "Cavaliers",
+    "Cavs",
+    "NBA",
+    "SamMerrill",
+    "Cleveland",
+    "Basketball",
+    "Knicks"
+   ],
+   "sources": [
+    "https://www.espn.com/nba/game/_/gameId/401910160/knicks-cavaliers",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUnM1OWxYSGlpLVcxRzZmaDh3VEpKd0pwc21sUlNyRDlRRG1EV3VkcmtBV1RnWlduVlpoZVZrbHlXRUFFYXJkemgwdUtUOEQwbFlMZ3hodGd4a016X0ZicXZmZzJnUTZQU0NFVlNzMnV6cFBlQ3hBS1VhQVg2bHNmczhTMU0yQml2Yk84WFBvd19hUGJsaklJd3JnZWhTdGNDd3JRZEk2aFd2bE5uWmRHcllwTlU0bHUwY1E?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fQTlFM01JLTFSX2owcXdsR1R3cDBJTFpmMW1JZ1RMRThaNUZ6ZVBjNnJkOGdUaVJtd3owT3RiVlN3X0lpZWN2YVp2dEFJUkFWRHZQVGg3b3l4VEVTQlRhaFBtOGR4bjctMUs4d3FnM2NLQkVNRkxHUg?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "NBA.com",
+    "theScore"
+   ],
+   "date": "2026-12-22",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Blue Jackets Overtime Thriller vs Flyers",
+   "district": "ohio_sports",
+   "format": "overreaction",
+   "team": "blue_jackets",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-8/2026-12-22-morning-blue-jackets-overtime-thriller-vs-flyers.mp4",
+   "seconds": 21.5,
+   "caption": "Adam Fantilli calls game in overtime! Are we buying stock in the Blue Jackets right now?",
+   "hashtags": [
+    "BlueJackets",
+    "CBJ",
+    "Columbus",
+    "NHL",
+    "Hockey",
+    "Fantilli",
+    "Flyers"
+   ],
+   "sources": [
+    "https://www.espn.com/nhl/game/_/gameId/401892980/blue-jackets-flyers",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1NGhLalZEejNZcENZSnFYalI5SF9tdjlvY2lRNUJqMGhUazhWNkFDQkN4cTNVc20yMWV0SEN1LVdaamh3QzZkT0NkdXdtR1A2Zld0SVR2TW1GWUk?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOUlDSVprUU55NE0tc3V6ckZQWjlvMkloMEVGclNUNlRHMXBmaUNxT09aSE5FU0Z0VWdnTXB0MERDMEsyTWNCcGgwNlBodERJTTlnY1Jkb281WlVObUpZNXNLZFZLNnIyWkVTN1dmLXhsOGt0SlNtcXVTYmoxLUZxVkNwLW1hdWluenZqWjBnaTlPV3drYmZxZ2dJNU82ZlJWNGc?oc=5"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-22",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Luke's Social Lounge in Columbus",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-8/2026-12-22-morning-sample-ad-luke-s-social-lounge-in-columbus.mp4",
+   "seconds": 11.5,
+   "caption": "Have you checked out Luke's Social Lounge yet? What is your go-to drink?",
+   "hashtags": [
+    "LukesSocialLounge",
+    "ColumbusBars",
+    "ColumbusOH",
+    "OhioSports",
+    "ColumbusFood",
+    "Nightlife"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KUjFfLTJjdFpvWThUZEtqSXMtMjdMcHhybTlXbW5lN1ZSWlNDTzNxbzQ1TzJjVkJ0ZkVuVTRCSXBwRV9LNVdxQVFYZkNyOW9iLWpaR182MnlTMmFYXzZta0JFVUNPN3lRakI2Q2hSYkhxNkVuTGc?oc=5"
+   ],
+   "source_names": [
+    "Columbus Underground"
+   ],
+   "date": "2026-12-22",
+   "run": "morning",
+   "business": "Luke\u2019s Social Lounge",
+   "pitch": "Hey! Saw the first look at Luke\u2019s Social Lounge. Looks like a solid spot. I run an Ohio sports TikTok with 24K followers and we got the Blue Jackets game tonight. Would love to run a live sponsor mention for you. Here is my media kit if you want to look: https://dgarrett0218.github.io/ai-town/mediakit/"
+  },
+  {
+   "title": "Simply South Polaris",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-8/2026-12-22-morning-sample-ad-simply-south-polaris.mp4",
+   "seconds": 9.0,
+   "caption": "Simply South is coming to Polaris. What is your favorite dish?",
+   "hashtags": [
+    "SimplySouth",
+    "PolarisColumbus",
+    "ColumbusEats",
+    "ColumbusFoodie",
+    "OhioFood",
+    "NewRestaurant"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMnBMU1JKQ2pnSDZ2SHpCa3pReC1XOFQ1TnZTQlROc1J6cmJhaFZnRGFMb1dBQ1Z4dXR0MHc3OG9IVG9CeVlRaGU3M1VLRUFEc3ZxUFFyeUJRVGEwOUdLcDNNa3V4dU5mV3JNS3lXUUx5emJhRWFjNFZYQXpuWU1fcU80a2V5QW5Va2hZMUlscU1nNDdObXItdkpTc2hRWkU4Z1VKeE5RS3BlRzg?oc=5"
+   ],
+   "source_names": [
+    "The Business Journals"
+   ],
+   "date": "2026-12-22",
+   "run": "morning",
+   "business": "Simply South",
+   "pitch": "Hey! Saw Simply South is setting its soft opening date up in Polaris. Congrats! I run an Ohio sports and local food page with 24K followers. Would love to shout you out. Take a look at my media kit: https://dgarrett0218.github.io/ai-town/mediakit/"
+  },
+  {
+   "title": "The Cavs Are 12-17 and Running Out of Time",
+   "district": "ohio_sports",
+   "format": "by_the_numbers",
+   "team": "cavaliers",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-7/2026-12-21-afternoon-the-cavs-are-12-17-and-running-out-of-time.mp4",
+   "seconds": 35.8,
+   "caption": "Cleveland scrapes by Utah 119-115, but at 12-17, the trade rumors are everywhere. Does this team need a trade, or do they just need time?",
+   "hashtags": [
+    "cavs",
+    "clevelandcavs",
+    "nba",
+    "donovanmitchell",
+    "kennyatkinson",
+    "cleveland"
+   ],
+   "sources": [
+    "https://www.espn.com/nba/game/_/gameId/401910152/jazz-cavaliers",
+    "https://www.espn.com/nba/game/_/gameId/401910160/knicks-cavaliers",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWHZOZTdxTERvRXNWUHpMRTV3cW8zU0FmeXBmcWcxZ05WUE9idGJnbVpVREdMSTExR1BuWHM4Q0ZYUm4zcG8tMVpVd0c1eXI4M09JVUozQmlzY2ZFMDVZQ1lVRFkzX0FPMXRRM25JQldId0w0Mk5qRmZWNnlyeVZsVEJWdGNvT1N4S1NOWWhTOGRmdEFNQjI5RXlPNWQyeExmZ0dHb1pCS0k5NW9DQ2gwRUUxQzZiWElVMWdLOFZ3VUx1eG9nRGlTb0ZET21EQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2xDQ0ppNEVGamJKRUdlajlkYnEwX3o5bjFLUmNrOGdIT2xFQVV3Q0tpV3dLcVRzb0g2VlQ5amNkeW1fQkhUcUNDVVBRUXVUY0V4QkM5VV9ic294WVN6NVlhTzZUU0dmejIxSEJ2VmVSZjRlVnFlTWVaaEZTNzUxd2lCS0F6U1Y1N3ZOclJGakxDbG5Ia3BWYUFrSmZITUlfTkpCNXRrMmdQazQxYng2TDZBQVBzNDB5Rmh3?oc=5"
+   ],
+   "source_names": [
+    "Bleacher Report",
+    "ESPN",
+    "NBA.com"
+   ],
+   "date": "2026-12-21",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
    "title": "Jaloni Cambridge Can't Be Stopped Right Now",
    "district": "ohio_sports",
    "format": "hot_take",
@@ -5356,7 +5675,9 @@
    "game": "TODAY 04:30 PM ET: Cincinnati Bengals (9-5) at Indianapolis Colts (4-10).",
    "pick_team": "Cincinnati Bengals",
    "pick_score": "27-20",
-   "why": "The Bengals are treating this as the start of their playoff push and have the momentum to handle the Colts."
+   "why": "The Bengals are treating this as the start of their playoff push and have the momentum to handle the Colts.",
+   "result": "W",
+   "final": "Cincinnati Bengals 41, Indianapolis Colts 23"
   },
   {
    "date": "2026-12-26",
@@ -5364,7 +5685,33 @@
    "game": "TODAY 08:00 PM ET: Columbus Blue Jackets (18-17-1) at Washington Capitals (19-15-0).",
    "pick_team": "Columbus Blue Jackets",
    "pick_score": "4-2",
-   "why": "Columbus has been clicking lately and will secure another hard-fought road victory."
+   "why": "Columbus has been clicking lately and will secure another hard-fought road victory.",
+   "result": "L",
+   "final": "Columbus Blue Jackets 4, Washington Capitals 6"
+  },
+  {
+   "date": "2026-12-27",
+   "game_id": "401873149",
+   "game": "TODAY 01:00 PM ET: Cleveland Browns (8-6) at Baltimore Ravens (4-9-1).",
+   "pick_team": "Cleveland Browns",
+   "pick_score": "24-17",
+   "why": "The Browns have the momentum and the record edge to take down Baltimore on the road."
+  },
+  {
+   "date": "2026-12-27",
+   "game_id": "401910196",
+   "game": "TODAY 06:00 PM ET: Cleveland Cavaliers (14-17) vs Washington Wizards (12-20).",
+   "pick_team": "Cleveland Cavaliers",
+   "pick_score": "125-112",
+   "why": "After calling their last win against Washington by this exact score, trusting the squad to repeat it."
+  },
+  {
+   "date": "2026-12-27",
+   "game_id": "401893006",
+   "game": "TODAY 06:00 PM ET: Columbus Blue Jackets (18-18-1) vs Edmonton Oilers (27-8-4).",
+   "pick_team": "Columbus Blue Jackets",
+   "pick_score": "4-3",
+   "why": "Time for the Blue Jackets to bounce back on home ice against a tough Edmonton squad."
   }
  ],
  "postgame_done": [
@@ -5379,198 +5726,190 @@
  ],
  "film_today": [
   {
-   "date": "2026-12-26",
-   "run": "afternoon",
-   "title": "Bengals lose Chase Brown, Browns get Judkins back",
-   "script": "Are we ready for Samaje Perine to carry this backfield?\nChase Brown is inactive today against the Colts with an ankle injury.\nThat leaves Samaje Perine as RB1.\nOver in Cleveland, Quinshon Judkins returns from a two-game absence against the Ravens.\nAnd the Ravens just lost their sack leader Green to a foot injury.\nHow does this change the AFC North race?",
-   "cards": [
-    {
-     "type": "card",
-     "when": "Chase Brown is inactive",
-     "text": "CHASE BROWN INACTIVE",
-     "label": "Injury"
-    },
-    {
-     "type": "vs",
-     "when": "Quinshon Judkins returns",
-     "text": "2, GAMES MISSED ; 1, RETURN",
-     "label": "Browns"
-    },
-    {
-     "type": "card",
-     "when": "lost their sack leader Green",
-     "text": "FOOT INJURY",
-     "label": "Ravens"
-    }
-   ],
-   "desk": "ohio_sports",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeVFjLTdvOS1nSVowOEMxWmtQZEo5aTI0RklCOVFvdEg4dzZYaGxRMzJabTZzS0ZVS2pBbjVhTUVmUnVPSm9VUXRTWU9OZGNyNVdBQzNMX3hxYkJDSS1mMHhjdGljaWRLc1ZtUzB4OTh3UzNBN19LNHRlakFnOENMQWpsVGNtcHU5dU9IemJwNnRNVVhjTVE?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPenQ0X3VNZ0ctVmtyYkZxWG5IZER1V28xZG01OTk2a3kxeG1FNHhrSkFWUERhbHZveHZBb0FYdWdGTjV3RkJ5UkNucVpnZVZEUGppTVJxRW1YX0dTaHR6VEs4NmRxUmVMeEJ4bUpXbV8zaVB3ZzFXV0F0aUZoa0pEQmdCQ1pRRE1YTHhIMTMzT0pXX1N6WDRNcjdycw?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNYUh1Q2Nja1l1VDNMQ01wN1Ffb3BUM0dJVjdTQ3Rtek5zbm8yVHB3N2twdm1mbi0wWm1hUHc5VDZkaEpNV2JoQ3MtYl9sTF92aTVqWHVicWRqQ19NRGtzWlV2V1o1ZUNvanlVVGJjRG1IdVltQ3V3TkhscjRGNlVZckhwR202RGxlSkR5YnFDblJid0dQdEI5SDM3MTdRZw?oc=5"
-   ],
-   "captions": {
-    "tiktok": "Big injury news shaking up the AFC North race. Who misses their guy more? #Bengals #Browns #Ravens #Colts #NFL",
-    "youtube_title": "AFC North Injury Shocker: Brown, Judkins, and Green",
-    "instagram": "Big injury news shaking up the AFC North race. Who misses their guy more? #Bengals #Browns #Ravens #Colts #NFL",
-    "facebook": "Big injury news shaking up the AFC North race. Who misses their guy more?"
-   }
-  },
-  {
-   "date": "2026-12-26",
-   "run": "afternoon",
-   "title": "Karl-Anthony Towns $220M Extension Reality Check",
-   "script": "Are we seriously doing this?\nKarl-Anthony Towns just landed a massive two hundred twenty million dollar contract extension with the Knicks.\nTwo hundred and twenty million.\nThat is a staggering amount of cash for a frontcourt player.\nEverybody in the league is talking about what this means for New York's cap sheet.\nDoes he actually live up to that insane price tag when the playoffs roll around?\nOr is this a deal they are going to regret down the road?\nTell me in the comments if you are paying him that kind of money.",
-   "cards": [
-    {
-     "type": "card",
-     "when": "two hundred twenty million dollar",
-     "text": "$220M",
-     "label": "Extension"
-    },
-    {
-     "type": "card",
-     "when": "Knicks",
-     "text": "NEW YORK",
-     "label": "Team"
-    }
-   ],
-   "desk": "national_sports",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX2pzOVZvd1hJSmtxZnRrd1ZOcTJ4YUlEV2YtNDRuTkdwMUFaY21KTS1fUzNjYWJENnFzd0dZUFZSdUFBUUU3M2tJQXJfVmtURmdxTDlHZGo1ekFNU3VMR3JZM1E2TVJIanJUVXdmZ1VBSXBWODctcS02MEpiNlpDbHN1YThqYWNUQUZ1d3hwakZneXgtNm00bkdJTHE4c0taQ0JuNE1nMVZoeko2VUJIZnUtU3RBTkJMSERGcnI4WU5yNlk?oc=5"
-   ],
-   "captions": {
-    "tiktok": "Is this massive extension worth every penny for New York? Drop your take below. #NBANews #Knicks #KarlAnthonyTowns #Basketball #NYKnicks",
-    "youtube_title": "Karl-Anthony Towns $220M Extension Reality Check",
-    "instagram": "Is this massive extension worth every penny for New York? Drop your take below. #NBANews #Knicks #KarlAnthonyTowns #Basketball #NYKnicks",
-    "facebook": "Is this massive extension worth every penny for New York? Drop your take below."
-   }
-  },
-  {
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "run": "morning",
-   "title": "Bengals Trap Game Warning",
-   "script": "Are we walking right into a trap against a four and ten team today?\nThe Cincinnati Bengals sit at nine and five heading into Indianapolis.\nReal doubt surrounds Chase Brown's availability for the matchup.\nThat comes straight from Wolfe on Good Morning Football.\nWe cannot afford to sleep on this game.\nMy pick record is three and zero this season.\nI am giving our focus today a D grade if we overlook them.\nAre we going to take care of business on the road or drop one we should win?",
+   "title": "Bengals Drop 41 on Colts: Week 16 Report Card",
+   "script": "I called this win, but giving Cincinnati an A-plus feels like an understatement.\nDropping forty-one points on Indianapolis puts the Bengals at ten and five.\nJoe Burrow tossed four touchdowns and looked completely in control.\nMeanwhile, the defense went out there and forced five turnovers.\nFive!\nAnthony Richardson had no answers all afternoon.\nAnd Samaje Perine stepped up big time with two touchdowns.\nWhen your backup running back scores twice and Burrow throws four scores, you are rolling.\nNow here is the only reason you might sweat a little.\nCincinnati lost Shemar Stewart and Dax Hill to injuries on Saturday.\nYou cannot ignore defensive injuries heading into the postseason.\nWinning forty-one to twenty-three is dominant football.\nTen wins on the board with two weeks left.\nWe wanted fireworks and we got forty-one points.\nI gave this performance a straight A.\nNow I want to hear from Who Dey Nation.\nWith Stewart and Hill banged up, does this defense hold up in January?",
    "cards": [
     {
      "type": "card",
-     "when": "nine and five",
-     "text": "9-5",
-     "label": "RECORD"
+     "when": "giving Cincinnati an A-plus feels",
+     "text": "GRADE: A",
+     "label": "REPORT CARD"
     },
     {
-     "type": "card",
-     "when": "four and ten",
-     "text": "4-10",
-     "label": "COLTS"
+     "type": "count",
+     "when": "Dropping forty-one points on Indianapolis",
+     "text": "41",
+     "label": "POINTS"
     },
     {
-     "type": "card",
-     "when": "three and zero",
-     "text": "3-0",
-     "label": "MY PICKS"
+     "type": "count",
+     "when": "Burrow tossed four touchdowns",
+     "text": "4",
+     "label": "BURROW TDS"
+    },
+    {
+     "type": "count",
+     "when": "forced five turnovers",
+     "text": "5",
+     "label": "TURNOVERS"
     }
    ],
    "desk": "ohio_sports",
    "sources": [
     "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVC0xaG8wVGp6WXIwWFJxcEdyNnpuc2hFYkFGRDI3R1BRcGVXejJfYTlsenBLSWZZamVxTThxLXJ0bE1lVE1HZVJzSlhheVZjUmZDMkpLMU5raHlVTHhjdzJjZkttbERzZVlPVHZJQS1vVW90emNsWXRfZ3MyMlRQenRPd2Z3ZXNVOW95ZWpUU3RkZExlbWh1cHFwVXRqRlFXMHdSNzBnMTdGOUNXMWZocWVqSUhuM09tTU81NlA1RQ?oc=5",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XVklEVHByb2RNb3plbElYa0hXYzlaQmhxTGh5bTFsbjBTVmpCWFpDRl9FZ04ydmJoUU9BTUVwemtjT1Zjd2c1RG9oazFMTmxPeWRPUjBUYTNEZUI0M2phSjU0Tmw0RXRZdGtlaHJvNEZJNUtPQXNmMm4zeWZxUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY2hTamJIczE3dTcyUGJtVnNmUDJtVjR0V0h1RG1KWXNyMzFIM3hKLUc3Nm1kSF95UWd2NGNOSnpkRDNNS19kdzItNHhJZmQzTG9oMUxIRGtodnV0R1VBYzdHRGxkWXZHN3ZJQWdMaGlYejM4M1Z4M2hoVG5DLUF0N3BJRXhqeTVmVGN4Q0FEdTY5ajI5SXUzSWhuN20zZFQwVUlycVFCZUZIZDhSeEE?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1RJUEhvanBIQkVRajEwWG40aWg4OVhWbWVXM0R4WUx4b3pNWXd1SzhHREVfcXpmWXp3eW9iRnlWRmRNTjdhUkp5V3pibFVjWnQyZk15LUNia2prc2VWY25hVTljODRiaXRTa2xCa2ZlcHQ5YU9jX0t3OVM3VHdTYTgtX3ZsNGpoQjJwZXNmcDh5bnpwS1NoZFhocFMxQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS1kxT2hSbGpkckhNRE1WRTl4TUlleXhFRUUxdEJ0ZV9ZcW9HWExyemZ0c3lLeFVQNTFYTTZFTnJzS0NQbG83cFRRcm92VGdpSDNiem5wZE5MUlNZZUEyTHQwUXJkd2ZTSnFvWVc0N28yWS1SWmpHTE1qbVhVQkNhMEpnWldBWV9VQTZQNDk1ZDNXdTA3endUUkw4em9JX2xy?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1doaGUwbF9vWVBwR1N0MHhCN1VlMHhsa2VwWDlxaVVFZXMySTFMbTRCTUtWbk1CUzdpYkE1MldFakJQbW5wcHRrWmk1cm9OLVRpd20xSTliWGdMQ2hjdnBjRmY4VVRsS1lBRHMxaVN2M3VsZzAwVGx1TTQ1OU0xb0N3cw?oc=5"
    ],
    "captions": {
-    "tiktok": "Are we walking right into a trap against a four and ten team today? #bengals #cincinnati #nfl #football #colts",
-    "youtube_title": "Bengals Trap Game Warning vs Colts",
-    "instagram": "Are we walking right into a trap against a four and ten team today? #bengals #cincinnati #nfl #football #colts",
-    "facebook": "Are we walking right into a trap against a four and ten team today?"
+    "tiktok": "41-23 statement win! Bengals roll to 10-5 behind Burrow's 4 TDs. Are we ready for January? #Bengals #WhoDey #RuleTheJungle #NFL #JoeBurrow",
+    "youtube_title": "Bengals Drop 41 on Colts! Report Card & Reaction",
+    "instagram": "Bengals crush the Colts 41-23 to hit 10-5. Burrow threw 4 TDs and the defense forced 5 turnovers. What grade do you give Cincinnati? #Bengals #WhoDey #NFL #BengalsNation",
+    "facebook": "A statement 41-23 win for Cincinnati over Indianapolis moves them to 10-5. Burrow tossed 4 TDs and the defense forced 5 turnovers. How far are we going in the playoffs?"
    }
   },
   {
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "run": "morning",
-   "title": "Alokate Sports Bar Columbus Game Night",
-   "script": "Alokate Sports Bar is back in the mix in Columbus.\nAnd if you want a spot to watch the Bengals tonight, this is where you need to be.\nGrab your crew.\nGet a table.\nWatch every single snap on the big screens.\nNo corporate nonsense.\nJust good food, cold drinks, and real fans.\nWhere are you watching kickoff tonight?",
+   "title": "What Nobody's Saying About Commanders vs Vikings 17-10",
+   "script": "Forget the highlight reels, Washington just showed everyone how real football gets won in late December. Everybody wants fifty-yard bombs and track meets. The national shows want fantasy stats. Here is what nobody is saying about Washington beating Minnesota 17 to 10 on Saturday. Grinding out seventeen points and holding an NFL team to ten points is terrifying to play against. Ten points. That is all Minnesota got. When you lock a team down to ten points, you do not need fifty-yard trick plays. You do not need to put up forty. You dictate the pace. You shorten the game. You make the other sideline panic every single drive because they know one mistake ends it. Everybody thinks the only way to make noise right now is lighting up the scoreboard. Wrong. Washington proved a gritty 17 to 10 slugfest still breaks opponents mentally. If you can survive an ugly Saturday game and hold a squad to ten, you are dangerous anywhere you go. Am I wrong?",
    "cards": [
     {
-     "type": "card",
-     "when": "Alokate Sports Bar is back",
-     "text": "ALOKATE SPORTS BAR",
-     "label": "COLUMBUS"
+     "type": "vs",
+     "when": "Washington beating Minnesota 17 to 10",
+     "text": "17, COMMANDERS ; 10, VIKINGS",
+     "label": "FINAL SCORE"
+    },
+    {
+     "type": "count",
+     "when": "Ten points. That is all Minnesota",
+     "text": "10",
+     "label": "MIN POINTS"
     },
     {
      "type": "card",
-     "when": "Watch the Bengals tonight",
-     "text": "BENGALS GAME",
-     "label": "TODAY"
+     "when": "gritty 17 to 10 slugfest",
+     "text": "17-10 FINAL",
+     "label": "SATURDAY SLUGFEST"
+    }
+   ],
+   "desk": "national_sports",
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings"
+   ],
+   "captions": {
+    "tiktok": "Washington grinds out a 17-10 win over Minnesota. Defense still wins games in December. #NFL #Commanders #Vikings #NFLSaturday #Football",
+    "youtube_title": "What Nobody Is Saying About Commanders vs Vikings 17-10",
+    "instagram": "Washington held Minnesota to just 10 points on Saturday. Flashy offenses are fun, but grinding out a 17-10 win is playoff football. Who has the edge? #NFL #Commanders #Vikings #NFLPlayoffs",
+    "facebook": "Washington beat Minnesota 17-10 on Saturday. Flashy offenses get the clicks, but holding a team to 10 points wins games when it matters. Are you buying Washington right now?"
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "run": "morning",
+   "title": "Chef Hiro serving up the best on Parsons Avenue",
+   "script": "Look, I talk sports all day, but I know good food when I see it.\nChef Hiro out here on Parsons Avenue is doing things right.\nServing up incredible food right from the truck.\nIf you are around Columbus and hungry, this is where you need to be.\nWhat is your go-to food truck spot in the city?",
+   "cards": [
+    {
+     "type": "card",
+     "when": "Parsons Avenue",
+     "text": "CHEF HIRO",
+     "label": "FOOD TRUCK"
+    },
+    {
+     "type": "card",
+     "when": "Columbus",
+     "text": "LOCAL EATS",
+     "label": "COLUMBUS"
     }
    ],
    "desk": "ad_studio",
    "sources": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPckxfcUlXTlA2aWpOVnUzTmd4MlJtdWhfZWlrUnF1OWJ1dmZfUnVxclVNU2E3dURpczJ5SEQ2RE9zN2hIeXVUTmV6Rm85Rmtudi1jTDBSd0NoaUQxWkxJUW9Hc3U3aE8tV1hsN0lSMWFqY2REMXVKbEpueHZzX1RrSlkxWENwV3pxRjg1Tk9Ja0h2a3djVVVsYjgyMjkyRHJrMUwtSEI3N2V1Mm9RWXc0?oc=5"
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPakVOTktHNElieFpuUU1TaHlqM0JuYWFBc3gwdklwbVYxYnZqb0o3QUp1bDhzbFJCbEs1cTZORDk3NHplYmhRcjI1YzJNUjlXSGF1Y1QzWS1kRG5XOEVSaUNRNHhiQUU2VDNsUVIyQTl4dFA2cGRlejVTMFJzWHdDNDZGNXREYzF5WlFhOUswNVh4RFVYRlkxeGIza0pDVjFKV2hyUG1qTGJCdlJ0cnNNdGpIR1pJRzdNV2FTUXJrdVRpUGpkVUVpLVJSNXlFWjhwMUNKY2lfQQ?oc=5"
    ],
    "captions": {
-    "tiktok": "Alokate Sports Bar is back in the mix in Columbus #columbus #ohiosports #bengals #sportsbar",
-    "youtube_title": "Watch the Bengals at Alokate Sports Bar Columbus",
-    "instagram": "Alokate Sports Bar is back in the mix in Columbus #columbus #ohiosports #bengals #sportsbar",
-    "facebook": "Alokate Sports Bar is back in the mix in Columbus"
+    "tiktok": "Chef Hiro bringing the heat on Parsons Avenue. #columbusfood #614eats #foodtrucks",
+    "youtube_title": "Chef Hiro Food Truck Columbus",
+    "instagram": "Chef Hiro on Parsons Avenue. Support local Columbus food trucks! #columbusfood #614eats",
+    "facebook": "Chef Hiro bringing great food to Parsons Avenue."
    }
   }
  ],
  "film_this": {
-  "date": "2026-12-26",
-  "run": "afternoon",
-  "title": "Bengals lose Chase Brown, Browns get Judkins back",
-  "script": "Are we ready for Samaje Perine to carry this backfield?\nChase Brown is inactive today against the Colts with an ankle injury.\nThat leaves Samaje Perine as RB1.\nOver in Cleveland, Quinshon Judkins returns from a two-game absence against the Ravens.\nAnd the Ravens just lost their sack leader Green to a foot injury.\nHow does this change the AFC North race?",
+  "date": "2026-12-27",
+  "run": "morning",
+  "title": "Bengals Drop 41 on Colts: Week 16 Report Card",
+  "script": "I called this win, but giving Cincinnati an A-plus feels like an understatement.\nDropping forty-one points on Indianapolis puts the Bengals at ten and five.\nJoe Burrow tossed four touchdowns and looked completely in control.\nMeanwhile, the defense went out there and forced five turnovers.\nFive!\nAnthony Richardson had no answers all afternoon.\nAnd Samaje Perine stepped up big time with two touchdowns.\nWhen your backup running back scores twice and Burrow throws four scores, you are rolling.\nNow here is the only reason you might sweat a little.\nCincinnati lost Shemar Stewart and Dax Hill to injuries on Saturday.\nYou cannot ignore defensive injuries heading into the postseason.\nWinning forty-one to twenty-three is dominant football.\nTen wins on the board with two weeks left.\nWe wanted fireworks and we got forty-one points.\nI gave this performance a straight A.\nNow I want to hear from Who Dey Nation.\nWith Stewart and Hill banged up, does this defense hold up in January?",
   "cards": [
    {
     "type": "card",
-    "when": "Chase Brown is inactive",
-    "text": "CHASE BROWN INACTIVE",
-    "label": "Injury"
+    "when": "giving Cincinnati an A-plus feels",
+    "text": "GRADE: A",
+    "label": "REPORT CARD"
    },
    {
-    "type": "vs",
-    "when": "Quinshon Judkins returns",
-    "text": "2, GAMES MISSED ; 1, RETURN",
-    "label": "Browns"
+    "type": "count",
+    "when": "Dropping forty-one points on Indianapolis",
+    "text": "41",
+    "label": "POINTS"
    },
    {
-    "type": "card",
-    "when": "lost their sack leader Green",
-    "text": "FOOT INJURY",
-    "label": "Ravens"
+    "type": "count",
+    "when": "Burrow tossed four touchdowns",
+    "text": "4",
+    "label": "BURROW TDS"
+   },
+   {
+    "type": "count",
+    "when": "forced five turnovers",
+    "text": "5",
+    "label": "TURNOVERS"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
-   "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeVFjLTdvOS1nSVowOEMxWmtQZEo5aTI0RklCOVFvdEg4dzZYaGxRMzJabTZzS0ZVS2pBbjVhTUVmUnVPSm9VUXRTWU9OZGNyNVdBQzNMX3hxYkJDSS1mMHhjdGljaWRLc1ZtUzB4OTh3UzNBN19LNHRlakFnOENMQWpsVGNtcHU5dU9IemJwNnRNVVhjTVE?oc=5",
-   "https://news.google.com/rss/articles/CBMimwFBVV95cUxPenQ0X3VNZ0ctVmtyYkZxWG5IZER1V28xZG01OTk2a3kxeG1FNHhrSkFWUERhbHZveHZBb0FYdWdGTjV3RkJ5UkNucVpnZVZEUGppTVJxRW1YX0dTaHR6VEs4NmRxUmVMeEJ4bUpXbV8zaVB3ZzFXV0F0aUZoa0pEQmdCQ1pRRE1YTHhIMTMzT0pXX1N6WDRNcjdycw?oc=5",
-   "https://news.google.com/rss/articles/CBMingFBVV95cUxNYUh1Q2Nja1l1VDNMQ01wN1Ffb3BUM0dJVjdTQ3Rtek5zbm8yVHB3N2twdm1mbi0wWm1hUHc5VDZkaEpNV2JoQ3MtYl9sTF92aTVqWHVicWRqQ19NRGtzWlV2V1o1ZUNvanlVVGJjRG1IdVltQ3V3TkhscjRGNlVZckhwR202RGxlSkR5YnFDblJid0dQdEI5SDM3MTdRZw?oc=5"
+   "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY2hTamJIczE3dTcyUGJtVnNmUDJtVjR0V0h1RG1KWXNyMzFIM3hKLUc3Nm1kSF95UWd2NGNOSnpkRDNNS19kdzItNHhJZmQzTG9oMUxIRGtodnV0R1VBYzdHRGxkWXZHN3ZJQWdMaGlYejM4M1Z4M2hoVG5DLUF0N3BJRXhqeTVmVGN4Q0FEdTY5ajI5SXUzSWhuN20zZFQwVUlycVFCZUZIZDhSeEE?oc=5",
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1RJUEhvanBIQkVRajEwWG40aWg4OVhWbWVXM0R4WUx4b3pNWXd1SzhHREVfcXpmWXp3eW9iRnlWRmRNTjdhUkp5V3pibFVjWnQyZk15LUNia2prc2VWY25hVTljODRiaXRTa2xCa2ZlcHQ5YU9jX0t3OVM3VHdTYTgtX3ZsNGpoQjJwZXNmcDh5bnpwS1NoZFhocFMxQQ?oc=5",
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS1kxT2hSbGpkckhNRE1WRTl4TUlleXhFRUUxdEJ0ZV9ZcW9HWExyemZ0c3lLeFVQNTFYTTZFTnJzS0NQbG83cFRRcm92VGdpSDNiem5wZE5MUlNZZUEyTHQwUXJkd2ZTSnFvWVc0N28yWS1SWmpHTE1qbVhVQkNhMEpnWldBWV9VQTZQNDk1ZDNXdTA3endUUkw4em9JX2xy?oc=5",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1doaGUwbF9vWVBwR1N0MHhCN1VlMHhsa2VwWDlxaVVFZXMySTFMbTRCTUtWbk1CUzdpYkE1MldFakJQbW5wcHRrWmk1cm9OLVRpd20xSTliWGdMQ2hjdnBjRmY4VVRsS1lBRHMxaVN2M3VsZzAwVGx1TTQ1OU0xb0N3cw?oc=5"
   ],
   "captions": {
-   "tiktok": "Big injury news shaking up the AFC North race. Who misses their guy more? #Bengals #Browns #Ravens #Colts #NFL",
-   "youtube_title": "AFC North Injury Shocker: Brown, Judkins, and Green",
-   "instagram": "Big injury news shaking up the AFC North race. Who misses their guy more? #Bengals #Browns #Ravens #Colts #NFL",
-   "facebook": "Big injury news shaking up the AFC North race. Who misses their guy more?"
+   "tiktok": "41-23 statement win! Bengals roll to 10-5 behind Burrow's 4 TDs. Are we ready for January? #Bengals #WhoDey #RuleTheJungle #NFL #JoeBurrow",
+   "youtube_title": "Bengals Drop 41 on Colts! Report Card & Reaction",
+   "instagram": "Bengals crush the Colts 41-23 to hit 10-5. Burrow threw 4 TDs and the defense forced 5 turnovers. What grade do you give Cincinnati? #Bengals #WhoDey #NFL #BengalsNation",
+   "facebook": "A statement 41-23 win for Cincinnati over Indianapolis moves them to 10-5. Burrow tossed 4 TDs and the defense forced 5 turnovers. How far are we going in the playoffs?"
   }
  },
  "hooks": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "outliers": [
    {
     "title": "Mirko Cro Cop vs Fedor Emelianenko PRIDE FC | 2026 MOST WATCHED \ud83c\udfc6",
-    "views": 1576346,
+    "views": 1661729,
     "link": "https://www.youtube.com/shorts/X7_jV4fXKaY",
     "published": "2026-12-20",
     "channel": "UFC FIGHT PASS",
-    "ratio": 45.9
+    "ratio": 42.6
    },
    {
-    "title": "Los Angeles Rams vs Seattle Seahawks Game Highlights | 2026 NFL Season Week 16 Christmas Day",
-    "views": 1041835,
-    "link": "https://www.youtube.com/watch?v=4S-OBlE3pSU",
-    "published": "2026-12-26",
+    "title": "Washington Commanders vs Minnesota Vikings Game Highlights | 2026 NFL Season Week 16",
+    "views": 966184,
+    "link": "https://www.youtube.com/watch?v=Und6KgNjUcM",
+    "published": "2026-12-27",
     "channel": "NFL",
-    "ratio": 32.1
+    "ratio": 27.0
+   },
+   {
+    "title": "THIS GAME COULD CHANGE EVERYTHING IN THE NFC! Commanders Vs Vikings Week 16 Ending",
+    "views": 890630,
+    "link": "https://www.youtube.com/watch?v=DTO2y7GfoHY",
+    "published": "2026-12-27",
+    "channel": "NFL",
+    "ratio": 24.9
    },
    {
     "title": "Kawhi Leonard wouldn\u2019t mesh with LeBron on the Lakers \u2013 Stephen A    First Take",
@@ -5582,7 +5921,7 @@
    },
    {
     "title": "Jay Cinco is NASTY \ud83e\udd2f",
-    "views": 1003098,
+    "views": 1003126,
     "link": "https://www.youtube.com/shorts/rKyIee1JzNI",
     "published": "2026-09-11",
     "channel": "Creator League",
@@ -5590,67 +5929,59 @@
    },
    {
     "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
-    "views": 477343,
+    "views": 481010,
     "link": "https://www.youtube.com/watch?v=KI8TazY9YVw",
     "published": "2026-12-01",
     "channel": "MLB",
-    "ratio": 11.9
+    "ratio": 11.8
+   },
+   {
+    "title": "RECAPPING Christmas Day Games + Fowler Files examines NFL injuries, coaching carousel | SportsCenter",
+    "views": 91802,
+    "link": "https://www.youtube.com/watch?v=rNNwQVJf80Q",
+    "published": "2026-12-26",
+    "channel": "NFL on ESPN",
+    "ratio": 11.5
    },
    {
     "title": "Japanese superstar Teruaki Sato signs with the Cubs! (World Baseball Classic highlights) | \u4f50\u85e4\u8f1d\u660e\u30cf\u30a4\u30e9\u30a4\u30c8",
-    "views": 435450,
+    "views": 436192,
     "link": "https://www.youtube.com/watch?v=3U9EM7ewB88",
     "published": "2026-11-28",
     "channel": "MLB",
-    "ratio": 10.8
-   },
-   {
-    "title": "Can The Rams Keep Their Playoff Hopes ALIVE?! Rams vs Seahawks Week 16 CRAZY Ending",
-    "views": 349230,
-    "link": "https://www.youtube.com/watch?v=TZLSpczrq8o",
-    "published": "2026-12-26",
-    "channel": "NFL",
     "ratio": 10.7
    },
    {
     "title": "Who Is the Best Golfer in MLB?",
-    "views": 364338,
+    "views": 365142,
     "link": "https://www.youtube.com/watch?v=B76vYHy1-Yw",
     "published": "2026-11-30",
     "channel": "MLB",
-    "ratio": 9.1
+    "ratio": 8.9
    },
    {
     "title": "JJ McCarthy Finds the Spirit of New York | Gridiron Heights | S11 E14",
-    "views": 143022,
+    "views": 148110,
     "link": "https://www.youtube.com/watch?v=wfdhYTtXDcM",
     "published": "2026-12-22",
     "channel": "B/R Cartoons",
-    "ratio": 8.6
+    "ratio": 7.3
    },
    {
-    "title": "PLAYOFF STAKES during NFL Week 16 action \ud83d\udc40 | Get Up",
-    "views": 45212,
-    "link": "https://www.youtube.com/watch?v=MG-cghKgffE",
-    "published": "2026-12-25",
-    "channel": "NFL on ESPN",
-    "ratio": 8.1
-   },
-   {
-    "title": "NUGGETS at WARRIORS | FULL GAME HIGHLIGHTS | December 25, 2026",
-    "views": 329507,
-    "link": "https://www.youtube.com/watch?v=IScVljQGVzg",
-    "published": "2026-12-26",
-    "channel": "NBA",
-    "ratio": 8.0
+    "title": "Go behind the scenes of the Delta Center with Utah Mammoth owner Ryan Smith",
+    "views": 17776,
+    "link": "https://www.youtube.com/watch?v=QlbHcN5_34c",
+    "published": "2026-12-22",
+    "channel": "NHL Media",
+    "ratio": 7.2
    },
    {
     "title": "Could the Maple Leafs look to move Matthews and Nylander?",
-    "views": 17206,
+    "views": 17303,
     "link": "https://www.youtube.com/watch?v=_FxFzITWxIg",
     "published": "2026-12-19",
     "channel": "NHL Media",
-    "ratio": 7.7
+    "ratio": 7.0
    }
   ],
   "channels_checked": 11
@@ -6010,9 +6341,9 @@
   }
  ],
  "doitall_desk": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "alerts": [],
-  "forecast": "Today: Partly Sunny, 47\u00b0F; Tonight: Mostly Cloudy, 32\u00b0F; Sunday: Mostly Cloudy then Chance Light Rain, 42\u00b0F; Sunday Night: Chance Light Rain, 33\u00b0F; Monday: Partly Sunny, 41\u00b0F; Monday Night: Mostly Cloudy, 28\u00b0F",
+  "forecast": "Today: Mostly Cloudy, 45\u00b0F; Tonight: Slight Chance Light Rain then Mostly Cloudy, 35\u00b0F; Monday: Partly Sunny, 43\u00b0F; Monday Night: Mostly Cloudy, 32\u00b0F; Tuesday: Mostly Cloudy, 41\u00b0F; Tuesday Night: Partly Cloudy, 28\u00b0F",
   "push": [
    {
     "job": "Snow removal",
@@ -6143,18 +6474,12 @@
   ]
  },
  "inspections": {
-  "date": "2026-12-26",
-  "run": "afternoon",
+  "date": "2026-12-27",
+  "run": "morning",
   "findings": [
    {
     "district": "Game Day",
-    "item": "TODAY 04:30 PM ET: Cincinnati Bengals (9-5) at Indianapolis Colts (4-10).",
-    "problem": "LIVE plan mentions showing the game broadcast",
-    "severity": "hard"
-   },
-   {
-    "district": "Game Day",
-    "item": "TODAY 08:00 PM ET: Columbus Blue Jackets (18-17-1) at Washington Capitals (19-15",
+    "item": "TODAY 01:00 PM ET: Cleveland Browns (8-6) at Baltimore Ravens (4-9-1).",
     "problem": "LIVE plan mentions showing the game broadcast",
     "severity": "hard"
    }
@@ -6169,7 +6494,7 @@
    "name": "Piano",
    "who": "daughter",
    "start": "2026-12-25",
-   "day": 2,
+   "day": 3,
    "next": 7,
    "next_date": "2026-12-31",
    "video": "Piano Day 7: show how far she's come since day 1"
@@ -6178,7 +6503,7 @@
    "name": "Dirt bikes",
    "who": "both",
    "start": "2026-12-25",
-   "day": 2,
+   "day": 3,
    "next": 7,
    "next_date": "2026-12-31",
    "video": "Dirt Bike Day 7: first ride vs now"
@@ -7031,91 +7356,160 @@
  ],
  "live_kits": [
   {
-   "game": "TODAY 04:30 PM ET: Cincinnati Bengals (9-5) at Indianapolis Colts (4-10).",
-   "game_id": "401873145",
-   "title": "BENGALS V COLTS LIVE: PLAYOFF DRIVE STARTS NOW",
-   "stakes": "The 9-5 Bengals view this Week 16 matchup against the 4-10 Colts as the official start of their playoff drive.",
+   "game": "TODAY 01:00 PM ET: Cleveland Browns (8-6) at Baltimore Ravens (4-9-1).",
+   "game_id": "401873149",
+   "title": "Browns at Ravens LIVE Watch Party",
+   "stakes": "The 8-6 Browns are on the road against the 4-9-1 Ravens for a crucial late-December matchup.",
    "run_of_show": [
     {
      "when": "30 min before",
-     "what": "Break down the latest injury news on Chase Brown and talk playoff drive stakes with chat."
+     "what": "Check in with chat, review the matchup details, and set up the live graphics."
     },
     {
      "when": "kickoff / tip-off",
-     "what": "Reaction to opening drives, keep chat updated on stats without showing any broadcast video."
+     "what": "Kickoff reactions and tracking opening drives without showing any game footage."
     },
     {
      "when": "halftime / intermission",
-     "what": "Review first-half performance and check live poll results."
+     "what": "Break down first half stats and chat predictions."
     },
     {
      "when": "final",
-     "what": "Post-game wrap up and celebrate the 3-0 pick streak."
+     "what": "Post-game reactions and final score review."
     }
    ],
    "talking_points": [
-    "Bengals enter this matchup with a 9-5 record while the Colts sit at 4-10.",
-    "The team views this Week 16 game against Indianapolis as the start of their playoff drive.",
-    "Chase Brown (ankle) was listed as questionable but trending toward playing.",
-    "There was real doubt reported regarding Chase Brown's availability for Saturday's matchup.",
-    "Safety Bryan Cook recently secured a Week 14 win with an interception against Mahomes."
+    "Cleveland enters the game with an 8-6 record.",
+    "Baltimore comes in sitting at 4-9-1.",
+    "This is the December 27, 2026 matchup between the two teams.",
+    "Dev keeps his camera strictly on himself while tracking the action."
    ],
    "polls": [
-    "Will the Bengals win this game? Type 1 for Yes, 2 for No",
-    "Does Chase Brown play today? Type 1 for Yes, 2 for No",
-    "Will the Bengals score over 24 points? Type 1 for Yes, 2 for No"
+    "Who scores the first touchdown? Type 1 for Browns, 2 for Ravens",
+    "Will the Browns defense get a pick today? Type 1 for Yes, 2 for No",
+    "Who leads at halftime? Type 1 for Cleveland, 2 for Baltimore"
    ],
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "pick": {
-    "team": "Cincinnati Bengals",
-    "score": "27-20",
-    "why": "The Bengals are treating this as the start of their playoff push and have the momentum to handle the Colts."
+    "team": "Cleveland Browns",
+    "score": "24-17",
+    "why": "The Browns have the momentum and the record edge to take down Baltimore on the road."
    }
   },
   {
-   "game": "TODAY 08:00 PM ET: Columbus Blue Jackets (18-17-1) at Washington Capitals (19-15-0).",
-   "game_id": "401892998",
-   "title": "CBJ V CAPITALS LIVE: BLUE JACKETS ON THE HUNT",
-   "stakes": "The 18-17-1 Blue Jackets hit the road to take on the 19-15-0 Capitals in a tight Eastern Conference matchup.",
+   "game": "TODAY 06:00 PM ET: Cleveland Cavaliers (14-17) vs Washington Wizards (12-20).",
+   "game_id": "401910196",
+   "title": "Cavaliers vs Wizards LIVE",
+   "stakes": "The 14-17 Cavaliers host the 12-20 Wizards looking to climb back up in the standings.",
    "run_of_show": [
     {
      "when": "30 min before",
-     "what": "Discuss the Blue Jackets 18-17-1 record and recent strong form with the chat."
+     "what": "Talk about recent results and prep the chat for tip-off."
     },
     {
      "when": "kickoff / tip-off",
-     "what": "React to the opening period action and track shots on goal live."
+     "what": "Tip-off energy check and first quarter updates."
     },
     {
      "when": "halftime / intermission",
-     "what": "Break down the first two periods and run chat polls."
+     "what": "Halftime score breakdown and chat Q&A."
     },
     {
      "when": "final",
-     "what": "Final score reaction and looking ahead to the next matchup."
+     "what": "Final score celebration or recap."
     }
    ],
    "talking_points": [
-    "Columbus enters the game with an 18-17-1 record.",
-    "Washington hosts the matchup with a 19-15-0 record.",
-    "Dev is coming off a correct pick streak including a recent Blue Jackets 4-3 win over the Montreal Canadiens.",
-    "The chat can keep track of score updates right here on screen while Dev reacts live.",
-    "No game footage will be shown, keeping the channel safe from copyright warnings."
+    "The Cavaliers hold a 14-17 record coming into the game.",
+    "The Wizards arrive in Cleveland with a 12-20 record.",
+    "This matchup is part of the December 27, 2026 NBA slate.",
+    "Dev is riding high after previously calling a 125-112 Cavs win over the Wizards."
    ],
    "polls": [
-    "Who scores the first goal? Type 1 for CBJ, 2 for Caps",
-    "Will this game go to overtime? Type 1 for Yes, 2 for No",
-    "Will Columbus get a power play goal? Type 1 for Yes, 2 for No"
+    "Who leads after the first quarter? Type 1 for Cavs, 2 for Wizards",
+    "Will this game go over the total? Type 1 for Yes, 2 for No",
+    "Who hits the first three-pointer? Type 1 for Cleveland, 2 for Washington"
    ],
-   "date": "2026-12-26",
+   "date": "2026-12-27",
+   "pick": {
+    "team": "Cleveland Cavaliers",
+    "score": "125-112",
+    "why": "After calling their last win against Washington by this exact score, trusting the squad to repeat it."
+   }
+  },
+  {
+   "game": "TODAY 06:00 PM ET: Columbus Blue Jackets (18-18-1) vs Edmonton Oilers (27-8-4).",
+   "game_id": "401893006",
+   "title": "Blue Jackets vs Oilers LIVE",
+   "stakes": "The 18-18-1 Blue Jackets face a tough test at home against the 27-8-4 Edmonton Oilers.",
+   "run_of_show": [
+    {
+     "when": "30 min before",
+     "what": "Discuss the roster and bounce back from the recent Capitals loss."
+    },
+    {
+     "when": "kickoff / tip-off",
+     "what": "Puck drop reactions and monitoring early power plays."
+    },
+    {
+     "when": "halftime / intermission",
+     "what": "Intermission analysis of shots and scoring chances."
+    },
+    {
+     "when": "final",
+     "what": "Final horn recap and fan reactions."
+    }
+   ],
+   "talking_points": [
+    "The Blue Jackets sit at 18-18-1 on the season.",
+    "The Oilers bring a strong 27-8-4 record into Columbus.",
+    "Columbus is looking to bounce back after a 6-4 loss to the Capitals where Alex Tuch posted a hat trick.",
+    "Dev's pick record is on the line after missing his last Blue Jackets prediction."
+   ],
+   "polls": [
+    "Who scores the first goal? Type 1 for Jackets, 2 for Oilers",
+    "Will the Jackets get a power play goal in the first period? Type 1 for Yes, 2 for No",
+    "Who wins this matchup? Type 1 for Columbus, 2 for Edmonton"
+   ],
+   "date": "2026-12-27",
    "pick": {
     "team": "Columbus Blue Jackets",
-    "score": "4-2",
-    "why": "Columbus has been clicking lately and will secure another hard-fought road victory."
+    "score": "4-3",
+    "why": "Time for the Blue Jackets to bounce back on home ice against a tough Edmonton squad."
    }
   }
  ],
  "pitch_book": [
+  {
+   "business": "Chef Hiro Food Truck",
+   "city": "Parsons Avenue, Columbus",
+   "type": "Food Truck",
+   "why": "They served free meals on Christmas night on Parsons Avenue and deserve a shoutout for supporting the Columbus community.",
+   "product": "shoutout",
+   "offer": "Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial.",
+   "message": "Saw you were out on Parsons Avenue serving free meals on Christmas, Chef Hiro. Mad respect for what you do. I'm Dev, I run a 24K follower Columbus sports and local food page. Let's get more eyes on your truck. Check out my media kit: https://dgarrett0218.github.io/ai-town/mediakit/",
+   "followup": "Hey Chef Hiro, just bumping this up. Would love to feature your food truck on my page. No pressure at all!",
+   "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPakVOTktHNElieFpuUU1TaHlqM0JuYWFBc3gwdklwbVYxYnZqb0o3QUp1bDhzbFJCbEs1cTZORDk3NHplYmhRcjI1YzJNUjlXSGF1Y1QzWS1kRG5XOEVSaUNRNHhiQUU2VDNsUVIyQTl4dFA2cGRlejVTMFJzWHdDNDZGNXREYzF5WlFhOUswNVh4RFVYRlkxeGIza0pDVjFKV2hyUG1qTGJCdlJ0cnNNdGpIR1pJRzdNV2FTUXJrdVRpUGpkVUVpLVJSNXlFWjhwMUNKY2lfQQ?oc=5",
+   "date": "2026-12-27",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Chef+Hiro+Food+Truck+Parsons+Avenue%2C+Columbus+Ohio",
+   "insta": "https://www.google.com/search?q=Chef+Hiro+Food+Truck+Parsons+Avenue%2C+Columbus+Ohio+instagram",
+   "ad_url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-sample-ad-chef-hiro-serving-up-the-best-on-parsons-avenue.mp4"
+  },
+  {
+   "business": "Knot & Vine Mercantile",
+   "city": "Columbus",
+   "type": "Mercantile / Retail",
+   "why": "They just expanded offerings with a move to Columbus and could use a website or shoutout to drive local foot traffic.",
+   "product": "website",
+   "offer": "A clean, mobile-friendly website for a new business (home, menu or services, hours, map, contact, photos): $300 to build, they pay about $12 a year for their own domain name. Optional $25 a month for updates. Best for new businesses with no website or only a Facebook page. Example to show them: https://dgarrett0218.github.io/ai-town/sites/demo/",
+   "message": "Saw Knot & Vine Mercantile just expanded and made the move to Columbus. Huge congrats. I build clean, mobile-friendly sites for local spots starting at $300 if you need an online home. Here is my media kit and info: https://dgarrett0218.github.io/ai-town/mediakit/",
+   "followup": "Hey Knot & Vine, following up on your move to Columbus. Let me know if you need a clean website for customers to find your new spot!",
+   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPamRsQUEyNnVGcnY3LW01eVQ4c3l0VFRKN0xGMDNzMzIzLXN2UFBJQ2YzR2JPZXFaOVM5aWlQcWxYb05lZjN4emhPTGpEc0FURVNmZTZyY2pTaFpWUWxWMWdmN0dyMVRjbEVmNmE2VUFvYjMtams0cVJZVGZhTG9TbHEtT01tTEgtYmQ2NWVTX2xqSVgtTEhla3o3MkhZOXROOENaanZnMWxaTHdVTm13?oc=5",
+   "date": "2026-12-27",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Knot+%26+Vine+Mercantile+Columbus+Ohio",
+   "insta": "https://www.google.com/search?q=Knot+%26+Vine+Mercantile+Columbus+Ohio+instagram",
+   "ad_url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-sample-ad-knot-and-vine-mercantile-is-officially-in-columbus.mp4"
+  },
   {
    "business": "Alokate Sports Bar",
    "city": "Columbus",
@@ -7333,145 +7727,135 @@
  "bank": {
   "best_buy": {
    "item": "One Printify sample order",
-   "cost": "check the current price (about $15-30 one time)",
+   "cost": "about $15-30 one time, check the current price",
    "unit": "Merch Studio",
-   "makes_money_how": "Lets Dev wear the actual Too Too Much Sauce and Ohio-fan shirts on TikTok videos and LIVEs, increasing physical merchandise sales via TikTok Shop and affiliate links.",
-   "payback": "About 2 to 3 t-shirt sales at standard profit margins.",
-   "buy_when": "The exact moment Dev gets his first three merch sales or TikTok Shop orders using free mockup graphics.",
-   "free_first": "Use free Printify digital mockups and Canva templates to post initial design showcase videos on TikTok and test if fans click the shopping cart before ordering a physical sample.",
+   "makes_money_how": "wearing a real Ohio-fan t-shirt on camera directly boosts TikTok Shop and Amazon affiliate merch sales per order",
+   "payback": "selling 2 to 3 shirts pays for the sample completely",
+   "buy_when": "the exact moment Dev has a live TikTok Shop video ready to feature the physical shirt",
+   "free_first": "use Printify mockups in current videos to see if followers comment on or ask about the design before buying a sample",
    "cost_usd": 20.0
   },
   "ranked": [
    {
     "item": "Own domain",
-    "cost": "check the current price (about $12/year)",
+    "cost": "about $12/year, check the current price",
     "unit": "Ad Studio",
-    "makes_money_how": "Gives Ad Studio a professional custom business email and website domain to pitch local Columbus businesses for $300 websites and sponsored shoutouts.",
-    "payback": "Just one local business website deal or sponsored shoutout covers the whole year.",
-    "buy_when": "The exact moment a local Columbus business replies asking for a portfolio link or a custom professional email thread.",
-    "free_first": "Pitch local businesses using a free email provider and free portfolio links to secure the first client meeting.",
+    "makes_money_how": "gives a professional business email and domain to pitch Columbus businesses for $300 website deals",
+    "payback": "signing just one local business website deal pays for the domain for decades",
+    "buy_when": "the exact moment a local business like Knot & Vine Mercantile replies and asks for a portfolio or email proof",
+    "free_first": "pitch local businesses using a free email handle and existing TikTok videos as proof of work",
     "cost_usd": 12.0
    },
    {
-    "item": "USB microphone",
-    "cost": "check the current price (about $30-60 one time)",
-    "unit": "Ohio Sports + National Sports",
-    "makes_money_how": "Improves audio quality on daily sports commentary videos and TikTok LIVEs, increasing viewer retention and boosting Creator Rewards earnings.",
-    "payback": "Roughly 10,000 to 20,000 total extra views from higher retention on TikTok.",
-    "buy_when": "The exact moment Dev's videos consistently cross 1,000 views and viewer comments mention audio quality.",
-    "free_first": "Record in a small quiet room close to your phone or laptop mic with a blanket draped behind you to absorb echo.",
-    "cost_usd": 45.0
+    "item": "Google Voice / second number",
+    "cost": "often free, check the current price",
+    "unit": "Mr. Do-It-All",
+    "makes_money_how": "gives a dedicated phone line to field local odd jobs and calls from Columbus clients",
+    "payback": "landing a single local odd job covers any setup effort instantly",
+    "buy_when": "the exact moment a local homeowner or business asks for a phone number to schedule a job",
+    "free_first": "use a free Google Voice number right now to test local job call-handling",
+    "cost_usd": 0.0
    },
    {
     "item": "HeyGen Creator plan",
-    "cost": "check the current price (about $29/month)",
+    "cost": "about $29/month, check the current price",
     "unit": "Nia (Don't Buy That, Buy This)",
-    "makes_money_how": "Removes watermarks and gives Nia realistic AI presenter video generation for her dedicated channel to sell products through Amazon affiliate links and TikTok Shop.",
-    "payback": "About 4 to 6 product commissions or TikTok Shop sales per month.",
-    "buy_when": "The exact moment Nia's free watermark videos get their first 500 views and generate at least one click-through purchase.",
-    "free_first": "Use the free tier or trial of AI video tools to test three product review scripts with watermarked presenters and check audience click-through rates.",
+    "makes_money_how": "removes watermarks and unlocks realistic AI presenter videos for TikTok Shop affiliate commissions",
+    "payback": "earning enough affiliate commissions to cover the monthly software fee",
+    "buy_when": "the exact moment Nia's free test videos consistently generate views and clicks",
+    "free_first": "use the free trial or tier to generate watermarked test videos and gauge viewer response",
     "cost_usd": 29.0
-   },
-   {
-    "item": "TikTok Promote on a proven video",
-    "cost": "check the current price (from about $5)",
-    "unit": "Game Studio",
-    "makes_money_how": "Pushes a video featuring Dev's free web games on CrazyGames/Poki directly to targeted gamers, increasing play minutes and ad revenue share.",
-    "payback": "Hundreds of new game sessions yielding ad revenue shares on CrazyGames/Poki.",
-    "buy_when": "The exact moment one of Dev's organic game videos gets double the normal view count and comments ask where to play.",
-    "free_first": "Post the game video organically with targeted gaming hashtags and direct call-to-actions in the caption.",
-    "cost_usd": 5.0
    }
   ],
   "free_now": [
-   "Set up a free Google Voice number to handle inquiries for Mr. Do-It-All local odd jobs and local business pitches.",
-   "Publish free web game links on CrazyGames or Poki and stitch gameplay footage into short-form TikTok videos.",
-   "Design 5 new Ohio-fan merch items using free Printify templates and post them as TikTok photo carousels to test interest."
+   "Post the 'Bengals Win Over Colts' update to drive immediate engagement and test Ohio sports angles.",
+   "Draft email pitches for Maddie's leads (Chef Hiro Food Truck and Knot & Vine Mercantile) using free channels.",
+   "Check results.csv to track which video angles bring in the highest views before spending any money."
   ],
-  "checked": "2026-12-23",
+  "checked": "2026-12-27",
   "sources": [],
-  "verdict": null,
+  "verdict": "Wait on paid tools until town earnings hit above zero, and test the free methods first.",
   "locked": false,
   "tracker": false
  },
  "ideas_new": [
   {
-   "name": "Ecomzy Digital Products Shop",
-   "how": "Sell downloadable digital goods using the Ecomzy platform, which officially launched a simpler way to start selling digital products. Customers buy your digital items directly and the revenue goes straight to you.",
-   "proof": "Ecomzy officially launched a simpler way to start selling digital products as covered in Tallahassee Democrat.",
+   "name": "Boring Business Operations SOP Templates",
+   "how": "Dev drafts standardized operational procedure and routine checklist templates for everyday service tasks using free AI text generators. He exports them as pre-formatted Google Docs or Sheets templates and lists them online for immediate download by solo operators.",
+   "proof": "Ali Abdaal's video Y2 logged 16.6x normal views showing that unglamorous, boring operational systems generate reliable business revenue.",
    "cost_to_start": "$0",
-   "town_can_do": "AI agents can generate the text content, formatting outlines, and promotional copy for the digital goods.",
-   "risk": "Requires finding buyers who actually need your specific digital file, and platform adoption is still growing.",
-   "money_in": "1 to 2 weeks",
-   "effort": "medium",
-   "steps": [
-    "Brainstorm a simple digital product like a PDF checklist, planner, or template.",
-    "Use free AI tools on your Windows PC to generate the text and design the layout.",
-    "Upload your digital file to Ecomzy to set up your storefront and share the link to get your first sale."
-   ],
-   "first_step": "Brainstorm a simple digital product like a PDF checklist, planner, or template.",
-   "scores": {
-    "easy": 4,
-    "speed": 3,
-    "buyers": 3,
-    "competition": 3,
-    "long_term": 4
-   },
-   "score": 17,
-   "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX0g0U3U3Z2xhRWNVeUliWDU2RkJZM3pfdmZsOUU0bTNVLTR2aXpHTzZXQmtQblJNVEdWempLbm9zNUhPTkFoOFpiRDhFRDA0b3dXMHBmcS03M21EenNUTk4teTdDRzZBRWVncWhVbjRFbkgzNndwSXdxVUk3cHdKU3FzZ2Y1T0o2ZGEzdTlvRE5iWVlPZmhMM0VCQk9rMGdQc0U3S0xxa0hiOUlMeUdXam5oSndxRElLRjVIaTk0NXFPM0hST2lrQ0V3?oc=5",
-   "date": "2026-12-25"
-  },
-  {
-   "name": "Claude AI Side Hustle Bundles",
-   "how": "Package and sell specialized outputs, prompts, or workflows created using Claude AI based on the method highlighted in Joshua Mayo's viral video. Clients or customers pay you for the finished utility files or automated workflows.",
-   "proof": "Joshua Mayo's YouTube video on the easiest Claude AI side hustle everyone is overlooking is getting 13.7x normal views.",
-   "cost_to_start": "$0",
-   "town_can_do": "AI agents can draft the promotional text, outline the bundle structure, and organize the output files.",
-   "risk": "Many creators are looking at AI side hustles right now, so standing out requires a very specific niche use case.",
-   "money_in": "Within a week",
+   "town_can_do": "Draft the template sections, format tables, and produce summary preview cards.",
+   "risk": "Boring administrative templates face quiet demand, requiring steady outbound posting in niche business groups rather than relying on viral discovery.",
+   "money_in": "3 to 7 days after sharing sample templates in relevant communities.",
    "effort": "low",
    "steps": [
-    "Watch the trending workflow concepts from the Claude AI side hustle video.",
-    "Use Claude AI on your PC to build a specific, highly useful prompt bundle or text template collection.",
-    "List your digital bundle online or pitch it directly to people looking for AI automation help."
+    "Select three repetitive operational tasks like weekly inventory checks or client onboarding and generate structured document templates in free AI tools.",
+    "Format the text cleanly inside free Google Docs, set sharing permissions to 'Make a copy', and create an instant checkout link.",
+    "Share template previews and sample checklists in solo business forums and social channels to secure the first purchase."
    ],
-   "first_step": "Watch the trending workflow concepts from the Claude AI side hustle video.",
+   "first_step": "Select three repetitive operational tasks like weekly inventory checks or client onboarding and generate structured document templates in free AI tools.",
    "scores": {
     "easy": 5,
     "speed": 4,
     "buyers": 3,
-    "competition": 2,
-    "long_term": 3
+    "competition": 3,
+    "long_term": 4
    },
-   "score": 17,
-   "source": "https://www.youtube.com/watch?v=Sa_1q6cJHeQ",
-   "date": "2026-12-25"
+   "score": 19,
+   "source": "https://www.youtube.com/watch?v=6EBe_MSXDKw",
+   "date": "2026-12-27"
   },
   {
-   "name": "AI-Assisted Arcade Operations Management",
-   "how": "Provide administrative, logistical, or management support services to local businesses or entertainment spaces using AI to keep things running smoothly, mirroring the successful model featured on Inc.com.",
-   "proof": "An Inc.com article details how an arcade side hustle made nearly $300,000 in its first year while AI kept things running behind the scenes.",
+   "name": "Five-Slot Digital Utility Store Templates",
+   "how": "Dev uses free AI to build functional utility documents such as subscription audit sheets and dispute notification templates. He lists up to five digital items immediately on Big Cartel's free storefront tier with zero hosting overhead or subscription bills.",
+   "proof": "Money Crashers confirms in N14 that Big Cartel provides a storefront tier that is 100% free for up to 5 products without monthly platform fees.",
    "cost_to_start": "$0",
-   "town_can_do": "AI agents can draft schedule templates, manage operational checklists, and write communication scripts for business owners.",
-   "risk": "Local business owners can be hard to pitch remotely and may prefer face-to-face meetings.",
-   "money_in": "2 to 4 weeks",
-   "effort": "high",
+   "town_can_do": "Generate the letter phrasing, structure the checklist layouts, and write product descriptions for all five slots.",
+   "risk": "The platform offers zero organic discovery on the free tier, meaning Dev must direct his own traffic from outside channels.",
+   "money_in": "1 to 5 days once followers click the direct storefront link.",
+   "effort": "low",
    "steps": [
-    "Identify local businesses or small-scale entertainment operators who spend hours on scheduling, inventory tracking, or customer FAQs.",
-    "Set up free AI tools on your Windows PC to draft automated templates, response logs, and operational schedules.",
-    "Offer your AI-backed operational management services to a local business for a monthly flat fee."
+    "Open a free Big Cartel account using the five-product zero-cost tier.",
+    "Use free AI to draft five ready-to-fill digital consumer templates, such as cancellation request letters and expense audit logs.",
+    "Link the store URL in Dev's existing social bio and post a quick practical breakdown of how the template saves household money."
    ],
-   "first_step": "Identify local businesses or small-scale entertainment operators who spend hours on scheduling, inventory tracking, or customer FAQs.",
+   "first_step": "Open a free Big Cartel account using the five-product zero-cost tier.",
    "scores": {
-    "easy": 3,
-    "speed": 2,
+    "easy": 5,
+    "speed": 4,
     "buyers": 4,
+    "competition": 3,
+    "long_term": 3
+   },
+   "score": 19,
+   "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpMTN2cmJCUXFCMDVDSjE5YUM2ODVqR0g2dktzUXVyZlJJWVRvMkhXaE1SdktRampOTFJwZUlRUlRnNnE3UmFSOUotS29fb3pRUHNjX3k0TVhpbmd1?oc=5",
+   "date": "2026-12-27"
+  },
+  {
+   "name": "Long-Form Article Layout and Drafting Templates",
+   "how": "Dev creates structured long-form writing frameworks, section headers, and hook-to-conclusion templates tailored for creators who now have access to free long-form publishing. He packages the frameworks as downloadable text files and distributes them through free instant links.",
+   "proof": "WeRSM reports in N11 that X opened long-form Articles publishing to all free users, creating an immediate need for formatting structures among accounts with zero budget.",
+   "cost_to_start": "$0",
+   "town_can_do": "Produce the template frameworks, write headline options, and format the step-by-step layout guides.",
+   "risk": "Creators often prefer drafting freely without rigid outlines, so templates must show obvious time-saving value immediately.",
+   "money_in": "3 to 6 days after posting sample framework breakdowns.",
+   "effort": "low",
+   "steps": [
+    "Generate three distinct article skeletons with free AI: an analytical breakdown, an instructional guide, and a personal case study.",
+    "Package each framework into a ready-to-fill Google Doc with placeholder brackets and instructional commentary.",
+    "Publish a long-form article on the platform explaining how to structure long posts, embedding the direct download link for the full template bundle."
+   ],
+   "first_step": "Generate three distinct article skeletons with free AI: an analytical breakdown, an instructional guide, and a personal case study.",
+   "scores": {
+    "easy": 5,
+    "speed": 3,
+    "buyers": 3,
     "competition": 4,
     "long_term": 4
    },
-   "score": 17,
-   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORTVCeS1jX1lqc2xkNUlyOTlXeTB4UkJYX1Z0V1hsbWZjckpLXzBlVk1tQzZkZU1FdjZGTUFMOEoxZXR3V19mSTRQZVRjOGU3SElCa2dzcHRWbmdhUUZhYTVxWjcxaTNrbnplUGNra2VsbjRJYkNNb1VJT0psSU92WUNhaTVLMEdWc0ZrOWhNVTdPYTRydjB4Vkg2TVVhTWxsdnRGSGY1N1Jnbkt3eGVfMQ?oc=5",
-   "date": "2026-12-25"
+   "score": 19,
+   "source": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTT09taGxJX2dPMWc1VnNqYlFSdkVCb3ZHcnpTUWRGTjJDR00wNFREZVhlZC1vVXU0UnFGeklCNEtMOFNTREcxZm93UlJuZ2xUa2RYMG8zMmFEUE9wZjh6MQ?oc=5",
+   "date": "2026-12-27"
   }
  ]
 }
