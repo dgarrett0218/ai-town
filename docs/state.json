@@ -4284,7 +4284,7 @@
  },
  "budget": {
   "date": "2026-12-27",
-  "used": 18,
+  "used": 20,
   "daily": 20,
   "used_lite": 10,
   "daily_lite": 20
@@ -5788,9 +5788,43 @@
   "401892980",
   "401916323",
   "401892987",
-  "401910174"
+  "401910174",
+  "401873149"
  ],
  "film_today": [
+  {
+   "date": "2026-12-27",
+   "run": "postgame",
+   "title": "Browns Fall in Heartbreaking OT Thriller to Ravens",
+   "script": "That hurts. Dev called the Browns over the Ravens, but that pick was completely wrong after a brutal twenty-three to twenty loss in overtime. A walk-off forty-four-yard field goal in the final seconds of overtime decided everything, lifting Baltimore after a safety forced a crucial fumble earlier in the extra period. Mason Graham and Easton Mascarenas-Arnold made huge defensive plays with sacks and a forced fumble late in regulation and OT, but it just wasn't enough to prevent the heartbreaking defeat. Cleveland drops to eight and seven on the season, taking a tough blow when they needed momentum down the stretch. How does this team bounce back from such a brutal overtime loss? Drop your thoughts in the comments.",
+   "cards": [
+    {
+     "type": "card",
+     "when": "twenty-three to twenty loss",
+     "text": "Browns drop to 8-7 after a brutal overtime heartbreaker.",
+     "label": "Final Score"
+    },
+    {
+     "type": "card",
+     "when": "walk-off forty-four-yard field goal",
+     "text": "Ravens secure the win in the final seconds of OT.",
+     "label": "Game Winner"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYVZvMi1YMDRROFh5SnRWb004ZjZhRWJOYjVYbW9lRTVxckxEMlI4OGZuR25EQ3FGZHI3WXhuYlVGQmpxQVhjajU4TEprRVpYcUMzb000YUNUMjFlLW9kZTF2WUlzOWhfZk5lWWViNW9jLVBQb1FmVE54RVZmX2sza0FENWVsbU9GUmdvWGF2dHZqYVI2ejB4M19LYkQ1ZXBLVGU5NXMxLXpFNnhlZHFJdFZYNnc?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDQyVXA5aWRQY1VPTjItQlkyZU84N3NHbFItT0RPYUFHMWdUaTE3UWNubFJ6LVFUR0E0UUJUd21HcG1Ua3diWVRPSmxqOGxWa29hbEllUnFURVdKemp4UzFJMUVzV0R0cmloRW9GRGJhamZaRnpvQTd1TjBCa0Njb1Fpb29yeTFOcXV6VktTOFZSNDc2R1A5ZFY2d0xpQUFKYkd4NHl2dzJaSExqMVdzWGZPNTU0RFVBN3BOYQ?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzVsc0hiX2VuOTZTZWQ5MXVYR21KMTEwbmFrdlBJTmdYLThtTVo3WFUwRUE0Nm1xdXpqQ1QtNVpVbmNIRWh0QTRxZ2NBa01iVmxDZXN1TmhnMjdYa1JPNG45T0JMQUtZNkZPQzlaaEJZeFZYbXAtSzRyRnNlN05yVzJRZGdvQkthT0d3b1FnRHotOE45d1poUy1YVXB1Smx3Y3c2M01lR0hLSHB5d1FNN19rWUNFc0NqNkxoZTVXa3Bic09kc2J3?oc=5"
+   ],
+   "captions": {
+    "tiktok": "Tough overtime loss for the Browns against the Ravens. Dev took an L on this pick. #Browns #NFL #Cleveland #Football",
+    "youtube_title": "Browns Lose Brutal OT Thriller to Ravens",
+    "instagram": "Heartbreaking overtime loss for Cleveland against Baltimore. #Browns #NFL #ClevelandFootball #Sports",
+    "facebook": "Tough overtime loss for the Cleveland Browns against the Baltimore Ravens."
+   }
+  },
   {
    "date": "2026-12-27",
    "run": "afternoon",
@@ -5938,40 +5972,35 @@
  ],
  "film_this": {
   "date": "2026-12-27",
-  "run": "afternoon",
-  "title": "Browns OT heartbreak, Jackets drop six, Burrow rumors",
-  "script": "Are we actually cursed in Ohio right now?\nListen to these three things.\nFirst, the Browns dropped to eight and seven after a twenty-three to twenty overtime loss to Baltimore.\nSecond, the Blue Jackets gave up six goals to Washington in a four-to-six defeat.\nThird, Adam Schefter is reporting that NFL teams are eyeing Joe Burrow trade requests depending on how the Bengals season goes.\nThat is a brutal 24 hours for our teams.\nWhich of these three hurts your soul the most?",
+  "run": "postgame",
+  "title": "Browns Fall in Heartbreaking OT Thriller to Ravens",
+  "script": "That hurts. Dev called the Browns over the Ravens, but that pick was completely wrong after a brutal twenty-three to twenty loss in overtime. A walk-off forty-four-yard field goal in the final seconds of overtime decided everything, lifting Baltimore after a safety forced a crucial fumble earlier in the extra period. Mason Graham and Easton Mascarenas-Arnold made huge defensive plays with sacks and a forced fumble late in regulation and OT, but it just wasn't enough to prevent the heartbreaking defeat. Cleveland drops to eight and seven on the season, taking a tough blow when they needed momentum down the stretch. How does this team bounce back from such a brutal overtime loss? Drop your thoughts in the comments.",
   "cards": [
    {
     "type": "card",
-    "when": "twenty-three to twenty",
-    "text": "23-20 OT",
-    "label": "FINAL"
+    "when": "twenty-three to twenty loss",
+    "text": "Browns drop to 8-7 after a brutal overtime heartbreaker.",
+    "label": "Final Score"
    },
    {
     "type": "card",
-    "when": "four-to-six",
-    "text": "4-6 LOSS",
-    "label": "COLUMBUS"
-   },
-   {
-    "type": "card",
-    "when": "Joe Burrow trade",
-    "text": "RUMORS",
-    "label": "BENGALS"
+    "when": "walk-off forty-four-yard field goal",
+    "text": "Ravens secure the win in the final seconds of OT.",
+    "label": "Game Winner"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
-   "https://www.espn.com/nhl/game/_/gameId/401892998/blue-jackets-capitals",
-   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOG02eWRFMXJHTEt2LXVNSzNuVWpzMFRDMGtPc3hGdmZVNEtKRG81clluUlRMWGxla0FRWlFCZFVzVlQ0OVFuRnAzVlVvTGowSDB1LW5rTFVFMzZOQWNOdDdHOWlSMEk2SE9Cem9KZjNuZzQ1Vk9wWjFORmw5MUpuUGdvV3Z0eGtNbmlvOFFlamcwRng2VUc2UTNVVVp1cHB2blQ0SDBlMzd1aGUwYUVpV2kybzFTVmhfeGNTS1k2UWVJTEo3X1VzSzdJbHYtb2ZG?oc=5"
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYVZvMi1YMDRROFh5SnRWb004ZjZhRWJOYjVYbW9lRTVxckxEMlI4OGZuR25EQ3FGZHI3WXhuYlVGQmpxQVhjajU4TEprRVpYcUMzb000YUNUMjFlLW9kZTF2WUlzOWhfZk5lWWViNW9jLVBQb1FmVE54RVZmX2sza0FENWVsbU9GUmdvWGF2dHZqYVI2ejB4M19LYkQ1ZXBLVGU5NXMxLXpFNnhlZHFJdFZYNnc?oc=5",
+   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDQyVXA5aWRQY1VPTjItQlkyZU84N3NHbFItT0RPYUFHMWdUaTE3UWNubFJ6LVFUR0E0UUJUd21HcG1Ua3diWVRPSmxqOGxWa29hbEllUnFURVdKemp4UzFJMUVzV0R0cmloRW9GRGJhamZaRnpvQTd1TjBCa0Njb1Fpb29yeTFOcXV6VktTOFZSNDc2R1A5ZFY2d0xpQUFKYkd4NHl2dzJaSExqMVdzWGZPNTU0RFVBN3BOYQ?oc=5",
+   "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzVsc0hiX2VuOTZTZWQ5MXVYR21KMTEwbmFrdlBJTmdYLThtTVo3WFUwRUE0Nm1xdXpqQ1QtNVpVbmNIRWh0QTRxZ2NBa01iVmxDZXN1TmhnMjdYa1JPNG45T0JMQUtZNkZPQzlaaEJZeFZYbXAtSzRyRnNlN05yVzJRZGdvQkthT0d3b1FnRHotOE45d1poUy1YVXB1Smx3Y3c2M01lR0hLSHB5d1FNN19rWUNFc0NqNkxoZTVXa3Bic09kc2J3?oc=5"
   ],
   "captions": {
-   "tiktok": "Are we actually cursed in Ohio right now? #browns #bluejackets #bengals #nfl #ohiosports",
-   "youtube_title": "Brutal 24 Hours for Ohio Sports",
-   "instagram": "Are we actually cursed in Ohio right now? #browns #bluejackets #bengals #nfl #ohiosports",
-   "facebook": "Brutal 24 hours across Ohio sports with the Browns, Blue Jackets, and Bengals news."
+   "tiktok": "Tough overtime loss for the Browns against the Ravens. Dev took an L on this pick. #Browns #NFL #Cleveland #Football",
+   "youtube_title": "Browns Lose Brutal OT Thriller to Ravens",
+   "instagram": "Heartbreaking overtime loss for Cleveland against Baltimore. #Browns #NFL #ClevelandFootball #Sports",
+   "facebook": "Tough overtime loss for the Cleveland Browns against the Baltimore Ravens."
   }
  },
  "hooks": {
