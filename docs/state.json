@@ -39,7 +39,10 @@
    "Blue Jackets at Capitals",
    "Bengals Win Over Colts",
    "Blue Jackets vs Oilers",
-   "Cleveland Browns at Baltimore Ravens"
+   "Cleveland Browns at Baltimore Ravens",
+   "browns playoff chances",
+   "cavaliers vs wizards",
+   "blue jackets vs oilers"
   ],
   "ideas": [
    {
@@ -205,7 +208,14 @@
    "https://www.espn.com/nhl/game/_/gameId/401893006/oilers-blue-jackets",
    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU3dWUEpXUU5SVXN1NjB2VThobmI3anVnMWNaS1BJVnVlVEhOSjlDTVprR1cxOGN2U2FxU0JncFBBYld2anRveFZrN25ZUTgtOU5Jc2NIZDdocWpIeV9ZV211Y1M2alJkaXVzN2NzOUdNZ0tpLTR3N1lJZWhtd2xJVGNTOXVzNnNkTFB4RnUyY0hFTS11dVdNYTJEUTR6a2h0RGFB?oc=5",
    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeTZTLUpfbDlDOTlfVVhrekpsM3JzNmZwT2c2MFFhWXFwaUdHRG5Pejh2SWZLV3BIam9RTEg1TnNUUHpYanZQdEZKOTZTLW8xN3BjYktfM2dlaGdZalZZUlJuS21oS3BWcXNHMDdibmc5OTdiNTV3VEx1T2MyNmVCNDVFNnV5LS1ob1l2cG1qdGtwY293RHpTYnptM0Z0Nkp4bEhvXzcwMnRMU0ZUUlRBdmtpMGpjX1hIYnk0?oc=5",
-   "https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings"
+   "https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings",
+   "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+   "https://www.espn.com/nhl/game/_/gameId/401892998/blue-jackets-capitals",
+   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOG02eWRFMXJHTEt2LXVNSzNuVWpzMFRDMGtPc3hGdmZVNEtKRG81clluUlRMWGxla0FRWlFCZFVzVlQ0OVFuRnAzVlVvTGowSDB1LW5rTFVFMzZOQWNOdDdHOWlSMEk2SE9Cem9KZjNuZzQ1Vk9wWjFORmw5MUpuUGdvV3Z0eGtNbmlvOFFlamcwRng2VUc2UTNVVVp1cHB2blQ0SDBlMzd1aGUwYUVpV2kybzFTVmhfeGNTS1k2UWVJTEo3X1VzSzdJbHYtb2ZG?oc=5",
+   "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZ3hJUGZiYzN0R2FPVnVQSzhuT3pFeUhfUjZBSzZBX1p6aWZpYTlYcHFDM3ZldzVMMENuVlVpS3ZiM3RvZWJvSE5iYThfdw?oc=5",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDNQTlptczFhVEZoMERpdE51VkUzOU1lYjJYR1VWNDBVQldxWnZ3dkdabm9kdlBncFJPcFRPekNyTnhQQktGdE5LQ1RkUzBNUzBuOEJXTVNZcVJobEtwYXVIdDFEZzR2TlhoZDF2T3RnNDl1TXFSWlV2SWpWZlllSEs0eEUteVFaTUpsUzZsMHFQTjVlT0wxS3hQSC1YTkpzSnM4?oc=5",
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3dnBnU1JLNlYza1RUQ3RDN01UaFcwSkYteGxWQTBUb1BmcGpFS0U2eDdlWFVDU1I0d0N2b3ZJN1hRN3NudHQwazljbWVNdXZBbFNwZy1oT0RkTFY4MVd0NlJTTQ?oc=5"
   ],
   "manager_last": {
    "results_count": 0,
@@ -251,12 +261,12 @@
    "Karl-Anthony Towns $220M Extension Reality Check",
    "Bengals Drop 41 on Colts: Week 16 Report Card",
    "Can Columbus Survive Edmonton After Capitals Meltdown?",
-   "What Nobody's Saying About Commanders vs Vikings 17-10"
+   "What Nobody's Saying About Commanders vs Vikings 17-10",
+   "Browns OT heartbreak, Jackets drop six, Burrow rumors",
+   "Browns OT loss to Ravens means the season is over",
+   "Broncos Clinch Playoff Spot"
   ],
   "recent_formats": [
-   "overreaction",
-   "rapid_three",
-   "by_the_numbers",
    "hot_take",
    "report_card",
    "nobody_talking",
@@ -283,7 +293,10 @@
    "by_the_numbers",
    "report_card",
    "hot_take",
-   "nobody_talking"
+   "nobody_talking",
+   "rapid_three",
+   "overreaction",
+   "by_the_numbers"
   ],
   "pitched": [
    "The State House Restaurant",
@@ -308,7 +321,9 @@
    "Smart kitchen gadgets and AI cooking tools carry hidden security vulnerabilities",
    "Mass-market retail appliances and gadgets present major buying disadvantages and",
    "Winter gloves that fail to keep hands warm while maintaining dexterity",
-   "Winter gloves that fail to work properly with touchscreen devices"
+   "Winter gloves that fail to work properly with touchscreen devices",
+   "Generic laptop backpacks fail daily carry needs and require endless trial and er",
+   "Standard school backpacks get rejected by picky teens and fail under heavy schoo"
   ],
   "channel_ids": {
    "@espn": "UCiio0ydw439X13KyZgMIcHw",
@@ -733,6 +748,14 @@
    {
     "date": "2026-12-27",
     "title": "Chef Hiro serving up the best on Parsons Avenue"
+   },
+   {
+    "date": "2026-12-27",
+    "title": "Browns OT heartbreak, Jackets drop six, Burrow rumors"
+   },
+   {
+    "date": "2026-12-27",
+    "title": "Broncos Clinch Playoff Spot"
    }
   ],
   "portal_lists": {
@@ -1605,6 +1628,66 @@
     "score": 9,
     "date": "2026-12-26",
     "proof": []
+   },
+   {
+    "line": "sauce",
+    "item": "heavyweight tee",
+    "color": "vintage black",
+    "placement": "back",
+    "design_text": "TOO MUCH SAUCE",
+    "line2": "EST. OHIO",
+    "look": "small left chest text with a bold stacked block back print",
+    "why_now": "Heavyweight vintage black tees with clean streetwear back prints are the standard uniform right now.",
+    "title": "Too Much Sauce Heavyweight Vintage Black Tee",
+    "tags": [
+     "too much sauce",
+     "streetwear tee",
+     "heavyweight",
+     "vintage black",
+     "box fit",
+     "ohio style",
+     "dad fashion",
+     "graphic tee",
+     "mens streetwear",
+     "cool shirt",
+     "street style",
+     "casual wear",
+     "everyday tee"
+    ],
+    "price": "$29.99",
+    "score": 9,
+    "date": "2026-12-27",
+    "proof": []
+   },
+   {
+    "line": "slogan",
+    "item": "heavyweight tee",
+    "color": "forest green",
+    "placement": "back",
+    "design_text": "NOTHING CAME IN TODAY",
+    "line2": "EXTRA SAUCE",
+    "look": "retro athletic arched lettering in cream ink on forest green",
+    "why_now": "Fans are repeating this exact phrase nonstop after a frustrating week of sports news.",
+    "title": "Nothing Came In Today Forest Green Tee",
+    "tags": [
+     "nothing came in",
+     "forest green",
+     "heavyweight",
+     "funny tee",
+     "sports fan",
+     "retro style",
+     "arched text",
+     "streetwear",
+     "ohio sports",
+     "dad jokes",
+     "casual tee",
+     "graphic shirt",
+     "mens fashion"
+    ],
+    "price": "$29.99",
+    "score": 10,
+    "date": "2026-12-27",
+    "proof": []
    }
   ],
   "dropship_board": [
@@ -1991,152 +2074,57 @@
    "Five-Slot Digital Utility Store Templates",
    "Long-Form Article Layout and Drafting Templates"
   ],
-  "checkin_posted": "2026-12-27"
+  "checkin_posted": "2026-12-27",
+  "checkin_read": []
  },
  "totals": {
-  "videos": 65,
+  "videos": 68,
   "ideas": 14,
-  "trends": 39,
-  "runs": 16,
-  "ai_calls": 130,
-  "tokens": 373462
+  "trends": 42,
+  "runs": 17,
+  "ai_calls": 140,
+  "tokens": 398286
  },
  "last_run": {
-  "at": "2026-12-27T12:51:46+00:00",
-  "run": "morning",
-  "requests": 8,
+  "at": "2026-12-27T21:38:33+00:00",
+  "run": "afternoon",
+  "requests": 10,
   "allowance": 10,
-  "used_today": 8,
-  "tokens": 46739,
+  "used_today": 18,
+  "tokens": 24824,
   "practice": false,
   "status": {
-   "ohio_sports": "worked",
-   "game_day": "worked",
-   "kids_studio": "worked",
-   "family_channel": "worked",
-   "national_sports": "worked",
-   "manager": "worked",
-   "ad_studio": "worked",
    "trend_scout": "worked",
-   "idea_lab": "worked",
-   "doitall": "worked",
-   "bank": "worked"
+   "ohio_sports": "worked",
+   "national_sports": "worked",
+   "game_studio": "worked",
+   "problem_hunter": "worked",
+   "shirt_studio": "worked",
+   "dropship_lab": "worked"
   }
  },
  "briefing": {
-  "headline": "No revenue recorded yet, so we focus exclusively on direct-to-camera local outreach and quick-turn content.",
+  "headline": "3 new videos this afternoon.",
+  "do_today": [],
   "picks": [
    {
-    "district": "Ad Studio",
-    "pitch": "Chef Hiro Food Truck: Sauce Shoutout",
-    "why": "Direct outreach to a local business using Dev's 24K audience for an initial testimonial cash payment.",
-    "money": "$40",
-    "minutes": 15,
-    "days_to_cash": 2,
-    "confidence": 8
-   },
-   {
     "district": "Ohio Sports Arena",
-    "pitch": "Bengals Drop 41 on Colts: Week 16 Report Card",
-    "why": "Leverages current local sports excitement to drive organic follower growth and audience retention.",
-    "money": "$0",
-    "minutes": 20,
-    "days_to_cash": 7,
-    "confidence": 7
-   },
-   {
-    "district": "Manager",
-    "pitch": "Answer Sunday check-in comment",
-    "why": "Re-engages the stagnant 24,000 follower base to prepare them for upcoming monetization offers.",
-    "money": "$0",
-    "minutes": 5,
-    "days_to_cash": 1,
-    "confidence": 9
-   }
-  ],
-  "grades": [
-   {
-    "district": "Ohio Sports Arena",
-    "grade": "A",
-    "fix": ""
+    "pitch": "Browns OT heartbreak, Jackets drop six, Burrow rumors",
+    "why": "Top find from this district (picked without AI to save budget)."
    },
    {
     "district": "National Sports Desk",
-    "grade": "B",
-    "fix": "Focus exclusively on Ohio sports teams to match the 24K follower audience."
-   },
-   {
-    "district": "Kids Studio",
-    "grade": "B",
-    "fix": "Hold off on posting until Dev personally reviews and approves the final edit."
-   },
-   {
-    "district": "Ad Studio",
-    "grade": "A",
-    "fix": ""
+    "pitch": "Broncos Clinch Playoff Spot",
+    "why": "Top find from this district (picked without AI to save budget)."
    },
    {
     "district": "Trend Scout",
-    "grade": "A",
-    "fix": ""
-   },
-   {
-    "district": "Idea Lab",
-    "grade": "C",
-    "fix": "Stop producing theoretical SOP templates and focus on services that generate immediate cash."
-   },
-   {
-    "district": "Manager",
-    "grade": "C",
-    "fix": "Respond immediately to the Sunday check-in comment to re-engage the 24,000 followers."
-   },
-   {
-    "district": "Mr. Do-It-All",
-    "grade": "B",
-    "fix": "Secure local seasonal clients with direct door-to-door or phone outreach."
-   },
-   {
-    "district": "Bank",
-    "grade": "A",
-    "fix": ""
+    "pitch": "browns playoff chances",
+    "why": "Top find from this district (picked without AI to save budget)."
    }
   ],
-  "orders": [
-   {
-    "task": "Answer Sunday's check-in comment on the 24K follower page to re-engage the audience.",
-    "minutes": 5,
-    "why": "Brings ghosted followers back into active status so monetization pitches get seen."
-   },
-   {
-    "task": "Send custom DM pitch to Chef Hiro Food Truck offering the $40 first-time testimonial shoutout.",
-    "minutes": 15,
-    "why": "Directly targets local businesses to secure our very first dollar of town revenue."
-   },
-   {
-    "task": "Record and publish direct-to-camera short on the Bengals 41-point win without game footage.",
-    "minutes": 20,
-    "why": "Produces safe, compliant local sports content to keep the audience growing."
-   },
-   {
-    "task": "Push Snow removal and Christmas lights local offers for immediate seasonal cash.",
-    "minutes": 30,
-    "why": "In-season physical services yield the fastest cash return for zero upfront ad budget."
-   }
-  ],
-  "do_today": [
-   "Answer Sunday's check-in comment on the 24K follower page to re-engage the audience.",
-   "Send custom DM pitch to Chef Hiro Food Truck offering the $40 first-time testimonial shoutout.",
-   "Record and publish direct-to-camera short on the Bengals 41-point win without game footage.",
-   "Push Snow removal and Christmas lights local offers for immediate seasonal cash."
-  ],
-  "minutes": 70,
-  "next_level": "Convert a local business DM pitch into a paid $40 testimonial shoutout to break the zero-revenue streak.",
-  "note": "The town is pausing theoretical product creation and focusing entirely on direct local outreach and safe sports commentary to land our first dollar.",
-  "week_review": {
-   "worked": "Trend scouted local sports topics accurately and generated clean content angles.",
-   "cut": "Theoretical digital utility store templates and abstract idea lab prompts that do not make money.",
-   "double_down": "Direct DM pitches to local Columbus businesses for paid social shoutouts."
-  }
+  "next_level": "",
+  "note": "The Mayor rested to save AI budget; this briefing was written without AI."
  },
  "ideas": [
   {
@@ -2272,6 +2260,36 @@
  ],
  "trends": [
   {
+   "name": "browns playoff chances",
+   "kind": "search",
+   "why_hot": "Cleveland Browns lost to the Baltimore Ravens 23-20, dropping their record to 8-7 with 20000+ searches.",
+   "angle": "Tough 23-20 loss to the Ravens drops us to 8-7, but we are still talking playoff scenarios.",
+   "format": "hot take",
+   "post_by": "tonight",
+   "source": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261226_CIN@IND/",
+   "date": "2026-12-27"
+  },
+  {
+   "name": "cavaliers vs wizards",
+   "kind": "search",
+   "why_hot": "The 14-17 Cleveland Cavaliers play the 12-20 Washington Wizards at 06:00 PM ET today.",
+   "angle": "Need the Cavs at 14-17 to bounce back against the Wizards tonight at six.",
+   "format": "overreaction or not",
+   "post_by": "before Sunday's game at 6:00 PM ET",
+   "source": "https://sports.yahoo.com/nfl/articles/elic-ayomanors-case-titans-2027-233502130.html",
+   "date": "2026-12-27"
+  },
+  {
+   "name": "blue jackets vs oilers",
+   "kind": "search",
+   "why_hot": "The 18-18-1 Columbus Blue Jackets play the 27-8-4 Edmonton Oilers at 06:00 PM ET today following a 6-4 loss to the Washington Capitals.",
+   "angle": "Blue Jackets sitting at 18-18-1 have to turn around and face the 27-8-4 Oilers right after that Capitals loss.",
+   "format": "by the numbers",
+   "post_by": "before Sunday's game at 6:00 PM ET",
+   "source": "https://www.foxsports.com/articles/nhl/blues-bring-win-streak-into-game-against-the-rangers",
+   "date": "2026-12-27"
+  },
+  {
    "name": "Bengals Win Over Colts",
    "kind": "search",
    "why_hot": "Cincinnati Bengals defeated the Indianapolis Colts 41-23 to improve to 10-5.",
@@ -2320,39 +2338,97 @@
    "post_by": "tonight",
    "source": "https://www.stampedeblue.com/indianapolis-colts-news/131282/colts-qb-anthony-richardsons-work-habits-have-reportedly-improved-this-go-around-as-starter",
    "date": "2026-12-26"
-  },
-  {
-   "name": "Blue Jackets at Capitals",
-   "kind": "search",
-   "why_hot": "The 18-17-1 Blue Jackets take on the 19-15-0 Capitals tonight at 8 PM Eastern.",
-   "angle": "We've got an 8 PM puck drop in Washington tonight to close out the Saturday night slate. Let's grab some dad fuel and see if the Jackets can steal one on the road.",
-   "format": "overreaction or not",
-   "post_by": "before tonight's puck drop at 8 PM ET",
-   "source": "https://www.colts.com/news/colts-announce-5-inactive-players-for-week-16-v-bengals",
-   "date": "2026-12-26"
-  },
-  {
-   "name": "Bengals at Colts",
-   "kind": "ohio_fans",
-   "why_hot": "The Cincinnati Bengals play the Indianapolis Colts today at 04:30 PM ET.",
-   "angle": "Time to see if the Bengals can take care of business against a 4-10 Colts team this afternoon.",
-   "format": "hot take",
-   "post_by": "today before 4:30 PM ET",
-   "source": "",
-   "date": "2026-12-26"
-  },
-  {
-   "name": "Blue Jackets at Capitals",
-   "kind": "ohio_fans",
-   "why_hot": "The Columbus Blue Jackets play the Washington Capitals tonight at 08:00 PM ET.",
-   "angle": "Blue Jackets hit the road to take on Washington tonight, let's grab two points in the capital.",
-   "format": "reaction",
-   "post_by": "today before 8:00 PM ET",
-   "source": "",
-   "date": "2026-12-26"
   }
  ],
  "videos": [
+  {
+   "title": "Browns OT heartbreak, Jackets drop six, Burrow rumors",
+   "district": "ohio_sports",
+   "format": "rapid_three",
+   "team": "browns",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-19/2026-12-27-afternoon-browns-ot-heartbreak-jackets-drop-six-burrow-rumor.mp4",
+   "seconds": 21.3,
+   "caption": "Three brutal updates from across Ohio sports. Which one hurts the most?",
+   "hashtags": [
+    "browns",
+    "bluejackets",
+    "bengals",
+    "nfl",
+    "ohiosports",
+    "ravens"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+    "https://www.espn.com/nhl/game/_/gameId/401892998/blue-jackets-capitals",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOG02eWRFMXJHTEt2LXVNSzNuVWpzMFRDMGtPc3hGdmZVNEtKRG81clluUlRMWGxla0FRWlFCZFVzVlQ0OVFuRnAzVlVvTGowSDB1LW5rTFVFMzZOQWNOdDdHOWlSMEk2SE9Cem9KZjNuZzQ1Vk9wWjFORmw5MUpuUGdvV3Z0eGtNbmlvOFFlamcwRng2VUc2UTNVVVp1cHB2blQ0SDBlMzd1aGUwYUVpV2kybzFTVmhfeGNTS1k2UWVJTEo3X1VzSzdJbHYtb2ZG?oc=5"
+   ],
+   "source_names": [
+    "Bleacher Report",
+    "ESPN"
+   ],
+   "date": "2026-12-27",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Browns OT loss to Ravens means the season is over",
+   "district": "ohio_sports",
+   "format": "overreaction",
+   "team": "browns",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-19/2026-12-27-afternoon-browns-ot-loss-to-ravens-means-the-season-is-over.mp4",
+   "seconds": 21.6,
+   "caption": "Is the Browns season over after that brutal overtime loss to Baltimore? Overreaction or not?",
+   "hashtags": [
+    "browns",
+    "ravens",
+    "nflweek16",
+    "cleveland",
+    "football",
+    "afcnorth"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZ3hJUGZiYzN0R2FPVnVQSzhuT3pFeUhfUjZBSzZBX1p6aWZpYTlYcHFDM3ZldzVMMENuVlVpS3ZiM3RvZWJvSE5iYThfdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDNQTlptczFhVEZoMERpdE51VkUzOU1lYjJYR1VWNDBVQldxWnZ3dkdabm9kdlBncFJPcFRPekNyTnhQQktGdE5LQ1RkUzBNUzBuOEJXTVNZcVJobEtwYXVIdDFEZzR2TlhoZDF2T3RnNDl1TXFSWlV2SWpWZlllSEs0eEUteVFaTUpsUzZsMHFQTjVlT0wxS3hQSC1YTkpzSnM4?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "NFL.com",
+    "theScore"
+   ],
+   "date": "2026-12-27",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Broncos Clinch Playoff Spot",
+   "district": "national_sports",
+   "format": "by_the_numbers",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-19/2026-12-27-afternoon-broncos-clinch-playoff-spot.mp4",
+   "seconds": 23.7,
+   "caption": "Broncos lock it in. Are they a real threat or an easy out?",
+   "hashtags": [
+    "nfl",
+    "broncos",
+    "playoffs",
+    "football",
+    "patriots",
+    "sports"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3dnBnU1JLNlYza1RUQ3RDN01UaFcwSkYteGxWQTBUb1BmcGpFS0U2eDdlWFVDU1I0d0N2b3ZJN1hRN3NudHQwazljbWVNdXZBbFNwZy1oT0RkTFY4MVd0NlJTTQ?oc=5"
+   ],
+   "source_names": [
+    "NFL.com"
+   ],
+   "date": "2026-12-27",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
   {
    "title": "Bengals Drop 41 on Colts: Week 16 Report Card",
    "district": "ohio_sports",
@@ -3374,94 +3450,77 @@
    "run": "morning",
    "business": "",
    "pitch": ""
-  },
-  {
-   "title": "New Italian Village Cocktail Bar",
-   "district": "ad_studio",
-   "format": "sample_ad",
-   "team": "ad",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-10/2026-12-23-morning-sample-ad-new-italian-village-cocktail-bar.mp4",
-   "seconds": 14.0,
-   "caption": "New cocktail bar just opened in Italian Village. What are you ordering first?",
-   "hashtags": [
-    "columbusohio",
-    "italianvillage",
-    "columbusdrinks",
-    "cbus",
-    "columbusbars"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWnNDSEpyYUQ5VVNwVHA4V0tDVFpxeVlrZkJjb2RfbkZVWWQzbDgxR0FJV0JMRmgyRzg1WUM0dVBFVTJkUlFmZ1lvaUxPMXFxam44UGg4X1haNU5odk1EdEpudGF4MmIxNWQ4VFdoNTRab19NNWYwb3pNd1Z2Y0tlSlpKYlcxRVR5czZzSFFXSVN5YjlhZ2N3eU9SNVJKU1hlZDFtVGt3?oc=5"
-   ],
-   "source_names": [
-    "The Business Journals"
-   ],
-   "date": "2026-12-23",
-   "run": "morning",
-   "business": "Mezcla cocktail bar",
-   "pitch": "Hey! Saw the news about your new cocktail bar opening in Italian Village. I cover local spots and sports around Columbus with 24K followers. Would love to shout you out. Check out my media kit: https://dgarrett0218.github.io/ai-town/mediakit/"
-  },
-  {
-   "title": "Check Out WestHouse in Columbus",
-   "district": "ad_studio",
-   "format": "sample_ad",
-   "team": "ad",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-10/2026-12-23-morning-sample-ad-check-out-westhouse-in-columbus.mp4",
-   "seconds": 12.4,
-   "caption": "Espresso Air just opened WestHouse in Columbus. Who are you bringing with you?",
-   "hashtags": [
-    "columbusohio",
-    "cbuscoffee",
-    "columbuslocal",
-    "cbus",
-    "cbuseats"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGg4M0IxV3d1VE1XZDF4WWdvYnphTDhTTHZYdWtOSW9kRzhzc2NremhseDdVWnFBWUVLVXljaUNyTkI0T0FwVXdFVXptREZsYW9veFdTQlVrdjU3eXVRaUJmVWJ1RGRPZU9jZFZ2X01jRVV6RWlScXk0bC1ETFhfVG9aNUdJSWhZdHNqcm5NaFFUNF85Q09ZUmxvTkNpSkww?oc=5"
-   ],
-   "source_names": [
-    "Breakfast With Nick"
-   ],
-   "date": "2026-12-23",
-   "run": "morning",
-   "business": "WestHouse",
-   "pitch": "Hey! Saw that Espresso Air just opened WestHouse. I run an Ohio sports and local culture page here in Columbus with 24K followers. Would love to help spread the word. Take a look at my media kit: https://dgarrett0218.github.io/ai-town/mediakit/"
-  },
-  {
-   "title": "Blue Jackets Hit .500, Bengals Drama, Bearcats Win",
-   "district": "ohio_sports",
-   "format": "rapid_three",
-   "team": "blue_jackets",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-9/2026-12-22-afternoon-blue-jackets-hit-500-bengals-drama-bearcats-win.mp4",
-   "seconds": 37.2,
-   "caption": "From Columbus reaching .500 to Bengals coaching questions and huge Bearcats news. Which story are you watching closest?",
-   "hashtags": [
-    "CBJ",
-    "BlueJackets",
-    "Bengals",
-    "Bearcats",
-    "OhioSports",
-    "NHL"
-   ],
-   "sources": [
-    "https://www.espn.com/nhl/game/_/gameId/401892987/canadiens-blue-jackets",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeFBlckROZFZYSVdMMzY4LWkwYXVzWk44MUhqNTV3WU0wZzROMmdmSi04RXlkVVhiQ0xPajRQUDdkaXVFLVBPUmszRnpnT3pLemVWZUcyV0RWeXgzRDNqbWNYREtJSGRhWWhCNkhtbDZ0bTBxQUVVTXBJbkhfUF9GRTk4bk9uQ256Wmhlc0lXRjZMc0JjaldpR01KR3ZBUHpsR21SeHZiOGkzWU5L?oc=5",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWjJHU01pVDNiT1NLblBDY200eXJzYjhIM1RwazJ2VFFMR3RsUzFsYzNvMnpGaEZoNDQ2V1F0MUJlbUs0MmlEcjQyZWM2eFBGWEpNb3RNSmlDV0Zna1A2RkR0SkZ0Y1BySnh4VGJNVTZCMnY1b3FRVG93Y0F5LVJEUklLRlJlYUw3RWhhN0ZfdEFWZVRJVmpqVDNWOGdFMkl4emdOQl9ISGN0WFM5LWMyUGtoOWZTT1pkczROUkp3amZmV0U0MFh0N19zbkZkNERP?oc=5",
-    "https://www.espn.com/nfl/story/_/id/50861307/taylor-defends-leaving-bengals-starters-blowout-injury",
-    "https://www.espn.com/college-football/story/_/id/50857951/star-rb-cole-tabb-re-signs-cincinnati-new-coach-jay-hill",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOenlmVDYwX0VMZDdoM2s2X29ZQU9OUTVhUThPQ19KZGhHS3NHeElycHdEa2t3azZxY0VlVFh2SHNlNElKNXY2eHpKQlpLajRHR1VtYjlWSVJsUm5Sd21TNU1XMWVPTzI0OUdQQUZTWG00MFNFeEhHSHQ1c1BZOWRIdkdvLVlqQ2ZRYU5JUHhvLVY?oc=5"
-   ],
-   "source_names": [
-    "ESPN",
-    "theScore"
-   ],
-   "date": "2026-12-22",
-   "run": "afternoon",
-   "business": "",
-   "pitch": ""
   }
  ],
  "log": [
+  {
+   "at": "2026-12-27T21:38:33+00:00",
+   "text": "Dev's Pick graded: missed, picked Cleveland Browns (Cleveland Browns 20, Baltimore Ravens 23)"
+  },
+  {
+   "at": "2026-12-27T21:38:33+00:00",
+   "text": "Scout: post on \"browns playoff chances\" tonight: Tough 23-20 loss to the Ravens drops us to 8-7, but we are still talking playoff scenarios."
+  },
+  {
+   "at": "2026-12-27T21:38:33+00:00",
+   "text": "Scout: post on \"cavaliers vs wizards\" before Sunday's game at 6:00 PM ET: Need the Cavs at 14-17 to bounce back against the Wizards tonight at six."
+  },
+  {
+   "at": "2026-12-27T21:38:33+00:00",
+   "text": "Scout: post on \"blue jackets vs oilers\" before Sunday's game at 6:00 PM ET: Blue Jackets sitting at 18-18-1 have to turn around and face the 27-8-4 Oilers right after that Capitals loss."
+  },
+  {
+   "at": "2026-12-27T21:38:33+00:00",
+   "text": "Scarlet wrote (rapid three): Browns OT heartbreak, Jackets drop six, Burrow rumors"
+  },
+  {
+   "at": "2026-12-27T21:38:33+00:00",
+   "text": "Scarlet wrote (overreaction): Browns OT loss to Ravens means the season is over"
+  },
+  {
+   "at": "2026-12-27T21:38:33+00:00",
+   "text": "Dash wrote (by the numbers): Broncos Clinch Playoff Spot"
+  },
+  {
+   "at": "2026-12-27T21:38:33+00:00",
+   "text": "Arcade Ace checked 1 game(s) and found 3 upgrade(s)"
+  },
+  {
+   "at": "2026-12-27T21:38:33+00:00",
+   "text": "Hunter: don't buy Generic off-the-rack laptop backpacks, buy Wired-recommended dedicated laptop backp"
+  },
+  {
+   "at": "2026-12-27T21:38:33+00:00",
+   "text": "Hunter: don't buy Standard flimsy school backpacks, buy Parents-recommended teen backpacks"
+  },
+  {
+   "at": "2026-12-27T21:38:33+00:00",
+   "text": "Merch Studio found 2 idea(s): TOO MUCH SAUCE (sauce, heavyweight tee); NOTHING CAME IN TODAY (slogan, heavyweight tee)"
+  },
+  {
+   "at": "2026-12-27T21:38:33+00:00",
+   "text": "Merch Studio threw out 3 idea(s): a team/player/brand name, or no proof people want it."
+  },
+  {
+   "at": "2026-12-27T21:38:33+00:00",
+   "text": "Dropship Lab found 0 product(s): "
+  },
+  {
+   "at": "2026-12-27T21:38:33+00:00",
+   "text": "Dropship Lab threw out 3: no proof, or too little profit after costs."
+  },
+  {
+   "at": "2026-12-27T21:38:33+00:00",
+   "text": "Mayor's inspector pulled 1 item(s) that broke your rules: Game Day: LIVE plan mentions showing the game broadcast"
+  },
+  {
+   "at": "2026-12-27T21:38:33+00:00",
+   "text": "Mayor: 3 new videos this afternoon. (written without AI: OutOfRequests this run's share of today's AI budget is used up)"
+  },
+  {
+   "at": "2026-12-27T21:38:33+00:00",
+   "text": "Mayor's orders: nothing new to post."
+  },
   {
    "at": "2026-12-27T12:51:46+00:00",
    "text": "Dev's Pick graded: called it, picked Cincinnati Bengals (Cincinnati Bengals 41, Indianapolis Colts 23)"
@@ -4193,121 +4252,41 @@
   {
    "at": "2026-12-23T21:43:23+00:00",
    "text": "Mayor graded Ohio Sports Arena: C (fix: Finish the cut-off Blue Jackets script and completely fill out the Bengals and Browns news update instead of leaving it blank.)"
-  },
-  {
-   "at": "2026-12-23T21:43:23+00:00",
-   "text": "Mayor graded National Sports Desk: A"
-  },
-  {
-   "at": "2026-12-23T21:43:23+00:00",
-   "text": "Mayor graded Problem Hunter: A"
-  },
-  {
-   "at": "2026-12-23T21:43:23+00:00",
-   "text": "Mayor graded Merch Studio: C (fix: Actually post the merch designs instead of leaving them at zero posts.)"
-  },
-  {
-   "at": "2026-12-23T21:43:23+00:00",
-   "text": "Mayor's pick #1 (Ohio Sports Arena): Blue Jackets pull off another wild comeback win"
-  },
-  {
-   "at": "2026-12-23T21:43:23+00:00",
-   "text": "Mayor's pick #2 (National Sports Desk): Steelers Adding QB Rush Changes Nothing"
-  },
-  {
-   "at": "2026-12-23T21:43:23+00:00",
-   "text": "Mayor's pick #3 (Game Studio): Package Pocket Passer for CrazyGames and Poki SDK submission"
-  },
-  {
-   "at": "2026-12-23T21:43:23+00:00",
-   "text": "Mayor's orders: added to today's list in the GitHub app (#3)."
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Scarlet wrote (report card): Blue Jackets Fourth Straight Comeback Win"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Scarlet wrote (nobody talking): Buckeyes Quietly Take Care of Business"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Game Day: LIVE kit ready for Cavs in DC! Can Cleveland grab a road win?"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Dev's Pick: Cleveland Cavaliers (112-105)"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Kids Studio: no new short today. Episodes come out on Tuesday, Thursday, Saturday so each one gets real time."
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Family Channel planned: My First Piano Lesson Ever! Learning My Very First Notes"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Family Channel planned: First Time Ever On Our New Dirt Bikes! Gear Up and Go"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Family Channel planned: Building My Ultimate Winter Minecraft Base Before Christmas!"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Dash wrote (overreaction): Are The Pistons Actually Contenders Now?"
-  },
-  {
-   "at": "2026-12-23T12:58:07+00:00",
-   "text": "Manager is resting: this run's share of today's AI budget is used up. Back next run."
   }
  ],
  "spent_dollars": 0,
  "pitches_to_mayor": {
   "Ohio Sports Arena": [
-   "Bengals Drop 41 on Colts: Week 16 Report Card",
-   "Can Columbus Survive Edmonton After Capitals Meltdown?"
+   "Browns OT heartbreak, Jackets drop six, Burrow rumors",
+   "Browns OT loss to Ravens means the season is over"
   ],
   "National Sports Desk": [
-   "What Nobody's Saying About Commanders vs Vikings 17-10"
-  ],
-  "Kids Studio": [
-   "Nana and Berry: Who Planted That Tiny Tree? (full episode)",
-   "Nana and Berry: 3 episodes in one (weekly compilation)"
-  ],
-  "Ad Studio": [
-   "Chef Hiro Food Truck: Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial.",
-   "Knot & Vine Mercantile: A clean, mobile-friendly website for a new business (home, menu or services, hours, map, contact, photos): $300 to build, they pay about $12 a year for their own domain name. Optional $25 a month for updates. Best for new businesses with no website or only a Facebook page. Example to show them: https://dgarrett0218.github.io/ai-town/sites/demo/"
+   "Broncos Clinch Playoff Spot"
   ],
   "Trend Scout": [
-   "Bengals Win Over Colts",
-   "Blue Jackets vs Oilers",
-   "Cleveland Browns at Baltimore Ravens"
+   "browns playoff chances",
+   "cavaliers vs wizards",
+   "blue jackets vs oilers"
   ],
-  "Idea Lab": [
-   "Boring Business Operations SOP Templates",
-   "Five-Slot Digital Utility Store Templates",
-   "Long-Form Article Layout and Drafting Templates"
+  "Problem Hunter": [
+   "Generic laptop backpacks fail daily carry needs and require endless trial and error to find one worth keeping.",
+   "Standard school backpacks get rejected by picky teens and fail under heavy school demands."
   ],
-  "Manager": [
-   "You have 24,000 followers waiting on you, but you went ghost on results for four days\u2014answer Sunday's check-in with one comment right now so we know what is actually working.",
-   "Post: Bengals Drop 41 on Colts: Week 16 Report Card (11:30 AM ET)",
-   "Post: Can Columbus Survive Edmonton After Capitals Meltdown? (4:30 PM ET)"
+  "Game Studio": [
+   "Upgrade Pocket Passer: Finalize HTML5 build zip file for CrazyGames and Poki submission, including correct SDK integration and manifest files.",
+   "Upgrade Pocket Passer: Add a Daily Challenge mode with a unique seed/route layout and a streak counter displayed on the main menu.",
+   "Upgrade Pocket Passer: Implement unlockable ball trails and quarterback jersey colors earned by reaching score milestones."
   ],
-  "Mr. Do-It-All": [
-   "Push Snow removal this week (in season right now)",
-   "Push Christmas lights this week (in season right now)"
-  ],
-  "Bank": [
-   "Best next buy: One Printify sample order (Merch Studio), worth it the exact moment Dev has a live TikTok Shop video ready to feature the physical shirt"
+  "Merch Studio": [
+   "Merch idea: \"NOTHING CAME IN TODAY\" heavyweight tee (slogan)",
+   "Merch idea: \"TOO MUCH SAUCE\" heavyweight tee (sauce)"
   ]
  },
  "budget": {
   "date": "2026-12-27",
-  "used": 8,
+  "used": 18,
   "daily": 20,
-  "used_lite": 4,
+  "used_lite": 10,
   "daily_lite": 20
  },
  "coach": {
@@ -4978,6 +4957,91 @@
   ]
  },
  "archive": [
+  {
+   "title": "New Italian Village Cocktail Bar",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-10/2026-12-23-morning-sample-ad-new-italian-village-cocktail-bar.mp4",
+   "seconds": 14.0,
+   "caption": "New cocktail bar just opened in Italian Village. What are you ordering first?",
+   "hashtags": [
+    "columbusohio",
+    "italianvillage",
+    "columbusdrinks",
+    "cbus",
+    "columbusbars"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWnNDSEpyYUQ5VVNwVHA4V0tDVFpxeVlrZkJjb2RfbkZVWWQzbDgxR0FJV0JMRmgyRzg1WUM0dVBFVTJkUlFmZ1lvaUxPMXFxam44UGg4X1haNU5odk1EdEpudGF4MmIxNWQ4VFdoNTRab19NNWYwb3pNd1Z2Y0tlSlpKYlcxRVR5czZzSFFXSVN5YjlhZ2N3eU9SNVJKU1hlZDFtVGt3?oc=5"
+   ],
+   "source_names": [
+    "The Business Journals"
+   ],
+   "date": "2026-12-23",
+   "run": "morning",
+   "business": "Mezcla cocktail bar",
+   "pitch": "Hey! Saw the news about your new cocktail bar opening in Italian Village. I cover local spots and sports around Columbus with 24K followers. Would love to shout you out. Check out my media kit: https://dgarrett0218.github.io/ai-town/mediakit/"
+  },
+  {
+   "title": "Check Out WestHouse in Columbus",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-10/2026-12-23-morning-sample-ad-check-out-westhouse-in-columbus.mp4",
+   "seconds": 12.4,
+   "caption": "Espresso Air just opened WestHouse in Columbus. Who are you bringing with you?",
+   "hashtags": [
+    "columbusohio",
+    "cbuscoffee",
+    "columbuslocal",
+    "cbus",
+    "cbuseats"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGg4M0IxV3d1VE1XZDF4WWdvYnphTDhTTHZYdWtOSW9kRzhzc2NremhseDdVWnFBWUVLVXljaUNyTkI0T0FwVXdFVXptREZsYW9veFdTQlVrdjU3eXVRaUJmVWJ1RGRPZU9jZFZ2X01jRVV6RWlScXk0bC1ETFhfVG9aNUdJSWhZdHNqcm5NaFFUNF85Q09ZUmxvTkNpSkww?oc=5"
+   ],
+   "source_names": [
+    "Breakfast With Nick"
+   ],
+   "date": "2026-12-23",
+   "run": "morning",
+   "business": "WestHouse",
+   "pitch": "Hey! Saw that Espresso Air just opened WestHouse. I run an Ohio sports and local culture page here in Columbus with 24K followers. Would love to help spread the word. Take a look at my media kit: https://dgarrett0218.github.io/ai-town/mediakit/"
+  },
+  {
+   "title": "Blue Jackets Hit .500, Bengals Drama, Bearcats Win",
+   "district": "ohio_sports",
+   "format": "rapid_three",
+   "team": "blue_jackets",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-9/2026-12-22-afternoon-blue-jackets-hit-500-bengals-drama-bearcats-win.mp4",
+   "seconds": 37.2,
+   "caption": "From Columbus reaching .500 to Bengals coaching questions and huge Bearcats news. Which story are you watching closest?",
+   "hashtags": [
+    "CBJ",
+    "BlueJackets",
+    "Bengals",
+    "Bearcats",
+    "OhioSports",
+    "NHL"
+   ],
+   "sources": [
+    "https://www.espn.com/nhl/game/_/gameId/401892987/canadiens-blue-jackets",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeFBlckROZFZYSVdMMzY4LWkwYXVzWk44MUhqNTV3WU0wZzROMmdmSi04RXlkVVhiQ0xPajRQUDdkaXVFLVBPUmszRnpnT3pLemVWZUcyV0RWeXgzRDNqbWNYREtJSGRhWWhCNkhtbDZ0bTBxQUVVTXBJbkhfUF9GRTk4bk9uQ256Wmhlc0lXRjZMc0JjaldpR01KR3ZBUHpsR21SeHZiOGkzWU5L?oc=5",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWjJHU01pVDNiT1NLblBDY200eXJzYjhIM1RwazJ2VFFMR3RsUzFsYzNvMnpGaEZoNDQ2V1F0MUJlbUs0MmlEcjQyZWM2eFBGWEpNb3RNSmlDV0Zna1A2RkR0SkZ0Y1BySnh4VGJNVTZCMnY1b3FRVG93Y0F5LVJEUklLRlJlYUw3RWhhN0ZfdEFWZVRJVmpqVDNWOGdFMkl4emdOQl9ISGN0WFM5LWMyUGtoOWZTT1pkczROUkp3amZmV0U0MFh0N19zbkZkNERP?oc=5",
+    "https://www.espn.com/nfl/story/_/id/50861307/taylor-defends-leaving-bengals-starters-blowout-injury",
+    "https://www.espn.com/college-football/story/_/id/50857951/star-rb-cole-tabb-re-signs-cincinnati-new-coach-jay-hill",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOenlmVDYwX0VMZDdoM2s2X29ZQU9OUTVhUThPQ19KZGhHS3NHeElycHdEa2t3azZxY0VlVFh2SHNlNElKNXY2eHpKQlpLajRHR1VtYjlWSVJsUm5Sd21TNU1XMWVPTzI0OUdQQUZTWG00MFNFeEhHSHQ1c1BZOWRIdkdvLVlqQ2ZRYU5JUHhvLVY?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "theScore"
+   ],
+   "date": "2026-12-22",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
   {
    "title": "Only 3 Players Have Ever Reached 3,000 Threes",
    "district": "ohio_sports",
@@ -5695,7 +5759,9 @@
    "game": "TODAY 01:00 PM ET: Cleveland Browns (8-6) at Baltimore Ravens (4-9-1).",
    "pick_team": "Cleveland Browns",
    "pick_score": "24-17",
-   "why": "The Browns have the momentum and the record edge to take down Baltimore on the road."
+   "why": "The Browns have the momentum and the record edge to take down Baltimore on the road.",
+   "result": "L",
+   "final": "Cleveland Browns 20, Baltimore Ravens 23"
   },
   {
    "date": "2026-12-27",
@@ -5725,6 +5791,68 @@
   "401910174"
  ],
  "film_today": [
+  {
+   "date": "2026-12-27",
+   "run": "afternoon",
+   "title": "Browns OT heartbreak, Jackets drop six, Burrow rumors",
+   "script": "Are we actually cursed in Ohio right now?\nListen to these three things.\nFirst, the Browns dropped to eight and seven after a twenty-three to twenty overtime loss to Baltimore.\nSecond, the Blue Jackets gave up six goals to Washington in a four-to-six defeat.\nThird, Adam Schefter is reporting that NFL teams are eyeing Joe Burrow trade requests depending on how the Bengals season goes.\nThat is a brutal 24 hours for our teams.\nWhich of these three hurts your soul the most?",
+   "cards": [
+    {
+     "type": "card",
+     "when": "twenty-three to twenty",
+     "text": "23-20 OT",
+     "label": "FINAL"
+    },
+    {
+     "type": "card",
+     "when": "four-to-six",
+     "text": "4-6 LOSS",
+     "label": "COLUMBUS"
+    },
+    {
+     "type": "card",
+     "when": "Joe Burrow trade",
+     "text": "RUMORS",
+     "label": "BENGALS"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+    "https://www.espn.com/nhl/game/_/gameId/401892998/blue-jackets-capitals",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOG02eWRFMXJHTEt2LXVNSzNuVWpzMFRDMGtPc3hGdmZVNEtKRG81clluUlRMWGxla0FRWlFCZFVzVlQ0OVFuRnAzVlVvTGowSDB1LW5rTFVFMzZOQWNOdDdHOWlSMEk2SE9Cem9KZjNuZzQ1Vk9wWjFORmw5MUpuUGdvV3Z0eGtNbmlvOFFlamcwRng2VUc2UTNVVVp1cHB2blQ0SDBlMzd1aGUwYUVpV2kybzFTVmhfeGNTS1k2UWVJTEo3X1VzSzdJbHYtb2ZG?oc=5"
+   ],
+   "captions": {
+    "tiktok": "Are we actually cursed in Ohio right now? #browns #bluejackets #bengals #nfl #ohiosports",
+    "youtube_title": "Brutal 24 Hours for Ohio Sports",
+    "instagram": "Are we actually cursed in Ohio right now? #browns #bluejackets #bengals #nfl #ohiosports",
+    "facebook": "Brutal 24 hours across Ohio sports with the Browns, Blue Jackets, and Bengals news."
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "run": "afternoon",
+   "title": "Broncos Clinch Playoff Spot",
+   "script": "Are we seriously sleeping on the Denver Broncos right now?\nThey just clinched their third straight playoff berth.\nThey didn't even play a game today.\nThank the New York Jets for beating the Patriots.\nWhile everyone is staring at the quarterback carousel coming this offseason...\nDenver quietly locked up their spot.\nThree straight years.\nAre they a legitimate Super Bowl threat...\nOr are they just the easiest first-round matchup in the AFC?\nTell me if I'm crazy in the comments.",
+   "cards": [
+    {
+     "type": "card",
+     "when": "third straight playoff berth",
+     "text": "3",
+     "label": "consecutive"
+    }
+   ],
+   "desk": "national_sports",
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3dnBnU1JLNlYza1RUQ3RDN01UaFcwSkYteGxWQTBUb1BmcGpFS0U2eDdlWFVDU1I0d0N2b3ZJN1hRN3NudHQwazljbWVNdXZBbFNwZy1oT0RkTFY4MVd0NlJTTQ?oc=5"
+   ],
+   "captions": {
+    "tiktok": "Broncos lock it in. Are they a real threat or an easy out? #nfl #broncos #playoffs #football #patriots #sports",
+    "youtube_title": "Broncos Clinch Playoff Spot",
+    "instagram": "Broncos lock it in. Are they a real threat or an easy out? #nfl #broncos #playoffs #football #patriots #sports",
+    "facebook": "Broncos lock it in. Are they a real threat or an easy out?"
+   }
+  },
   {
    "date": "2026-12-27",
    "run": "morning",
@@ -5806,82 +5934,44 @@
     "instagram": "Washington held Minnesota to just 10 points on Saturday. Flashy offenses are fun, but grinding out a 17-10 win is playoff football. Who has the edge? #NFL #Commanders #Vikings #NFLPlayoffs",
     "facebook": "Washington beat Minnesota 17-10 on Saturday. Flashy offenses get the clicks, but holding a team to 10 points wins games when it matters. Are you buying Washington right now?"
    }
-  },
-  {
-   "date": "2026-12-27",
-   "run": "morning",
-   "title": "Chef Hiro serving up the best on Parsons Avenue",
-   "script": "Look, I talk sports all day, but I know good food when I see it.\nChef Hiro out here on Parsons Avenue is doing things right.\nServing up incredible food right from the truck.\nIf you are around Columbus and hungry, this is where you need to be.\nWhat is your go-to food truck spot in the city?",
-   "cards": [
-    {
-     "type": "card",
-     "when": "Parsons Avenue",
-     "text": "CHEF HIRO",
-     "label": "FOOD TRUCK"
-    },
-    {
-     "type": "card",
-     "when": "Columbus",
-     "text": "LOCAL EATS",
-     "label": "COLUMBUS"
-    }
-   ],
-   "desk": "ad_studio",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPakVOTktHNElieFpuUU1TaHlqM0JuYWFBc3gwdklwbVYxYnZqb0o3QUp1bDhzbFJCbEs1cTZORDk3NHplYmhRcjI1YzJNUjlXSGF1Y1QzWS1kRG5XOEVSaUNRNHhiQUU2VDNsUVIyQTl4dFA2cGRlejVTMFJzWHdDNDZGNXREYzF5WlFhOUswNVh4RFVYRlkxeGIza0pDVjFKV2hyUG1qTGJCdlJ0cnNNdGpIR1pJRzdNV2FTUXJrdVRpUGpkVUVpLVJSNXlFWjhwMUNKY2lfQQ?oc=5"
-   ],
-   "captions": {
-    "tiktok": "Chef Hiro bringing the heat on Parsons Avenue. #columbusfood #614eats #foodtrucks",
-    "youtube_title": "Chef Hiro Food Truck Columbus",
-    "instagram": "Chef Hiro on Parsons Avenue. Support local Columbus food trucks! #columbusfood #614eats",
-    "facebook": "Chef Hiro bringing great food to Parsons Avenue."
-   }
   }
  ],
  "film_this": {
   "date": "2026-12-27",
-  "run": "morning",
-  "title": "Bengals Drop 41 on Colts: Week 16 Report Card",
-  "script": "I called this win, but giving Cincinnati an A-plus feels like an understatement.\nDropping forty-one points on Indianapolis puts the Bengals at ten and five.\nJoe Burrow tossed four touchdowns and looked completely in control.\nMeanwhile, the defense went out there and forced five turnovers.\nFive!\nAnthony Richardson had no answers all afternoon.\nAnd Samaje Perine stepped up big time with two touchdowns.\nWhen your backup running back scores twice and Burrow throws four scores, you are rolling.\nNow here is the only reason you might sweat a little.\nCincinnati lost Shemar Stewart and Dax Hill to injuries on Saturday.\nYou cannot ignore defensive injuries heading into the postseason.\nWinning forty-one to twenty-three is dominant football.\nTen wins on the board with two weeks left.\nWe wanted fireworks and we got forty-one points.\nI gave this performance a straight A.\nNow I want to hear from Who Dey Nation.\nWith Stewart and Hill banged up, does this defense hold up in January?",
+  "run": "afternoon",
+  "title": "Browns OT heartbreak, Jackets drop six, Burrow rumors",
+  "script": "Are we actually cursed in Ohio right now?\nListen to these three things.\nFirst, the Browns dropped to eight and seven after a twenty-three to twenty overtime loss to Baltimore.\nSecond, the Blue Jackets gave up six goals to Washington in a four-to-six defeat.\nThird, Adam Schefter is reporting that NFL teams are eyeing Joe Burrow trade requests depending on how the Bengals season goes.\nThat is a brutal 24 hours for our teams.\nWhich of these three hurts your soul the most?",
   "cards": [
    {
     "type": "card",
-    "when": "giving Cincinnati an A-plus feels",
-    "text": "GRADE: A",
-    "label": "REPORT CARD"
+    "when": "twenty-three to twenty",
+    "text": "23-20 OT",
+    "label": "FINAL"
    },
    {
-    "type": "count",
-    "when": "Dropping forty-one points on Indianapolis",
-    "text": "41",
-    "label": "POINTS"
+    "type": "card",
+    "when": "four-to-six",
+    "text": "4-6 LOSS",
+    "label": "COLUMBUS"
    },
    {
-    "type": "count",
-    "when": "Burrow tossed four touchdowns",
-    "text": "4",
-    "label": "BURROW TDS"
-   },
-   {
-    "type": "count",
-    "when": "forced five turnovers",
-    "text": "5",
-    "label": "TURNOVERS"
+    "type": "card",
+    "when": "Joe Burrow trade",
+    "text": "RUMORS",
+    "label": "BENGALS"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
-   "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
-   "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY2hTamJIczE3dTcyUGJtVnNmUDJtVjR0V0h1RG1KWXNyMzFIM3hKLUc3Nm1kSF95UWd2NGNOSnpkRDNNS19kdzItNHhJZmQzTG9oMUxIRGtodnV0R1VBYzdHRGxkWXZHN3ZJQWdMaGlYejM4M1Z4M2hoVG5DLUF0N3BJRXhqeTVmVGN4Q0FEdTY5ajI5SXUzSWhuN20zZFQwVUlycVFCZUZIZDhSeEE?oc=5",
-   "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1RJUEhvanBIQkVRajEwWG40aWg4OVhWbWVXM0R4WUx4b3pNWXd1SzhHREVfcXpmWXp3eW9iRnlWRmRNTjdhUkp5V3pibFVjWnQyZk15LUNia2prc2VWY25hVTljODRiaXRTa2xCa2ZlcHQ5YU9jX0t3OVM3VHdTYTgtX3ZsNGpoQjJwZXNmcDh5bnpwS1NoZFhocFMxQQ?oc=5",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS1kxT2hSbGpkckhNRE1WRTl4TUlleXhFRUUxdEJ0ZV9ZcW9HWExyemZ0c3lLeFVQNTFYTTZFTnJzS0NQbG83cFRRcm92VGdpSDNiem5wZE5MUlNZZUEyTHQwUXJkd2ZTSnFvWVc0N28yWS1SWmpHTE1qbVhVQkNhMEpnWldBWV9VQTZQNDk1ZDNXdTA3endUUkw4em9JX2xy?oc=5",
-   "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1doaGUwbF9vWVBwR1N0MHhCN1VlMHhsa2VwWDlxaVVFZXMySTFMbTRCTUtWbk1CUzdpYkE1MldFakJQbW5wcHRrWmk1cm9OLVRpd20xSTliWGdMQ2hjdnBjRmY4VVRsS1lBRHMxaVN2M3VsZzAwVGx1TTQ1OU0xb0N3cw?oc=5"
+   "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+   "https://www.espn.com/nhl/game/_/gameId/401892998/blue-jackets-capitals",
+   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOG02eWRFMXJHTEt2LXVNSzNuVWpzMFRDMGtPc3hGdmZVNEtKRG81clluUlRMWGxla0FRWlFCZFVzVlQ0OVFuRnAzVlVvTGowSDB1LW5rTFVFMzZOQWNOdDdHOWlSMEk2SE9Cem9KZjNuZzQ1Vk9wWjFORmw5MUpuUGdvV3Z0eGtNbmlvOFFlamcwRng2VUc2UTNVVVp1cHB2blQ0SDBlMzd1aGUwYUVpV2kybzFTVmhfeGNTS1k2UWVJTEo3X1VzSzdJbHYtb2ZG?oc=5"
   ],
   "captions": {
-   "tiktok": "41-23 statement win! Bengals roll to 10-5 behind Burrow's 4 TDs. Are we ready for January? #Bengals #WhoDey #RuleTheJungle #NFL #JoeBurrow",
-   "youtube_title": "Bengals Drop 41 on Colts! Report Card & Reaction",
-   "instagram": "Bengals crush the Colts 41-23 to hit 10-5. Burrow threw 4 TDs and the defense forced 5 turnovers. What grade do you give Cincinnati? #Bengals #WhoDey #NFL #BengalsNation",
-   "facebook": "A statement 41-23 win for Cincinnati over Indianapolis moves them to 10-5. Burrow tossed 4 TDs and the defense forced 5 turnovers. How far are we going in the playoffs?"
+   "tiktok": "Are we actually cursed in Ohio right now? #browns #bluejackets #bengals #nfl #ohiosports",
+   "youtube_title": "Brutal 24 Hours for Ohio Sports",
+   "instagram": "Are we actually cursed in Ohio right now? #browns #bluejackets #bengals #nfl #ohiosports",
+   "facebook": "Brutal 24 hours across Ohio sports with the Browns, Blue Jackets, and Bengals news."
   }
  },
  "hooks": {
@@ -5987,6 +6077,86 @@
   "channels_checked": 11
  },
  "problems": [
+  {
+   "problem": "Generic laptop backpacks fail daily carry needs and require endless trial and error to find one worth keeping.",
+   "who": "Everyday commuters, gamers, and tech-carrying shoppers",
+   "bad": "Generic off-the-rack laptop backpacks",
+   "why_bad": "Shoppers and reviewers test countless laptop backpacks only to find most fail to hold up to daily commuting and tech protection.",
+   "better": "Wired-recommended dedicated laptop backpacks",
+   "why_better": "They are specifically selected out of dozens of tested bags for reliable protection and daily functionality.",
+   "hook": "Stop buying random laptop backpacks that fail after two weeks.",
+   "script": "If you carry a laptop every day, you already know the struggle. Tons of people go through bag after bag trying to find something actually worth buying. Most standard backpacks either lack real laptop protection or feel awful on your shoulders after ten minutes. Wired went through dozens and dozens of laptop bags to find the ones that actually make the cut. Instead of wasting cash on random bags off the rack, the one people keep recommending is a dedicated, tested laptop backpack designed specifically for daily tech carry. It gives your computer proper padding, keeps cords organized, and actually holds up to daily commutes without falling apart. Save yourself the headache and get the right pack the first time. The link's in my bio.",
+   "caption": "Stop wasting money on flimsy tech bags. Here is what's actually worth buying for your laptop. #backpack #techgear #laptopbag #commutergear #ad \u00b7 AI host \u00b7 links may earn a commission",
+   "guide": {
+    "title": "The Ultimate Laptop Backpack Sizing & Feature Checklist ($7)",
+    "chapters": []
+   },
+   "on_screen": [
+    "Don't buy random laptop bags",
+    "Most fail daily carry tests",
+    "Buy tested laptop backpacks"
+   ],
+   "pain": 8,
+   "pay": 8,
+   "score": 16,
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BVWpMX3dfcVZ1azgyX1JTaEdHVFpxTWNmR0t1dHlyOXlNUUNEdjlmUXlyTnZpdmxnNXFibmFnSG5CZzJPaFNmQlRkM1Z5Uk13NGFNTHlTbU9DOTAzdklNWWt4NW1ZY0lCRUV2VFBJUXZkaGY3RVlPNUJB?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FZWFvaXVyWGJ0QnRhXzFMc19IVlJXaFJFNEU1UmNuZ2l2RldOOUdkbzBLdkhtSElrWmhPR2ZUYlM0eEt0dG5NU2lkVlhYOHdCbjE5eEJZemZpWWVqWHdJ?oc=5"
+   ],
+   "better_sources": [
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FZWFvaXVyWGJ0QnRhXzFMc19IVlJXaFJFNEU1UmNuZ2l2RldOOUdkbzBLdkhtSElrWmhPR2ZUYlM0eEt0dG5NU2lkVlhYOHdCbjE5eEJZemZpWWVqWHdJ?oc=5"
+   ],
+   "shop_links": {
+    "TikTok Shop": "https://www.tiktok.com/search?q=Wired-recommended+dedicated+laptop+backpacks",
+    "Amazon": "https://www.amazon.com/s?k=Wired-recommended+dedicated+laptop+backpacks"
+   },
+   "niche": "backpacks and kids school gear",
+   "host": "Nia",
+   "date": "2026-12-27",
+   "upgrade": "They are specifically selected out of dozens of tested bags for reliable protection and daily functionality.",
+   "invention": "Wired-recommended dedicated laptop backpacks",
+   "video": "Stop buying random laptop backpacks that fail after two weeks."
+  },
+  {
+   "problem": "Standard school backpacks get rejected by picky teens and fail under heavy school demands.",
+   "who": "Parents and picky teens shopping for school gear",
+   "bad": "Standard flimsy school backpacks",
+   "why_bad": "Picky teens frequently reject standard backpacks that lack durability and modern style.",
+   "better": "Parents-recommended teen backpacks",
+   "why_better": "They are proven to satisfy picky teens while holding up to daily school use.",
+   "hook": "Don't buy another school backpack your teen will instantly hate.",
+   "script": "Buying backpacks for middle schoolers or high schoolers is practically a full-time job. Parents everywhere report that teens are ridiculously picky about what they carry to school, and most standard packs just sit in the closet or fall apart by midterm. The team at Parents looked at what picky teens actually use every day to find the backpacks that pass the vibe check and survive heavy textbooks. Instead of buying a cheap department store backpack that gets rejected on day one, grab the top-rated teen backpack models that real students actually endorse. They have the modern street look kids want, plus the tough build parents need so you aren't replacing it before spring break. It's in my showcase.",
+   "caption": "Tired of your teen complaining about their school bag? Get the backpacks they actually love. #backtoschool #parentinghack #teens #backpacks #ad \u00b7 AI host \u00b7 links may earn a commission",
+   "guide": {
+    "title": "Picky Teen School Gear Checklist ($9)",
+    "chapters": []
+   },
+   "on_screen": [
+    "Teens are super picky",
+    "Skip generic school bags",
+    "Buy teen-approved backpacks"
+   ],
+   "pain": 9,
+   "pay": 7,
+   "score": 16,
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BVWpMX3dfcVZ1azgyX1JTaEdHVFpxTWNmR0t1dHlyOXlNUUNEdjlmUXlyTnZpdmxnNXFibmFnSG5CZzJPaFNmQlRkM1Z5Uk13NGFNTHlTbU9DOTAzdklNWWt4NW1ZY0lCRUV2VFBJUXZkaGY3RVlPNUJB?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FZWFvaXVyWGJ0QnRhXzFMc19IVlJXaFJFNEU1UmNuZ2l2RldOOUdkbzBLdkhtSElrWmhPR2ZUYlM0eEt0dG5NU2lkVlhYOHdCbjE5eEJZemZpWWVqWHdJ?oc=5"
+   ],
+   "better_sources": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BVWpMX3dfcVZ1azgyX1JTaEdHVFpxTWNmR0t1dHlyOXlNUUNEdjlmUXlyTnZpdmxnNXFibmFnSG5CZzJPaFNmQlRkM1Z5Uk13NGFNTHlTbU9DOTAzdklNWWt4NW1ZY0lCRUV2VFBJUXZkaGY3RVlPNUJB?oc=5"
+   ],
+   "shop_links": {
+    "TikTok Shop": "https://www.tiktok.com/search?q=Parents-recommended+teen+backpacks",
+    "Amazon": "https://www.amazon.com/s?k=Parents-recommended+teen+backpacks"
+   },
+   "niche": "backpacks and kids school gear",
+   "host": "Nia",
+   "date": "2026-12-27",
+   "upgrade": "They are proven to satisfy picky teens while holding up to daily school use.",
+   "invention": "Parents-recommended teen backpacks",
+   "video": "Don't buy another school backpack your teen will instantly hate."
+  },
   {
    "problem": "Winter gloves that fail to keep hands warm while maintaining dexterity",
    "who": "Skiers, cyclists, and cold weather runners",
@@ -6475,7 +6645,7 @@
  },
  "inspections": {
   "date": "2026-12-27",
-  "run": "morning",
+  "run": "afternoon",
   "findings": [
    {
     "district": "Game Day",
@@ -6510,80 +6680,7 @@
   }
  ],
  "dropship": {
-  "new": [
-   {
-    "name": "Heated Stadium Seat Cushion",
-    "who": "Ohio sports fans and dads sitting outside in the cold",
-    "why_now": "Football season is deep in winter and fans need warmth at games.",
-    "proof": [],
-    "proof_search": "cincinnati bengals game today",
-    "est_cost": 12.0,
-    "est_ship": 4.5,
-    "price": 39.99,
-    "fees": 1.46,
-    "profit": 22.03,
-    "max_ad_per_sale": 22.03,
-    "ad_room_at_target": 10.03,
-    "hooks": [
-     "Stop freezing your tail off at the Bengals game.",
-     "This cushion stays warm for the entire four quarters.",
-     "How to actually survive winter football in Ohio."
-    ],
-    "description": "Stay warm during outdoor winter games with this padded, battery-powered heated seat cushion. It features adjustable temperature settings and folds easily for travel to the stadium. Just plug in a portable power bank and enjoy hours of steady heat.",
-    "risk": "Requires the customer to provide their own portable power bank, which can lead to questions or returns if they miss that detail.",
-    "score": 9,
-    "date": "2026-12-26",
-    "find_supplier": "https://www.google.com/search?q=Heated+Stadium+Seat+Cushion+dropshipping+supplier+US+warehouse"
-   },
-   {
-    "name": "LED Ambient TV Backlight",
-    "who": "Gamers and parents setting up basement entertainment rooms",
-    "why_now": "Winter means more indoor gaming and movie nights at home.",
-    "proof": [],
-    "proof_search": "pacers vs jazz",
-    "est_cost": 6.5,
-    "est_ship": 3.0,
-    "price": 24.99,
-    "fees": 1.02,
-    "profit": 14.47,
-    "max_ad_per_sale": 14.47,
-    "ad_room_at_target": 6.97,
-    "hooks": [
-     "Transform your gaming setup in under five minutes.",
-     "Make your TV screen look massive with this simple lighting trick.",
-     "The best cheap upgrade for your game room."
-    ],
-    "description": "Upgrade your living room or gaming setup with color-changing LED strips that mount directly to the back of your television. They sync to your screen's visuals to reduce eye strain and create an immersive viewing experience. USB-powered for easy installation.",
-    "risk": "Adhesive backing can sometimes peel off over time on dusty television surfaces.",
-    "score": 8,
-    "date": "2026-12-26",
-    "find_supplier": "https://www.google.com/search?q=LED+Ambient+TV+Backlight+dropshipping+supplier+US+warehouse"
-   },
-   {
-    "name": "Desktop Cable Management Box",
-    "who": "Gamers and dads cleaning up messy desk and console wires",
-    "why_now": "People are organizing their spaces for the new year and winter indoor projects.",
-    "proof": [],
-    "proof_search": "anthony richardson",
-    "est_cost": 5.0,
-    "est_ship": 3.5,
-    "price": 21.99,
-    "fees": 0.94,
-    "profit": 12.55,
-    "max_ad_per_sale": 12.55,
-    "ad_room_at_target": 5.96,
-    "hooks": [
-     "Hide that messy tangle of wires behind your desk instantly.",
-     "The easiest way to clean up a gaming battle station.",
-     "Stop looking at ugly power strips on your floor."
-    ],
-    "description": "Keep power strips, phone chargers, and loose cords safely out of sight with this sleek plastic cable management box. It fits standard surge protectors and features side slots to route cables neatly to your devices. Keeps desks and entertainment centers looking clean.",
-    "risk": "Lower price point means tighter profit margins after shipping costs.",
-    "score": 7,
-    "date": "2026-12-26",
-    "find_supplier": "https://www.google.com/search?q=Desktop+Cable+Management+Box+dropshipping+supplier+US+warehouse"
-   }
-  ],
+  "new": [],
   "board": [
    {
     "name": "Magnetic Heated Stadium Seat Cushion",
@@ -6730,7 +6827,7 @@
     "find_supplier": "https://www.google.com/search?q=LED+Ambient+TV+Backlight+dropshipping+supplier+US+warehouse"
    }
   ],
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "in_store": [
    "Rechargeable Hand Warmers (2-Pack) $29.99",
    "Mini Turbo Jet Blower $39.99",
@@ -6739,6 +6836,66 @@
   ]
  },
  "merch_ideas": [
+  {
+   "line": "sauce",
+   "item": "heavyweight tee",
+   "color": "vintage black",
+   "placement": "back",
+   "design_text": "TOO MUCH SAUCE",
+   "line2": "EST. OHIO",
+   "look": "small left chest text with a bold stacked block back print",
+   "why_now": "Heavyweight vintage black tees with clean streetwear back prints are the standard uniform right now.",
+   "title": "Too Much Sauce Heavyweight Vintage Black Tee",
+   "tags": [
+    "too much sauce",
+    "streetwear tee",
+    "heavyweight",
+    "vintage black",
+    "box fit",
+    "ohio style",
+    "dad fashion",
+    "graphic tee",
+    "mens streetwear",
+    "cool shirt",
+    "street style",
+    "casual wear",
+    "everyday tee"
+   ],
+   "price": "$29.99",
+   "score": 9,
+   "date": "2026-12-27",
+   "proof": []
+  },
+  {
+   "line": "slogan",
+   "item": "heavyweight tee",
+   "color": "forest green",
+   "placement": "back",
+   "design_text": "NOTHING CAME IN TODAY",
+   "line2": "EXTRA SAUCE",
+   "look": "retro athletic arched lettering in cream ink on forest green",
+   "why_now": "Fans are repeating this exact phrase nonstop after a frustrating week of sports news.",
+   "title": "Nothing Came In Today Forest Green Tee",
+   "tags": [
+    "nothing came in",
+    "forest green",
+    "heavyweight",
+    "funny tee",
+    "sports fan",
+    "retro style",
+    "arched text",
+    "streetwear",
+    "ohio sports",
+    "dad jokes",
+    "casual tee",
+    "graphic shirt",
+    "mens fashion"
+   ],
+   "price": "$29.99",
+   "score": 10,
+   "date": "2026-12-27",
+   "proof": []
+  },
   {
    "line": "sauce",
    "item": "heavyweight tee",
@@ -7128,88 +7285,28 @@
    "score": 9,
    "date": "2026-12-23",
    "proof": []
-  },
-  {
-   "line": "sauce",
-   "item": "heavyweight tee",
-   "color": "vintage black",
-   "placement": "back",
-   "design_text": "TOO MUCH SAUCE",
-   "line2": "EST. OHIO",
-   "look": "Distressed block lettering with a small left chest text hit",
-   "why_now": "Wearable streetwear branding that matches Dev's core channel identity.",
-   "title": "Too Much Sauce Heavyweight Vintage Black Tee Ohio Streetwear",
-   "tags": [
-    "too much sauce",
-    "ohio sports",
-    "streetwear tee",
-    "heavyweight shirt",
-    "vintage black",
-    "mens graphic tee",
-    "dad fashion",
-    "retro typography",
-    "box fit tee",
-    "casual style",
-    "cool t shirt",
-    "everyday wear",
-    "unisex shirt"
-   ],
-   "price": "$29.99",
-   "score": 9,
-   "date": "2026-12-21",
-   "proof": []
-  },
-  {
-   "line": "slogan",
-   "item": "oversized tee",
-   "color": "cream",
-   "placement": "back",
-   "design_text": "RUNNING OUT OF TIME",
-   "line2": "OHIO",
-   "look": "Bold collegiate arch text on the back with a small front pocket graphic",
-   "why_now": "Captures the exact stress Ohio fans are feeling right now during a rough season stretch.",
-   "title": "Running Out Of Time Cream Oversized Tee Ohio Fan Merch",
-   "tags": [
-    "running out of time",
-    "ohio fans",
-    "cream tee",
-    "oversized shirt",
-    "collegiate text",
-    "sports fan shirt",
-    "funny tee",
-    "relatable shirt",
-    "streetwear top",
-    "mens oversized",
-    "heavy cotton",
-    "casual vibe",
-    "statement tee"
-   ],
-   "price": "$28.99",
-   "score": 8,
-   "date": "2026-12-21",
-   "proof": []
   }
  ],
  "studio": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "upgrades": [
    {
     "game": "Pocket Passer",
-    "change": "Add an endless 'Two-Minute Drill' arcade mode unlocked after scoring 3 touchdowns in standard mode, featuring a countdown timer that adds 15 seconds per successful completion and speeds up the pass rush every 5 completions.",
-    "why_money": "Drastically increases average session length and replay value by giving skilled players a high-score chase mode specifically designed for quick, frantic retries.",
+    "change": "Finalize HTML5 build zip file for CrazyGames and Poki submission, including correct SDK integration and manifest files.",
+    "why_money": "Getting the game live on CrazyGames and Poki is the only way to start generating ad revenue share from active portal players.",
+    "effort": "small"
+   },
+   {
+    "game": "Pocket Passer",
+    "change": "Add a Daily Challenge mode with a unique seed/route layout and a streak counter displayed on the main menu.",
+    "why_money": "Creates a strong reason for players to return every single day, directly boosting player retention and repeat ad impressions.",
     "effort": "medium"
    },
    {
     "game": "Pocket Passer",
-    "change": "Implement a daily challenge seed system with a unique stadium weather condition (snow/rain visual particles) and a global daily seed shared via the ?daily=YYYYMMDD link to encourage return visits.",
-    "why_money": "Drives daily retention and viral sharing among friends competing on the exact same randomized defensive playbook.",
-    "effort": "small"
-   },
-   {
-    "game": "Pocket Passer",
-    "change": "Add unlockable cosmetic ball trails (fire, neon, gold) earned by accumulating total passing yards across all sessions, displayed directly on the selection screen.",
-    "why_money": "Gives casual players a tangible progression loop that incentivizes longer play sessions to unlock visual rewards.",
-    "effort": "small"
+    "change": "Implement unlockable ball trails and quarterback jersey colors earned by reaching score milestones.",
+    "why_money": "Gives players a tangible progression goal, increasing session length as they play longer matches to unlock cosmetic rewards.",
+    "effort": "medium"
    }
   ],
   "new_game": null,
