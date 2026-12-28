@@ -45,6 +45,9 @@
    "blue jackets vs oilers",
    "Cavs at Celtics",
    "Browns Loss to Ravens",
+   "Blue Jackets Loss to Oilers",
+   "Cavs at Celtics",
+   "Browns Loss to Ravens",
    "Blue Jackets Loss to Oilers"
   ],
   "ideas": [
@@ -224,7 +227,14 @@
    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaVdaOFU0aEtJS3RTZzd3RV9OdzI4S3BCRkd0SEtqQ2pFck9rUlFXazduVHBTN2Y3R19NeHpjNHp6czFsV1dYeGZIaGV5OHZ0bWxLOTFvc1FRM05YeENIUWFqNVFiRzl1WXdPUUpOaTlFWE1tdW0zbWl4ZWluYjgxTXhkYWhIZkQ4VG9EenZONGZOUUlIWC1zQnV5aV9CLWN1WENzck9MV3N2ajRQc0xDYmxGY1gtdEdVWVhoMkJ2Tmc?oc=5",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRdl9TOW5hYmNwaGphaG5hSHpUcmV4WnVNTExUMUs5S1Uzd2tjNkQ5VEJqWUo1QU5EdnpNczkyOVBJeVdhU3JUWDhXTmFUY3Jia2dQLTJtbUZGWkVOT0t4TmtadW1TcjRTcmpQMk5tN3YxbTFqTHc?oc=5",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BQzdySWhJNjBxVlFDaHEyQl9ncmcxaXFGR0VNU2hUZC1oTk4xZHBmR2JZTDJZUVYzX05HSFdtWmZDdG9Vd21JS3hQMFdvVmRsaEEtTUJtcm53TmM?oc=5"
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BQzdySWhJNjBxVlFDaHEyQl9ncmcxaXFGR0VNU2hUZC1oTk4xZHBmR2JZTDJZUVYzX05HSFdtWmZDdG9Vd21JS3hQMFdvVmRsaEEtTUJtcm53TmM?oc=5",
+   "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+   "https://www.espn.com/nba/game/_/gameId/401910196/wizards-cavaliers",
+   "https://www.espn.com/nhl/game/_/gameId/401893006/oilers-blue-jackets",
+   "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVXVfWm50bE1NVDlIdnQyNmlQZWplZmFEVzl0X0lfVTE4UE1QR2RvanMyU19Bc1ItcnFZbHIxX0JBejBtd2ZuS0tKSzhHbXBUcWg5d3lzVDctZWRtMkhQU0l4QTQ4TVZJRlk0VkpzaDlWQTN1MDhIbzhSc0MtMXFrYkYwUzFDTWZrUndmZmtqQzhXbGlGVU5qLW0wM2QtalJlc1BjMlVn?oc=5",
+   "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZnBfTG1vTjZFWk1pLUQ0RkRHVUwtaUZyeHcyVFdIbFM2eXJKQTluRHk1dFNGbUlXcC12ZUIyY2pGanlYdzFYUkpKeHVkWE9RM2lUT1ctVV9DSERxTkwwTXQwM1J0SDZQX0x5MzdMUHotektGNjFaTDRYRXV0SmwwTDVORW52dnZYTjhVREo4MHkwWXlnWEdVYjBZN0dwQTBxQXlTc3JGNG4yMGtuSnF1Ml8zZl91NllfMDZLeXBRVml5OFF0?oc=5",
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSUZ0UjJUVEZKcWo2LWNtdDZ2dlZjUDBzeVdQNHpnMGJ4UmFvdWdWM2xLa3gtaDNFMzJuV0RxNWUxZGJLY05JdFcxSG5ZX3pZR0JvN3NTUDZaRnRjVUJNaXhIcXlvNlhFeFVHcUtmQl83aUl3SjFhQ0o4SGVwUy0wNXNaWjZYbTN3bUlCRjExeEhoQ3JmY2ZwRm1JTGF0NG5fd1ZUeXhnMmlBSllNV0ljRHNCOVFyaDVGbDNBTzZn?oc=5"
   ],
   "manager_last": {
    "results_count": 0,
@@ -276,12 +286,12 @@
    "Broncos Clinch Playoff Spot",
    "Jarrett Allen Shoes Are Wild",
    "Calais Campbell Broke The Browns",
-   "Ravens Overtime Win Shows The Truth About AFC North"
+   "Ravens Overtime Win Shows The Truth About AFC North",
+   "Three Ohio Sports Updates You Missed",
+   "Are The Browns Done After Ravens Loss?",
+   "DeMar DeRozan Is Finally Free"
   ],
   "recent_formats": [
-   "overreaction",
-   "by_the_numbers",
-   "rapid_three",
    "hot_take",
    "report_card",
    "nobody_talking",
@@ -308,7 +318,10 @@
    "by_the_numbers",
    "report_card",
    "hot_take",
-   "nobody_talking"
+   "nobody_talking",
+   "rapid_three",
+   "overreaction",
+   "by_the_numbers"
   ],
   "pitched": [
    "The State House Restaurant",
@@ -337,7 +350,9 @@
    "Winter gloves that fail to keep hands warm while maintaining dexterity",
    "Winter gloves that fail to work properly with touchscreen devices",
    "Generic laptop backpacks fail daily carry needs and require endless trial and er",
-   "Standard school backpacks get rejected by picky teens and fail under heavy schoo"
+   "Standard school backpacks get rejected by picky teens and fail under heavy schoo",
+   "Parents face confusing choices when selecting infant car seats and toys that lac",
+   "Jogging strollers are hard to choose because they require extensive lab testing "
   ],
   "channel_ids": {
    "@espn": "UCiio0ydw439X13KyZgMIcHw",
@@ -802,50 +817,58 @@
    {
     "date": "2026-12-28",
     "title": "New Qamaria Yemeni Coffee spot in Pickerington"
+   },
+   {
+    "date": "2026-12-28",
+    "title": "Three Ohio Sports Updates You Missed"
+   },
+   {
+    "date": "2026-12-28",
+    "title": "DeMar DeRozan Is Finally Free"
    }
   ],
   "portal_lists": {
    "crazygames_new": [
-    "I AM the Manager",
-    "Money Mountain",
-    "Obby Break AN Egg Qjn",
-    "Dogfight Squadron",
-    "Gearevolution",
-    "Metal Detector Simulator Ycc",
-    "Hungry Slimes",
-    "Water the Plant Qiv",
-    "Bayday IO",
-    "Truck Crushers",
-    "Samum   Citadel",
-    "Dig Through Rock Into the Depths",
-    "Tomb Run Ked",
-    "Forest Fortress Rdm",
-    "Escape the Temple of Kukulkan",
-    "Blocktown Rumble",
-    "Mega Droid Afu",
-    "GO Grandma",
-    "Cats Fish Empire",
-    "Conquerra",
-    "Feed the Village Fishing Tycoon",
-    "Dream Animal Hair Salon",
-    "Junglewake",
-    "Seeds IO",
-    "Offroad 4x4 Driving Challenge",
-    "Bus Driver Legends",
-    "Bus Parking 3d San",
-    "Mystic Hatch",
-    "Amulet Knight Ydu",
-    "Forge Fever",
-    "Outpost Z Ckc",
-    "Rubble Town Xga",
-    "Auto Manufacturing Empire Ref",
-    "Scrap Wild Mfd",
-    "Zorumbra Lxg",
-    "Block Car Lab",
-    "Loot Bolt",
-    "Ultimate Driving Simulator",
-    "Snack Hole",
-    "Catch a Fish"
+    "Office Hero",
+    "Deck Knight Kyt",
+    "Obby Race Rainbow Parkour Fvj",
+    "Hookaboo IO",
+    "Touchdown Rush Imh",
+    "Babel Brick Tycoon",
+    "Red Ball 4 Abm",
+    "Wizarder",
+    "Critters Snack",
+    "Rummicombo",
+    "Dust Off Mars Oos",
+    "Living Slide",
+    "Highway Drive",
+    "Shelf Raiders",
+    "Splinter Kick Xnt",
+    "Aura Stealer Street Flex",
+    "Trail Haul",
+    "Pirate Empire Jup",
+    "Stickman Dynamite",
+    "Rootguard",
+    "Punch the Walls Rxh",
+    "Peloton Racing Tactical",
+    "Delve Quest",
+    "Caveman Spear Stone Age Adventure",
+    "Giant Egg Idle",
+    "Merge Heroes Lta",
+    "Spaceburst",
+    "Shake a Soda",
+    "Extreme Car Driving Simulator Gdw",
+    "Pickaxe Pirates Clicker Adventure",
+    "Splash Waterpark Kingdom Tycoon",
+    "Chess Pawnbound",
+    "Monster Annihilation",
+    "Monster Tower Clicker",
+    "Money Titans Mio",
+    "Nail Beauty Salon",
+    "Goo Gold",
+    "Army Hero City Strike",
+    "Skyedge Carrier Air Combat",
+    "International Robo League Rrp"
    ],
    "crazygames_sports": [
     "Soccer Random",
@@ -865,107 +888,89 @@
     "8 Ball Pool Billiards Multiplayer",
     "Blacktop 3s Ppy",
     "8 Ball Billiards Classic",
-    "European Basketball Championship",
+    "Steez Gag",
     "8 Ball Pool Wyr",
-    "Basket Random",
+    "European Basketball Championship",
+    "Snooker",
     "QB Legend",
+    "Home Run Superstars",
     "Crazy Flips 3d",
-    "Unmatched Ego 2",
+    "Ragdoll Soccer 2 Players",
+    "Basket Random",
     "Soccer Lat 3d Football Online",
-    "Beach Soccer Championship",
     "Basketball Stars 2019"
    ],
    "crazygames_hot": [
-    "8 Ball Pool Billiards Multiplayer",
-    "Uno Online",
-    "Hexa Stack",
-    "Find the Cow Lqn",
-    "Open House",
-    "Stone Grass Mowing Simulator",
-    "Bubble Shooter Classic",
-    "Cooking Rage Cno",
-    "Mini Golf Club",
-    "Mister Mine",
-    "Fleece Factory",
-    "Wood Block Journey",
-    "Mahjong Tower 2",
-    "Worldguessr",
-    "Bubble Story",
-    "Haystack Hunter",
-    "Snow Rider 3d",
-    "Motherload",
-    "Daily Puzzle",
-    "Bao Pile Sort the Shop",
-    "Blockbuster Puzzle",
-    "Las Vegas Poker",
-    "Block Champ",
-    "Amber S Airline   High Hopes",
+    "Rubble Town Xga",
+    "Bayday IO",
+    "Dude vs Winter",
+    "Forgotten Treasure 2   Match 3",
+    "Fidget Spinner Idle Mtd",
     "Hidden Objects Island Secrets",
-    "Park Town",
+    "Motherload",
+    "Butterfly Shimai",
+    "Wood Screw Bolts Puzzle",
+    "Canteen Rush",
+    "Hidden Object Detective Story",
+    "Bricks Breaker",
     "Dead Land Survival",
-    "Papas Freezeria",
-    "Bad Cat Angry Granny Prankster",
-    "Gods on Duty",
+    "2048 Merge Blocks Vno",
+    "What S the Difference Online",
     "Idle Billionaire Tycoon",
-    "9 Ball Pool Online Multiplayer",
-    "Your Chronicle",
-    "Snooker",
-    "Papas Sushiria",
-    "Gold Miner",
-    "Sprunki Itn",
-    "Driving School Get Your License Jcw",
-    "Duo With Friends",
-    "Samum   Citadel"
+    "Dust Off Mars Oos",
+    "Sweety Ludo",
+    "Rummicombo",
+    "CG FC 24"
    ],
    "poki_new": [
     "Chess Pro",
     "Subway Surfers",
-    "Tag",
-    "Master Chess",
-    "Slime Keyboard Escape",
     "Minefun IO",
+    "Rainbow Obby",
+    "The Last Elevator",
+    "Master Chess",
     "Drift Boss",
     "Retro Bowl",
     "Stickman Hook",
     "Monkey Mart",
     "Blocky Blast Puzzle",
     "Level Devil",
+    "Goose Taxi",
+    "Word Game",
+    "Tap Out Block Escape",
+    "Bonk Box",
+    "Gang City",
+    "Mahjong Zen",
+    "Kaiju Rumble",
+    "King of Crabs",
+    "Power Line Tycoon",
+    "Tap Away Arrow Art",
     "Crash Lab Sandbox",
     "Crown City",
     "Blab Stealth",
     "Going UP Cat Runner 3d",
     "Merge Battler",
-    "Jumpy Tower",
     "Boba Please",
+    "Jumpy Tower",
     "Brainrot Digger",
     "Diva Bracelet Studio",
-    "Snake 2048",
     "Critters Evolution",
+    "Snake 2048",
     "Dino Survivor",
     "Sprint Bridge",
     "Fashion Dress UP",
     "MY Little Cafe Tycoon",
     "Sweet Bakery Cake Decoration",
     "Dirtnap Sandbox",
-    "Ramp Car Chase",
-    "Crazy Kaiju 3d",
-    "Honey Money",
-    "Kingsclash IO",
-    "Windlings",
-    "Block RP",
-    "Bubble Gum",
-    "Lumatopia",
-    "Liz World",
-    "Real Bus Driving",
-    "Moorko"
+    "Ramp Car Chase"
    ],
    "poki_sports": [
     "Chess Pro",
     "Subway Surfers",
-    "Tag",
-    "Master Chess",
-    "Slime Keyboard Escape",
     "Minefun IO",
+    "Rainbow Obby",
+    "The Last Elevator",
+    "Master Chess",
     "Drift Boss",
     "Retro Bowl",
     "Stickman Hook",
@@ -974,97 +979,106 @@
     "Level Devil",
     "Basketball Stars",
     "Basketball Real",
-    "Speed Stars",
     "Soccer Skills 2 World Cup",
     "Retro Bowl College",
-    "American Football Real",
-    "Big Shot Boxing",
-    "Rise Eleven",
-    "Super Strikers",
-    "Gym Glow UP Boxing Makeover Simulator",
-    "Bicycle Rush",
-    "Disco Soccer",
-    "Soccer Uppy",
-    "Mascot Golf Brawl",
-    "Beach Boxing Simulator",
-    "A Small World Cup Multiplayer",
+    "Speed Stars",
     "4th and Goal 2026",
-    "Ghost Dunk",
+    "American Football Real",
+    "Rim Rebels 3v3",
+    "Kingz Pool Online",
+    "Big Shot Boxing",
+    "Strike District",
+    "Football Legends",
     "Basketball Superstars",
-    "Soccer Baller Life",
-    "Goalheads IO",
-    "Penalty Shooters 2",
+    "Unicycle Hero",
     "Hockey Taka",
-    "4th and Goal 2024",
-    "Dunkers 2",
-    "Tennis Masters",
-    "Ping Pong GO",
-    "Football Legends"
+    "Flat Baseball",
+    "Soccer Real",
+    "Power Badminton",
+    "Goalheads IO",
+    "Soccer Skills Champions League",
+    "Pro Referee Simulator",
+    "Beach Boxing Simulator",
+    "NO Fault Cup 2026",
+    "First and Ten",
+    "World Soccer Champions",
+    "Soccer 5",
+    "Super Liquid Soccer",
+    "Ping Pong GO"
    ],
    "poki_popular": [
     "Chess Pro",
     "Subway Surfers",
-    "Tag",
-    "Master Chess",
-    "Slime Keyboard Escape",
     "Minefun IO",
+    "Rainbow Obby",
+    "The Last Elevator",
+    "Master Chess",
     "Drift Boss",
     "Retro Bowl",
     "Stickman Hook",
     "Monkey Mart",
     "Blocky Blast Puzzle",
     "Level Devil",
-    "Speedway Racing",
     "Vortellas Dress UP",
-    "War the Knights",
-    "Liz World",
-    "Aquaparkio",
-    "Dino Simulator",
-    "Dino Survivor",
-    "Country Balls World War",
-    "Sweet Bakery Cake Decoration",
-    "Windlings",
-    "Critters Evolution",
-    "Hide and Paint",
-    "Diva Bracelet Studio",
-    "Tnt Sandbox",
+    "Slime Keyboard Escape",
     "Jumpy Tower",
+    "Speedway Racing",
+    "Hide and Paint",
+    "Aquaparkio",
+    "War the Knights",
+    "Dino Survivor",
+    "Crash Lab Sandbox",
+    "Country Balls World War",
+    "Liz World",
+    "Blab Stealth",
+    "Windlings",
+    "Dino Simulator",
+    "Brain Test Tricky Puzzles",
+    "Dirtnap Sandbox",
+    "Solitaire Ultimate",
     "Hole IO",
-    "Ragdoll Hit",
+    "Diva Hair Salon",
+    "Count Control Legends",
     "Paperio 2",
-    "Kingsclash IO",
-    "Ramp Car Chase",
-    "Basketball Stars",
+    "Ragdoll Hit",
+    "Tnt Sandbox",
+    "Boba Please",
+    "Decor Life",
     "Theft City",
-    "Dont Drop EM",
-    "Planet Destruction",
-    "Magic Battleground",
-    "Snake vs Worms",
-    "Basketball Real",
-    "Drive Mad"
+    "Critters Evolution",
+    "Slice Master"
    ]
   },
-  "portal_scout_date": "2026-12-21",
+  "portal_scout_date": "2026-12-28",
   "portal_scout": {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "pages": {
     "crazygames_new": {
      "url": "https://www.crazygames.com/new",
      "top": [
-      "I AM the Manager",
-      "Money Mountain",
-      "Obby Break AN Egg Qjn",
-      "Dogfight Squadron",
-      "Gearevolution",
-      "Metal Detector Simulator Ycc",
-      "Hungry Slimes",
-      "Water the Plant Qiv",
-      "Bayday IO",
-      "Truck Crushers",
-      "Samum   Citadel",
-      "Dig Through Rock Into the Depths"
+      "Office Hero",
+      "Deck Knight Kyt",
+      "Obby Race Rainbow Parkour Fvj",
+      "Hookaboo IO",
+      "Touchdown Rush Imh",
+      "Babel Brick Tycoon",
+      "Red Ball 4 Abm",
+      "Wizarder",
+      "Critters Snack",
+      "Rummicombo",
+      "Dust Off Mars Oos",
+      "Living Slide"
      ],
-     "new_this_week": []
+     "new_this_week": [
+      "Office Hero",
+      "Deck Knight Kyt",
+      "Obby Race Rainbow Parkour Fvj",
+      "Hookaboo IO",
+      "Touchdown Rush Imh",
+      "Babel Brick Tycoon",
+      "Red Ball 4 Abm",
+      "Wizarder"
+     ]
     },
     "crazygames_sports": {
      "url": "https://www.crazygames.com/c/sports",
@@ -1082,35 +1096,46 @@
       "4th and Goal 2019",
       "Wrestle Bros"
      ],
-     "new_this_week": []
+     "new_this_week": [
+      "Steez Gag"
+     ]
     },
     "crazygames_hot": {
      "url": "https://www.crazygames.com/hot",
      "top": [
-      "8 Ball Pool Billiards Multiplayer",
-      "Uno Online",
-      "Hexa Stack",
-      "Find the Cow Lqn",
-      "Open House",
-      "Stone Grass Mowing Simulator",
-      "Bubble Shooter Classic",
-      "Cooking Rage Cno",
-      "Mini Golf Club",
-      "Mister Mine",
-      "Fleece Factory",
-      "Wood Block Journey"
+      "Rubble Town Xga",
+      "Bayday IO",
+      "Dude vs Winter",
+      "Forgotten Treasure 2   Match 3",
+      "Fidget Spinner Idle Mtd",
+      "Hidden Objects Island Secrets",
+      "Motherload",
+      "Butterfly Shimai",
+      "Wood Screw Bolts Puzzle",
+      "Canteen Rush",
+      "Hidden Object Detective Story",
+      "Bricks Breaker"
      ],
-     "new_this_week": []
+     "new_this_week": [
+      "Rubble Town Xga",
+      "Bayday IO",
+      "Dude vs Winter",
+      "Forgotten Treasure 2   Match 3",
+      "Fidget Spinner Idle Mtd",
+      "Butterfly Shimai",
+      "Wood Screw Bolts Puzzle",
+      "Canteen Rush"
+     ]
     },
     "poki_new": {
      "url": "https://poki.com/en/new",
      "top": [
       "Chess Pro",
       "Subway Surfers",
-      "Tag",
-      "Master Chess",
-      "Slime Keyboard Escape",
       "Minefun IO",
+      "Rainbow Obby",
+      "The Last Elevator",
+      "Master Chess",
       "Drift Boss",
       "Retro Bowl",
       "Stickman Hook",
@@ -1118,17 +1143,26 @@
       "Blocky Blast Puzzle",
       "Level Devil"
      ],
-     "new_this_week": []
+     "new_this_week": [
+      "Rainbow Obby",
+      "The Last Elevator",
+      "Goose Taxi",
+      "Word Game",
+      "Tap Out Block Escape",
+      "Bonk Box",
+      "Gang City",
+      "Mahjong Zen"
+     ]
     },
     "poki_sports": {
      "url": "https://poki.com/en/sports",
      "top": [
       "Chess Pro",
       "Subway Surfers",
-      "Tag",
-      "Master Chess",
-      "Slime Keyboard Escape",
       "Minefun IO",
+      "Rainbow Obby",
+      "The Last Elevator",
+      "Master Chess",
       "Drift Boss",
       "Retro Bowl",
       "Stickman Hook",
@@ -1136,17 +1170,21 @@
       "Blocky Blast Puzzle",
       "Level Devil"
      ],
-     "new_this_week": []
+     "new_this_week": [
+      "Rainbow Obby",
+      "The Last Elevator",
+      "Rim Rebels 3v3"
+     ]
     },
     "poki_popular": {
      "url": "https://poki.com/en/popular",
      "top": [
       "Chess Pro",
       "Subway Surfers",
-      "Tag",
-      "Master Chess",
-      "Slime Keyboard Escape",
       "Minefun IO",
+      "Rainbow Obby",
+      "The Last Elevator",
+      "Master Chess",
       "Drift Boss",
       "Retro Bowl",
       "Stickman Hook",
@@ -1154,7 +1192,10 @@
       "Blocky Blast Puzzle",
       "Level Devil"
      ],
-     "new_this_week": []
+     "new_this_week": [
+      "Rainbow Obby",
+      "The Last Elevator"
+     ]
     }
    }
   },
@@ -1734,6 +1775,96 @@
     "score": 10,
     "date": "2026-12-27",
     "proof": []
+   },
+   {
+    "line": "slogan",
+    "item": "hoodie",
+    "color": "forest green",
+    "placement": "back",
+    "design_text": "OVERTIME THRILLER",
+    "line2": "",
+    "look": "clean minimalist sans-serif text centered on the back, small icon on front left chest",
+    "why_now": "Fans are talking about crazy overtime finishes all week and want heavy hoodies that match the weather.",
+    "title": "Overtime Thriller Forest Green Hoodie",
+    "tags": [
+     "greenhoodie",
+     "heavyweight",
+     "ohiofans",
+     "footballfan",
+     "sportshoodie",
+     "streetwear",
+     "comfy",
+     "fallfashion",
+     "mensapparel",
+     "casual",
+     "oversized",
+     "hoodieseason",
+     "hype"
+    ],
+    "price": "$45.99",
+    "score": 8,
+    "date": "2026-12-28",
+    "proof": []
+   },
+   {
+    "line": "sauce",
+    "item": "trucker hat",
+    "color": "navy",
+    "placement": "front",
+    "design_text": "TOO MUCH SAUCE",
+    "line2": "",
+    "look": "structured foam front trucker hat with white mesh back and bold curved embroidery",
+    "why_now": "Trucker hats are dominating every creator's merch drop right now.",
+    "title": "Too Much Sauce Navy Trucker Hat",
+    "tags": [
+     "truckerhat",
+     "hats",
+     "snapback",
+     "streetwear",
+     "toomuchsauce",
+     "dadhat",
+     "meshcap",
+     "navy",
+     "ohiosports",
+     "mensfashion",
+     "accessories",
+     "hypebeast",
+     "style"
+    ],
+    "price": "$24.99",
+    "score": 9,
+    "date": "2026-12-28",
+    "proof": []
+   },
+   {
+    "line": "slogan",
+    "item": "crewneck",
+    "color": "charcoal",
+    "placement": "front",
+    "design_text": "NOTHING CAME IN TODAY",
+    "line2": "",
+    "look": "vintage distressed text centered on a cozy charcoal crewneck",
+    "why_now": "Captures the exact mood of waiting on packages and checking tracking all day.",
+    "title": "Nothing Came In Today Charcoal Crewneck",
+    "tags": [
+     "crewneck",
+     "charcoal",
+     "cozy",
+     "streetwear",
+     "relatable",
+     "funny",
+     "mensapparel",
+     "sweatshirt",
+     "fallstyle",
+     "comfy",
+     "loungewear",
+     "oversized",
+     "gift"
+    ],
+    "price": "$38.99",
+    "score": 8,
+    "date": "2026-12-28",
+    "proof": []
    }
   ],
   "dropship_board": [
@@ -1884,9 +2015,9 @@
   ],
   "mayor_notes": {
    "Merch Studio": {
-    "note": "Post at least one mockup or drop the dead designs to save time.",
-    "grade": "F",
-    "date": "2026-12-25"
+    "note": "Tie merch slogans directly to proven viral local moments instead of unvalidated generic text.",
+    "grade": "C",
+    "date": "2026-12-28"
    },
    "Mr. Do-It-All": {
     "note": "Stick strictly to digital and local media services that require zero upfront physical labor.",
@@ -1914,8 +2045,23 @@
     "date": "2026-12-28"
    },
    "Ohio Sports Arena": {
-    "note": "Finish the Jarrett Allen story completely without cutting off mid-sentence.",
+    "note": "Never output an empty script; ensure every pitch includes full spoken lines ready to record.",
+    "grade": "C",
+    "date": "2026-12-28"
+   },
+   "National Sports Desk": {
+    "note": "Stick strictly to verified real-world facts without fabricating player rosters or quotes.",
+    "grade": "F",
+    "date": "2026-12-28"
+   },
+   "Problem Hunter": {
+    "note": "Identify specific high-converting Amazon affiliate ASINs rather than broad product categories.",
     "grade": "B",
+    "date": "2026-12-28"
+   },
+   "Game Day": {
+    "note": "Never plan or suggest using live broadcast footage or game streams.",
+    "grade": "F",
     "date": "2026-12-28"
    }
   },
@@ -2127,81 +2273,82 @@
   "checkin_read": []
  },
  "totals": {
-  "videos": 73,
+  "videos": 76,
   "ideas": 17,
-  "trends": 45,
-  "runs": 18,
-  "ai_calls": 150,
-  "tokens": 422820
+  "trends": 48,
+  "runs": 19,
+  "ai_calls": 156,
+  "tokens": 446549
  },
  "last_run": {
-  "at": "2026-12-28T12:59:05+00:00",
-  "run": "morning",
-  "requests": 10,
+  "at": "2026-12-28T21:43:32+00:00",
+  "run": "afternoon",
+  "requests": 6,
   "allowance": 10,
-  "used_today": 10,
-  "tokens": 24534,
+  "used_today": 16,
+  "tokens": 23729,
   "practice": false,
   "status": {
-   "ohio_sports": "worked",
-   "game_day": "worked",
-   "kids_studio": "worked",
-   "family_channel": "worked",
-   "national_sports": "worked",
-   "manager": "worked",
-   "ad_studio": "worked",
    "trend_scout": "worked",
-   "idea_lab": "worked",
-   "doitall": "worked",
-   "bank": "worked"
+   "ohio_sports": "worked",
+   "national_sports": "worked",
+   "game_studio": "worked",
+   "problem_hunter": "worked",
+   "shirt_studio": "worked",
+   "dropship_lab": "worked"
   }
  },
  "briefing": {
-  "headline": "Zero dollars earned yet, so free local business outreach and direct-to-camera sports shorts are the immediate focus.",
+  "headline": "Cut the fake sports rumors and focus on high-commission dad gear and rapid local sports shorts.",
   "picks": [
    {
-    "district": "Ad Studio",
-    "pitch": "Butter Room 1295 $40 Shoutout",
-    "why": "Direct local business pitch utilizing the 24K follower page for quick cash.",
-    "money": "$40",
-    "minutes": 15,
-    "days_to_cash": 3,
-    "confidence": 8
-   },
-   {
-    "district": "Ad Studio",
-    "pitch": "Qamaria Yemeni Coffee Website",
-    "why": "High-ticket service building a clean site for a newly opened local shop.",
-    "money": "$300",
-    "minutes": 60,
-    "days_to_cash": 7,
-    "confidence": 7
-   },
-   {
     "district": "Ohio Sports Arena",
-    "pitch": "Jarrett Allen Shoes Short",
-    "why": "Engaging organic short utilizing unique sports trivia to drive platform views.",
-    "money": "$50",
-    "minutes": 20,
+    "pitch": "Three Ohio Sports Updates You Missed",
+    "why": "A rapid multi-team Ohio recap brings fast engagement with zero rights risk and minimal recording time.",
+    "money": "$20",
+    "minutes": 25,
     "days_to_cash": 14,
     "confidence": 7
+   },
+   {
+    "district": "Problem Hunter",
+    "pitch": "Lab-Tested Jogging Strollers Guide",
+    "why": "High-ticket baby gear affiliate sales earn $20-$40 per conversion directly aligned with Dev's dad audience.",
+    "money": "$60",
+    "minutes": 35,
+    "days_to_cash": 10,
+    "confidence": 6
+   },
+   {
+    "district": "Game Studio",
+    "pitch": "Submit Pocket Passer to Poki and CrazyGames",
+    "why": "Submitting existing HTML5 web builds opens recurring ad revenue without spending another dime.",
+    "money": "$75",
+    "minutes": 30,
+    "days_to_cash": 21,
+    "confidence": 5
    }
   ],
   "grades": [
    {
     "district": "Ohio Sports Arena",
-    "grade": "B",
-    "fix": "Finish the Jarrett Allen story completely without cutting off mid-sentence."
+    "grade": "C",
+    "fix": "Never output an empty script; ensure every pitch includes full spoken lines ready to record."
    },
    {
     "district": "National Sports Desk",
-    "grade": "A",
-    "fix": ""
+    "grade": "F",
+    "fix": "Stick strictly to verified real-world facts without fabricating player rosters or quotes."
    },
    {
-    "district": "Ad Studio",
-    "grade": "A",
-    "fix": ""
+    "district": "Problem Hunter",
+    "grade": "B",
+    "fix": "Identify specific high-converting Amazon affiliate ASINs rather than broad product categories."
+   },
+   {
+    "district": "Merch Studio",
+    "grade": "C",
+    "fix": "Tie merch slogans directly to proven viral local moments instead of unvalidated generic text."
    },
    {
     "district": "Trend Scout",
@@ -2209,56 +2356,43 @@
     "fix": ""
    },
    {
-    "district": "Idea Lab",
-    "grade": "C",
-    "fix": "Abandon generic AI drama channels and focus on local sports or service monetization."
-   },
-   {
-    "district": "Manager",
-    "grade": "B",
-    "fix": "Drop the scheduled live stream watch-along to avoid any risk of game broadcast warnings."
-   },
-   {
-    "district": "Mr. Do-It-All",
-    "grade": "C",
-    "fix": "Stick strictly to digital and local media services that require zero upfront physical labor."
-   },
-   {
-    "district": "Bank",
-    "grade": "A",
-    "fix": ""
+    "district": "Game Day",
+    "grade": "F",
+    "fix": "Never plan or suggest using live broadcast footage or game streams."
    }
   ],
   "orders": [
    {
-    "task": "Record and publish a direct-to-camera short on the Browns loss and Jarrett Allen's shoes.",
-    "minutes": 30,
-    "why": "Drives organic views and engagement on the 24K follower sports page."
+    "task": "Record and publish a 60-second direct-to-camera short using the 'Three Ohio Sports Updates' recap script.",
+    "minutes": 25,
+    "why": "Builds local Ohio sports viewership and creator fund revenue with zero footage risk."
    },
    {
-    "task": "Send custom DM pitch to Butter Room 1295 offering the $40 first-time testimonial shoutout.",
-    "minutes": 30,
-    "why": "Secures the fastest direct cash conversion from a local business."
+    "task": "Shoot a 60-second TikTok/Short ranking the top 2 lab-tested jogging strollers and drop the affiliate link in bio.",
+    "minutes": 35,
+    "why": "High-ticket dad-niche affiliate clicks generate direct Amazon commissions."
    },
    {
-    "task": "Send custom DM pitch to Qamaria Yemeni Coffee offering the $300 website build.",
+    "task": "Zip the Pocket Passer web build and submit it to CrazyGames developer portal for distribution review.",
     "minutes": 30,
-    "why": "Pitches a high-ticket service directly to a new local storefront."
+    "why": "One-time upload gives a free path to passive web game ad monetization."
+   },
+   {
+    "task": "Post a text poll on YouTube and TikTok regarding the Cavs at Celtics matchup to drive organic engagement.",
+    "minutes": 10,
+    "why": "Boosts channel algorithm standing ahead of the game with zero production cost."
    }
   ],
   "do_today": [
-   "Record and publish a direct-to-camera short on the Browns loss and Jarrett Allen's shoes.",
-   "Send custom DM pitch to Butter Room 1295 offering the $40 first-time testimonial shoutout.",
-   "Send custom DM pitch to Qamaria Yemeni Coffee offering the $300 website build."
+   "Record and publish a 60-second direct-to-camera short using the 'Three Ohio Sports Updates' recap script.",
+   "Shoot a 60-second TikTok/Short ranking the top 2 lab-tested jogging strollers and drop the affiliate link in bio.",
+   "Zip the Pocket Passer web build and submit it to CrazyGames developer portal for distribution review.",
+   "Post a text poll on YouTube and TikTok regarding the Cavs at Celtics matchup to drive organic engagement."
   ],
-  "minutes": 90,
-  "next_level": "Convert the local sports audience into a recurring base of paying local business shoutout clients.",
-  "note": "The town focuses entirely on direct outreach to local businesses and organic sports shorts to generate our first real dollar.",
-  "week_review": {
-   "worked": "Ad studio local business pitch concepts.",
-   "cut": "Risk-heavy live stream plans that could trigger platform strikes.",
-   "double_down": "Direct messaging local businesses with proof of the 24K follower sports audience."
-  }
+  "minutes": 100,
+  "next_level": "Track link clicks on affiliate shorts to identify which high-ticket parenting products convert best.",
+  "note": "AI Town will filter out fabricated sports claims and prioritize validated affiliate problems and local team updates.",
+  "week_review": null
  },
  "ideas": [
   {
@@ -2396,6 +2530,36 @@
   {
    "name": "Cavs at Celtics",
    "kind": "search",
+   "why_hot": "The Cleveland Cavaliers play the Boston Celtics tonight at 08:00 PM ET.",
+   "angle": "Time to see if the Cavs can carry that momentum from beating the Wizards straight into Boston tonight.",
+   "format": "hot take",
+   "post_by": "tonight before 8 PM ET",
+   "source": "https://arizonasports.com/haboob-blog/the-onion-holiday-bowl-arizona-duke",
+   "date": "2026-12-28"
+  },
+  {
+   "name": "Browns Loss to Ravens",
+   "kind": "search",
+   "why_hot": "The Cleveland Browns lost to the Baltimore Ravens 23-20, dropping them to an 8-7 record.",
+   "angle": "Still shaking my head over that three-point loss to Baltimore. Dropping to 8-7 hurts when every single game matters this late in the year.",
+   "format": "overreaction or not",
+   "post_by": "tonight",
+   "source": "https://nfltraderumors.co/chiefs-signing-s-justin-reid-to-practice-squad/",
+   "date": "2026-12-28"
+  },
+  {
+   "name": "Blue Jackets Loss to Oilers",
+   "kind": "search",
+   "why_hot": "The Columbus Blue Jackets lost 4-3 to the Edmonton Oilers, making their record 18-18-2.",
+   "angle": "Tough 4-3 final against Edmonton putting us right back to an even 18-18-2. We just couldn't quite close it out.",
+   "format": "reaction",
+   "post_by": "tonight",
+   "source": "https://sneakerbardetroit.com/air-jordan-72-release-date/",
+   "date": "2026-12-28"
+  },
+  {
+   "name": "Cavs at Celtics",
+   "kind": "search",
    "why_hot": "The Cleveland Cavaliers play the Boston Celtics today at 08:00 PM ET.",
    "angle": "Coming off that 123-104 win over the Wizards, hitting 15-17, we have to walk right into Boston against a 23-8 squad tonight.",
    "format": "hot take",
@@ -2442,39 +2606,94 @@
    "post_by": "before Sunday's game at 6:00 PM ET",
    "source": "https://sports.yahoo.com/nfl/articles/elic-ayomanors-case-titans-2027-233502130.html",
    "date": "2026-12-27"
-  },
-  {
-   "name": "blue jackets vs oilers",
-   "kind": "search",
-   "why_hot": "The 18-18-1 Columbus Blue Jackets play the 27-8-4 Edmonton Oilers at 06:00 PM ET today following a 6-4 loss to the Washington Capitals.",
-   "angle": "Blue Jackets sitting at 18-18-1 have to turn around and face the 27-8-4 Oilers right after that Capitals loss.",
-   "format": "by the numbers",
-   "post_by": "before Sunday's game at 6:00 PM ET",
-   "source": "https://www.foxsports.com/articles/nhl/blues-bring-win-streak-into-game-against-the-rangers",
-   "date": "2026-12-27"
-  },
-  {
-   "name": "Bengals Win Over Colts",
-   "kind": "search",
-   "why_hot": "Cincinnati Bengals defeated the Indianapolis Colts 41-23 to improve to 10-5.",
-   "angle": "Dropping 41 points to move to 10-5 is massive. Time to talk about how this offense is clicking right when we need it.",
-   "format": "hot take",
-   "post_by": "tonight",
-   "source": "https://beyondtheflag.com/5-possible-additions-2027-daytona-500-entry-list-01mag86rdn0z",
-   "date": "2026-12-27"
-  },
-  {
-   "name": "Blue Jackets vs Oilers",
-   "kind": "search",
-   "why_hot": "Columbus Blue Jackets play the Edmonton Oilers today at 06:00 PM ET, sitting at 18-18-1.",
-   "angle": "Oilers coming to town with a 27-8-4 record is a massive test for Columbus tonight. Let's see if we can pull off the upset.",
-   "format": "overreaction or not",
-   "post_by": "before Sunday's game",
-   "source": "https://beyondtheflag.com/5-possible-additions-2027-daytona-500-entry-list-01mag86rdn0z",
-   "date": "2026-12-27"
   }
  ],
  "videos": [
+  {
+   "title": "Three Ohio Sports Updates You Missed",
+   "district": "ohio_sports",
+   "format": "rapid_three",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-21/2026-12-28-afternoon-three-ohio-sports-updates-you-missed.mp4",
+   "seconds": 23.5,
+   "caption": "Three huge Ohio updates you need to know right now. Which one hurts the most?",
+   "hashtags": [
+    "cleveland",
+    "browns",
+    "cavaliers",
+    "bluejackets",
+    "ohiosports",
+    "nfl",
+    "nba"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+    "https://www.espn.com/nba/game/_/gameId/401910196/wizards-cavaliers",
+    "https://www.espn.com/nhl/game/_/gameId/401893006/oilers-blue-jackets"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-28",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Are The Browns Done After Ravens Loss?",
+   "district": "ohio_sports",
+   "format": "overreaction",
+   "team": "browns",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-21/2026-12-28-afternoon-are-the-browns-done-after-ravens-loss.mp4",
+   "seconds": 22.7,
+   "caption": "Are the Browns completely cooked after dropping to eight and seven? Overreaction or not?",
+   "hashtags": [
+    "clevelandbrowns",
+    "afcnorth",
+    "nflplayoffs",
+    "football",
+    "ohio",
+    "sports"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVXVfWm50bE1NVDlIdnQyNmlQZWplZmFEVzl0X0lfVTE4UE1QR2RvanMyU19Bc1ItcnFZbHIxX0JBejBtd2ZuS0tKSzhHbXBUcWg5d3lzVDctZWRtMkhQU0l4QTQ4TVZJRlk0VkpzaDlWQTN1MDhIbzhSc0MtMXFrYkYwUzFDTWZrUndmZmtqQzhXbGlGVU5qLW0wM2QtalJlc1BjMlVn?oc=5"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-28",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "DeMar DeRozan Is Finally Free",
+   "district": "national_sports",
+   "format": "by_the_numbers",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-21/2026-12-28-afternoon-demar-derozan-is-finally-free.mp4",
+   "seconds": 21.3,
+   "caption": "Where is DeMar DeRozan ending up next? Drop your prediction in the comments.",
+   "hashtags": [
+    "demarderozan",
+    "nuggets",
+    "nbanews",
+    "basketball",
+    "sportsnews"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZnBfTG1vTjZFWk1pLUQ0RkRHVUwtaUZyeHcyVFdIbFM2eXJKQTluRHk1dFNGbUlXcC12ZUIyY2pGanlYdzFYUkpKeHVkWE9RM2lUT1ctVV9DSERxTkwwTXQwM1J0SDZQX0x5MzdMUHotektGNjFaTDRYRXV0SmwwTDVORW52dnZYTjhVREo4MHkwWXlnWEdVYjBZN0dwQTBxQXlTc3JGNG4yMGtuSnF1Ml8zZl91NllfMDZLeXBRVml5OFF0?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSUZ0UjJUVEZKcWo2LWNtdDZ2dlZjUDBzeVdQNHpnMGJ4UmFvdWdWM2xLa3gtaDNFMzJuV0RxNWUxZGJLY05JdFcxSG5ZX3pZR0JvN3NTUDZaRnRjVUJNaXhIcXlvNlhFeFVHcUtmQl83aUl3SjFhQ0o4SGVwUy0wNXNaWjZYbTN3bUlCRjExeEhoQ3JmY2ZwRm1JTGF0NG5fd1ZUeXhnMmlBSllNV0ljRHNCOVFyaDVGbDNBTzZn?oc=5"
+   ],
+   "source_names": [
+    "Bleacher Report"
+   ],
+   "date": "2026-12-28",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
   {
    "title": "Jarrett Allen Shoes Are Wild",
    "district": "ohio_sports",
@@ -3504,86 +3723,113 @@
    "run": "morning",
    "business": "Coldbar",
    "pitch": "Hey! Saw Coldbar just opened up in Italian Village. Huge fan of spots popping up right around game day. I run @devgot2muchsauce covering Ohio sports with 24K local followers. Would love to shout you guys out. Here is my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ \u2014 no pressure at all!"
-  },
-  {
-   "title": "Harvest Pizzeria New Albany Coming Soon",
-   "district": "ad_studio",
-   "format": "sample_ad",
-   "team": "ad",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-sample-ad-harvest-pizzeria-new-albany-coming-soon.mp4",
-   "seconds": 15.4,
-   "caption": "Harvest Pizzeria is heading to New Albany. Are you ready for it?",
-   "hashtags": [
-    "columbuspizza",
-    "newalbanyohio",
-    "columbuseats",
-    "cbusfood",
-    "pizzalovers"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkcyYzdTN1U2TVhSQllHUWtMcUNpT3ZWQUdQaGxzdFFzc0dCV3N2d2pzaUFsQVZiZWlueVBSVS1ORUZaVTdoV2ZncDI4NFBfUVRvUFdVcHFEYzJIMEQzU3NRU1NmRHBrSVRKZWY4a21zN0Vnbk9xUEQ1N21FMWNSNWFYM0hVazNRWFM5cG1ab0JtNE8tQ1RKb0k0dDN1MDljTUV2M2RrSEpUOFVtOVNJYQ?oc=5"
-   ],
-   "source_names": [
-    "Whatnow"
-   ],
-   "date": "2026-12-24",
-   "run": "morning",
-   "business": "Harvest Pizzeria",
-   "pitch": "Hey Harvest Pizzeria team! Saw you are targeting an early opening for the new New Albany location. I build clean, fast mobile websites for local spots so customers can find your menu and hours instantly. Here is an example of my work: https://dgarrett0218.github.io/ai-town/sites/demo/ and my media kit: https://dgarrett0218.github.io/ai-town/mediakit/. Let's chat!"
-  },
-  {
-   "title": "Nana and Berry: Do fish sleep?",
-   "district": "kids_studio",
-   "format": "kids_short",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-nana-and-berry-do-fish-sleep-short.mp4",
-   "seconds": 71.8,
-   "caption": "Nana and Berry discover how fish sleep with their eyes open.",
-   "hashtags": [
-    "NanaAndBerry",
-    "KidsScience",
-    "FishFacts",
-    "CuriousKids",
-    "AnimalFacts"
-   ],
-   "sources": [],
-   "fact_check": "Fish rest with their eyes wide open because they do not have any eyelids.",
-   "date": "2026-12-24",
-   "run": "morning",
-   "footage": [
-    "Pixabay"
-   ]
-  },
-  {
-   "title": "Blue Jackets pull off another wild comeback win",
-   "district": "ohio_sports",
-   "format": "by_the_numbers",
-   "team": "blue_jackets",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-11/2026-12-23-afternoon-blue-jackets-pull-off-another-wild-comeback-win.mp4",
-   "seconds": 22.5,
-   "caption": "Another wild overtime win for Columbus. Can they keep this streak rolling?",
-   "hashtags": [
-    "ColumbusBlueJackets",
-    "NHL",
-    "Hockey",
-    "CBJ",
-    "OhioSports",
-    "Overtime"
-   ],
-   "sources": [
-    "https://www.espn.com/nhl/game/_/gameId/401892987/canadiens-blue-jackets",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfdTBLbXRzS1RLWFZhQ2xwNVJHelBzT1Bjal82N0tWSWJCTzNXeG1wZ2dpbGJYMlEzMGJRSFlzbW51SHV5Y1FkOC1Yb1VHTDNDdzhkOHRwOWtCZw?oc=5",
-    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX0ZHQ0g3YnYzZ3ZQbGptYjJkdy1GTi1iaGx2UV9uTFZhOGU1UnRkMnNPRDJNV0NRNmJ1TWtOTVFsZHptMDQ5QkNEVTZYMHpmVEY4RGtkNUlKb1FJVXk4cFdtSlNzRzcwWDQyNjhNdTNKbmxnZzNxV1NMd0FBbkZEMkFhZ19rQlJaUm80eFYyYmEtTW5ZSmhDR2xWNUFwQVgtc1E4dlBPUy1FalNaclAtMjcwLXpUMF96RW5oLURUTGN1MDI3T2V3eUR4ZWxPMV9QWmF4RUpLYkpUVTdtbnZYWnRuWFdQdXc?oc=5"
-   ],
-   "source_names": [
-    "ESPN"
-   ],
-   "date": "2026-12-23",
-   "run": "afternoon",
-   "business": "",
-   "pitch": ""
   }
  ],
  "log": [
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Scout: post on \"Cavs at Celtics\" tonight before 8 PM ET: Time to see if the Cavs can carry that momentum from beating the Wizards straight into Boston tonight."
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Scout: post on \"Browns Loss to Ravens\" tonight: Still shaking my head over that three-point loss to Baltimore. Dropping to 8-7 hurts when every single game matters this late in the year."
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Scout: post on \"Blue Jackets Loss to Oilers\" tonight: Tough 4-3 final against Edmonton putting us right back to an even 18-18-2. We just couldn't quite close it out."
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Scarlet wrote (rapid three): Three Ohio Sports Updates You Missed"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Scarlet wrote (overreaction): Are The Browns Done After Ravens Loss?"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Dash wrote (by the numbers): DeMar DeRozan Is Finally Free"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Portal Scout read 6 portal page(s)"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Arcade Ace checked 1 game(s) and found 3 upgrade(s)"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Hunter: don't buy unvetted infant car seats and developmen, buy expert-reviewed infant car seats and dev"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Hunter: don't buy generic jogging strollers, buy lab-tested and ranked jogging strollers"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Merch Studio found 3 idea(s): OVERTIME THRILLER (slogan, hoodie); TOO MUCH SAUCE (sauce, trucker hat); NOTHING CAME IN TODAY (slogan, crewneck)"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Merch Studio threw out 2 idea(s): a team/player/brand name, or no proof people want it."
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Dropship Lab found 0 product(s): "
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Dropship Lab threw out 3: no proof, or too little profit after costs."
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Mayor's inspector pulled 1 item(s) that broke your rules: Game Day: LIVE plan mentions showing the game broadcast"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Mayor: Cut the fake sports rumors and focus on high-commission dad gear and rapid local sports shorts."
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Mayor graded Ohio Sports Arena: C (fix: Never output an empty script; ensure every pitch includes full spoken lines ready to record.)"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Mayor graded National Sports Desk: F (fix: Stick strictly to verified real-world facts without fabricating player rosters or quotes.)"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Mayor graded Problem Hunter: B (fix: Identify specific high-converting Amazon affiliate ASINs rather than broad product categories.)"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Mayor graded Merch Studio: C (fix: Tie merch slogans directly to proven viral local moments instead of unvalidated generic text.)"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Mayor graded Trend Scout: A"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Mayor graded Game Day: F (fix: Never plan or suggest using live broadcast footage or game streams.)"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Mayor's pick #1 (Ohio Sports Arena): Three Ohio Sports Updates You Missed"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Mayor's pick #2 (Problem Hunter): Lab-Tested Jogging Strollers Guide"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Mayor's pick #3 (Game Studio): Submit Pocket Passer to Poki and CrazyGames"
+  },
+  {
+   "at": "2026-12-28T21:43:32+00:00",
+   "text": "Mayor's orders: added to today's list in the GitHub app (#8)."
+  },
   {
    "at": "2026-12-28T12:59:05+00:00",
    "text": "Scarlet wrote (report card): Jarrett Allen Shoes Are Wild"
@@ -4279,153 +4525,42 @@
   {
    "at": "2026-12-25T12:53:25+00:00",
    "text": "Mayor's pick #2 (Ohio Sports Arena): FRIDAY OVERREACTION: Harden 26 Pts For Cavs"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Mayor's pick #3 (Ad Studio): HangOverEasy Website Build"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Mayor's orders posted to your GitHub app (#5)."
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Scout: post on \"Caitlin Clark Recruitment Strategy\" tonight: Look, everyone's obsessed with who the Fever are hiring as coach, but the real story is getting the right pieces around Clark. Let's get serious about who we are bringing to town."
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Scout: post on \"Cavs Win Over Wizards\" tonight: We got the W over Washington to sit at 14-17, and I'm just saying we needed that momentum heading into the holiday. Let's keep stacking wins, Cleveland!"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Scout: post on \"Dijon Lee Jr Transfer Portal\" tonight: Another big name hitting the transfer portal in college football, and you know everyone's going to be watching where he lands. Let's see if anyone from Ohio makes a push for him."
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Scarlet wrote (rapid three): Cavs Roll, Plus Massive News for Bengals and Browns"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Scarlet wrote (by the numbers): Can Columbus Stay Above .500 in Washington?"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Dash wrote (hot take): Jake Paul Drives Batmobile to Boxing Fight"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Arcade Ace checked 1 game(s) and found 3 upgrade(s)"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Hunter: don't buy cheap portable chargers and weak power b, buy tested high-capacity portable power bank"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Hunter: don't buy slow standard wall chargers and outdated, buy high-output USB-C wall chargers"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Merch Studio found 2 idea(s): SAUCE DIFFERENT (sauce, trucker hat); OVERTIME THRILLER (slogan, crewneck)"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Merch Studio threw out 3 idea(s): a team/player/brand name, or no proof people want it."
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Dropship Lab found 3 product(s): Portable Handheld Mini Fan (~$16 profit each); Desktop Cable Management Box Organizer (~$15 profit each); Portable Neck Reading Light (~$16 profit each)"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Mayor's inspector pulled 2 item(s) that broke your rules: Problem Hunter: caption is missing the #ad / AI host disclosure; Problem Hunter: caption is missing the #ad / AI host disclosure"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Mayor: Focus on high-velocity short-form sports content and get Pocket Passer submitted for web portal ad revenue."
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Mayor graded Ohio Sports Arena: C (fix: Finish every script completely before submitting; the Columbus script was left empty.)"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Mayor graded National Sports Desk: A"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Mayor graded Merch Studio: C (fix: Validate slogans against actual audience comments before pitching merch with zero proof.)"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Mayor graded Trend Scout: B (fix: Add specific Ohio viewer hooks to national talking points.)"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Mayor graded Problem Hunter: F (fix: Mandatory inclusion of #ad and AI host disclosure in every single caption draft.)"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Mayor graded Game Studio: B (fix: Focus entirely on web portal distribution before adding more feature updates.)"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Mayor graded Dropship Lab: C (fix: Pitch products with an obvious viral visual problem-solver hook rather than standard catalog items.)"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Mayor's pick #1 (National Sports Desk): Jake Paul Drives Batmobile to Boxing Fight short"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Mayor's pick #2 (Ohio Sports Arena): Cavs Roll, Plus Massive News for Bengals and Browns short"
-  },
-  {
-   "at": "2026-12-24T21:42:20+00:00",
-   "text": "Mayor's pick #3 (Game Studio): Submit completed Pocket Passer build to CrazyGames and Poki"
   }
  ],
  "spent_dollars": 0,
  "pitches_to_mayor": {
   "Ohio Sports Arena": [
-   "Jarrett Allen Shoes Are Wild",
-   "Calais Campbell Broke The Browns"
+   "Three Ohio Sports Updates You Missed",
+   "Are The Browns Done After Ravens Loss?"
   ],
   "National Sports Desk": [
-   "Ravens Overtime Win Shows The Truth About AFC North"
-  ],
-  "Ad Studio": [
-   "Qamaria Yemeni Coffee: A clean, mobile-friendly website for a new business (home, menu or services, hours, map, contact, photos): $300 to build, they pay about $12 a year for their own domain name. Optional $25 a month for updates. Best for new businesses with no website or only a Facebook page. Example to show them: https://dgarrett0218.github.io/ai-town/sites/demo/",
-   "Butter Room 1295: Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial."
+   "DeMar DeRozan Is Finally Free"
   ],
   "Trend Scout": [
    "Cavs at Celtics",
    "Browns Loss to Ravens",
    "Blue Jackets Loss to Oilers"
   ],
-  "Idea Lab": [
-   "Home Energy Cost-Saving Guides",
-   "AI Short Drama Channel",
-   "AI YouTube Channel Strategy"
+  "Problem Hunter": [
+   "Parents face confusing choices when selecting infant car seats and toys that lack clear safety and developmental guidance.",
+   "Jogging strollers are hard to choose because they require extensive lab testing and ranking to find safe, durable models for running."
   ],
-  "Manager": [
-   "Twenty-four thousand followers is sitting right there waiting to talk to you, Dev, so go reply to that Sunday check-in comment right now before you do anything else.",
-   "Post: Jarrett Allen Shoes Are Wild (5:30 PM)",
-   "LIVE: Start at 7:30 PM for the Cavaliers at Celtics game. Face-only watch-along with a whiteboard for score updates and stats. Ask chat for their halftime score predictions to drive comments and gifts."
+  "Game Studio": [
+   "Upgrade Pocket Passer: Add the final build zip package structure and submit it directly to CrazyGames and Poki distribution portals.",
+   "Upgrade Pocket Passer: Add an unlockable cosmetic reward shop (custom football skins and trail effects) bought with in-game passing yards.",
+   "Upgrade Pocket Passer: Add a Daily Challenge mode with a fixed 3-down puzzle layout and a unique global seed shared via copy-paste links."
   ],
-  "Mr. Do-It-All": [
-   "Push Snow removal this week (in season right now)",
-   "Push Christmas lights this week (in season right now)"
-  ],
-  "Bank": [
-   "Best next buy: One Printify sample order (Merch Studio), worth it the exact moment Dev has a live TikTok Shop video ready to feature the physical shirt"
+  "Merch Studio": [
+   "Merch idea: \"TOO MUCH SAUCE\" trucker hat (sauce)",
+   "Merch idea: \"OVERTIME THRILLER\" hoodie (slogan)",
+   "Merch idea: \"NOTHING CAME IN TODAY\" crewneck (slogan)"
   ]
  },
  "budget": {
   "date": "2026-12-28",
-  "used": 10,
+  "used": 16,
   "daily": 20,
-  "used_lite": 4,
+  "used_lite": 9,
   "daily_lite": 20
  },
  "coach": {
@@ -5090,6 +5225,83 @@
   ]
  },
  "archive": [
+  {
+   "title": "Harvest Pizzeria New Albany Coming Soon",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-sample-ad-harvest-pizzeria-new-albany-coming-soon.mp4",
+   "seconds": 15.4,
+   "caption": "Harvest Pizzeria is heading to New Albany. Are you ready for it?",
+   "hashtags": [
+    "columbuspizza",
+    "newalbanyohio",
+    "columbuseats",
+    "cbusfood",
+    "pizzalovers"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkcyYzdTN1U2TVhSQllHUWtMcUNpT3ZWQUdQaGxzdFFzc0dCV3N2d2pzaUFsQVZiZWlueVBSVS1ORUZaVTdoV2ZncDI4NFBfUVRvUFdVcHFEYzJIMEQzU3NRU1NmRHBrSVRKZWY4a21zN0Vnbk9xUEQ1N21FMWNSNWFYM0hVazNRWFM5cG1ab0JtNE8tQ1RKb0k0dDN1MDljTUV2M2RrSEpUOFVtOVNJYQ?oc=5"
+   ],
+   "source_names": [
+    "Whatnow"
+   ],
+   "date": "2026-12-24",
+   "run": "morning",
+   "business": "Harvest Pizzeria",
+   "pitch": "Hey Harvest Pizzeria team! Saw you are targeting an early opening for the new New Albany location. I build clean, fast mobile websites for local spots so customers can find your menu and hours instantly. Here is an example of my work: https://dgarrett0218.github.io/ai-town/sites/demo/ and my media kit: https://dgarrett0218.github.io/ai-town/mediakit/. Let's chat!"
+  },
+  {
+   "title": "Nana and Berry: Do fish sleep?",
+   "district": "kids_studio",
+   "format": "kids_short",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-nana-and-berry-do-fish-sleep-short.mp4",
+   "seconds": 71.8,
+   "caption": "Nana and Berry discover how fish sleep with their eyes open.",
+   "hashtags": [
+    "NanaAndBerry",
+    "KidsScience",
+    "FishFacts",
+    "CuriousKids",
+    "AnimalFacts"
+   ],
+   "sources": [],
+   "fact_check": "Fish rest with their eyes wide open because they do not have any eyelids.",
+   "date": "2026-12-24",
+   "run": "morning",
+   "footage": [
+    "Pixabay"
+   ]
+  },
+  {
+   "title": "Blue Jackets pull off another wild comeback win",
+   "district": "ohio_sports",
+   "format": "by_the_numbers",
+   "team": "blue_jackets",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-11/2026-12-23-afternoon-blue-jackets-pull-off-another-wild-comeback-win.mp4",
+   "seconds": 22.5,
+   "caption": "Another wild overtime win for Columbus. Can they keep this streak rolling?",
+   "hashtags": [
+    "ColumbusBlueJackets",
+    "NHL",
+    "Hockey",
+    "CBJ",
+    "OhioSports",
+    "Overtime"
+   ],
+   "sources": [
+    "https://www.espn.com/nhl/game/_/gameId/401892987/canadiens-blue-jackets",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfdTBLbXRzS1RLWFZhQ2xwNVJHelBzT1Bjal82N0tWSWJCTzNXeG1wZ2dpbGJYMlEzMGJRSFlzbW51SHV5Y1FkOC1Yb1VHTDNDdzhkOHRwOWtCZw?oc=5",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX0ZHQ0g3YnYzZ3ZQbGptYjJkdy1GTi1iaGx2UV9uTFZhOGU1UnRkMnNPRDJNV0NRNmJ1TWtOTVFsZHptMDQ5QkNEVTZYMHpmVEY4RGtkNUlKb1FJVXk4cFdtSlNzRzcwWDQyNjhNdTNKbmxnZzNxV1NMd0FBbkZEMkFhZ19rQlJaUm80eFYyYmEtTW5ZSmhDR2xWNUFwQVgtc1E4dlBPUy1FalNaclAtMjcwLXpUMF96RW5oLURUTGN1MDI3T2V3eUR4ZWxPMV9QWmF4RUpLYkpUVTdtbnZYWnRuWFdQdXc?oc=5"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-23",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
   {
    "title": "Bengals and Browns news update",
    "district": "ohio_sports",
@@ -6083,6 +6295,75 @@
  "film_today": [
   {
    "date": "2026-12-28",
+   "run": "afternoon",
+   "title": "Three Ohio Sports Updates You Missed",
+   "script": "Are we cursed in Cleveland or just unlucky?\nLet's run through three quick Ohio updates.\nFirst up, the Browns drop to eight and seven after a twenty-three to twenty loss to the Ravens.\nTough break.\nSecond, the Cavs took down the Wizards one hundred twenty-three to one hundred four for their fourth win in a row.\nThat's what I like to see.\nAnd finally, the Blue Jackets fought hard but lost four to three in overtime to the Oilers.\nMcDavid got them in the extra frame.\nWhich of these three hurts the most to look at right now?\nDrop it in the comments.",
+   "cards": [
+    {
+     "type": "vs",
+     "when": "twenty-three to twenty loss to the Ravens",
+     "text": "20, BROWNS ; 23, RAVENS",
+     "label": "Final Score"
+    },
+    {
+     "type": "vs",
+     "when": "one hundred twenty-three to one hundred four",
+     "text": "123, CAVS ; 104, WIZARDS",
+     "label": "Four In A Row"
+    },
+    {
+     "type": "card",
+     "when": "lost four to three in overtime",
+     "text": "4-3 OT",
+     "label": "Blue Jackets"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+    "https://www.espn.com/nba/game/_/gameId/401910196/wizards-cavaliers",
+    "https://www.espn.com/nhl/game/_/gameId/401893006/oilers-blue-jackets"
+   ],
+   "captions": {
+    "tiktok": "Three quick Ohio sports updates you need to know. Which one hurts the most? #cleveland #browns #cavaliers #bluejackets #ohiosports",
+    "youtube_title": "Three Ohio Sports Updates You Missed",
+    "instagram": "Three quick Ohio sports updates you need to know. Which one hurts the most? #cleveland #browns #cavaliers #bluejackets #ohiosports",
+    "facebook": "Three quick Ohio sports updates you need to know. Which one hurts the most?"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "run": "afternoon",
+   "title": "DeMar DeRozan Is Finally Free",
+   "script": "Are we seriously watching DeMar DeRozan hit free agency after apologizing to the entire Nuggets locker room?\nJust like that, his time in Denver is completely done.\nWe are talking about a major star walking away from his contract.\nAnd now everybody around the league is scrambling to guess his next landing spot.\nThink about what this does to the playoff race.\nA proven scorer is suddenly on the open market.\nNo drama, just a clean break after addressing the team directly.\nSo where does a guy like that even go right now?\nAre we looking at a title contender swooping in, or a rebuilding team making a splash?\nDrop your landing spot in the comments and tell me why I am wrong.",
+   "cards": [
+    {
+     "type": "card",
+     "when": "hit free agency",
+     "text": "FREE AGENT",
+     "label": "status"
+    },
+    {
+     "type": "card",
+     "when": "major star walking away",
+     "text": "NUGGETS RELEASE",
+     "label": "update"
+    }
+   ],
+   "desk": "national_sports",
+   "sources": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZnBfTG1vTjZFWk1pLUQ0RkRHVUwtaUZyeHcyVFdIbFM2eXJKQTluRHk1dFNGbUlXcC12ZUIyY2pGanlYdzFYUkpKeHVkWE9RM2lUT1ctVV9DSERxTkwwTXQwM1J0SDZQX0x5MzdMUHotektGNjFaTDRYRXV0SmwwTDVORW52dnZYTjhVREo4MHkwWXlnWEdVYjBZN0dwQTBxQXlTc3JGNG4yMGtuSnF1Ml8zZl91NllfMDZLeXBRVml5OFF0?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSUZ0UjJUVEZKcWo2LWNtdDZ2dlZjUDBzeVdQNHpnMGJ4UmFvdWdWM2xLa3gtaDNFMzJuV0RxNWUxZGJLY05JdFcxSG5ZX3pZR0JvN3NTUDZaRnRjVUJNaXhIcXlvNlhFeFVHcUtmQl83aUl3SjFhQ0o4SGVwUy0wNXNaWjZYbTN3bUlCRjExeEhoQ3JmY2ZwRm1JTGF0NG5fd1ZUeXhnMmlBSllNV0ljRHNCOVFyaDVGbDNBTzZn?oc=5"
+   ],
+   "captions": {
+    "tiktok": "DeMar DeRozan is officially a free agent after parting ways with the Nuggets. Where is he going? #demarderozan #nuggets #nbanews #basketball #sportsnews",
+    "youtube_title": "DeMar DeRozan Free Agency Chaos",
+    "instagram": "DeMar DeRozan is officially a free agent after parting ways with the Nuggets. Where is he going? #demarderozan #nuggets #nbanews #basketball #sportsnews",
+    "facebook": "DeMar DeRozan is officially a free agent after parting ways with the Nuggets. Where is he going?"
+   }
+  },
+  {
+   "date": "2026-12-28",
    "run": "morning",
    "title": "Jarrett Allen Shoes Are Wild",
    "script": "Jarrett Allen wore actual Chuck Taylors in a game.\nSpida Mitchell told him never to do that again.\nThink about that.\nPlaying professional NBA basketball in Converse sneakers.\nWhile the Cavs are rolling.\nExtending their winning streak to a season high four games.\nAfter beating the Washington Wizards one hundred twenty-three to one hundred four.\nYou got guys dropping buckets in retro lifestyle shoes.\nAnd it is actually working.\nWould you ever lace up Chuck Taylors for a real game?",
@@ -6141,67 +6422,44 @@
     "instagram": "How close is this division really? #browns #ravens #afcnorth #nfl #cleveland",
     "facebook": "How close is this division really? Another brutal overtime finish."
    }
-  },
-  {
-   "date": "2026-12-28",
-   "run": "morning",
-   "title": "New Qamaria Yemeni Coffee spot in Pickerington",
-   "script": "Qamaria Yemeni Coffee just opened up their fourth Central Ohio shop right out in Pickerington.\nIf you are tired of the same old coffee routine, this is where you need to be.\nThey are serving up authentic Yemeni coffee in a brand new space.\nGo check out their newest location.\nWhat is your go-to coffee order when you try a new spot for the first time?",
-   "cards": [
-    {
-     "type": "card",
-     "when": "fourth Central Ohio shop",
-     "text": "NOW OPEN",
-     "label": "Pickerington"
-    }
-   ],
-   "desk": "ad_studio",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd1VOcVpEeF9ZaThWYWt0aW1VZTRudEFFZExYbktxbDZ0bUEtd1JncWpCbG5nM21LaEJreWowYzRfN2djd0M2X192UVJyakRoLUpSTnVnVUlaY1g5XzVrYy1BZy1YU3lkQVBrdjVWY1BnSkZyTFdHNU5ET3Y1YVJtcDQ5aVRkT0x3YXVxSWs0OVlBVVBvLTluY3lOcjYxRjVjdGJENXYwdzc5Rlpwb3pEVm5sOU5YMXViS2xPSy1LdnNuME03TGVIcG9na0tFbEFmMktv?oc=5"
-   ],
-   "captions": {
-    "tiktok": "Qamaria Yemeni Coffee opened their fourth Central Ohio shop in Pickerington. #ColumbusCoffee #Pickerington #YemeniCoffee #CentralOhio #CoffeeShop",
-    "youtube_title": "New Qamaria Yemeni Coffee in Pickerington",
-    "instagram": "Qamaria Yemeni Coffee opened their fourth Central Ohio shop in Pickerington. #ColumbusCoffee #Pickerington #YemeniCoffee #CentralOhio #CoffeeShop",
-    "facebook": "Qamaria Yemeni Coffee opened their fourth Central Ohio shop in Pickerington."
-   }
   }
  ],
  "film_this": {
   "date": "2026-12-28",
-  "run": "morning",
-  "title": "Jarrett Allen Shoes Are Wild",
-  "script": "Jarrett Allen wore actual Chuck Taylors in a game.\nSpida Mitchell told him never to do that again.\nThink about that.\nPlaying professional NBA basketball in Converse sneakers.\nWhile the Cavs are rolling.\nExtending their winning streak to a season high four games.\nAfter beating the Washington Wizards one hundred twenty-three to one hundred four.\nYou got guys dropping buckets in retro lifestyle shoes.\nAnd it is actually working.\nWould you ever lace up Chuck Taylors for a real game?",
+  "run": "afternoon",
+  "title": "Three Ohio Sports Updates You Missed",
+  "script": "Are we cursed in Cleveland or just unlucky?\nLet's run through three quick Ohio updates.\nFirst up, the Browns drop to eight and seven after a twenty-three to twenty loss to the Ravens.\nTough break.\nSecond, the Cavs took down the Wizards one hundred twenty-three to one hundred four for their fourth win in a row.\nThat's what I like to see.\nAnd finally, the Blue Jackets fought hard but lost four to three in overtime to the Oilers.\nMcDavid got them in the extra frame.\nWhich of these three hurts the most to look at right now?\nDrop it in the comments.",
   "cards": [
    {
-    "type": "card",
-    "when": "actual Chuck Taylors",
-    "text": "CHUCK TAYLORS",
-    "label": "Footwear"
-   },
-   {
-    "type": "card",
-    "when": "season high four games",
-    "text": "4 GAMES",
-    "label": "Win Streak"
-   },
-   {
-    "type": "card",
-    "when": "one hundred twenty-three",
-    "text": "123 - 104",
+    "type": "vs",
+    "when": "twenty-three to twenty loss to the Ravens",
+    "text": "20, BROWNS ; 23, RAVENS",
     "label": "Final Score"
+   },
+   {
+    "type": "vs",
+    "when": "one hundred twenty-three to one hundred four",
+    "text": "123, CAVS ; 104, WIZARDS",
+    "label": "Four In A Row"
+   },
+   {
+    "type": "card",
+    "when": "lost four to three in overtime",
+    "text": "4-3 OT",
+    "label": "Blue Jackets"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczZ1Q2pvNHhuLUt1bGtUcTJWQUhLNUZvSFh1QUVHUTVER3pSc0dDdmFJb195elVacDRBSXNobkhoTlpFTjJiSDFhSjcwTFJxSnBfNHRJay16aGxYNHAxQWtqVG5mUlBfOWlhMWJrVlVkYWdLcjk4TExpQV8tWVgyT1BJZl9aSUtIQU1hUDhUcTFuR0hOSkliQzgya2ViX0p1NHR6SUZvNnQzUnZPNXBiUU1iMnoyNS1l?oc=5",
-   "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLVlWWU5iT1ZNLTF0U3ZXRk45dVR0b3VKNW1jbUZ0bFRvdmRXNktuekJ3SkR3b0tzYzF3LWNFdGIwbkZNeEU1TEZDUGo4SFlVcUQzdEhMaFRMUTNoNms0YzRvZGxWd1NHbldlTThOcnE0MjlHdkttdTZfOTVxNF9jUDdaaEpSNzd1QlhHRWtfWkFuZkxsRmlLNzJsXy1ZdzFLdWJka3VqMUotc2ZMbDJmUHJXU2Jnd182c1BmejJMYlJxOUJRRzJjMzg4OHlDQQ?oc=5"
+   "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+   "https://www.espn.com/nba/game/_/gameId/401910196/wizards-cavaliers",
+   "https://www.espn.com/nhl/game/_/gameId/401893006/oilers-blue-jackets"
   ],
   "captions": {
-   "tiktok": "Jarrett Allen wore Chuck Taylors in a game and Spida had thoughts. Would you wear them? #Cavaliers #JarrettAllen #NBA #Cleveland #Basketball",
-   "youtube_title": "Jarrett Allen Wore Chuck Taylors In An NBA Game!",
-   "instagram": "Jarrett Allen wore Chuck Taylors in a game and Spida had thoughts. Would you wear them? #Cavaliers #JarrettAllen #NBA #Cleveland #Basketball",
-   "facebook": "Jarrett Allen wore Chuck Taylors in an NBA game and Spida had thoughts. Would you wear them?"
+   "tiktok": "Three quick Ohio sports updates you need to know. Which one hurts the most? #cleveland #browns #cavaliers #bluejackets #ohiosports",
+   "youtube_title": "Three Ohio Sports Updates You Missed",
+   "instagram": "Three quick Ohio sports updates you need to know. Which one hurts the most? #cleveland #browns #cavaliers #bluejackets #ohiosports",
+   "facebook": "Three quick Ohio sports updates you need to know. Which one hurts the most?"
   }
  },
  "hooks": {
@@ -6307,6 +6565,89 @@
   "channels_checked": 11
  },
  "problems": [
+  {
+   "problem": "Parents face confusing choices when selecting infant car seats and toys that lack clear safety and developmental guidance.",
+   "who": "new parents",
+   "bad": "unvetted infant car seats and developmental toys",
+   "why_bad": "Parents face safety recall worries and confusing options when choosing infant car seats and toys for one-year-olds.",
+   "better": "expert-reviewed infant car seats and development-supporting toys",
+   "why_better": "Expert reviews like those from Wirecutter and Forbes help parents pick reliable car seats and toys that support actual development.",
+   "hook": "Tired of sorting through confusing baby gear and car seat options?",
+   "script": "New parents, picking out gear can be wildly overwhelming when you have to worry about safety and recalls. Tons of people say they waste so much time trying to figure out which infant car seats and toys are actually worth your hard-earned cash. The ones people keep recommending are the top infant car seats reviewed by Wirecutter and the development-supporting toys featured by Forbes. Stick to the expert-backed lists to save your sanity. It's in my showcase.",
+   "caption": "Make baby gear shopping way easier with expert-backed lists. #babygear #carseats #parentinghacks #toddlers #ad \u00b7 AI host \u00b7 links may earn a commission",
+   "guide": {
+    "title": "",
+    "chapters": []
+   },
+   "on_screen": [
+    "Stop guessing on car seats",
+    "Stick to expert reviews",
+    "It's in my showcase"
+   ],
+   "pain": 8,
+   "pay": 8,
+   "score": 16,
+   "sources": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE01ZHV3czhLQnhfaGR2S21NV0dEeDFCM3ZJdUdTbGZyb21ycWhUU195MWFVVHQxSUhIdEU1OXNVd3pGUlZnS2lyZGVSRmwzZDZFTkhXcnFHa3p5X0g2WmZCemhUX2RNRTFFQ2RocjU4SlFldw?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa3BNaDdCT21pWjV0Tzhhbk1TSmF5SW1TcVZWaEhHZWtVZUkyc3Q5UWdZMDF3Y05kSHlhLWpVWW45LTZrQWdBbUgxUHlYMk9VSS1ERDF4Z0xyOWZyOW5UZ25hdlVtMzc3OXlja05DaVZNZXh1TGZITjBSdXVUc0l0U2E5b2FlS3FRZ3htSUFzVHFrbkpEQ0FQTmEzT0YyU051dFRyckJ4WkZlTFZCYWlSaWMxOHlqOTRDcDUyWXN3M1VONmNBenFKbVJGM0NmNzc3ZXc?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTTYwSE5GNTFpbWVkMmF4NUhDeUVybzdiang5dmlMTWl2Ri03bTc2UUswUUxralVGby1ILUFIdl9TTHlPX3JkUGVybTVVMFdwa1JGWkU1d3RFd3laME1IMXJNOUNSUWpGdWtXY3hMaTdrM2lacDNIUHhfSVdWRy03NFVGbE9kRldxVVRnVmtjOEVlQQ?oc=5"
+   ],
+   "better_sources": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE01ZHV3czhLQnhfaGR2S21NV0dEeDFCM3ZJdUdTbGZyb21ycWhUU195MWFVVHQxSUhIdEU1OXNVd3pGUlZnS2lyZGVSRmwzZDZFTkhXcnFHa3p5X0g2WmZCemhUX2RNRTFFQ2RocjU4SlFldw?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTTYwSE5GNTFpbWVkMmF4NUhDeUVybzdiang5dmlMTWl2Ri03bTc2UUswUUxralVGby1ILUFIdl9TTHlPX3JkUGVybTVVMFdwa1JGWkU1d3RFd3laME1IMXJNOUNSUWpGdWtXY3hMaTdrM2lacDNIUHhfSVdWRy03NFVGbE9kRldxVVRnVmtjOEVlQQ?oc=5"
+   ],
+   "shop_links": {
+    "TikTok Shop": "https://www.tiktok.com/search?q=expert-reviewed+infant+car+seats+and+development-supporting+toys",
+    "Amazon": "https://www.amazon.com/s?k=expert-reviewed+infant+car+seats+and+development-supporting+toys"
+   },
+   "niche": "baby and toddler gear",
+   "host": "Nia",
+   "date": "2026-12-28",
+   "upgrade": "Expert reviews like those from Wirecutter and Forbes help parents pick reliable car seats and toys that support actual development.",
+   "invention": "expert-reviewed infant car seats and development-supporting toys",
+   "video": "Tired of sorting through confusing baby gear and car seat options?"
+  },
+  {
+   "problem": "Jogging strollers are hard to choose because they require extensive lab testing and ranking to find safe, durable models for running.",
+   "who": "parents and runners",
+   "bad": "generic jogging strollers",
+   "why_bad": "Parents struggle to find jogging strollers that are thoroughly lab tested and ranked for safety and performance.",
+   "better": "lab-tested and ranked jogging strollers",
+   "why_better": "Specific lab-tested and ranked jogging strollers give parents reliable performance and safety data for running.",
+   "hook": "Stop guessing which jogging stroller is actually safe to run with.",
+   "script": "Parents, finding a jogging stroller shouldn't feel like a science experiment. Tons of people say standard models lack the clear lab testing you need before hitting the pavement with your kid. The one people keep recommending is checking out the lab-tested and ranked jogging strollers reviewed by experts like BabyGearLab and iRunFar. These breakdowns give you the real performance specs so you can run safely without second-guessing your gear. Check it out, it's in my showcase.",
+   "caption": "Don't buy a jogging stroller blind. Look at the lab-tested rankings first! #strollers #parentingtips #runningparents #babygear #ad \u00b7 AI host \u00b7 links may earn a commission",
+   "guide": {
+    "title": "",
+    "chapters": []
+   },
+   "on_screen": [
+    "Stop guessing on strollers",
+    "Look for lab-tested picks",
+    "It's in my showcase"
+   ],
+   "pain": 7,
+   "pay": 8,
+   "score": 15,
+   "sources": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrdHdsdDJHLV9Xd2wyQnNfTXFNRkY2TThWVmVhb3dsT2E3Z3BPMlIwbE5YOG9MUGxoX3dQQzJwazF1Z0ZkdWpMeXhOaUpYM0xzU2FtR2x4X1YxUlYtMjRmTGVnOEl2aEFMa1J3TzlqXzVid3ZPWDZvSnRoaw?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IdjM2SU04eDVlTW5raHhqX1ZWZ0h5c0YwZW9LNnU0dG1sM0RvbjY1RnNJWE1nZ3dWNXIyUENXNmJLXzBUVzUyVDB3dlgzal9HTnRySkZIZmNzdw?oc=5"
+   ],
+   "better_sources": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrdHdsdDJHLV9Xd2wyQnNfTXFNRkY2TThWVmVhb3dsT2E3Z3BPMlIwbE5YOG9MUGxoX3dQQzJwazF1Z0ZkdWpMeXhOaUpYM0xzU2FtR2x4X1YxUlYtMjRmTGVnOEl2aEFMa1J3TzlqXzVid3ZPWDZvSnRoaw?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IdjM2SU04eDVlTW5raHhqX1ZWZ0h5c0YwZW9LNnU0dG1sM0RvbjY1RnNJWE1nZ3dWNXIyUENXNmJLXzBUVzUyVDB3dlgzal9HTnRySkZIZmNzdw?oc=5"
+   ],
+   "shop_links": {
+    "TikTok Shop": "https://www.tiktok.com/search?q=lab-tested+and+ranked+jogging+strollers",
+    "Amazon": "https://www.amazon.com/s?k=lab-tested+and+ranked+jogging+strollers"
+   },
+   "niche": "baby and toddler gear",
+   "host": "Nia",
+   "date": "2026-12-28",
+   "upgrade": "Specific lab-tested and ranked jogging strollers give parents reliable performance and safety data for running.",
+   "invention": "lab-tested and ranked jogging strollers",
+   "video": "Stop guessing which jogging stroller is actually safe to run with."
+  },
   {
    "problem": "Generic laptop backpacks fail daily carry needs and require endless trial and error to find one worth keeping.",
    "who": "Everyday commuters, gamers, and tech-carrying shoppers",
@@ -6875,7 +7216,7 @@
  },
  "inspections": {
   "date": "2026-12-28",
-  "run": "morning",
+  "run": "afternoon",
   "findings": [
    {
     "district": "Game Day",
@@ -7057,7 +7398,7 @@
     "find_supplier": "https://www.google.com/search?q=LED+Ambient+TV+Backlight+dropshipping+supplier+US+warehouse"
    }
   ],
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "in_store": [
    "Rechargeable Hand Warmers (2-Pack) $29.99",
    "Mini Turbo Jet Blower $39.99",
@@ -7066,6 +7407,96 @@
   ]
  },
  "merch_ideas": [
+  {
+   "line": "slogan",
+   "item": "hoodie",
+   "color": "forest green",
+   "placement": "back",
+   "design_text": "OVERTIME THRILLER",
+   "line2": "",
+   "look": "clean minimalist sans-serif text centered on the back, small icon on front left chest",
+   "why_now": "Fans are talking about crazy overtime finishes all week and want heavy hoodies that match the weather.",
+   "title": "Overtime Thriller Forest Green Hoodie",
+   "tags": [
+    "greenhoodie",
+    "heavyweight",
+    "ohiofans",
+    "footballfan",
+    "sportshoodie",
+    "streetwear",
+    "comfy",
+    "fallfashion",
+    "mensapparel",
+    "casual",
+    "oversized",
+    "hoodieseason",
+    "hype"
+   ],
+   "price": "$45.99",
+   "score": 8,
+   "date": "2026-12-28",
+   "proof": []
+  },
+  {
+   "line": "sauce",
+   "item": "trucker hat",
+   "color": "navy",
+   "placement": "front",
+   "design_text": "TOO MUCH SAUCE",
+   "line2": "",
+   "look": "structured foam front trucker hat with white mesh back and bold curved embroidery",
+   "why_now": "Trucker hats are dominating every creator's merch drop right now.",
+   "title": "Too Much Sauce Navy Trucker Hat",
+   "tags": [
+    "truckerhat",
+    "hats",
+    "snapback",
+    "streetwear",
+    "toomuchsauce",
+    "dadhat",
+    "meshcap",
+    "navy",
+    "ohiosports",
+    "mensfashion",
+    "accessories",
+    "hypebeast",
+    "style"
+   ],
+   "price": "$24.99",
+   "score": 9,
+   "date": "2026-12-28",
+   "proof": []
+  },
+  {
+   "line": "slogan",
+   "item": "crewneck",
+   "color": "charcoal",
+   "placement": "front",
+   "design_text": "NOTHING CAME IN TODAY",
+   "line2": "",
+   "look": "vintage distressed text centered on a cozy charcoal crewneck",
+   "why_now": "Captures the exact mood of waiting on packages and checking tracking all day.",
+   "title": "Nothing Came In Today Charcoal Crewneck",
+   "tags": [
+    "crewneck",
+    "charcoal",
+    "cozy",
+    "streetwear",
+    "relatable",
+    "funny",
+    "mensapparel",
+    "sweatshirt",
+    "fallstyle",
+    "comfy",
+    "loungewear",
+    "oversized",
+    "gift"
+   ],
+   "price": "$38.99",
+   "score": 8,
+   "date": "2026-12-28",
+   "proof": []
+  },
   {
    "line": "sauce",
    "item": "heavyweight tee",
@@ -7425,117 +7856,27 @@
    "score": 9,
    "date": "2026-12-23",
    "proof": []
-  },
-  {
-   "line": "slogan",
-   "item": "hoodie",
-   "color": "forest green",
-   "placement": "back",
-   "design_text": "FOURTH STRAIGHT",
-   "line2": "NEVER QUITTING",
-   "look": "minimalist athletic varsity arch font on a heavy fleece hoodie",
-   "why_now": "fans want comfortable gear to rep late-game heroics and rallies.",
-   "title": "Fourth Straight Forest Green Heavy Hoodie",
-   "tags": [
-    "hoodie",
-    "greenhoodie",
-    "heavyweight",
-    "fleece",
-    "streetwear",
-    "comfy",
-    "winterfashion",
-    "mensapparel",
-    "unisex",
-    "pullover",
-    "casual",
-    "outfit",
-    "apparel"
-   ],
-   "price": "$45.99",
-   "score": 8,
-   "date": "2026-12-23",
-   "proof": []
-  },
-  {
-   "line": "slogan",
-   "item": "crewneck",
-   "color": "charcoal",
-   "placement": "left chest",
-   "design_text": "OVERTIME THRILLER",
-   "line2": "",
-   "look": "clean minimalist typewriter text on the left chest with a washed charcoal finish",
-   "why_now": "subtle text embroidery style crewnecks are trending over loud graphics.",
-   "title": "Overtime Thriller Charcoal Crewneck Sweatshirt",
-   "tags": [
-    "crewneck",
-    "sweatshirt",
-    "charcoal",
-    "minimalist",
-    "streetwear",
-    "fallfashion",
-    "mensstyle",
-    "cozy",
-    "apparel",
-    "outfit",
-    "pullover",
-    "cotton",
-    "casual"
-   ],
-   "price": "$39.99",
-   "score": 8,
-   "date": "2026-12-23",
-   "proof": []
-  },
-  {
-   "line": "sauce",
-   "item": "oversized tee",
-   "color": "sand",
-   "placement": "back",
-   "design_text": "SAUCE DIFFERENT",
-   "line2": "EST. OHIO",
-   "look": "dropped shoulder boxy fit with a clean back stamp and earth tone color",
-   "why_now": "neutral sand tones and oversized fits are standard streetwear staples right now.",
-   "title": "Sauce Different Sand Oversized Tee",
-   "tags": [
-    "oversized",
-    "sandtee",
-    "neutralstyle",
-    "streetwear",
-    "boxyshirt",
-    "heavyweight",
-    "mensfashion",
-    "ohio",
-    "casual",
-    "tshirt",
-    "apparel",
-    "cotton",
-    "style"
-   ],
-   "price": "$29.99",
-   "score": 9,
-   "date": "2026-12-23",
-   "proof": []
   }
  ],
  "studio": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "upgrades": [
    {
     "game": "Pocket Passer",
-    "change": "Finalize HTML5 build zip file for CrazyGames and Poki submission, including correct SDK integration and manifest files.",
-    "why_money": "Getting the game live on CrazyGames and Poki is the only way to start generating ad revenue share from active portal players.",
+    "change": "Add the final build zip package structure and submit it directly to CrazyGames and Poki distribution portals.",
+    "why_money": "Turns an unreleased build into live inventory generating continuous ad revenue share from minutes played.",
     "effort": "small"
    },
    {
     "game": "Pocket Passer",
-    "change": "Add a Daily Challenge mode with a unique seed/route layout and a streak counter displayed on the main menu.",
-    "why_money": "Creates a strong reason for players to return every single day, directly boosting player retention and repeat ad impressions.",
+    "change": "Add an unlockable cosmetic reward shop (custom football skins and trail effects) bought with in-game passing yards.",
+    "why_money": "Gives players a persistent progression loop, increasing return visits and total session time.",
     "effort": "medium"
    },
    {
     "game": "Pocket Passer",
-    "change": "Implement unlockable ball trails and quarterback jersey colors earned by reaching score milestones.",
-    "why_money": "Gives players a tangible progression goal, increasing session length as they play longer matches to unlock cosmetic rewards.",
+    "change": "Add a Daily Challenge mode with a fixed 3-down puzzle layout and a unique global seed shared via copy-paste links.",
+    "why_money": "Drives daily player retention and social sharing across messaging apps and TikTok.",
     "effort": "medium"
    }
   ],
@@ -7551,25 +7892,34 @@
    }
   ],
   "portal_scout": {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "pages": {
     "crazygames_new": {
      "url": "https://www.crazygames.com/new",
      "top": [
-      "I AM the Manager",
-      "Money Mountain",
-      "Obby Break AN Egg Qjn",
-      "Dogfight Squadron",
-      "Gearevolution",
-      "Metal Detector Simulator Ycc",
-      "Hungry Slimes",
-      "Water the Plant Qiv",
-      "Bayday IO",
-      "Truck Crushers",
-      "Samum   Citadel",
-      "Dig Through Rock Into the Depths"
+      "Office Hero",
+      "Deck Knight Kyt",
+      "Obby Race Rainbow Parkour Fvj",
+      "Hookaboo IO",
+      "Touchdown Rush Imh",
+      "Babel Brick Tycoon",
+      "Red Ball 4 Abm",
+      "Wizarder",
+      "Critters Snack",
+      "Rummicombo",
+      "Dust Off Mars Oos",
+      "Living Slide"
      ],
-     "new_this_week": []
+     "new_this_week": [
+      "Office Hero",
+      "Deck Knight Kyt",
+      "Obby Race Rainbow Parkour Fvj",
+      "Hookaboo IO",
+      "Touchdown Rush Imh",
+      "Babel Brick Tycoon",
+      "Red Ball 4 Abm",
+      "Wizarder"
+     ]
     },
     "crazygames_sports": {
      "url": "https://www.crazygames.com/c/sports",
@@ -7587,35 +7937,46 @@
       "4th and Goal 2019",
       "Wrestle Bros"
      ],
-     "new_this_week": []
+     "new_this_week": [
+      "Steez Gag"
+     ]
     },
     "crazygames_hot": {
      "url": "https://www.crazygames.com/hot",
      "top": [
-      "8 Ball Pool Billiards Multiplayer",
-      "Uno Online",
-      "Hexa Stack",
-      "Find the Cow Lqn",
-      "Open House",
-      "Stone Grass Mowing Simulator",
-      "Bubble Shooter Classic",
-      "Cooking Rage Cno",
-      "Mini Golf Club",
-      "Mister Mine",
-      "Fleece Factory",
-      "Wood Block Journey"
+      "Rubble Town Xga",
+      "Bayday IO",
+      "Dude vs Winter",
+      "Forgotten Treasure 2   Match 3",
+      "Fidget Spinner Idle Mtd",
+      "Hidden Objects Island Secrets",
+      "Motherload",
+      "Butterfly Shimai",
+      "Wood Screw Bolts Puzzle",
+      "Canteen Rush",
+      "Hidden Object Detective Story",
+      "Bricks Breaker"
      ],
-     "new_this_week": []
+     "new_this_week": [
+      "Rubble Town Xga",
+      "Bayday IO",
+      "Dude vs Winter",
+      "Forgotten Treasure 2   Match 3",
+      "Fidget Spinner Idle Mtd",
+      "Butterfly Shimai",
+      "Wood Screw Bolts Puzzle",
+      "Canteen Rush"
+     ]
     },
     "poki_new": {
      "url": "https://poki.com/en/new",
      "top": [
       "Chess Pro",
       "Subway Surfers",
-      "Tag",
-      "Master Chess",
-      "Slime Keyboard Escape",
       "Minefun IO",
+      "Rainbow Obby",
+      "The Last Elevator",
+      "Master Chess",
       "Drift Boss",
       "Retro Bowl",
       "Stickman Hook",
@@ -7623,17 +7984,26 @@
       "Blocky Blast Puzzle",
       "Level Devil"
      ],
-     "new_this_week": []
+     "new_this_week": [
+      "Rainbow Obby",
+      "The Last Elevator",
+      "Goose Taxi",
+      "Word Game",
+      "Tap Out Block Escape",
+      "Bonk Box",
+      "Gang City",
+      "Mahjong Zen"
+     ]
     },
     "poki_sports": {
      "url": "https://poki.com/en/sports",
      "top": [
       "Chess Pro",
       "Subway Surfers",
-      "Tag",
-      "Master Chess",
-      "Slime Keyboard Escape",
       "Minefun IO",
+      "Rainbow Obby",
+      "The Last Elevator",
+      "Master Chess",
       "Drift Boss",
       "Retro Bowl",
       "Stickman Hook",
@@ -7641,17 +8011,21 @@
       "Blocky Blast Puzzle",
       "Level Devil"
      ],
-     "new_this_week": []
+     "new_this_week": [
+      "Rainbow Obby",
+      "The Last Elevator",
+      "Rim Rebels 3v3"
+     ]
     },
     "poki_popular": {
      "url": "https://poki.com/en/popular",
      "top": [
       "Chess Pro",
       "Subway Surfers",
-      "Tag",
-      "Master Chess",
-      "Slime Keyboard Escape",
       "Minefun IO",
+      "Rainbow Obby",
+      "The Last Elevator",
+      "Master Chess",
       "Drift Boss",
       "Retro Bowl",
       "Stickman Hook",
@@ -7659,7 +8033,10 @@
       "Blocky Blast Puzzle",
       "Level Devil"
      ],
-     "new_this_week": []
+     "new_this_week": [
+      "Rainbow Obby",
+      "The Last Elevator"
+     ]
     }
    }
   }
