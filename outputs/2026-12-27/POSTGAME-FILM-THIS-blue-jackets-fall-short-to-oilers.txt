@@ -1,0 +1,14 @@
+POSTGAME: FILM THIS NOW (60-75 seconds)
+Blue Jackets Fall Short to Oilers
+FINAL (Sun Dec 27): Columbus Blue Jackets 3, Edmonton Oilers 4. Columbus Blue Jackets lost; now 18-18-2.
+
+That stings, Edmonton just edged us out four to three. I called a Blue Jackets win, and I was dead wrong on that prediction. That brings my season picks record down to five and four. We just could not close the gap against the Oilers tonight, dropping our record to eighteen, eighteen, and two. Offensively we had our chances, but failing to stop their push in the end is what decided this one. This season is a grind right now as we sit right at the five hundred mark, and we need more consistency if we are going to climb back up in the standings. How do we fix this closing problem moving forward? Let me know in the comments.
+
+Facts from:
+- https://www.espn.com/nhl/game/_/gameId/401893006/oilers-blue-jackets
+- https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVnVSdVdxMEF5TlBaeG5sWVlqZ2E0MHFTbk5yaEMxS1F0VlY2WklXU0JQUVpyWmJZMTlBTTlzY3k4Y3JtRlFpa005aGpLY0ZwVUN0LWZyVFU1ZDI1RXhfLUV4V0FBRUdEcnhXSXcycURzajAzRkhNa1hLNmdEa0V2cV8weXdYMEczWGNabl9oRmM4Vm82cEo4eUZLdHBWdjNUSVlMSXNxbTM?oc=5
+
+--- For the AI Editor (save next to your clip with the same name) ---
+COUNT: record down to five | 5 | Picks Record
+VS: Blue Jackets 3 | 3, BLUE JACKETS ; 4, OILERS | Final Score
+CARD: eighteen and two | Record moves to 18-18-2 | Season Status

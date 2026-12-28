@@ -4286,7 +4286,7 @@
   "date": "2026-12-27",
   "used": 20,
   "daily": 20,
-  "used_lite": 10,
+  "used_lite": 12,
   "daily_lite": 20
  },
  "coach": {
@@ -5769,7 +5769,9 @@
    "game": "TODAY 06:00 PM ET: Cleveland Cavaliers (14-17) vs Washington Wizards (12-20).",
    "pick_team": "Cleveland Cavaliers",
    "pick_score": "125-112",
-   "why": "After calling their last win against Washington by this exact score, trusting the squad to repeat it."
+   "why": "After calling their last win against Washington by this exact score, trusting the squad to repeat it.",
+   "result": "W",
+   "final": "Cleveland Cavaliers 123, Washington Wizards 104"
   },
   {
    "date": "2026-12-27",
@@ -5777,7 +5779,9 @@
    "game": "TODAY 06:00 PM ET: Columbus Blue Jackets (18-18-1) vs Edmonton Oilers (27-8-4).",
    "pick_team": "Columbus Blue Jackets",
    "pick_score": "4-3",
-   "why": "Time for the Blue Jackets to bounce back on home ice against a tough Edmonton squad."
+   "why": "Time for the Blue Jackets to bounce back on home ice against a tough Edmonton squad.",
+   "result": "L",
+   "final": "Columbus Blue Jackets 3, Edmonton Oilers 4"
   }
  ],
  "postgame_done": [
@@ -5789,9 +5793,81 @@
   "401916323",
   "401892987",
   "401910174",
-  "401873149"
+  "401873149",
+  "401910196",
+  "401893006"
  ],
  "film_today": [
+  {
+   "date": "2026-12-27",
+   "run": "postgame",
+   "title": "Blue Jackets Fall Short to Oilers",
+   "script": "That stings, Edmonton just edged us out four to three. I called a Blue Jackets win, and I was dead wrong on that prediction. That brings my season picks record down to five and four. We just could not close the gap against the Oilers tonight, dropping our record to eighteen, eighteen, and two. Offensively we had our chances, but failing to stop their push in the end is what decided this one. This season is a grind right now as we sit right at the five hundred mark, and we need more consistency if we are going to climb back up in the standings. How do we fix this closing problem moving forward? Let me know in the comments.",
+   "cards": [
+    {
+     "type": "count",
+     "when": "record down to five",
+     "text": "5",
+     "label": "Picks Record"
+    },
+    {
+     "type": "vs",
+     "when": "Blue Jackets 3",
+     "text": "3, BLUE JACKETS ; 4, OILERS",
+     "label": "Final Score"
+    },
+    {
+     "type": "card",
+     "when": "eighteen and two",
+     "text": "Record moves to 18-18-2",
+     "label": "Season Status"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nhl/game/_/gameId/401893006/oilers-blue-jackets",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVnVSdVdxMEF5TlBaeG5sWVlqZ2E0MHFTbk5yaEMxS1F0VlY2WklXU0JQUVpyWmJZMTlBTTlzY3k4Y3JtRlFpa005aGpLY0ZwVUN0LWZyVFU1ZDI1RXhfLUV4V0FBRUdEcnhXSXcycURzajAzRkhNa1hLNmdEa0V2cV8weXdYMEczWGNabl9oRmM4Vm82cEo4eUZLdHBWdjNUSVlMSXNxbTM?oc=5"
+   ],
+   "captions": {
+    "tiktok": "Tough loss for Columbus tonight. #CBJ #Oilers #Hockey #Columbus",
+    "youtube_title": "Blue Jackets Drop Close One to Oilers",
+    "instagram": "Tough loss for Columbus tonight against Edmonton. #CBJ #Hockey #Columbus #NHL",
+    "facebook": "Tough loss for Columbus tonight against Edmonton."
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "run": "postgame",
+   "title": "Cavaliers Take Down Wizards",
+   "script": "That is what I am talking about, right there! I called the Cavaliers taking down the Wizards, predicting a 125 to 112 final score. I nailed it, and my picks record moves to six and three on the season! The Cavaliers completely controlled the floor from the opening tip to the final buzzer, cruising to a dominant 123 to 104 victory over Washington. The turning point was a massive first half where Cleveland put up seventy-nine points to take a commanding lead into the break, leaving the Wizards scrambling with just sixty-three points at halftime and never letting them back into the game. With this win, the Cavaliers improve their record to fifteen and seventeen, grabbing some much-needed momentum as we push deeper into the schedule. Drop a comment and let me know: can Cleveland keep this energy going on the road?",
+   "cards": [
+    {
+     "type": "count",
+     "when": "record moves to six",
+     "text": "6",
+     "label": "Record"
+    },
+    {
+     "type": "card",
+     "when": "record to fifteen and",
+     "text": "Cavaliers 15-17",
+     "label": "Standing"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nba/game/_/gameId/401910196/wizards-cavaliers",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GdmRCWmJiVWQ1Y0VIdnkzYUh4elVuV05DTGJZYURHbWZITk1vTHUtX3VfZXRPbjdLRFFuVVdyVjc5Q3ZVRjdXLU1oNk5TRTk2eXBrVkMzdUFLeUE?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoWWFzRF9tNDZNMl9tT25Rd0VpOTV4ZVMtclNhd0R0NmlUMmxiVkd6TGxGUUR1Wlp6dmJJTmpsMXJZekF6bzdfX2tXdWMwbjNNQmhaUVMtaVY3MEp0eW5fcjJha1RGV0RCeGFZdDFn?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ2tuMHlES3dXM3ZuUTVNVFJ6d3AzaU5UX2NjaFMwYzliR1M0ZlBpTG00NGdra2pyNGFqLWh2SFozdkQ2VFVVc2tlaE9FcGJ0Z0t6cXZzZHlyeXZTWU9STmUwWEhMU0JjRmRtRC1vaWNCcFBpZnZ1OHdKUG1MTFctSDRuM3Q1N3gyMVBta1dBYk9lSEt6cXdLNm4yV0x5X3JneDlnRkg5WlF0VnpJR2tLSFAtSGk0NmJ0ckh5cmRycWhvNXdVUG56LWR3?oc=5"
+   ],
+   "captions": {
+    "tiktok": "Nailed another pick as the Cavs roll! #Cavaliers #NBA #Cleveland #Wizards #Sports",
+    "youtube_title": "Cavs Roll Past Wizards! Picked It Right!",
+    "instagram": "Another correct pick in the books as the Cleveland Cavaliers take down the Washington Wizards 123-104! #Cavaliers #NBA #Cleveland #Wizards #Basketball",
+    "facebook": "Cavaliers take down the Wizards and our latest pick hits the mark! Let's go Cleveland!"
+   }
+  },
   {
    "date": "2026-12-27",
    "run": "postgame",
@@ -5886,121 +5962,43 @@
     "instagram": "Broncos lock it in. Are they a real threat or an easy out? #nfl #broncos #playoffs #football #patriots #sports",
     "facebook": "Broncos lock it in. Are they a real threat or an easy out?"
    }
-  },
-  {
-   "date": "2026-12-27",
-   "run": "morning",
-   "title": "Bengals Drop 41 on Colts: Week 16 Report Card",
-   "script": "I called this win, but giving Cincinnati an A-plus feels like an understatement.\nDropping forty-one points on Indianapolis puts the Bengals at ten and five.\nJoe Burrow tossed four touchdowns and looked completely in control.\nMeanwhile, the defense went out there and forced five turnovers.\nFive!\nAnthony Richardson had no answers all afternoon.\nAnd Samaje Perine stepped up big time with two touchdowns.\nWhen your backup running back scores twice and Burrow throws four scores, you are rolling.\nNow here is the only reason you might sweat a little.\nCincinnati lost Shemar Stewart and Dax Hill to injuries on Saturday.\nYou cannot ignore defensive injuries heading into the postseason.\nWinning forty-one to twenty-three is dominant football.\nTen wins on the board with two weeks left.\nWe wanted fireworks and we got forty-one points.\nI gave this performance a straight A.\nNow I want to hear from Who Dey Nation.\nWith Stewart and Hill banged up, does this defense hold up in January?",
-   "cards": [
-    {
-     "type": "card",
-     "when": "giving Cincinnati an A-plus feels",
-     "text": "GRADE: A",
-     "label": "REPORT CARD"
-    },
-    {
-     "type": "count",
-     "when": "Dropping forty-one points on Indianapolis",
-     "text": "41",
-     "label": "POINTS"
-    },
-    {
-     "type": "count",
-     "when": "Burrow tossed four touchdowns",
-     "text": "4",
-     "label": "BURROW TDS"
-    },
-    {
-     "type": "count",
-     "when": "forced five turnovers",
-     "text": "5",
-     "label": "TURNOVERS"
-    }
-   ],
-   "desk": "ohio_sports",
-   "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY2hTamJIczE3dTcyUGJtVnNmUDJtVjR0V0h1RG1KWXNyMzFIM3hKLUc3Nm1kSF95UWd2NGNOSnpkRDNNS19kdzItNHhJZmQzTG9oMUxIRGtodnV0R1VBYzdHRGxkWXZHN3ZJQWdMaGlYejM4M1Z4M2hoVG5DLUF0N3BJRXhqeTVmVGN4Q0FEdTY5ajI5SXUzSWhuN20zZFQwVUlycVFCZUZIZDhSeEE?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1RJUEhvanBIQkVRajEwWG40aWg4OVhWbWVXM0R4WUx4b3pNWXd1SzhHREVfcXpmWXp3eW9iRnlWRmRNTjdhUkp5V3pibFVjWnQyZk15LUNia2prc2VWY25hVTljODRiaXRTa2xCa2ZlcHQ5YU9jX0t3OVM3VHdTYTgtX3ZsNGpoQjJwZXNmcDh5bnpwS1NoZFhocFMxQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS1kxT2hSbGpkckhNRE1WRTl4TUlleXhFRUUxdEJ0ZV9ZcW9HWExyemZ0c3lLeFVQNTFYTTZFTnJzS0NQbG83cFRRcm92VGdpSDNiem5wZE5MUlNZZUEyTHQwUXJkd2ZTSnFvWVc0N28yWS1SWmpHTE1qbVhVQkNhMEpnWldBWV9VQTZQNDk1ZDNXdTA3endUUkw4em9JX2xy?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1doaGUwbF9vWVBwR1N0MHhCN1VlMHhsa2VwWDlxaVVFZXMySTFMbTRCTUtWbk1CUzdpYkE1MldFakJQbW5wcHRrWmk1cm9OLVRpd20xSTliWGdMQ2hjdnBjRmY4VVRsS1lBRHMxaVN2M3VsZzAwVGx1TTQ1OU0xb0N3cw?oc=5"
-   ],
-   "captions": {
-    "tiktok": "41-23 statement win! Bengals roll to 10-5 behind Burrow's 4 TDs. Are we ready for January? #Bengals #WhoDey #RuleTheJungle #NFL #JoeBurrow",
-    "youtube_title": "Bengals Drop 41 on Colts! Report Card & Reaction",
-    "instagram": "Bengals crush the Colts 41-23 to hit 10-5. Burrow threw 4 TDs and the defense forced 5 turnovers. What grade do you give Cincinnati? #Bengals #WhoDey #NFL #BengalsNation",
-    "facebook": "A statement 41-23 win for Cincinnati over Indianapolis moves them to 10-5. Burrow tossed 4 TDs and the defense forced 5 turnovers. How far are we going in the playoffs?"
-   }
-  },
-  {
-   "date": "2026-12-27",
-   "run": "morning",
-   "title": "What Nobody's Saying About Commanders vs Vikings 17-10",
-   "script": "Forget the highlight reels, Washington just showed everyone how real football gets won in late December. Everybody wants fifty-yard bombs and track meets. The national shows want fantasy stats. Here is what nobody is saying about Washington beating Minnesota 17 to 10 on Saturday. Grinding out seventeen points and holding an NFL team to ten points is terrifying to play against. Ten points. That is all Minnesota got. When you lock a team down to ten points, you do not need fifty-yard trick plays. You do not need to put up forty. You dictate the pace. You shorten the game. You make the other sideline panic every single drive because they know one mistake ends it. Everybody thinks the only way to make noise right now is lighting up the scoreboard. Wrong. Washington proved a gritty 17 to 10 slugfest still breaks opponents mentally. If you can survive an ugly Saturday game and hold a squad to ten, you are dangerous anywhere you go. Am I wrong?",
-   "cards": [
-    {
-     "type": "vs",
-     "when": "Washington beating Minnesota 17 to 10",
-     "text": "17, COMMANDERS ; 10, VIKINGS",
-     "label": "FINAL SCORE"
-    },
-    {
-     "type": "count",
-     "when": "Ten points. That is all Minnesota",
-     "text": "10",
-     "label": "MIN POINTS"
-    },
-    {
-     "type": "card",
-     "when": "gritty 17 to 10 slugfest",
-     "text": "17-10 FINAL",
-     "label": "SATURDAY SLUGFEST"
-    }
-   ],
-   "desk": "national_sports",
-   "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings"
-   ],
-   "captions": {
-    "tiktok": "Washington grinds out a 17-10 win over Minnesota. Defense still wins games in December. #NFL #Commanders #Vikings #NFLSaturday #Football",
-    "youtube_title": "What Nobody Is Saying About Commanders vs Vikings 17-10",
-    "instagram": "Washington held Minnesota to just 10 points on Saturday. Flashy offenses are fun, but grinding out a 17-10 win is playoff football. Who has the edge? #NFL #Commanders #Vikings #NFLPlayoffs",
-    "facebook": "Washington beat Minnesota 17-10 on Saturday. Flashy offenses get the clicks, but holding a team to 10 points wins games when it matters. Are you buying Washington right now?"
-   }
   }
  ],
  "film_this": {
   "date": "2026-12-27",
   "run": "postgame",
-  "title": "Browns Fall in Heartbreaking OT Thriller to Ravens",
-  "script": "That hurts. Dev called the Browns over the Ravens, but that pick was completely wrong after a brutal twenty-three to twenty loss in overtime. A walk-off forty-four-yard field goal in the final seconds of overtime decided everything, lifting Baltimore after a safety forced a crucial fumble earlier in the extra period. Mason Graham and Easton Mascarenas-Arnold made huge defensive plays with sacks and a forced fumble late in regulation and OT, but it just wasn't enough to prevent the heartbreaking defeat. Cleveland drops to eight and seven on the season, taking a tough blow when they needed momentum down the stretch. How does this team bounce back from such a brutal overtime loss? Drop your thoughts in the comments.",
+  "title": "Blue Jackets Fall Short to Oilers",
+  "script": "That stings, Edmonton just edged us out four to three. I called a Blue Jackets win, and I was dead wrong on that prediction. That brings my season picks record down to five and four. We just could not close the gap against the Oilers tonight, dropping our record to eighteen, eighteen, and two. Offensively we had our chances, but failing to stop their push in the end is what decided this one. This season is a grind right now as we sit right at the five hundred mark, and we need more consistency if we are going to climb back up in the standings. How do we fix this closing problem moving forward? Let me know in the comments.",
   "cards": [
    {
-    "type": "card",
-    "when": "twenty-three to twenty loss",
-    "text": "Browns drop to 8-7 after a brutal overtime heartbreaker.",
+    "type": "count",
+    "when": "record down to five",
+    "text": "5",
+    "label": "Picks Record"
+   },
+   {
+    "type": "vs",
+    "when": "Blue Jackets 3",
+    "text": "3, BLUE JACKETS ; 4, OILERS",
     "label": "Final Score"
    },
    {
     "type": "card",
-    "when": "walk-off forty-four-yard field goal",
-    "text": "Ravens secure the win in the final seconds of OT.",
-    "label": "Game Winner"
+    "when": "eighteen and two",
+    "text": "Record moves to 18-18-2",
+    "label": "Season Status"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
-   "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYVZvMi1YMDRROFh5SnRWb004ZjZhRWJOYjVYbW9lRTVxckxEMlI4OGZuR25EQ3FGZHI3WXhuYlVGQmpxQVhjajU4TEprRVpYcUMzb000YUNUMjFlLW9kZTF2WUlzOWhfZk5lWWViNW9jLVBQb1FmVE54RVZmX2sza0FENWVsbU9GUmdvWGF2dHZqYVI2ejB4M19LYkQ1ZXBLVGU5NXMxLXpFNnhlZHFJdFZYNnc?oc=5",
-   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDQyVXA5aWRQY1VPTjItQlkyZU84N3NHbFItT0RPYUFHMWdUaTE3UWNubFJ6LVFUR0E0UUJUd21HcG1Ua3diWVRPSmxqOGxWa29hbEllUnFURVdKemp4UzFJMUVzV0R0cmloRW9GRGJhamZaRnpvQTd1TjBCa0Njb1Fpb29yeTFOcXV6VktTOFZSNDc2R1A5ZFY2d0xpQUFKYkd4NHl2dzJaSExqMVdzWGZPNTU0RFVBN3BOYQ?oc=5",
-   "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzVsc0hiX2VuOTZTZWQ5MXVYR21KMTEwbmFrdlBJTmdYLThtTVo3WFUwRUE0Nm1xdXpqQ1QtNVpVbmNIRWh0QTRxZ2NBa01iVmxDZXN1TmhnMjdYa1JPNG45T0JMQUtZNkZPQzlaaEJZeFZYbXAtSzRyRnNlN05yVzJRZGdvQkthT0d3b1FnRHotOE45d1poUy1YVXB1Smx3Y3c2M01lR0hLSHB5d1FNN19rWUNFc0NqNkxoZTVXa3Bic09kc2J3?oc=5"
+   "https://www.espn.com/nhl/game/_/gameId/401893006/oilers-blue-jackets",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVnVSdVdxMEF5TlBaeG5sWVlqZ2E0MHFTbk5yaEMxS1F0VlY2WklXU0JQUVpyWmJZMTlBTTlzY3k4Y3JtRlFpa005aGpLY0ZwVUN0LWZyVFU1ZDI1RXhfLUV4V0FBRUdEcnhXSXcycURzajAzRkhNa1hLNmdEa0V2cV8weXdYMEczWGNabl9oRmM4Vm82cEo4eUZLdHBWdjNUSVlMSXNxbTM?oc=5"
   ],
   "captions": {
-   "tiktok": "Tough overtime loss for the Browns against the Ravens. Dev took an L on this pick. #Browns #NFL #Cleveland #Football",
-   "youtube_title": "Browns Lose Brutal OT Thriller to Ravens",
-   "instagram": "Heartbreaking overtime loss for Cleveland against Baltimore. #Browns #NFL #ClevelandFootball #Sports",
-   "facebook": "Tough overtime loss for the Cleveland Browns against the Baltimore Ravens."
+   "tiktok": "Tough loss for Columbus tonight. #CBJ #Oilers #Hockey #Columbus",
+   "youtube_title": "Blue Jackets Drop Close One to Oilers",
+   "instagram": "Tough loss for Columbus tonight against Edmonton. #CBJ #Hockey #Columbus #NHL",
+   "facebook": "Tough loss for Columbus tonight against Edmonton."
   }
  },
  "hooks": {
