@@ -4557,10 +4557,10 @@
   ]
  },
  "budget": {
-  "date": "2026-12-28",
-  "used": 16,
+  "date": "2026-12-29",
+  "used": 1,
   "daily": 20,
-  "used_lite": 9,
+  "used_lite": 0,
   "daily_lite": 20
  },
  "coach": {
@@ -6276,7 +6276,9 @@
    "game": "TODAY 08:00 PM ET: Cleveland Cavaliers (15-17) at Boston Celtics (23-8).",
    "pick_team": "Cleveland Cavaliers",
    "pick_score": "112-109",
-   "why": "After a strong 123-104 win over Washington, the Cavs carry the momentum needed to battle Boston."
+   "why": "After a strong 123-104 win over Washington, the Cavs carry the momentum needed to battle Boston.",
+   "result": "L",
+   "final": "Cleveland Cavaliers 120, Boston Celtics 134"
   }
  ],
  "postgame_done": [
@@ -6290,176 +6292,87 @@
   "401910174",
   "401873149",
   "401910196",
-  "401893006"
+  "401893006",
+  "401910208"
  ],
  "film_today": [
   {
-   "date": "2026-12-28",
-   "run": "afternoon",
-   "title": "Three Ohio Sports Updates You Missed",
-   "script": "Are we cursed in Cleveland or just unlucky?\nLet's run through three quick Ohio updates.\nFirst up, the Browns drop to eight and seven after a twenty-three to twenty loss to the Ravens.\nTough break.\nSecond, the Cavs took down the Wizards one hundred twenty-three to one hundred four for their fourth win in a row.\nThat's what I like to see.\nAnd finally, the Blue Jackets fought hard but lost four to three in overtime to the Oilers.\nMcDavid got them in the extra frame.\nWhich of these three hurts the most to look at right now?\nDrop it in the comments.",
+   "date": "2026-12-29",
+   "run": "postgame",
+   "title": "Celtics Run Past Cavs 134-120: Dev Reacts",
+   "script": "That one stung to watch. I thought our Cavs had enough firepower tonight, even predicted a tight 112 to 109 Cleveland win, but Boston completely exposed us in a brutal 134 to 120 loss. Put an L on my record, bringing my picks to 5 and 4 on the year. The exact moment this slipped away was that decisive third-quarter surge from the Celtics. Cleveland hung around early, but Boston put together a massive run coming out of the half that blew the doors off the game, and our guys never recovered in the fourth quarter. Giving up 134 points is simply unacceptable if we want to compete with elite teams. Now sitting at 15 and 18, this season is officially teetering on dangerous territory. You cannot drop below .500 like this and expect to be taken seriously as a contender in the East. Boston showed us the gap between a title threat and a team still searching for its identity. Can Cleveland turn this around before the standings get out of hand? Drop your honest thoughts in the comments.",
    "cards": [
     {
      "type": "vs",
-     "when": "twenty-three to twenty loss to the Ravens",
-     "text": "20, BROWNS ; 23, RAVENS",
+     "when": "brutal 134 to 120 loss",
+     "text": "134, CELTICS ; 120, CAVALIERS",
      "label": "Final Score"
     },
     {
-     "type": "vs",
-     "when": "one hundred twenty-three to one hundred four",
-     "text": "123, CAVS ; 104, WIZARDS",
-     "label": "Four In A Row"
+     "type": "card",
+     "when": "picks to 5 and 4",
+     "text": "Dev's Picks: 5-4",
+     "label": "Pick Record"
     },
     {
      "type": "card",
-     "when": "lost four to three in overtime",
-     "text": "4-3 OT",
-     "label": "Blue Jackets"
+     "when": "sitting at 15 and 18",
+     "text": "Cavaliers: 15-18",
+     "label": "Cavs Record"
     }
    ],
    "desk": "ohio_sports",
    "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
-    "https://www.espn.com/nba/game/_/gameId/401910196/wizards-cavaliers",
-    "https://www.espn.com/nhl/game/_/gameId/401893006/oilers-blue-jackets"
+    "https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYkpwUjFjTnlaZ2pXaFpvOHVaOThFeUNZZl9kaXNxQld3a1BjZzdZbVBiMnBRbk1WNGJBeUlXUzZpU3J3ZXl6em44U04tSVNqRjM4VXBJUjZhd3pBdW4xYkhvM3ZNX0dPUGIyQXI0ZjMyWW1pTGJIZHh4V2lwVms4S0tSdDFOdDlRTXdRMzFsbnVDYWlrQ1dmcmp3aG5WRm1UWEN0aXEzTldDVWY1eWpPNXk1Y3J5R00tWkY1Mzd6RjRBbmxOYlVfSWlZQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSDUwYXF4R2hfM0tfaTlhZ2trTDY1STRqcGZDbnRodnhBTTFyci1RQ2lCQnpRT1JYdng0aG9lcU94UThPd2FBZGxiR0tFcGZINUxvc2h5UUNrdy04ME9oZGRuU214djU2RU5nS3VNOWFCOTd3QjFXV3lRcjBEeXhYMW5pdFRXUWdONGRLQnNkcw?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTW8zTEtvZW9zSzNPZWc2U1pGNC0tQ3MtOUEteXJSNHRHTkpmaldkcGFYejdYVFVxSGFnQkl3NHlCYXR6RElEdWhvQWxTRl9GelZiSkMzaFJzUDBDNG5mSmhKUDBmd2tlRFAzbFRnUWk3YzE2Wk5ueG5jaVZfZFJPZQ?oc=5"
    ],
    "captions": {
-    "tiktok": "Three quick Ohio sports updates you need to know. Which one hurts the most? #cleveland #browns #cavaliers #bluejackets #ohiosports",
-    "youtube_title": "Three Ohio Sports Updates You Missed",
-    "instagram": "Three quick Ohio sports updates you need to know. Which one hurts the most? #cleveland #browns #cavaliers #bluejackets #ohiosports",
-    "facebook": "Three quick Ohio sports updates you need to know. Which one hurts the most?"
-   }
-  },
-  {
-   "date": "2026-12-28",
-   "run": "afternoon",
-   "title": "DeMar DeRozan Is Finally Free",
-   "script": "Are we seriously watching DeMar DeRozan hit free agency after apologizing to the entire Nuggets locker room?\nJust like that, his time in Denver is completely done.\nWe are talking about a major star walking away from his contract.\nAnd now everybody around the league is scrambling to guess his next landing spot.\nThink about what this does to the playoff race.\nA proven scorer is suddenly on the open market.\nNo drama, just a clean break after addressing the team directly.\nSo where does a guy like that even go right now?\nAre we looking at a title contender swooping in, or a rebuilding team making a splash?\nDrop your landing spot in the comments and tell me why I am wrong.",
-   "cards": [
-    {
-     "type": "card",
-     "when": "hit free agency",
-     "text": "FREE AGENT",
-     "label": "status"
-    },
-    {
-     "type": "card",
-     "when": "major star walking away",
-     "text": "NUGGETS RELEASE",
-     "label": "update"
-    }
-   ],
-   "desk": "national_sports",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZnBfTG1vTjZFWk1pLUQ0RkRHVUwtaUZyeHcyVFdIbFM2eXJKQTluRHk1dFNGbUlXcC12ZUIyY2pGanlYdzFYUkpKeHVkWE9RM2lUT1ctVV9DSERxTkwwTXQwM1J0SDZQX0x5MzdMUHotektGNjFaTDRYRXV0SmwwTDVORW52dnZYTjhVREo4MHkwWXlnWEdVYjBZN0dwQTBxQXlTc3JGNG4yMGtuSnF1Ml8zZl91NllfMDZLeXBRVml5OFF0?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSUZ0UjJUVEZKcWo2LWNtdDZ2dlZjUDBzeVdQNHpnMGJ4UmFvdWdWM2xLa3gtaDNFMzJuV0RxNWUxZGJLY05JdFcxSG5ZX3pZR0JvN3NTUDZaRnRjVUJNaXhIcXlvNlhFeFVHcUtmQl83aUl3SjFhQ0o4SGVwUy0wNXNaWjZYbTN3bUlCRjExeEhoQ3JmY2ZwRm1JTGF0NG5fd1ZUeXhnMmlBSllNV0ljRHNCOVFyaDVGbDNBTzZn?oc=5"
-   ],
-   "captions": {
-    "tiktok": "DeMar DeRozan is officially a free agent after parting ways with the Nuggets. Where is he going? #demarderozan #nuggets #nbanews #basketball #sportsnews",
-    "youtube_title": "DeMar DeRozan Free Agency Chaos",
-    "instagram": "DeMar DeRozan is officially a free agent after parting ways with the Nuggets. Where is he going? #demarderozan #nuggets #nbanews #basketball #sportsnews",
-    "facebook": "DeMar DeRozan is officially a free agent after parting ways with the Nuggets. Where is he going?"
-   }
-  },
-  {
-   "date": "2026-12-28",
-   "run": "morning",
-   "title": "Jarrett Allen Shoes Are Wild",
-   "script": "Jarrett Allen wore actual Chuck Taylors in a game.\nSpida Mitchell told him never to do that again.\nThink about that.\nPlaying professional NBA basketball in Converse sneakers.\nWhile the Cavs are rolling.\nExtending their winning streak to a season high four games.\nAfter beating the Washington Wizards one hundred twenty-three to one hundred four.\nYou got guys dropping buckets in retro lifestyle shoes.\nAnd it is actually working.\nWould you ever lace up Chuck Taylors for a real game?",
-   "cards": [
-    {
-     "type": "card",
-     "when": "actual Chuck Taylors",
-     "text": "CHUCK TAYLORS",
-     "label": "Footwear"
-    },
-    {
-     "type": "card",
-     "when": "season high four games",
-     "text": "4 GAMES",
-     "label": "Win Streak"
-    },
-    {
-     "type": "card",
-     "when": "one hundred twenty-three",
-     "text": "123 - 104",
-     "label": "Final Score"
-    }
-   ],
-   "desk": "ohio_sports",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczZ1Q2pvNHhuLUt1bGtUcTJWQUhLNUZvSFh1QUVHUTVER3pSc0dDdmFJb195elVacDRBSXNobkhoTlpFTjJiSDFhSjcwTFJxSnBfNHRJay16aGxYNHAxQWtqVG5mUlBfOWlhMWJrVlVkYWdLcjk4TExpQV8tWVgyT1BJZl9aSUtIQU1hUDhUcTFuR0hOSkliQzgya2ViX0p1NHR6SUZvNnQzUnZPNXBiUU1iMnoyNS1l?oc=5",
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLVlWWU5iT1ZNLTF0U3ZXRk45dVR0b3VKNW1jbUZ0bFRvdmRXNktuekJ3SkR3b0tzYzF3LWNFdGIwbkZNeEU1TEZDUGo4SFlVcUQzdEhMaFRMUTNoNms0YzRvZGxWd1NHbldlTThOcnE0MjlHdkttdTZfOTVxNF9jUDdaaEpSNzd1QlhHRWtfWkFuZkxsRmlLNzJsXy1ZdzFLdWJka3VqMUotc2ZMbDJmUHJXU2Jnd182c1BmejJMYlJxOUJRRzJjMzg4OHlDQQ?oc=5"
-   ],
-   "captions": {
-    "tiktok": "Jarrett Allen wore Chuck Taylors in a game and Spida had thoughts. Would you wear them? #Cavaliers #JarrettAllen #NBA #Cleveland #Basketball",
-    "youtube_title": "Jarrett Allen Wore Chuck Taylors In An NBA Game!",
-    "instagram": "Jarrett Allen wore Chuck Taylors in a game and Spida had thoughts. Would you wear them? #Cavaliers #JarrettAllen #NBA #Cleveland #Basketball",
-    "facebook": "Jarrett Allen wore Chuck Taylors in an NBA game and Spida had thoughts. Would you wear them?"
-   }
-  },
-  {
-   "date": "2026-12-28",
-   "run": "morning",
-   "title": "Ravens Overtime Win Shows The Truth About AFC North",
-   "script": "How do the Browns lose another heartbreaker in overtime to Baltimore 23-20, yet people act like the gap is massive?\nIt came down to a field goal in extra time.\nThat is the entire difference.\nEveryone talks about the Ravens.\nNobody talks about how close these division games actually are.\nTwenty-three to twenty in overtime.\nThat is not a blowout.\nThat is a coin flip.\nDoes this change how you view the division race?\nAm I wrong?",
-   "cards": [
-    {
-     "type": "vs",
-     "when": "twenty-three to twenty in overtime",
-     "text": "23, RAVENS ; 20, BROWNS",
-     "label": "FINAL OT"
-    }
-   ],
-   "desk": "national_sports",
-   "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens"
-   ],
-   "captions": {
-    "tiktok": "How close is this division really? #browns #ravens #afcnorth #nfl #cleveland",
-    "youtube_title": "The Truth About Browns And Ravens",
-    "instagram": "How close is this division really? #browns #ravens #afcnorth #nfl #cleveland",
-    "facebook": "How close is this division really? Another brutal overtime finish."
+    "tiktok": "Cavaliers fall to the Celtics 134-120 after a brutal third-quarter surge. Cleveland drops to 15-18 on the season. #Cavs #Celtics #NBA #ClevelandCavaliers #OhioSports",
+    "youtube_title": "Cavs Blown Out by Celtics 134-120! Cleveland Drops to 15-18",
+    "instagram": "Tough loss in Boston. The Celtics pull away with a decisive third-quarter run to beat the Cavaliers 134-120. Cleveland is now 15-18. Are you hitting the panic button yet? #Cavs #ClevelandCavaliers #NBA #BostonCeltics #LetEmKnow",
+    "facebook": "The Boston Celtics surge past the Cleveland Cavaliers for a 134-120 win. Cleveland drops to 15-18 on the year. Can the Cavs turn this season around?"
    }
   }
  ],
  "film_this": {
-  "date": "2026-12-28",
-  "run": "afternoon",
-  "title": "Three Ohio Sports Updates You Missed",
-  "script": "Are we cursed in Cleveland or just unlucky?\nLet's run through three quick Ohio updates.\nFirst up, the Browns drop to eight and seven after a twenty-three to twenty loss to the Ravens.\nTough break.\nSecond, the Cavs took down the Wizards one hundred twenty-three to one hundred four for their fourth win in a row.\nThat's what I like to see.\nAnd finally, the Blue Jackets fought hard but lost four to three in overtime to the Oilers.\nMcDavid got them in the extra frame.\nWhich of these three hurts the most to look at right now?\nDrop it in the comments.",
+  "date": "2026-12-29",
+  "run": "postgame",
+  "title": "Celtics Run Past Cavs 134-120: Dev Reacts",
+  "script": "That one stung to watch. I thought our Cavs had enough firepower tonight, even predicted a tight 112 to 109 Cleveland win, but Boston completely exposed us in a brutal 134 to 120 loss. Put an L on my record, bringing my picks to 5 and 4 on the year. The exact moment this slipped away was that decisive third-quarter surge from the Celtics. Cleveland hung around early, but Boston put together a massive run coming out of the half that blew the doors off the game, and our guys never recovered in the fourth quarter. Giving up 134 points is simply unacceptable if we want to compete with elite teams. Now sitting at 15 and 18, this season is officially teetering on dangerous territory. You cannot drop below .500 like this and expect to be taken seriously as a contender in the East. Boston showed us the gap between a title threat and a team still searching for its identity. Can Cleveland turn this around before the standings get out of hand? Drop your honest thoughts in the comments.",
   "cards": [
    {
     "type": "vs",
-    "when": "twenty-three to twenty loss to the Ravens",
-    "text": "20, BROWNS ; 23, RAVENS",
+    "when": "brutal 134 to 120 loss",
+    "text": "134, CELTICS ; 120, CAVALIERS",
     "label": "Final Score"
    },
    {
-    "type": "vs",
-    "when": "one hundred twenty-three to one hundred four",
-    "text": "123, CAVS ; 104, WIZARDS",
-    "label": "Four In A Row"
+    "type": "card",
+    "when": "picks to 5 and 4",
+    "text": "Dev's Picks: 5-4",
+    "label": "Pick Record"
    },
    {
     "type": "card",
-    "when": "lost four to three in overtime",
-    "text": "4-3 OT",
-    "label": "Blue Jackets"
+    "when": "sitting at 15 and 18",
+    "text": "Cavaliers: 15-18",
+    "label": "Cavs Record"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
-   "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
-   "https://www.espn.com/nba/game/_/gameId/401910196/wizards-cavaliers",
-   "https://www.espn.com/nhl/game/_/gameId/401893006/oilers-blue-jackets"
+   "https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics",
+   "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYkpwUjFjTnlaZ2pXaFpvOHVaOThFeUNZZl9kaXNxQld3a1BjZzdZbVBiMnBRbk1WNGJBeUlXUzZpU3J3ZXl6em44U04tSVNqRjM4VXBJUjZhd3pBdW4xYkhvM3ZNX0dPUGIyQXI0ZjMyWW1pTGJIZHh4V2lwVms4S0tSdDFOdDlRTXdRMzFsbnVDYWlrQ1dmcmp3aG5WRm1UWEN0aXEzTldDVWY1eWpPNXk1Y3J5R00tWkY1Mzd6RjRBbmxOYlVfSWlZQQ?oc=5",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSDUwYXF4R2hfM0tfaTlhZ2trTDY1STRqcGZDbnRodnhBTTFyci1RQ2lCQnpRT1JYdng0aG9lcU94UThPd2FBZGxiR0tFcGZINUxvc2h5UUNrdy04ME9oZGRuU214djU2RU5nS3VNOWFCOTd3QjFXV3lRcjBEeXhYMW5pdFRXUWdONGRLQnNkcw?oc=5",
+   "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTW8zTEtvZW9zSzNPZWc2U1pGNC0tQ3MtOUEteXJSNHRHTkpmaldkcGFYejdYVFVxSGFnQkl3NHlCYXR6RElEdWhvQWxTRl9GelZiSkMzaFJzUDBDNG5mSmhKUDBmd2tlRFAzbFRnUWk3YzE2Wk5ueG5jaVZfZFJPZQ?oc=5"
   ],
   "captions": {
-   "tiktok": "Three quick Ohio sports updates you need to know. Which one hurts the most? #cleveland #browns #cavaliers #bluejackets #ohiosports",
-   "youtube_title": "Three Ohio Sports Updates You Missed",
-   "instagram": "Three quick Ohio sports updates you need to know. Which one hurts the most? #cleveland #browns #cavaliers #bluejackets #ohiosports",
-   "facebook": "Three quick Ohio sports updates you need to know. Which one hurts the most?"
+   "tiktok": "Cavaliers fall to the Celtics 134-120 after a brutal third-quarter surge. Cleveland drops to 15-18 on the season. #Cavs #Celtics #NBA #ClevelandCavaliers #OhioSports",
+   "youtube_title": "Cavs Blown Out by Celtics 134-120! Cleveland Drops to 15-18",
+   "instagram": "Tough loss in Boston. The Celtics pull away with a decisive third-quarter run to beat the Cavaliers 134-120. Cleveland is now 15-18. Are you hitting the panic button yet? #Cavs #ClevelandCavaliers #NBA #BostonCeltics #LetEmKnow",
+   "facebook": "The Boston Celtics surge past the Cleveland Cavaliers for a 134-120 win. Cleveland drops to 15-18 on the year. Can the Cavs turn this season around?"
   }
  },
  "hooks": {
