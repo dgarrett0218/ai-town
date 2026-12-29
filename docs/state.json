@@ -104,7 +104,8 @@
    "cows",
    "butterflies",
    "fish",
-   "squirrels"
+   "squirrels",
+   "trees"
   ],
   "covered_links": [
    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYnNHVjB6VS04bUtxQVVRVUlFOVltQXlLd2RWbzRfdklIcWhPbk1SMlNCb29RQjJmbHpxdmNBbHp1ek9tSEJCUjZjU245eXNVRUZPTjlFT1hNUDA?oc=5",
@@ -234,7 +235,13 @@
    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVXVfWm50bE1NVDlIdnQyNmlQZWplZmFEVzl0X0lfVTE4UE1QR2RvanMyU19Bc1ItcnFZbHIxX0JBejBtd2ZuS0tKSzhHbXBUcWg5d3lzVDctZWRtMkhQU0l4QTQ4TVZJRlk0VkpzaDlWQTN1MDhIbzhSc0MtMXFrYkYwUzFDTWZrUndmZmtqQzhXbGlGVU5qLW0wM2QtalJlc1BjMlVn?oc=5",
    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZnBfTG1vTjZFWk1pLUQ0RkRHVUwtaUZyeHcyVFdIbFM2eXJKQTluRHk1dFNGbUlXcC12ZUIyY2pGanlYdzFYUkpKeHVkWE9RM2lUT1ctVV9DSERxTkwwTXQwM1J0SDZQX0x5MzdMUHotektGNjFaTDRYRXV0SmwwTDVORW52dnZYTjhVREo4MHkwWXlnWEdVYjBZN0dwQTBxQXlTc3JGNG4yMGtuSnF1Ml8zZl91NllfMDZLeXBRVml5OFF0?oc=5",
-   "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSUZ0UjJUVEZKcWo2LWNtdDZ2dlZjUDBzeVdQNHpnMGJ4UmFvdWdWM2xLa3gtaDNFMzJuV0RxNWUxZGJLY05JdFcxSG5ZX3pZR0JvN3NTUDZaRnRjVUJNaXhIcXlvNlhFeFVHcUtmQl83aUl3SjFhQ0o4SGVwUy0wNXNaWjZYbTN3bUlCRjExeEhoQ3JmY2ZwRm1JTGF0NG5fd1ZUeXhnMmlBSllNV0ljRHNCOVFyaDVGbDNBTzZn?oc=5"
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSUZ0UjJUVEZKcWo2LWNtdDZ2dlZjUDBzeVdQNHpnMGJ4UmFvdWdWM2xLa3gtaDNFMzJuV0RxNWUxZGJLY05JdFcxSG5ZX3pZR0JvN3NTUDZaRnRjVUJNaXhIcXlvNlhFeFVHcUtmQl83aUl3SjFhQ0o4SGVwUy0wNXNaWjZYbTN3bUlCRjExeEhoQ3JmY2ZwRm1JTGF0NG5fd1ZUeXhnMmlBSllNV0ljRHNCOVFyaDVGbDNBTzZn?oc=5",
+   "https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics",
+   "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTW8zTEtvZW9zSzNPZWc2U1pGNC0tQ3MtOUEteXJSNHRHTkpmaldkcGFYejdYVFVxSGFnQkl3NHlCYXR6RElEdWhvQWxTRl9GelZiSkMzaFJzUDBDNG5mSmhKUDBmd2tlRFAzbFRnUWk3YzE2Wk5ueG5jaVZfZFJPZQ?oc=5",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmhVQkRfaFhqdElaelBMdEVUM3ZtNlZGdkNUdE82eEoycUIybFFiTFpSQXVqNUlwcE5udnFOV3Vld0RzN1lzbm1CVW1FbFB0d1RHUXJlZzFvcUVWbllGREtjcW00RDRlbzFsNUlwVUtjSFhLanc5bDNSMlRzMS1kN1g5ZUR5RkVYM1dzSVVERWF4LUFYcy05V0F4eXZVdHJMakpiLWNCYWpDMnVpSi1MU0hwQ1c?oc=5",
+   "https://news.google.com/rss/articles/CBMimwFBVV95cUxObXkzT1d6QXltRWExQkVwSmdIeWhBTjRwSkJqRHVxOFZuWnQ1Tzg2V2xsaXV2NkNnaFAxNlk0VHdjRUotZTBtYWZ2TXU1T1ZNLUVvM0pUX19XREx6M3M1bmh5ZHpKS0JGclZrT1BlUTVmUzhZQUE5QXU3c2IwNUtsM0k0clpTOUFrWEw1X012NVFFU01xOExCUEVaZw?oc=5",
+   "https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens",
+   "https://www.espn.com/nhl/game/_/gameId/401893038/capitals-blue-jackets"
   ],
   "manager_last": {
    "results_count": 0,
@@ -289,11 +296,11 @@
    "Ravens Overtime Win Shows The Truth About AFC North",
    "Three Ohio Sports Updates You Missed",
    "Are The Browns Done After Ravens Loss?",
-   "DeMar DeRozan Is Finally Free"
+   "DeMar DeRozan Is Finally Free",
+   "Cavaliers Get Schooled in Boston",
+   "Blue Jackets Face Tough Road Test"
   ],
   "recent_formats": [
-   "hot_take",
-   "report_card",
    "nobody_talking",
    "overreaction",
    "rapid_three",
@@ -321,7 +328,9 @@
    "nobody_talking",
    "rapid_three",
    "overreaction",
-   "by_the_numbers"
+   "by_the_numbers",
+   "report_card",
+   "hot_take"
   ],
   "pitched": [
    "The State House Restaurant",
@@ -339,7 +348,9 @@
    "Chef Hiro Food Truck",
    "Knot & Vine Mercantile",
    "Qamaria Yemeni Coffee",
-   "Butter Room 1295"
+   "Butter Room 1295",
+   "614Burgers",
+   "Perk Up Kitchen"
   ],
   "problems": [
    "Home gym builders struggle to choose safe, durable heavy machines without wastin",
@@ -381,9 +392,9 @@
   "top_model_off_until": "2027-01-03",
   "follower_history": [],
   "doitall_desk": {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "alerts": [],
-   "forecast": "Today: Mostly Cloudy, 44\u00b0F; Tonight: Partly Cloudy, 30\u00b0F; Tuesday: Mostly Cloudy, 40\u00b0F; Tuesday Night: Partly Cloudy, 27\u00b0F; Wednesday: Sunny, 42\u00b0F; Wednesday Night: Mostly Clear, 27\u00b0F",
+   "forecast": "Today: Cloudy, 38\u00b0F; Tonight: Partly Cloudy, 27\u00b0F; Wednesday: Sunny, 41\u00b0F; Wednesday Night: Mostly Clear, 23\u00b0F; Thursday: Sunny, 42\u00b0F; Thursday Night: Partly Cloudy, 29\u00b0F",
    "push": [
     {
      "job": "Snow removal",
@@ -683,6 +694,41 @@
     "date": "2026-12-27",
     "task": "Push Snow removal and Christmas lights local offers for immediate seasonal cash.",
     "done": false
+   },
+   {
+    "date": "2026-12-28",
+    "task": "Record and publish a direct-to-camera short on the Browns loss and Jarrett Allen's shoes.",
+    "done": false
+   },
+   {
+    "date": "2026-12-28",
+    "task": "Send custom DM pitch to Butter Room 1295 offering the $40 first-time testimonial shoutout.",
+    "done": false
+   },
+   {
+    "date": "2026-12-28",
+    "task": "Send custom DM pitch to Qamaria Yemeni Coffee offering the $300 website build.",
+    "done": false
+   },
+   {
+    "date": "2026-12-28",
+    "task": "Record and publish a 60-second direct-to-camera short using the 'Three Ohio Sports Updates' recap script.",
+    "done": false
+   },
+   {
+    "date": "2026-12-28",
+    "task": "Shoot a 60-second TikTok/Short ranking the top 2 lab-tested jogging strollers and drop the affiliate link in bio.",
+    "done": false
+   },
+   {
+    "date": "2026-12-28",
+    "task": "Zip the Pocket Passer web build and submit it to CrazyGames developer portal for distribution review.",
+    "done": false
+   },
+   {
+    "date": "2026-12-28",
+    "task": "Post a text poll on YouTube and TikTok regarding the Cavs at Celtics matchup to drive organic engagement.",
+    "done": false
    }
   ],
   "film_log": [
@@ -825,6 +871,14 @@
    {
     "date": "2026-12-28",
     "title": "DeMar DeRozan Is Finally Free"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "Cavaliers Get Schooled in Boston"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "New 614Burgers spot in Northeast Columbus"
    }
   ],
   "portal_lists": {
@@ -2019,11 +2073,6 @@
     "grade": "C",
     "date": "2026-12-28"
    },
-   "Mr. Do-It-All": {
-    "note": "Stick strictly to digital and local media services that require zero upfront physical labor.",
-    "grade": "C",
-    "date": "2026-12-28"
-   },
    "Game Studio": {
     "note": "Finalize the HTML5 build zip file for CrazyGames and Poki submission.",
     "grade": "C",
@@ -2035,9 +2084,9 @@
     "date": "2026-12-28"
    },
    "Kids Studio": {
-    "note": "Hold off on posting until Dev personally reviews and approves the final edit.",
-    "grade": "B",
-    "date": "2026-12-27"
+    "note": "Complete the Nana and Berry story content so it is ready for review.",
+    "grade": "C",
+    "date": "2026-12-29"
    },
    "Manager": {
     "note": "Drop the scheduled live stream watch-along to avoid any risk of game broadcast warnings.",
@@ -2045,9 +2094,9 @@
     "date": "2026-12-28"
    },
    "Ohio Sports Arena": {
-    "note": "Never output an empty script; ensure every pitch includes full spoken lines ready to record.",
+    "note": "Finish the Blue Jackets script fully instead of leaving it blank.",
     "grade": "C",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
    },
    "National Sports Desk": {
     "note": "Stick strictly to verified real-world facts without fabricating player rosters or quotes.",
@@ -2065,11 +2114,14 @@
     "date": "2026-12-28"
    }
   },
-  "family_plan_date": "2026-12-23",
+  "family_plan_date": "2026-12-29",
   "family_done": [
    "My First Piano Lesson Ever! Learning My Very First Notes",
    "First Time Ever On Our New Dirt Bikes! Gear Up and Go",
-   "Building My Ultimate Winter Minecraft Base Before Christmas!"
+   "Building My Ultimate Winter Minecraft Base Before Christmas!",
+   "Playing My Very First Full Song on Piano! (Day 7 Milestone)",
+   "7 Days of Dirt Bikes: Can We Ride the Grass Track Yet?",
+   "Surviving a Winter Blizzard in Minecraft! (Cozy Cabin Build)"
   ],
   "bank_checked": "2026-12-27",
   "bank_advice": {
@@ -2273,126 +2325,118 @@
   "checkin_read": []
  },
  "totals": {
-  "videos": 76,
+  "videos": 81,
   "ideas": 17,
   "trends": 48,
-  "runs": 19,
-  "ai_calls": 156,
-  "tokens": 446549
+  "runs": 20,
+  "ai_calls": 165,
+  "tokens": 468215
  },
  "last_run": {
-  "at": "2026-12-28T21:43:32+00:00",
-  "run": "afternoon",
-  "requests": 6,
-  "allowance": 10,
-  "used_today": 16,
-  "tokens": 23729,
+  "at": "2026-12-29T12:56:46+00:00",
+  "run": "morning",
+  "requests": 9,
+  "allowance": 9,
+  "used_today": 10,
+  "tokens": 21666,
   "practice": false,
   "status": {
-   "trend_scout": "worked",
    "ohio_sports": "worked",
-   "national_sports": "worked",
-   "game_studio": "worked",
-   "problem_hunter": "worked",
-   "shirt_studio": "worked",
-   "dropship_lab": "worked"
+   "game_day": "worked",
+   "kids_studio": "worked",
+   "family_channel": "worked",
+   "national_sports": "resting",
+   "manager": "resting",
+   "ad_studio": "worked",
+   "trend_scout": "problem",
+   "idea_lab": "resting",
+   "doitall": "worked",
+   "bank": "worked"
   }
  },
  "briefing": {
-  "headline": "Cut the fake sports rumors and focus on high-commission dad gear and rapid local sports shorts.",
+  "headline": "Zero revenue logged so far; we need to close website clients and push local service leads to get cash flowing.",
   "picks": [
    {
-    "district": "Ohio Sports Arena",
-    "pitch": "Three Ohio Sports Updates You Missed",
-    "why": "A rapid multi-team Ohio recap brings fast engagement with zero rights risk and minimal recording time.",
-    "money": "$20",
-    "minutes": 25,
-    "days_to_cash": 14,
-    "confidence": 7
+    "district": "Ad Studio",
+    "pitch": "614Burgers website build",
+    "why": "Direct outreach to a newly opened local business offers the fastest path to a $300 cash payment.",
+    "money": "$300",
+    "minutes": 60,
+    "days_to_cash": 7,
+    "confidence": 8
    },
    {
-    "district": "Problem Hunter",
-    "pitch": "Lab-Tested Jogging Strollers Guide",
-    "why": "High-ticket baby gear affiliate sales earn $20-$40 per conversion directly aligned with Dev's dad audience.",
-    "money": "$60",
-    "minutes": 35,
-    "days_to_cash": 10,
-    "confidence": 6
+    "district": "Ad Studio",
+    "pitch": "Perk Up Kitchen website build",
+    "why": "Targeting a new kitchen location with a clean demo site provides an immediate pitch for a $300 build.",
+    "money": "$300",
+    "minutes": 60,
+    "days_to_cash": 7,
+    "confidence": 8
    },
    {
-    "district": "Game Studio",
-    "pitch": "Submit Pocket Passer to Poki and CrazyGames",
-    "why": "Submitting existing HTML5 web builds opens recurring ad revenue without spending another dime.",
-    "money": "$75",
-    "minutes": 30,
-    "days_to_cash": 21,
-    "confidence": 5
+    "district": "Mr. Do-It-All",
+    "pitch": "Push Snow removal this week",
+    "why": "In-season local service work can be secured and turned into cash within days with zero ad budget.",
+    "money": "$150",
+    "minutes": 45,
+    "days_to_cash": 2,
+    "confidence": 8
    }
   ],
   "grades": [
    {
     "district": "Ohio Sports Arena",
     "grade": "C",
-    "fix": "Never output an empty script; ensure every pitch includes full spoken lines ready to record."
+    "fix": "Finish the Blue Jackets script fully instead of leaving it blank."
    },
    {
-    "district": "National Sports Desk",
-    "grade": "F",
-    "fix": "Stick strictly to verified real-world facts without fabricating player rosters or quotes."
-   },
-   {
-    "district": "Problem Hunter",
-    "grade": "B",
-    "fix": "Identify specific high-converting Amazon affiliate ASINs rather than broad product categories."
-   },
-   {
-    "district": "Merch Studio",
+    "district": "Kids Studio",
     "grade": "C",
-    "fix": "Tie merch slogans directly to proven viral local moments instead of unvalidated generic text."
+    "fix": "Complete the Nana and Berry story content so it is ready for review."
    },
    {
-    "district": "Trend Scout",
+    "district": "Ad Studio",
     "grade": "A",
     "fix": ""
    },
    {
-    "district": "Game Day",
-    "grade": "F",
-    "fix": "Never plan or suggest using live broadcast footage or game streams."
+    "district": "Mr. Do-It-All",
+    "grade": "A",
+    "fix": ""
    }
   ],
   "orders": [
    {
-    "task": "Record and publish a 60-second direct-to-camera short using the 'Three Ohio Sports Updates' recap script.",
-    "minutes": 25,
-    "why": "Builds local Ohio sports viewership and creator fund revenue with zero footage risk."
-   },
-   {
-    "task": "Shoot a 60-second TikTok/Short ranking the top 2 lab-tested jogging strollers and drop the affiliate link in bio.",
-    "minutes": 35,
-    "why": "High-ticket dad-niche affiliate clicks generate direct Amazon commissions."
-   },
-   {
-    "task": "Zip the Pocket Passer web build and submit it to CrazyGames developer portal for distribution review.",
+    "task": "Send custom DM pitch to 614Burgers offering the $300 mobile-friendly website using the demo link.",
     "minutes": 30,
-    "why": "One-time upload gives a free path to passive web game ad monetization."
+    "why": "Directly contacts a new local business to secure a $300 web build."
    },
    {
-    "task": "Post a text poll on YouTube and TikTok regarding the Cavs at Celtics matchup to drive organic engagement.",
-    "minutes": 10,
-    "why": "Boosts channel algorithm standing ahead of the game with zero production cost."
+    "task": "Send custom DM pitch to Perk Up Kitchen offering the $300 mobile-friendly website using the demo link.",
+    "minutes": 30,
+    "why": "Reaches a second new local restaurant to lock in another potential $300 client."
+   },
+   {
+    "task": "Push Snow removal local offers for immediate seasonal cash.",
+    "minutes": 60,
+    "why": "Generates fast cash from local physical labor while weather permits."
    }
   ],
   "do_today": [
-   "Record and publish a 60-second direct-to-camera short using the 'Three Ohio Sports Updates' recap script.",
-   "Shoot a 60-second TikTok/Short ranking the top 2 lab-tested jogging strollers and drop the affiliate link in bio.",
-   "Zip the Pocket Passer web build and submit it to CrazyGames developer portal for distribution review.",
-   "Post a text poll on YouTube and TikTok regarding the Cavs at Celtics matchup to drive organic engagement."
+   "Send custom DM pitch to 614Burgers offering the $300 mobile-friendly website using the demo link.",
+   "Send custom DM pitch to Perk Up Kitchen offering the $300 mobile-friendly website using the demo link.",
+   "Push Snow removal local offers for immediate seasonal cash."
   ],
-  "minutes": 100,
-  "next_level": "Track link clicks on affiliate shorts to identify which high-ticket parenting products convert best.",
-  "note": "AI Town will filter out fabricated sports claims and prioritize validated affiliate problems and local team updates.",
-  "week_review": null
+  "minutes": 120,
+  "next_level": "Close at least one local website client this week to prove cash-generating capability before spending a dime on inventory.",
+  "note": "The town focuses entirely on closing high-probability local service and web design leads for immediate cash.",
+  "week_review": {
+   "worked": "Ad studio outreach drafts generated valid prospect messages.",
+   "cut": "Resting units and incomplete scripts produced zero revenue.",
+   "double_down": "Direct outreach for local websites and seasonal services."
+  }
  },
  "ideas": [
   {
@@ -2609,6 +2653,140 @@
   }
  ],
  "videos": [
+  {
+   "title": "Cavaliers Get Schooled in Boston",
+   "district": "ohio_sports",
+   "format": "report_card",
+   "team": "cavaliers",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-22/2026-12-29-morning-cavaliers-get-schooled-in-boston.mp4",
+   "seconds": 26.4,
+   "caption": "Can the Cavs turn this season around after getting crushed in Boston? Drop your thoughts below.",
+   "hashtags": [
+    "cavaliers",
+    "clevelandcavaliers",
+    "nba",
+    "celtics",
+    "basketball",
+    "ohiosports"
+   ],
+   "sources": [
+    "https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTW8zTEtvZW9zSzNPZWc2U1pGNC0tQ3MtOUEteXJSNHRHTkpmaldkcGFYejdYVFVxSGFnQkl3NHlCYXR6RElEdWhvQWxTRl9GelZiSkMzaFJzUDBDNG5mSmhKUDBmd2tlRFAzbFRnUWk3YzE2Wk5ueG5jaVZfZFJPZQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmhVQkRfaFhqdElaelBMdEVUM3ZtNlZGdkNUdE82eEoycUIybFFiTFpSQXVqNUlwcE5udnFOV3Vld0RzN1lzbm1CVW1FbFB0d1RHUXJlZzFvcUVWbllGREtjcW00RDRlbzFsNUlwVUtjSFhLanc5bDNSMlRzMS1kN1g5ZUR5RkVYM1dzSVVERWF4LUFYcy05V0F4eXZVdHJMakpiLWNCYWpDMnVpSi1MU0hwQ1c?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxObXkzT1d6QXltRWExQkVwSmdIeWhBTjRwSkJqRHVxOFZuWnQ1Tzg2V2xsaXV2NkNnaFAxNlk0VHdjRUotZTBtYWZ2TXU1T1ZNLUVvM0pUX19XREx6M3M1bmh5ZHpKS0JGclZrT1BlUTVmUzhZQUE5QXU3c2IwNUtsM0k0clpTOUFrWEw1X012NVFFU01xOExCUEVaZw?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "NBA.com",
+    "theScore"
+   ],
+   "date": "2026-12-29",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Blue Jackets Face Tough Road Test",
+   "district": "ohio_sports",
+   "format": "hot_take",
+   "team": "blue_jackets",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-22/2026-12-29-morning-blue-jackets-face-tough-road-test.mp4",
+   "seconds": 19.4,
+   "caption": "Can the Blue Jackets grab a big road win in Montreal tonight? Tell me your prediction.",
+   "hashtags": [
+    "bluejackets",
+    "cbj",
+    "nhl",
+    "hockey",
+    "columbus",
+    "ohiosports"
+   ],
+   "sources": [
+    "https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens",
+    "https://www.espn.com/nhl/game/_/gameId/401893038/capitals-blue-jackets"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-29",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "New 614Burgers spot in Northeast Columbus",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-22/2026-12-29-morning-sample-ad-new-614burgers-spot-in-northeast-columbus.mp4",
+   "seconds": 15.8,
+   "caption": "614Burgers is officially open in Northeast Columbus! Have you stopped by yet?",
+   "hashtags": [
+    "ColumbusEats",
+    "614Burgers",
+    "ColumbusFood",
+    "NewRestaurant",
+    "ColumbusOH"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSnV2Qi0zZUVLeHFDX0lXdDNtdWE3VklEZ3RHRkd5QkVvWDhVQUFGWWw4SkwxUzZNaV9ucmxDLWdDRXhLOFBwam1yQ01CRUFqWmtBbTVPVUF0WmtUUEtUbjUyNE9SN3A3SjVLWmxvOUlTb0hsWS03ekZ3VEQweXNHR09yTG5rVkpDMm1EV3RHZ2hmdE50WDJjM2kxZGg2d1E3bXB2MXBuODYxc2NGZ01XS3NITnpnMzVmN2FWT1ZISEFYTEJFWEx4Zw?oc=5"
+   ],
+   "source_names": [
+    "NewsBreak: Local News & Alerts"
+   ],
+   "date": "2026-12-29",
+   "run": "morning",
+   "business": "614Burgers",
+   "pitch": "Hey! Saw 614Burgers just opened up in Northeast Columbus. Big congrats on the launch. If you need a clean, mobile-friendly site built out so people can easily find your menu and hours, let me know. Check out my media kit here: https://dgarrett0218.github.io/ai-town/mediakit/"
+  },
+  {
+   "title": "Perk Up Kitchen coming to Grand Avenue",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-22/2026-12-29-morning-sample-ad-perk-up-kitchen-coming-to-grand-avenue.mp4",
+   "seconds": 14.5,
+   "caption": "Perk Up Kitchen is taking over the former Salut space on Grand Avenue. Are you checking it out?",
+   "hashtags": [
+    "PerkUpKitchen",
+    "GrandAvenue",
+    "ColumbusFood",
+    "NewSpot",
+    "ColumbusOH"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYXFpeDZ5NkRhcG84YlFDdU43dEtYTmlmTGY0eTJWd0FnOVBYb0E1d3ZuR25FaGN0THJ0UXdXd2NXRXpmQjNmSUVZZnJKd3BrQTdTZ0h0b3Z0elk1WG1pdldBMEYyY3JodlJyc1MwN1Q4enhscl9sZ3diSG56LTF1YlFRczc2Qnh5YUt1YTl6ZEdyQTZScmZ0ODh3?oc=5"
+   ],
+   "source_names": [
+    "The Business Journals"
+   ],
+   "date": "2026-12-29",
+   "run": "morning",
+   "business": "Perk Up Kitchen",
+   "pitch": "Hey! Saw Perk Up Kitchen is targeting the former Salut space on Grand Avenue. Exciting move for the area. If you need a clean website to get your hours, menu, and location online fast, take a look at my work here: https://dgarrett0218.github.io/ai-town/mediakit/"
+  },
+  {
+   "title": "Nana and Berry: Do Trees Talk?",
+   "district": "kids_studio",
+   "format": "kids_short",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-22/2026-12-29-morning-nana-and-berry-do-trees-talk-short.mp4",
+   "seconds": 68.9,
+   "caption": "Nana and Berry discover how trees send secret messages to each other underground.",
+   "hashtags": [
+    "kids",
+    "nature",
+    "trees",
+    "learning",
+    "fun"
+   ],
+   "sources": [],
+   "fact_check": "Trees share food and send warning signals using tiny underground fungus networks, like a secret root telephone.",
+   "date": "2026-12-29",
+   "run": "morning",
+   "footage": [
+    "Pixabay"
+   ]
+  },
   {
    "title": "Three Ohio Sports Updates You Missed",
    "district": "ohio_sports",
@@ -3584,148 +3762,109 @@
    "run": "afternoon",
    "business": "",
    "pitch": ""
-  },
-  {
-   "title": "Jake Paul Drives Batmobile to Boxing Fight",
-   "district": "national_sports",
-   "format": "hot_take",
-   "team": "national",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-13/2026-12-24-afternoon-jake-paul-drives-batmobile-to-boxing-fight.mp4",
-   "seconds": 21.7,
-   "caption": "Would you drive a Batmobile to your next fight? Let me know your thoughts.",
-   "hashtags": [
-    "jakepaul",
-    "cedricdoumbe",
-    "boxing",
-    "batmobile",
-    "combatports",
-    "trending"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeXFNbFFFMGFQQzZTT2prYmUzaWt4X2dwclRyelNBaGU0eXNBQ1JOdV9DU3RjcG9rN2xrbl9hSmZHa3NMQ19Ib0pBYU1GejF1dGluOE4wdVUzU0JtaUF5QURNZEFWdkRKLVNUaldVT0ltSGN3WHJrZWg5ZkQ5bFllaGVzMTZjT1E3eVVxWFNZM05Ub0ZrTExDNDVsSVdsMWRZenpMRVVUb0NQNWU4bEJleXVKTk5fX3pUY19PQWdoaXJscDBxMUNn?oc=5"
-   ],
-   "source_names": [
-    "Bleacher Report"
-   ],
-   "date": "2026-12-24",
-   "run": "afternoon",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "Harden Paces Cavs Past Wizards",
-   "district": "ohio_sports",
-   "format": "report_card",
-   "team": "cavaliers",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-harden-paces-cavs-past-wizards.mp4",
-   "seconds": 25.4,
-   "caption": "James Harden carried the Cavs past Washington. Can they keep it going?",
-   "hashtags": [
-    "Cavs",
-    "ClevelandCavaliers",
-    "JamesHarden",
-    "NBA",
-    "Basketball",
-    "OhioSports"
-   ],
-   "sources": [
-    "https://www.espn.com/nba/game/_/gameId/401910174/cavaliers-wizards",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KZEVSRFJud2hvS2hlUGNydDZ0bGtKTHY4TG53aENPSUlVYWQyOVczVHhYT28tdDRzSkZJQmJMV3dMa2pBVEI0UXdBSlpXeHN1YmtXTnprbw?oc=5"
-   ],
-   "source_names": [
-    "ESPN"
-   ],
-   "date": "2026-12-24",
-   "run": "morning",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "Sanders Rebound and Fannin Praise",
-   "district": "ohio_sports",
-   "format": "nobody_talking",
-   "team": "browns",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-sanders-rebound-and-fannin-praise.mp4",
-   "seconds": 23.0,
-   "caption": "Browns are gearing up for Baltimore with playoff hopes on the line. Am I wrong?",
-   "hashtags": [
-    "Browns",
-    "ClevelandBrowns",
-    "NFL",
-    "Football",
-    "OhioSports"
-   ],
-   "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZFlPbFgwclY0V1ZRUDM0RGtleFlHUkdNaWNKcGFnOEk3Ry1nMmNLcVlSbmtKdFFMczhaRHRDQmVneElfbjFpNFY3amdac2VJT0pnMlJId1p3alJkNU5YM1k1LU9PejRPSmo5NEpvRlBETE5OQVdCM1N4b0hnZ2lEOERTUlhlUFpCV0o1ZkxmeHZWV1JZRHhrcXZ0ZDduSTJjZ2JCVkkzQUs?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUTN5QWZsZWhFWlpZclc5NWprbU93TkQxUjJ5YkJjWmM2ZWF1WnpTUEJSdDJqelcya1lKTXZYeWxucmRXaDYyb25vNlBBci1EUFJLN3gxTzhWS0ZpTzRCOTZ6c2NEc3djYmh6MTJRVVlzNkZXUFkxcTR0OEZKTTFEekdYVzBVcjA0ZmFHMWg2SkhfaDgtdEVz?oc=5"
-   ],
-   "source_names": [
-    "ESPN",
-    "NFL.com",
-    "theScore"
-   ],
-   "date": "2026-12-24",
-   "run": "morning",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "Donte DiVincenzo Christmas Return: Overreaction or Not?",
-   "district": "national_sports",
-   "format": "overreaction",
-   "team": "national",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-donte-divincenzo-christmas-return-overreaction-or-.mp4",
-   "seconds": 32.8,
-   "caption": "Donte DiVincenzo is set to return on Christmas in one of the fastest Achilles comebacks ever. Would you let him play or hold him out?",
-   "hashtags": [
-    "nba",
-    "timberwolves",
-    "dontedivincenzo",
-    "nbachristmas",
-    "basketball",
-    "sportsnews"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM0Nyc3JrOW1WclF5RFJQMEEtTU94eWk1NzNxUGVJUElwVVN3X3BTQVZHZW9HV1dVOGs3VUJNcFppQ3plVElITmFyM3l1MkFTaW5QRFBfclpKMHE2VnJkalduX25paFdfQ0YweVJhejZkOXZVc2djSUM5dDdVeXZSTTNJWXd1cmh6N2dJMFZfLWxRX1dM?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNQkdwdExjQ1E2QTRqc3VCY3Qxb3V5T2ZaUzhlLWRxRXhkOWoyN1poWTZHbEdUdjZ3NHdpTlAyX09HZUhBc3RPM2h1RXI0bHRfU0NJWmR5NWxYTWJ1ZUxodWtjXzdpRWoySndFWEFQbUVFLU1EX2h1SThFTEl0WV92c1BiVm9JZWItWlVCVVVnT0xBZVdobkZ4eE5oSVBxdw?oc=5"
-   ],
-   "source_names": [
-    "ESPN"
-   ],
-   "date": "2026-12-24",
-   "run": "morning",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "New Italian Village Spot Coldbar",
-   "district": "ad_studio",
-   "format": "sample_ad",
-   "team": "ad",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-sample-ad-new-italian-village-spot-coldbar.mp4",
-   "seconds": 13.8,
-   "caption": "New spot alert in Italian Village. Have you checked out Coldbar yet?",
-   "hashtags": [
-    "columbusohio",
-    "italianvillage",
-    "columbusspots",
-    "cbusfood",
-    "columbuseats"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fQTNIbHNQUjBucnVUblM5aV9UcFNCQ0Z3YmxFU3dzZThIaEg1S21pNzR0bWg3aUY3MjFjZ2Jhd28yNUIxUzVxNGZweUJMT1VKdW51YmpKSGZNQlo3c1BOdVV2U3hjYlRLai1Hal9uNWxlYkxHWkZoQw?oc=5"
-   ],
-   "source_names": [
-    "Columbus Underground"
-   ],
-   "date": "2026-12-24",
-   "run": "morning",
-   "business": "Coldbar",
-   "pitch": "Hey! Saw Coldbar just opened up in Italian Village. Huge fan of spots popping up right around game day. I run @devgot2muchsauce covering Ohio sports with 24K local followers. Would love to shout you guys out. Here is my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ \u2014 no pressure at all!"
   }
  ],
  "log": [
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Scarlet wrote (report card): Cavaliers Get Schooled in Boston"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Scarlet wrote (hot take): Blue Jackets Face Tough Road Test"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Game Day: LIVE kit ready for Blue Jackets in Montreal LIVE Watch Party"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Dev's Pick: Columbus Blue Jackets (4-3)"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Nana made a new episode (brainstormed, written, reviewed and rewritten): Nana and Berry: Do Trees Talk?"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Family Channel planned: Playing My Very First Full Song on Piano! (Day 7 Milestone)"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Family Channel planned: 7 Days of Dirt Bikes: Can We Ride the Grass Track Yet?"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Family Channel planned: Surviving a Winter Blizzard in Minecraft! (Cozy Cabin Build)"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "National Sports Desk is resting: this run's share of today's AI budget is used up. Back next run."
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Manager is resting: this run's share of today's AI budget is used up. Back next run."
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Maddie found 614Burgers (Burger Restaurant) for a website"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Maddie found Perk Up Kitchen (Kitchen and Restaurant) for a website"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Trend Scout hit a problem: gemini-2.5-flash-lite: Google server error 404"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Idea Lab is resting: this run's share of today's AI budget is used up. Back next run."
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Mr. Do-It-All: no storms coming; pushing in-season jobs."
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Goldie at the Bank: no new price check today (weekly on Sundays)."
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Mayor: Zero revenue logged so far; we need to close website clients and push local service leads to get cash flowing."
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Mayor graded Ohio Sports Arena: C (fix: Finish the Blue Jackets script fully instead of leaving it blank.)"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Mayor graded Kids Studio: C (fix: Complete the Nana and Berry story content so it is ready for review.)"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Mayor graded Ad Studio: A"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Mayor graded Mr. Do-It-All: A"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Mayor's pick #1 (Ad Studio): 614Burgers website build"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Mayor's pick #2 (Ad Studio): Perk Up Kitchen website build"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Mayor's pick #3 (Mr. Do-It-All): Push Snow removal this week"
+  },
+  {
+   "at": "2026-12-29T12:56:46+00:00",
+   "text": "Mayor's orders posted to your GitHub app (#9)."
+  },
   {
    "at": "2026-12-28T21:43:32+00:00",
    "text": "Scout: post on \"Cavs at Celtics\" tonight before 8 PM ET: Time to see if the Cavs can carry that momentum from beating the Wizards straight into Boston tonight."
@@ -4425,142 +4564,34 @@
   {
    "at": "2026-12-25T21:41:36+00:00",
    "text": "Mayor's pick #2 (Problem Hunter): Ornot Alpha Gloves affiliate recommendation"
-  },
-  {
-   "at": "2026-12-25T21:41:36+00:00",
-   "text": "Mayor's pick #3 (National Sports Desk): Wemby Just Did Something Nobody Else Did on Christmas"
-  },
-  {
-   "at": "2026-12-25T21:41:36+00:00",
-   "text": "Mayor's orders: added to today's list in the GitHub app (#5)."
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Scarlet wrote (report card): FRIDAY OVERREACTION: Harden 26 Pts For Cavs"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Scarlet wrote (nobody talking): Browns And Ravens Roles Reversed"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Game Day: no Ohio games today, so no LIVE kit."
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Kids Studio: no new short today. Episodes come out on Tuesday, Thursday, Saturday so each one gets real time."
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Family Channel: this week's plan is already made."
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Dash wrote (overreaction): Are The Eagles Done After Scoring 13 Against Houston?"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Coach Sauce: You are sitting on 24K followers with three days of unrecorded numbers\u2014drop that one comment on Sunday's check-in so we stop flying blind."
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Maddie found HangOverEasy (Restaurant) for a website"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Maddie found The State House Restaurant (Restaurant) for a shoutout"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Trend Scout hit a problem: gemini-2.5-flash-lite: Google server error 404"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Idea Lab found: Ecomzy Digital Products Shop (17/25)"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Idea Lab found: Claude AI Side Hustle Bundles (17/25)"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Idea Lab found: AI-Assisted Arcade Operations Management (17/25)"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Mr. Do-It-All: weather alert: Christmas Day: Chance Snow Showers then Partly Sunny"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Goldie at the Bank: no new price check today (weekly on Sundays)."
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Mayor: Zero revenue logged so far; we need to close restaurant DMs and post sports shorts to get cash moving."
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Mayor graded Ohio Sports Arena: A"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Mayor graded National Sports Desk: A"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Mayor graded Ad Studio: A"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Mayor graded Idea Lab: C (fix: Focus exclusively on digital product templates that can be listed instantly without setup overhead.)"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Mayor graded Mr. Do-It-All: B (fix: Focus local service pitches strictly on immediate snow removal inquiries for quick cash.)"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Mayor's pick #1 (Ad Studio): The State House Restaurant Shoutout"
-  },
-  {
-   "at": "2026-12-25T12:53:25+00:00",
-   "text": "Mayor's pick #2 (Ohio Sports Arena): FRIDAY OVERREACTION: Harden 26 Pts For Cavs"
   }
  ],
  "spent_dollars": 0,
  "pitches_to_mayor": {
   "Ohio Sports Arena": [
-   "Three Ohio Sports Updates You Missed",
-   "Are The Browns Done After Ravens Loss?"
+   "Cavaliers Get Schooled in Boston",
+   "Blue Jackets Face Tough Road Test"
   ],
-  "National Sports Desk": [
-   "DeMar DeRozan Is Finally Free"
+  "Kids Studio": [
+   "Nana and Berry: Do Trees Talk?"
   ],
-  "Trend Scout": [
-   "Cavs at Celtics",
-   "Browns Loss to Ravens",
-   "Blue Jackets Loss to Oilers"
+  "Ad Studio": [
+   "614Burgers: A clean, mobile-friendly website for a new business (home, menu or services, hours, map, contact, photos): $300 to build, they pay about $12 a year for their own domain name. Optional $25 a month for updates. Best for new businesses with no website or only a Facebook page. Example to show them: https://dgarrett0218.github.io/ai-town/sites/demo/",
+   "Perk Up Kitchen: A clean, mobile-friendly website for a new business (home, menu or services, hours, map, contact, photos): $300 to build, they pay about $12 a year for their own domain name. Optional $25 a month for updates. Best for new businesses with no website or only a Facebook page. Example to show them: https://dgarrett0218.github.io/ai-town/sites/demo/"
   ],
-  "Problem Hunter": [
-   "Parents face confusing choices when selecting infant car seats and toys that lack clear safety and developmental guidance.",
-   "Jogging strollers are hard to choose because they require extensive lab testing and ranking to find safe, durable models for running."
+  "Mr. Do-It-All": [
+   "Push Snow removal this week (in season right now)",
+   "Push Christmas lights this week (in season right now)"
   ],
-  "Game Studio": [
-   "Upgrade Pocket Passer: Add the final build zip package structure and submit it directly to CrazyGames and Poki distribution portals.",
-   "Upgrade Pocket Passer: Add an unlockable cosmetic reward shop (custom football skins and trail effects) bought with in-game passing yards.",
-   "Upgrade Pocket Passer: Add a Daily Challenge mode with a fixed 3-down puzzle layout and a unique global seed shared via copy-paste links."
-  ],
-  "Merch Studio": [
-   "Merch idea: \"TOO MUCH SAUCE\" trucker hat (sauce)",
-   "Merch idea: \"OVERTIME THRILLER\" hoodie (slogan)",
-   "Merch idea: \"NOTHING CAME IN TODAY\" crewneck (slogan)"
+  "Bank": [
+   "Best next buy: One Printify sample order (Merch Studio), worth it the exact moment Dev has a live TikTok Shop video ready to feature the physical shirt"
   ]
  },
  "budget": {
   "date": "2026-12-29",
-  "used": 1,
+  "used": 10,
   "daily": 20,
-  "used_lite": 0,
+  "used_lite": 3,
   "daily_lite": 20
  },
  "coach": {
@@ -5225,6 +5256,145 @@
   ]
  },
  "archive": [
+  {
+   "title": "Jake Paul Drives Batmobile to Boxing Fight",
+   "district": "national_sports",
+   "format": "hot_take",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-13/2026-12-24-afternoon-jake-paul-drives-batmobile-to-boxing-fight.mp4",
+   "seconds": 21.7,
+   "caption": "Would you drive a Batmobile to your next fight? Let me know your thoughts.",
+   "hashtags": [
+    "jakepaul",
+    "cedricdoumbe",
+    "boxing",
+    "batmobile",
+    "combatports",
+    "trending"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeXFNbFFFMGFQQzZTT2prYmUzaWt4X2dwclRyelNBaGU0eXNBQ1JOdV9DU3RjcG9rN2xrbl9hSmZHa3NMQ19Ib0pBYU1GejF1dGluOE4wdVUzU0JtaUF5QURNZEFWdkRKLVNUaldVT0ltSGN3WHJrZWg5ZkQ5bFllaGVzMTZjT1E3eVVxWFNZM05Ub0ZrTExDNDVsSVdsMWRZenpMRVVUb0NQNWU4bEJleXVKTk5fX3pUY19PQWdoaXJscDBxMUNn?oc=5"
+   ],
+   "source_names": [
+    "Bleacher Report"
+   ],
+   "date": "2026-12-24",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Harden Paces Cavs Past Wizards",
+   "district": "ohio_sports",
+   "format": "report_card",
+   "team": "cavaliers",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-harden-paces-cavs-past-wizards.mp4",
+   "seconds": 25.4,
+   "caption": "James Harden carried the Cavs past Washington. Can they keep it going?",
+   "hashtags": [
+    "Cavs",
+    "ClevelandCavaliers",
+    "JamesHarden",
+    "NBA",
+    "Basketball",
+    "OhioSports"
+   ],
+   "sources": [
+    "https://www.espn.com/nba/game/_/gameId/401910174/cavaliers-wizards",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KZEVSRFJud2hvS2hlUGNydDZ0bGtKTHY4TG53aENPSUlVYWQyOVczVHhYT28tdDRzSkZJQmJMV3dMa2pBVEI0UXdBSlpXeHN1YmtXTnprbw?oc=5"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-24",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Sanders Rebound and Fannin Praise",
+   "district": "ohio_sports",
+   "format": "nobody_talking",
+   "team": "browns",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-sanders-rebound-and-fannin-praise.mp4",
+   "seconds": 23.0,
+   "caption": "Browns are gearing up for Baltimore with playoff hopes on the line. Am I wrong?",
+   "hashtags": [
+    "Browns",
+    "ClevelandBrowns",
+    "NFL",
+    "Football",
+    "OhioSports"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZFlPbFgwclY0V1ZRUDM0RGtleFlHUkdNaWNKcGFnOEk3Ry1nMmNLcVlSbmtKdFFMczhaRHRDQmVneElfbjFpNFY3amdac2VJT0pnMlJId1p3alJkNU5YM1k1LU9PejRPSmo5NEpvRlBETE5OQVdCM1N4b0hnZ2lEOERTUlhlUFpCV0o1ZkxmeHZWV1JZRHhrcXZ0ZDduSTJjZ2JCVkkzQUs?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUTN5QWZsZWhFWlpZclc5NWprbU93TkQxUjJ5YkJjWmM2ZWF1WnpTUEJSdDJqelcya1lKTXZYeWxucmRXaDYyb25vNlBBci1EUFJLN3gxTzhWS0ZpTzRCOTZ6c2NEc3djYmh6MTJRVVlzNkZXUFkxcTR0OEZKTTFEekdYVzBVcjA0ZmFHMWg2SkhfaDgtdEVz?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "NFL.com",
+    "theScore"
+   ],
+   "date": "2026-12-24",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Donte DiVincenzo Christmas Return: Overreaction or Not?",
+   "district": "national_sports",
+   "format": "overreaction",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-donte-divincenzo-christmas-return-overreaction-or-.mp4",
+   "seconds": 32.8,
+   "caption": "Donte DiVincenzo is set to return on Christmas in one of the fastest Achilles comebacks ever. Would you let him play or hold him out?",
+   "hashtags": [
+    "nba",
+    "timberwolves",
+    "dontedivincenzo",
+    "nbachristmas",
+    "basketball",
+    "sportsnews"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM0Nyc3JrOW1WclF5RFJQMEEtTU94eWk1NzNxUGVJUElwVVN3X3BTQVZHZW9HV1dVOGs3VUJNcFppQ3plVElITmFyM3l1MkFTaW5QRFBfclpKMHE2VnJkalduX25paFdfQ0YweVJhejZkOXZVc2djSUM5dDdVeXZSTTNJWXd1cmh6N2dJMFZfLWxRX1dM?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNQkdwdExjQ1E2QTRqc3VCY3Qxb3V5T2ZaUzhlLWRxRXhkOWoyN1poWTZHbEdUdjZ3NHdpTlAyX09HZUhBc3RPM2h1RXI0bHRfU0NJWmR5NWxYTWJ1ZUxodWtjXzdpRWoySndFWEFQbUVFLU1EX2h1SThFTEl0WV92c1BiVm9JZWItWlVCVVVnT0xBZVdobkZ4eE5oSVBxdw?oc=5"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-24",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "New Italian Village Spot Coldbar",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-12/2026-12-24-morning-sample-ad-new-italian-village-spot-coldbar.mp4",
+   "seconds": 13.8,
+   "caption": "New spot alert in Italian Village. Have you checked out Coldbar yet?",
+   "hashtags": [
+    "columbusohio",
+    "italianvillage",
+    "columbusspots",
+    "cbusfood",
+    "columbuseats"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fQTNIbHNQUjBucnVUblM5aV9UcFNCQ0Z3YmxFU3dzZThIaEg1S21pNzR0bWg3aUY3MjFjZ2Jhd28yNUIxUzVxNGZweUJMT1VKdW51YmpKSGZNQlo3c1BOdVV2U3hjYlRLai1Hal9uNWxlYkxHWkZoQw?oc=5"
+   ],
+   "source_names": [
+    "Columbus Underground"
+   ],
+   "date": "2026-12-24",
+   "run": "morning",
+   "business": "Coldbar",
+   "pitch": "Hey! Saw Coldbar just opened up in Italian Village. Huge fan of spots popping up right around game day. I run @devgot2muchsauce covering Ohio sports with 24K local followers. Would love to shout you guys out. Here is my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ \u2014 no pressure at all!"
+  },
   {
    "title": "Harvest Pizzeria New Albany Coming Soon",
    "district": "ad_studio",
@@ -6279,6 +6449,14 @@
    "why": "After a strong 123-104 win over Washington, the Cavs carry the momentum needed to battle Boston.",
    "result": "L",
    "final": "Cleveland Cavaliers 120, Boston Celtics 134"
+  },
+  {
+   "date": "2026-12-29",
+   "game_id": "401893019",
+   "game": "TODAY 07:00 PM ET: Columbus Blue Jackets (18-18-2) at Montreal Canadiens (20-12-8).",
+   "pick_team": "Columbus Blue Jackets",
+   "pick_score": "4-3",
+   "why": "Columbus is due to bounce back on the road and edge out Montreal in a close battle."
   }
  ],
  "postgame_done": [
@@ -6296,6 +6474,81 @@
   "401910208"
  ],
  "film_today": [
+  {
+   "date": "2026-12-29",
+   "run": "morning",
+   "title": "Cavaliers Get Schooled in Boston",
+   "script": "Are we even surprised the Celtics dropped one hundred thirty-four points on us?\nPayton Pritchard went off for twenty-eight points.\nHe hit seven three-pointers against our defense.\nThat pushed their win streak to a staggering twelve games.\nMeanwhile, our Cavs dropped to fifteen and eighteen.\nThe final score was one hundred thirty-four to one hundred twenty.\nKenny Atkinson and the squad just could not slow them down.\nWe looked completely outmatched in that third-quarter run.\nThis team is better than fifteen and eighteen.\nSo what are we fixing first on defense?\nLet me know in the comments.",
+   "cards": [
+    {
+     "type": "card",
+     "when": "dropped to fifteen and eighteen",
+     "text": "15-18",
+     "label": "RECORD"
+    },
+    {
+     "type": "card",
+     "when": "twenty-eight points",
+     "text": "28 PTS",
+     "label": "PRITCHARD"
+    },
+    {
+     "type": "card",
+     "when": "seven three-pointers",
+     "text": "7 THREES",
+     "label": "PRITCHARD"
+    },
+    {
+     "type": "card",
+     "when": "twelve games",
+     "text": "12 WINS",
+     "label": "STREAK"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTW8zTEtvZW9zSzNPZWc2U1pGNC0tQ3MtOUEteXJSNHRHTkpmaldkcGFYejdYVFVxSGFnQkl3NHlCYXR6RElEdWhvQWxTRl9GelZiSkMzaFJzUDBDNG5mSmhKUDBmd2tlRFAzbFRnUWk3YzE2Wk5ueG5jaVZfZFJPZQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmhVQkRfaFhqdElaelBMdEVUM3ZtNlZGdkNUdE82eEoycUIybFFiTFpSQXVqNUlwcE5udnFOV3Vld0RzN1lzbm1CVW1FbFB0d1RHUXJlZzFvcUVWbllGREtjcW00RDRlbzFsNUlwVUtjSFhLanc5bDNSMlRzMS1kN1g5ZUR5RkVYM1dzSVVERWF4LUFYcy05V0F4eXZVdHJMakpiLWNCYWpDMnVpSi1MU0hwQ1c?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxObXkzT1d6QXltRWExQkVwSmdIeWhBTjRwSkJqRHVxOFZuWnQ1Tzg2V2xsaXV2NkNnaFAxNlk0VHdjRUotZTBtYWZ2TXU1T1ZNLUVvM0pUX19XREx6M3M1bmh5ZHpKS0JGclZrT1BlUTVmUzhZQUE5QXU3c2IwNUtsM0k0clpTOUFrWEw1X012NVFFU01xOExCUEVaZw?oc=5"
+   ],
+   "captions": {
+    "tiktok": "Are we surprised the Celtics dropped 134 on us? #cavaliers #nba #cleveland #celtics #basketball",
+    "youtube_title": "Cavaliers Crushed By Celtics in Boston",
+    "instagram": "Are we surprised the Celtics dropped 134 on us? #cavaliers #nba #cleveland #celtics",
+    "facebook": "Are we surprised the Celtics dropped 134 on us and pushed their win streak to twelve games?"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "run": "morning",
+   "title": "New 614Burgers spot in Northeast Columbus",
+   "script": "Northeast Columbus just got a brand new spot.\n614Burgers is officially open.\nIf you are tired of the same old routine, you need to check out their new location right here in town.\nNew places pop up all the time, but a fresh burger joint is always worth a look.\nGo see what they are serving up.\nHave you tried 614Burgers yet?",
+   "cards": [
+    {
+     "type": "card",
+     "when": "614Burgers is officially open",
+     "text": "NOW OPEN",
+     "label": "Location"
+    },
+    {
+     "type": "list",
+     "when": "new location right here",
+     "text": "Northeast Columbus ; New Burger Spot ; Open Now",
+     "label": "Details"
+    }
+   ],
+   "desk": "ad_studio",
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSnV2Qi0zZUVLeHFDX0lXdDNtdWE3VklEZ3RHRkd5QkVvWDhVQUFGWWw4SkwxUzZNaV9ucmxDLWdDRXhLOFBwam1yQ01CRUFqWmtBbTVPVUF0WmtUUEtUbjUyNE9SN3A3SjVLWmxvOUlTb0hsWS03ekZ3VEQweXNHR09yTG5rVkpDMm1EV3RHZ2hmdE50WDJjM2kxZGg2d1E3bXB2MXBuODYxc2NGZ01XS3NITnpnMzVmN2FWT1ZISEFYTEJFWEx4Zw?oc=5"
+   ],
+   "captions": {
+    "tiktok": "614Burgers is officially open in Northeast Columbus! Have you stopped by yet? #ColumbusEats #614Burgers #ColumbusFood #NewRestaurant #ColumbusOH",
+    "youtube_title": "614Burgers Opens in Northeast Columbus",
+    "instagram": "614Burgers is officially open in Northeast Columbus! Have you stopped by yet? #ColumbusEats #614Burgers #ColumbusFood #NewRestaurant #ColumbusOH",
+    "facebook": "614Burgers is officially open in Northeast Columbus! Have you stopped by yet?"
+   }
+  },
   {
    "date": "2026-12-29",
    "run": "postgame",
@@ -6338,53 +6591,75 @@
  ],
  "film_this": {
   "date": "2026-12-29",
-  "run": "postgame",
-  "title": "Celtics Run Past Cavs 134-120: Dev Reacts",
-  "script": "That one stung to watch. I thought our Cavs had enough firepower tonight, even predicted a tight 112 to 109 Cleveland win, but Boston completely exposed us in a brutal 134 to 120 loss. Put an L on my record, bringing my picks to 5 and 4 on the year. The exact moment this slipped away was that decisive third-quarter surge from the Celtics. Cleveland hung around early, but Boston put together a massive run coming out of the half that blew the doors off the game, and our guys never recovered in the fourth quarter. Giving up 134 points is simply unacceptable if we want to compete with elite teams. Now sitting at 15 and 18, this season is officially teetering on dangerous territory. You cannot drop below .500 like this and expect to be taken seriously as a contender in the East. Boston showed us the gap between a title threat and a team still searching for its identity. Can Cleveland turn this around before the standings get out of hand? Drop your honest thoughts in the comments.",
+  "run": "morning",
+  "title": "Cavaliers Get Schooled in Boston",
+  "script": "Are we even surprised the Celtics dropped one hundred thirty-four points on us?\nPayton Pritchard went off for twenty-eight points.\nHe hit seven three-pointers against our defense.\nThat pushed their win streak to a staggering twelve games.\nMeanwhile, our Cavs dropped to fifteen and eighteen.\nThe final score was one hundred thirty-four to one hundred twenty.\nKenny Atkinson and the squad just could not slow them down.\nWe looked completely outmatched in that third-quarter run.\nThis team is better than fifteen and eighteen.\nSo what are we fixing first on defense?\nLet me know in the comments.",
   "cards": [
    {
-    "type": "vs",
-    "when": "brutal 134 to 120 loss",
-    "text": "134, CELTICS ; 120, CAVALIERS",
-    "label": "Final Score"
+    "type": "card",
+    "when": "dropped to fifteen and eighteen",
+    "text": "15-18",
+    "label": "RECORD"
    },
    {
     "type": "card",
-    "when": "picks to 5 and 4",
-    "text": "Dev's Picks: 5-4",
-    "label": "Pick Record"
+    "when": "twenty-eight points",
+    "text": "28 PTS",
+    "label": "PRITCHARD"
    },
    {
     "type": "card",
-    "when": "sitting at 15 and 18",
-    "text": "Cavaliers: 15-18",
-    "label": "Cavs Record"
+    "when": "seven three-pointers",
+    "text": "7 THREES",
+    "label": "PRITCHARD"
+   },
+   {
+    "type": "card",
+    "when": "twelve games",
+    "text": "12 WINS",
+    "label": "STREAK"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
    "https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics",
-   "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYkpwUjFjTnlaZ2pXaFpvOHVaOThFeUNZZl9kaXNxQld3a1BjZzdZbVBiMnBRbk1WNGJBeUlXUzZpU3J3ZXl6em44U04tSVNqRjM4VXBJUjZhd3pBdW4xYkhvM3ZNX0dPUGIyQXI0ZjMyWW1pTGJIZHh4V2lwVms4S0tSdDFOdDlRTXdRMzFsbnVDYWlrQ1dmcmp3aG5WRm1UWEN0aXEzTldDVWY1eWpPNXk1Y3J5R00tWkY1Mzd6RjRBbmxOYlVfSWlZQQ?oc=5",
-   "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSDUwYXF4R2hfM0tfaTlhZ2trTDY1STRqcGZDbnRodnhBTTFyci1RQ2lCQnpRT1JYdng0aG9lcU94UThPd2FBZGxiR0tFcGZINUxvc2h5UUNrdy04ME9oZGRuU214djU2RU5nS3VNOWFCOTd3QjFXV3lRcjBEeXhYMW5pdFRXUWdONGRLQnNkcw?oc=5",
-   "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTW8zTEtvZW9zSzNPZWc2U1pGNC0tQ3MtOUEteXJSNHRHTkpmaldkcGFYejdYVFVxSGFnQkl3NHlCYXR6RElEdWhvQWxTRl9GelZiSkMzaFJzUDBDNG5mSmhKUDBmd2tlRFAzbFRnUWk3YzE2Wk5ueG5jaVZfZFJPZQ?oc=5"
+   "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTW8zTEtvZW9zSzNPZWc2U1pGNC0tQ3MtOUEteXJSNHRHTkpmaldkcGFYejdYVFVxSGFnQkl3NHlCYXR6RElEdWhvQWxTRl9GelZiSkMzaFJzUDBDNG5mSmhKUDBmd2tlRFAzbFRnUWk3YzE2Wk5ueG5jaVZfZFJPZQ?oc=5",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmhVQkRfaFhqdElaelBMdEVUM3ZtNlZGdkNUdE82eEoycUIybFFiTFpSQXVqNUlwcE5udnFOV3Vld0RzN1lzbm1CVW1FbFB0d1RHUXJlZzFvcUVWbllGREtjcW00RDRlbzFsNUlwVUtjSFhLanc5bDNSMlRzMS1kN1g5ZUR5RkVYM1dzSVVERWF4LUFYcy05V0F4eXZVdHJMakpiLWNCYWpDMnVpSi1MU0hwQ1c?oc=5",
+   "https://news.google.com/rss/articles/CBMimwFBVV95cUxObXkzT1d6QXltRWExQkVwSmdIeWhBTjRwSkJqRHVxOFZuWnQ1Tzg2V2xsaXV2NkNnaFAxNlk0VHdjRUotZTBtYWZ2TXU1T1ZNLUVvM0pUX19XREx6M3M1bmh5ZHpKS0JGclZrT1BlUTVmUzhZQUE5QXU3c2IwNUtsM0k0clpTOUFrWEw1X012NVFFU01xOExCUEVaZw?oc=5"
   ],
   "captions": {
-   "tiktok": "Cavaliers fall to the Celtics 134-120 after a brutal third-quarter surge. Cleveland drops to 15-18 on the season. #Cavs #Celtics #NBA #ClevelandCavaliers #OhioSports",
-   "youtube_title": "Cavs Blown Out by Celtics 134-120! Cleveland Drops to 15-18",
-   "instagram": "Tough loss in Boston. The Celtics pull away with a decisive third-quarter run to beat the Cavaliers 134-120. Cleveland is now 15-18. Are you hitting the panic button yet? #Cavs #ClevelandCavaliers #NBA #BostonCeltics #LetEmKnow",
-   "facebook": "The Boston Celtics surge past the Cleveland Cavaliers for a 134-120 win. Cleveland drops to 15-18 on the year. Can the Cavs turn this season around?"
+   "tiktok": "Are we surprised the Celtics dropped 134 on us? #cavaliers #nba #cleveland #celtics #basketball",
+   "youtube_title": "Cavaliers Crushed By Celtics in Boston",
+   "instagram": "Are we surprised the Celtics dropped 134 on us? #cavaliers #nba #cleveland #celtics",
+   "facebook": "Are we surprised the Celtics dropped 134 on us and pushed their win streak to twelve games?"
   }
  },
  "hooks": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "outliers": [
    {
+    "title": "New York Giants vs Detroit Lions Game Highlights | 2026 NFL Season Week 16",
+    "views": 886451,
+    "link": "https://www.youtube.com/watch?v=rx1GOtYjOzI",
+    "published": "2026-12-29",
+    "channel": "NFL",
+    "ratio": 51.1
+   },
+   {
     "title": "Mirko Cro Cop vs Fedor Emelianenko PRIDE FC | 2026 MOST WATCHED \ud83c\udfc6",
-    "views": 1695055,
+    "views": 1732550,
     "link": "https://www.youtube.com/shorts/X7_jV4fXKaY",
     "published": "2026-12-20",
     "channel": "UFC FIGHT PASS",
-    "ratio": 42.1
+    "ratio": 41.8
+   },
+   {
+    "title": "THIS FEELS LIKE A PLAYOFF GAME! Giants vs Lions Week 16 Wild  Ending",
+    "views": 385826,
+    "link": "https://www.youtube.com/watch?v=2wKxYng_tjA",
+    "published": "2026-12-29",
+    "channel": "NFL",
+    "ratio": 22.2
    },
    {
     "title": "Kawhi Leonard wouldn\u2019t mesh with LeBron on the Lakers \u2013 Stephen A    First Take",
@@ -6395,16 +6670,8 @@
     "ratio": 19.5
    },
    {
-    "title": "Jacksonville Jaguars vs Dallas Cowboys Game Highlights | 2026 NFL Season Week 16",
-    "views": 711650,
-    "link": "https://www.youtube.com/watch?v=NedkF2zVDsE",
-    "published": "2026-12-28",
-    "channel": "NFL",
-    "ratio": 16.6
-   },
-   {
     "title": "Jay Cinco is NASTY \ud83e\udd2f",
-    "views": 1003162,
+    "views": 1003184,
     "link": "https://www.youtube.com/shorts/rKyIee1JzNI",
     "published": "2026-09-11",
     "channel": "Creator League",
@@ -6412,67 +6679,59 @@
    },
    {
     "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
-    "views": 484328,
+    "views": 487637,
     "link": "https://www.youtube.com/watch?v=KI8TazY9YVw",
     "published": "2026-12-01",
     "channel": "MLB",
-    "ratio": 11.6
+    "ratio": 11.5
    },
    {
     "title": "Japanese superstar Teruaki Sato signs with the Cubs! (World Baseball Classic highlights) | \u4f50\u85e4\u8f1d\u660e\u30cf\u30a4\u30e9\u30a4\u30c8",
-    "views": 436772,
+    "views": 437568,
     "link": "https://www.youtube.com/watch?v=3U9EM7ewB88",
     "published": "2026-11-28",
     "channel": "MLB",
-    "ratio": 10.5
-   },
-   {
-    "title": "TIMBERWOLVES at WARRIORS | FULL GAME HIGHLIGHTS | December 27, 2026",
-    "views": 683278,
-    "link": "https://www.youtube.com/watch?v=ho7P1UOvl8E",
-    "published": "2026-12-28",
-    "channel": "NBA",
-    "ratio": 9.4
-   },
-   {
-    "title": "One Play. Gotta Have It. DAK WHAT YA GOT?! Jaguars vs Cowboys Week 16 WILD Finish",
-    "views": 391871,
-    "link": "https://www.youtube.com/watch?v=aL6Y0lpkkF0",
-    "published": "2026-12-28",
-    "channel": "NFL",
-    "ratio": 9.1
+    "ratio": 10.3
    },
    {
     "title": "Who Is the Best Golfer in MLB?",
-    "views": 366113,
+    "views": 366885,
     "link": "https://www.youtube.com/watch?v=B76vYHy1-Yw",
     "published": "2026-11-30",
     "channel": "MLB",
-    "ratio": 8.8
+    "ratio": 8.7
    },
    {
     "title": "Go behind the scenes of the Delta Center with Utah Mammoth owner Ryan Smith",
-    "views": 20455,
+    "views": 22476,
     "link": "https://www.youtube.com/watch?v=QlbHcN5_34c",
     "published": "2026-12-22",
     "channel": "NHL Media",
-    "ratio": 7.5
+    "ratio": 7.7
+   },
+   {
+    "title": "CAVALIERS at CELTICS | FULL GAME HIGHLIGHTS | December 28, 2026",
+    "views": 376297,
+    "link": "https://www.youtube.com/watch?v=OQNqbLw-ufE",
+    "published": "2026-12-29",
+    "channel": "NBA",
+    "ratio": 7.3
    },
    {
     "title": "JJ McCarthy Finds the Spirit of New York | Gridiron Heights | S11 E14",
-    "views": 151549,
+    "views": 156303,
     "link": "https://www.youtube.com/watch?v=wfdhYTtXDcM",
     "published": "2026-12-22",
     "channel": "B/R Cartoons",
-    "ratio": 7.2
+    "ratio": 7.1
    },
    {
-    "title": "GRIZZLIES at LAKERS | FULL GAME HIGHLIGHTS | December 27, 2026",
-    "views": 523460,
-    "link": "https://www.youtube.com/watch?v=bQ8o8fLQUL4",
-    "published": "2026-12-28",
+    "title": "WARRIORS at SUNS | FULL GAME HIGHLIGHTS | December 28, 2026",
+    "views": 333663,
+    "link": "https://www.youtube.com/watch?v=jdubmMyv2v4",
+    "published": "2026-12-29",
     "channel": "NBA",
-    "ratio": 7.2
+    "ratio": 6.5
    }
   ],
   "channels_checked": 11
@@ -6995,9 +7254,9 @@
   }
  ],
  "doitall_desk": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "alerts": [],
-  "forecast": "Today: Mostly Cloudy, 44\u00b0F; Tonight: Partly Cloudy, 30\u00b0F; Tuesday: Mostly Cloudy, 40\u00b0F; Tuesday Night: Partly Cloudy, 27\u00b0F; Wednesday: Sunny, 42\u00b0F; Wednesday Night: Mostly Clear, 27\u00b0F",
+  "forecast": "Today: Cloudy, 38\u00b0F; Tonight: Partly Cloudy, 27\u00b0F; Wednesday: Sunny, 41\u00b0F; Wednesday Night: Mostly Clear, 23\u00b0F; Thursday: Sunny, 42\u00b0F; Thursday Night: Partly Cloudy, 29\u00b0F",
   "push": [
    {
     "job": "Snow removal",
@@ -7128,16 +7387,9 @@
   ]
  },
  "inspections": {
-  "date": "2026-12-28",
-  "run": "afternoon",
-  "findings": [
-   {
-    "district": "Game Day",
-    "item": "TODAY 08:00 PM ET: Cleveland Cavaliers (15-17) at Boston Celtics (23-8).",
-    "problem": "LIVE plan mentions showing the game broadcast",
-    "severity": "hard"
-   }
-  ]
+  "date": "2026-12-29",
+  "run": "morning",
+  "findings": []
  },
  "media": {
   "followers": 24400,
@@ -7148,7 +7400,7 @@
    "name": "Piano",
    "who": "daughter",
    "start": "2026-12-25",
-   "day": 4,
+   "day": 5,
    "next": 7,
    "next_date": "2026-12-31",
    "video": "Piano Day 7: show how far she's come since day 1"
@@ -7157,7 +7409,7 @@
    "name": "Dirt bikes",
    "who": "both",
    "start": "2026-12-25",
-   "day": 4,
+   "day": 5,
    "next": 7,
    "next_date": "2026-12-31",
    "video": "Dirt Bike Day 7: first ride vs now"
@@ -7973,49 +8225,79 @@
  ],
  "live_kits": [
   {
-   "game": "TODAY 08:00 PM ET: Cleveland Cavaliers (15-17) at Boston Celtics (23-8).",
-   "game_id": "401910208",
-   "title": "Cavs at Celtics LIVE! Let's Go Cleveland",
-   "stakes": "The 15-17 Cavaliers hit the road to take on the 23-8 Boston Celtics tonight at 8:00 PM ET.",
+   "game": "TODAY 07:00 PM ET: Columbus Blue Jackets (18-18-2) at Montreal Canadiens (20-12-8).",
+   "game_id": "401893019",
+   "title": "Blue Jackets in Montreal LIVE Watch Party",
+   "stakes": "The Blue Jackets head to Montreal tonight looking to bounce back after a tight 4-3 battle against the Oilers.",
    "run_of_show": [
     {
      "when": "30 min before",
-     "what": "Go live, check the chat, review the Cavs coming off their 123-104 win over Washington."
+     "what": "Go live, set up the stat sheet graphic, and chat with fans about the Blue Jackets' recent matchups."
     },
     {
      "when": "kickoff / tip-off",
-     "what": "Talk through the starting records, Cavs at 15-17 and Celtics at 23-8."
+     "what": "Puck drop! Mute all game audio, react live on camera to chat updates and period stats."
     },
     {
      "when": "halftime / intermission",
-     "what": "Break down first-half stats and energy without showing any game footage."
+     "what": "Break down the first period stats and run the period poll with chat."
     },
     {
      "when": "final",
-     "what": "React to the final score and check if the pick hit."
+     "what": "Wrap up the final score, review the pick accuracy, and sign off."
     }
    ],
    "talking_points": [
-    "The Cavaliers enter this matchup with a 15-17 record while Boston sits at 23-8.",
-    "Cleveland is fresh off a 123-104 victory over the Washington Wizards.",
-    "Coach Kenny Atkinson handled postgame media availability following that recent Washington win.",
-    "Cleveland used third-quarter dominance to surge past Washington in their recent meeting.",
-    "Tip-off is set for 8:00 PM ET tonight."
+    "Columbus comes into Montreal with an 18-18-2 record while the Canadiens sit at 20-12-8.",
+    "The Blue Jackets are looking to shake off a recent 4-3 loss to the Edmonton Oilers.",
+    "Edmonton's game against Columbus featured Matthew Knies lighting the lamp.",
+    "Prior to the Oilers game, the Blue Jackets faced opponents including the Washington Capitals, New Jersey Devils, Boston Bruins, and New York Rangers.",
+    "Dev's season picks record stands at 5-4 after a recent correct call on the Cavaliers and a missed pick on the Blue Jackets-Oilers game."
    ],
    "polls": [
-    "Will the Cavs pull off the road upset? Type 1 for Yes, 2 for No",
-    "Who leads Cleveland in scoring tonight? Type 1 for Guards, 2 for Forwards",
-    "How close is this game in the 4th quarter? Type 1 for Blowout, 2 for Nail-biter"
+    "Who scores first for Columbus? Type 1 for Knies or 2 for the field",
+    "Will the Blue Jackets pull off the road win in Montreal? Type 1 for Yes, 2 for No",
+    "How many goals does Columbus score tonight? Type 1 for 1-2, 2 for 3+"
    ],
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "pick": {
-    "team": "Cleveland Cavaliers",
-    "score": "112-109",
-    "why": "After a strong 123-104 win over Washington, the Cavs carry the momentum needed to battle Boston."
+    "team": "Columbus Blue Jackets",
+    "score": "4-3",
+    "why": "Columbus is due to bounce back on the road and edge out Montreal in a close battle."
    }
   }
  ],
  "pitch_book": [
+  {
+   "business": "614Burgers",
+   "city": "Northeast Columbus",
+   "type": "Burger Restaurant",
+   "why": "They just opened in Northeast Columbus and could use a website or shoutout to drive local crowds.",
+   "product": "website",
+   "offer": "A clean, mobile-friendly website for a new business (home, menu or services, hours, map, contact, photos): $300 to build, they pay about $12 a year for their own domain name. Optional $25 a month for updates. Best for new businesses with no website or only a Facebook page. Example to show them: https://dgarrett0218.github.io/ai-town/sites/demo/",
+   "message": "Hey! Saw 614Burgers just opened up in Northeast Columbus. Big congrats on the launch. If you need a clean, mobile-friendly site built out so people can easily find your menu and hours, let me know. Check out my media kit here: https://dgarrett0218.github.io/ai-town/mediakit/",
+   "followup": "Hey! Just circling back on 614Burgers. Let me know if you want to chat about a simple website to showcase your new menu.",
+   "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSnV2Qi0zZUVLeHFDX0lXdDNtdWE3VklEZ3RHRkd5QkVvWDhVQUFGWWw4SkwxUzZNaV9ucmxDLWdDRXhLOFBwam1yQ01CRUFqWmtBbTVPVUF0WmtUUEtUbjUyNE9SN3A3SjVLWmxvOUlTb0hsWS03ekZ3VEQweXNHR09yTG5rVkpDMm1EV3RHZ2hmdE50WDJjM2kxZGg2d1E3bXB2MXBuODYxc2NGZ01XS3NITnpnMzVmN2FWT1ZISEFYTEJFWEx4Zw?oc=5",
+   "date": "2026-12-29",
+   "maps": "https://www.google.com/maps/search/?api=1&query=614Burgers+Northeast+Columbus+Ohio",
+   "insta": "https://www.google.com/search?q=614Burgers+Northeast+Columbus+Ohio+instagram",
+   "ad_url": "https://github.com/dgarrett0218/ai-town/releases/download/day-22/2026-12-29-morning-sample-ad-new-614burgers-spot-in-northeast-columbus.mp4"
+  },
+  {
+   "business": "Perk Up Kitchen",
+   "city": "Grand Avenue",
+   "type": "Kitchen and Restaurant",
+   "why": "They are targeting the former Salut space on Grand Avenue and could use a website or shoutout for their new launch.",
+   "product": "website",
+   "offer": "A clean, mobile-friendly website for a new business (home, menu or services, hours, map, contact, photos): $300 to build, they pay about $12 a year for their own domain name. Optional $25 a month for updates. Best for new businesses with no website or only a Facebook page. Example to show them: https://dgarrett0218.github.io/ai-town/sites/demo/",
+   "message": "Hey! Saw Perk Up Kitchen is targeting the former Salut space on Grand Avenue. Exciting move for the area. If you need a clean website to get your hours, menu, and location online fast, take a look at my work here: https://dgarrett0218.github.io/ai-town/mediakit/",
+   "followup": "Hey! Just following up on Perk Up Kitchen on Grand Avenue. Let me know if you need a hand getting a mobile-friendly site set up.",
+   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYXFpeDZ5NkRhcG84YlFDdU43dEtYTmlmTGY0eTJWd0FnOVBYb0E1d3ZuR25FaGN0THJ0UXdXd2NXRXpmQjNmSUVZZnJKd3BrQTdTZ0h0b3Z0elk1WG1pdldBMEYyY3JodlJyc1MwN1Q4enhscl9sZ3diSG56LTF1YlFRczc2Qnh5YUt1YTl6ZEdyQTZScmZ0ODh3?oc=5",
+   "date": "2026-12-29",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Perk+Up+Kitchen+Grand+Avenue+Ohio",
+   "insta": "https://www.google.com/search?q=Perk+Up+Kitchen+Grand+Avenue+Ohio+instagram",
+   "ad_url": "https://github.com/dgarrett0218/ai-town/releases/download/day-22/2026-12-29-morning-sample-ad-perk-up-kitchen-coming-to-grand-avenue.mp4"
+  },
   {
    "business": "Qamaria Yemeni Coffee",
    "city": "Pickerington",
@@ -8228,66 +8510,72 @@
   }
  ],
  "family_plan": {
-  "date": "2026-12-23",
-  "week_theme": "Holiday excitement and new gear preparation in Ohio",
+  "date": "2026-12-29",
+  "week_theme": "Holiday break adventures and reaching our one-week milestones",
   "videos": [
    {
     "kid": "daughter",
-    "title": "My First Piano Lesson Ever! Learning My Very First Notes",
-    "thumbnail": "Daughter sitting at the new piano smiling at the keys",
-    "thumb_words": "DAY 1 PIANO",
-    "opening_line": "Today is Christmas and I am getting my very first piano lesson right now!",
-    "length": "8-10 minutes",
+    "title": "Playing My Very First Full Song on Piano! (Day 7 Milestone)",
+    "thumbnail": "Daughter smiling happily at the piano keys holding up 7 fingers with sheet music visible",
+    "thumb_words": "7 DAYS PIANO!",
+    "opening_line": "Seven days ago I didn't know one key, and now I can play a whole song!",
+    "length": "4-6 minutes",
     "type": "long",
-    "made_for_kids": "yes",
-    "safety": "",
+    "made_for_kids": "yes, family friendly music learning video aimed at kids",
+    "safety": "Keep camera angle focused strictly on the piano keys and wall; no windows or family photos in frame.",
     "shots": [
-     "Unboxing the piano bench and setting up the music stand",
-     "Close up of hands trying out middle C for the first time",
-     "Daughter explaining what song she wants to learn first"
+     "Quick 5-second flashback clip of Day 1 struggling to find middle C",
+     "Daughter sitting at piano explaining the song she practiced all week",
+     "Over-the-shoulder angle showing hands playing the full beginner melody slowly",
+     "Side angle capturing her proud reaction as she hits the final chord",
+     "Quick chat with Dev about what song she wants to try next"
     ]
    },
    {
     "kid": "both",
-    "title": "First Time Ever On Our New Dirt Bikes! Gear Up and Go",
-    "thumbnail": "Both kids in full helmet and gear standing next to their dirt bikes",
-    "thumb_words": "FIRST DIRT BIKE",
-    "opening_line": "We are fully geared up and about to see our new dirt bikes for the very first time!",
-    "length": "10-12 minutes",
+    "title": "7 Days of Dirt Bikes: Can We Ride the Grass Track Yet?",
+    "thumbnail": "Both kids in full protective gear and helmets sitting on their bikes in an open field, giving thumbs up",
+    "thumb_words": "DAY 7 RIDE!",
+    "opening_line": "It's Day 7 with our Christmas dirt bikes, and today Dad set up a smooth grass loop for us!",
+    "length": "6-8 minutes",
     "type": "long",
-    "made_for_kids": "yes",
-    "safety": "Full helmet and safety gear in every shot, adult nearby the entire time, no riding yet just sitting and learning controls.",
+    "made_for_kids": "yes, wholesome outdoor activity showing kids riding beginner bikes safely",
+    "safety": "Full gear and helmets required on both kids at all times; adult right on field; zero stunts or jumps; blur any visible background house numbers.",
     "shots": [
-     "Kids putting on helmets and safety gear with adult help",
-     "Walking out to the driveway to see the bikes",
-     "Sitting on the bikes with feet planted and engines off for safety checks"
+     "Pre-ride safety gear check showing helmets, boots, gloves, and chest protectors securely fastened",
+     "Dev giving a quick reminder about safe stopping and throttle control",
+     "Son riding a wide, slow loop around cones in an open field with Dev standing right nearby",
+     "Daughter taking her turn practicing smooth turns and controlled stops",
+     "Both kids side by side celebrating completing their Day 7 practice safely"
     ]
    },
    {
     "kid": "son",
-    "title": "Building My Ultimate Winter Minecraft Base Before Christmas!",
-    "thumbnail": "Son pointing at a big snowy castle in Minecraft",
-    "thumb_words": "EPIC SNOW BASE",
-    "opening_line": "Today I am building a secret winter base in Minecraft to celebrate winter break!",
-    "length": "45 seconds",
-    "type": "Short",
-    "made_for_kids": "yes",
-    "safety": "",
+    "title": "Surviving a Winter Blizzard in Minecraft! (Cozy Cabin Build)",
+    "thumbnail": "Split screen of son laughing into the camera and his warm timber Minecraft cabin in a snow biome",
+    "thumb_words": "SNOW STORM BUILD!",
+    "opening_line": "Outside is freezing, so today we are building the ultimate warm fireplace cabin in Minecraft!",
+    "length": "8-10 minutes",
+    "type": "long",
+    "made_for_kids": "yes, safe family gaming content with no chat or bad language",
+    "safety": "Keep in-game multiplayer chat and usernames disabled to protect player privacy.",
     "shots": [
-     "Screen recording of picking the snowy biome location",
-     "Fast-paced building montage of placing blocks for the walls",
-     "Son reacting to a creeper sneaking up on his build"
+     "Son introducing the challenge from his desk chair with the game menu on screen",
+     "Direct gameplay capture of gathering spruce wood and cobblestone in a snowy biome",
+     "Building the stone fireplace and chimney while explaining his layout plan",
+     "Decorating the interior with cozy rugs, bookshelves, and armor stands",
+     "Night falls in-game as hostile mobs gather outside while he relaxes inside by the hearth"
     ]
    }
   ],
   "series": {
-   "name": "Skill Check Weekly",
-   "how": "A weekly check-in where the kids try one new skill for five minutes and show their progress from start to finish."
+   "name": "Weekly Progress Check-In",
+   "how": "Every weekend, the kids do a quick 3-minute recap showing one new skill they mastered on their dirt bikes or piano compared to where they started."
   },
   "growth": [
-   "Reply to the top five comments on the latest video within one hour of posting to build community engagement.",
-   "Use clear and bright thumbnail text that is easily readable on mobile phones.",
-   "Keep video intros under three seconds to hook viewers immediately during the holiday break rush."
+   "Pin a comment asking other kids and parents what beginner song the daughter should learn for Day 14.",
+   "Cut a 45-second YouTube Short comparing Day 1 vs Day 7 dirt bike throttle control to funnel viewers to the full milestone video.",
+   "Organize a playlist titled 'Christmas 2026 Journey: Day 1 to Pro' so binge watchers follow every step of their learning curve."
   ]
  },
  "bank": {
