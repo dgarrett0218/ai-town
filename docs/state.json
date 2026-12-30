@@ -4695,7 +4695,7 @@
  },
  "budget": {
   "date": "2026-12-29",
-  "used": 15,
+  "used": 16,
   "daily": 20,
   "used_lite": 8,
   "daily_lite": 20
@@ -6648,7 +6648,9 @@
    "game": "TODAY 07:00 PM ET: Columbus Blue Jackets (18-18-2) at Montreal Canadiens (20-12-8).",
    "pick_team": "Columbus Blue Jackets",
    "pick_score": "4-3",
-   "why": "Columbus is due to bounce back on the road and edge out Montreal in a close battle."
+   "why": "Columbus is due to bounce back on the road and edge out Montreal in a close battle.",
+   "result": "W",
+   "final": "Columbus Blue Jackets 4, Montreal Canadiens 3"
   }
  ],
  "postgame_done": [
@@ -6663,9 +6665,46 @@
   "401873149",
   "401910196",
   "401893006",
-  "401910208"
+  "401910208",
+  "401893019"
  ],
  "film_today": [
+  {
+   "date": "2026-12-29",
+   "run": "postgame",
+   "title": "Dev Nails Exact Score as Blue Jackets Top Canadiens 4-3",
+   "script": "That is how you close out a hockey game! Check the receipts right now, because I called Columbus four to three on the dot, bumping my record to six and four on the season. The Blue Jackets grind out a massive four to three victory against Montreal, refusing to blink when it mattered most down the stretch. More importantly, look at the big picture: Columbus pushes their record to nineteen, eighteen, and two. Getting over that point-five-hundred mark is huge for this locker room's confidence heading deeper into winter. Gritty wins like this prove this team has the backbone to hold off pressure and protect a lead when everything is on the line. They did what they had to do to secure two points. Are the Blue Jackets legit playoff contenders now that they are sitting over five hundred, or is this just a lucky stretch? Drop your thoughts in the comments.",
+   "cards": [
+    {
+     "type": "card",
+     "when": "called Columbus four to three",
+     "text": "Nailed It: 4-3 CBJ",
+     "label": "Dev's Pick"
+    },
+    {
+     "type": "vs",
+     "when": "victory against Montreal",
+     "text": "4, BLUE JACKETS ; 3, CANADIENS",
+     "label": "Final Score"
+    },
+    {
+     "type": "card",
+     "when": "record to nineteen, eighteen, and two",
+     "text": "19-18-2",
+     "label": "CBJ Record"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens"
+   ],
+   "captions": {
+    "tiktok": "Nailed the exact score! Blue Jackets edge Montreal 4-3 to improve to 19-18-2. #CBJ #BlueJackets #NHL #Columbus #OhioSports",
+    "youtube_title": "CBJ Wins 4-3 Over Montreal! (And I Nailed the Pick)",
+    "instagram": "Called the exact 4-3 score! Columbus Blue Jackets beat Montreal to move to 19-18-2 on the season. Are they contenders? #CBJ #BlueJackets #NHL #Ohio",
+    "facebook": "A huge 4-3 win for Columbus over Montreal puts the Blue Jackets at 19-18-2! Plus, I called the exact score."
+   }
+  },
   {
    "date": "2026-12-29",
    "run": "afternoon",
@@ -6832,47 +6871,38 @@
  ],
  "film_this": {
   "date": "2026-12-29",
-  "run": "afternoon",
-  "title": "The Third Quarter Run That Broke the Cavaliers",
-  "script": "I took an L picking the Cavs in Boston, but nobody is pointing out the real issue.\nWe gave up a 134 to 120 loss, falling to 15 and 18 on the year.\nEveryone points fingers at the overall defense, but look at that decisive third-quarter run by Boston.\nCleveland completely flatlined right out of the locker room.\nCoach Kenny Atkinson had to address the breakdown postgame, and Evan Mobley could not stop the bleeding inside.\nWhen you sit at 15 and 18, you cannot sleepwalk through twelve minutes against a contender and expect to survive.\nScoring 120 points on Boston's floor should be plenty to give yourself a shot, but letting the Celtics explode for 134 because of one brutal lapse is killing this team.\nMy picks record took a hit, but this roster has bigger concerns if third-quarter naps keep deciding ballgames.\nNext up is the Clippers on Thursday.\nFix the halftime reset, or stay under five hundred.\nAm I wrong?",
+  "run": "postgame",
+  "title": "Dev Nails Exact Score as Blue Jackets Top Canadiens 4-3",
+  "script": "That is how you close out a hockey game! Check the receipts right now, because I called Columbus four to three on the dot, bumping my record to six and four on the season. The Blue Jackets grind out a massive four to three victory against Montreal, refusing to blink when it mattered most down the stretch. More importantly, look at the big picture: Columbus pushes their record to nineteen, eighteen, and two. Getting over that point-five-hundred mark is huge for this locker room's confidence heading deeper into winter. Gritty wins like this prove this team has the backbone to hold off pressure and protect a lead when everything is on the line. They did what they had to do to secure two points. Are the Blue Jackets legit playoff contenders now that they are sitting over five hundred, or is this just a lucky stretch? Drop your thoughts in the comments.",
   "cards": [
    {
     "type": "card",
-    "when": "We gave up a 134",
-    "text": "134-120 FINAL",
-    "label": "Score"
-   },
-   {
-    "type": "card",
-    "when": "falling to 15 and 18",
-    "text": "15-18",
-    "label": "Cavs Record"
-   },
-   {
-    "type": "card",
-    "when": "decisive third-quarter run by Boston",
-    "text": "3RD Q RUN",
-    "label": "Key Stretch"
+    "when": "called Columbus four to three",
+    "text": "Nailed It: 4-3 CBJ",
+    "label": "Dev's Pick"
    },
    {
     "type": "vs",
-    "when": "Scoring 120 points on Boston's",
-    "text": "120, CAVS ; 134, CELTICS",
-    "label": "Final"
+    "when": "victory against Montreal",
+    "text": "4, BLUE JACKETS ; 3, CANADIENS",
+    "label": "Final Score"
+   },
+   {
+    "type": "card",
+    "when": "record to nineteen, eighteen, and two",
+    "text": "19-18-2",
+    "label": "CBJ Record"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
-   "https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics",
-   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0ZjbUhEX1pOX3RFUWZtUWxYU2ViZXZvMG82R0JwU3hKSzNYQzBkcE5fRHJ6YXV6ekNwU25Dal9xUDNjUXJncE9FNlZzejlPSlpfSmFZNzBTeE9jSExicWcyU2gxY3lUaDJ2WEgtYzFObV83RkFTbDUzYlR4UEpPSkN0dWJjbXZ2SzN6MnVyQUhXZUkxSlQxOE5pYU5ZMzE1SnQ5UER3?oc=5",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM0E1Rk9kdWRGXzZKbkprdlludnhMTXpBeGpabjE3Y09Ddy04SWcxc3J5NXVNMXFZZDhwODNBUlFUUHhrd2tGZDlXeWUxWFg3NjdfRjBMV3VzSllfbEpuNlliSEEtR2tRRWpubEt4dUxsWHBYYU9qTGhFUlZTTkU2OUNuRTA3RDh5SElNS0V3UFQxaE1VZmhJRTY0U1luRmVLdVVFY05SWExYZw?oc=5",
-   "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ybjJaVWxleE1aakFfaUxSM0FaUzhrdDJyc3gzdGFvbHgtTTZFNjJ5aTYyc3FDdVgzN1RJVDJmWUJYQ0VVT0QyN000RTV2SzYxS1RQZU1GLVBHaDBGc3djRUE5b1hyQzZ4OWtZbU96bTJKN0U?oc=5"
+   "https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens"
   ],
   "captions": {
-   "tiktok": "The third quarter run ended the Cavs in Boston. Now 15-18. Can Kenny Atkinson fix the halftime lapses before Thursday? #cavs #clevelandcavaliers #cavaliers #nba",
-   "youtube_title": "The Brutal Third Quarter That Cost the Cavaliers in Boston",
-   "instagram": "Cavs drop to 15-18 after Boston pulls away with a massive third-quarter run. Are you worried about Cleveland yet? #cavs #clevelandcavaliers #nba #letsemgocavs",
-   "facebook": "Cleveland fell 134-120 to Boston after a brutal third-quarter run decided the game. Coach Kenny Atkinson and the Cavs sit at 15-18. What needs to change?"
+   "tiktok": "Nailed the exact score! Blue Jackets edge Montreal 4-3 to improve to 19-18-2. #CBJ #BlueJackets #NHL #Columbus #OhioSports",
+   "youtube_title": "CBJ Wins 4-3 Over Montreal! (And I Nailed the Pick)",
+   "instagram": "Called the exact 4-3 score! Columbus Blue Jackets beat Montreal to move to 19-18-2 on the season. Are they contenders? #CBJ #BlueJackets #NHL #Ohio",
+   "facebook": "A huge 4-3 win for Columbus over Montreal puts the Blue Jackets at 19-18-2! Plus, I called the exact score."
   }
  },
  "hooks": {
