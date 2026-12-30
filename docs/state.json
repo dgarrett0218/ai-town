@@ -4878,7 +4878,7 @@
  },
  "budget": {
   "date": "2026-12-30",
-  "used": 17,
+  "used": 18,
   "daily": 20,
   "used_lite": 8,
   "daily_lite": 20
@@ -7071,7 +7071,9 @@
    "game": "TODAY 04:00 PM ET: Ohio State Buckeyes (8-6) vs Oregon Ducks (8-5).",
    "pick_team": "Ohio State Buckeyes",
    "pick_score": "78-75",
-   "why": "Dev trusts the Buckeyes to pull out a close win at home."
+   "why": "Dev trusts the Buckeyes to pull out a close win at home.",
+   "result": "W",
+   "final": "Ohio State Buckeyes 94, Oregon Ducks 76"
   }
  ],
  "postgame_done": [
@@ -7087,9 +7089,48 @@
   "401910196",
   "401893006",
   "401910208",
-  "401893019"
+  "401893019",
+  "401921891"
  ],
  "film_today": [
+  {
+   "date": "2026-12-30",
+   "run": "postgame",
+   "title": "Buckeyes Crush Oregon 94-76 Postgame Reaction",
+   "script": "Now that is how you put on a clinic in Columbus! I called Ohio State winning this one, putting my season prediction record at 7-4, but I honestly didn't expect them to blow the doors off Oregon like that. Ninety-four to seventy-six, Buckeyes roll. Sean Stewart set the tone with that monstrous jam, and even when Malique Ewin answered with a powerful slam of his own, Ohio State never took their foot off the gas. Dropping ninety-four points against a quality opponent proves this offense can execute at the highest level when the intensity is there. Sitting at 9-6 right now, this team desperately needed a statement performance. They didn't just scrape by; they controlled the tempo and showed they have real offensive firepower when everyone is clicking. Is this ninety-four-point eruption the official turning point for Ohio State basketball this season? Drop your takes in the comments.",
+   "cards": [
+    {
+     "type": "vs",
+     "when": "Ninety-four to seventy-six, Buckeyes roll",
+     "text": "94, BUCKEYES ; 76, DUCKS",
+     "label": "Final Score"
+    },
+    {
+     "type": "card",
+     "when": "prediction record at 7-4",
+     "text": "Dev's Picks: 7-4",
+     "label": "Dev Pick"
+    },
+    {
+     "type": "card",
+     "when": "Sitting at 9-6 right",
+     "text": "Ohio State: 9-6",
+     "label": "Record"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/game/_/gameId/401921891/oregon-ohio-state",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQTJVWC1XQjJ5TGh1aE5hNU41NUtOWmxnUlFxMDR2Ui1QejRmOUgxVFIyaFdrMTFJeE1aT0drM1ctb05ZZGJNY01TWmgxTVJPMnV6SXZpQ29Gd2NHcm53bDh4VVFRTkdiSXZzcmdITUZDN2U0VlhXc2VNaFBpbEtpZEM0WDUzaHBjUWtvcWFfMlFFcGZDRkxKSlhKcGFDZHNqSjZyag?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQXNtM2EtT2FfekFDVldaTXVSWVBjQ3d1a3l5Z2JsSmY5M0JLM0ZTcUt0MXZ0TExtdHJGX0NFT0xhTC1ERjRkalVMYlltd2M2RlBLZ0ZIeVl1ZkxUM3otbkljQjJMeE83X09XUkVDb0ZWdXlyLXYzaWVsbmhPamlpMVZsY2VaaG5ldWs1MUVfOWZSS1pCUUo5bkpIZG8?oc=5"
+   ],
+   "captions": {
+    "tiktok": "Buckeyes drop 94 on Oregon! Are we seeing Ohio State turn the corner? #Buckeyes #OhioState #CollegeBasketball #GoBucks",
+    "youtube_title": "Buckeyes DOMINATE Oregon 94-76! Postgame Reaction",
+    "instagram": "Huge 94-76 statement win for Ohio State over Oregon to move to 9-6. Dev called it! #Buckeyes #OhioStateBasketball #GoBucks #BigTen",
+    "facebook": "Ohio State puts up 94 in a dominant victory over Oregon! Dev called the win\u2014is this team finally hitting their stride at 9-6?"
+   }
+  },
   {
    "date": "2026-12-30",
    "run": "afternoon",
@@ -7197,32 +7238,40 @@
  ],
  "film_this": {
   "date": "2026-12-30",
-  "run": "afternoon",
-  "title": "Blue Jackets grabbed 19th win",
-  "script": "I called it on the Blue Jackets.\nAnd they backed it up with a four to three win over Montreal.\nThey are sitting at nineteen, eighteen, and two now.\nEveryone is sleeping on how they grind out these one goal finishes.\nThey do not panic when the pressure ramps up.\nAre we finally looking at a real playoff team in Columbus?\nDrop your thoughts below.\nAm I wrong?",
+  "run": "postgame",
+  "title": "Buckeyes Crush Oregon 94-76 Postgame Reaction",
+  "script": "Now that is how you put on a clinic in Columbus! I called Ohio State winning this one, putting my season prediction record at 7-4, but I honestly didn't expect them to blow the doors off Oregon like that. Ninety-four to seventy-six, Buckeyes roll. Sean Stewart set the tone with that monstrous jam, and even when Malique Ewin answered with a powerful slam of his own, Ohio State never took their foot off the gas. Dropping ninety-four points against a quality opponent proves this offense can execute at the highest level when the intensity is there. Sitting at 9-6 right now, this team desperately needed a statement performance. They didn't just scrape by; they controlled the tempo and showed they have real offensive firepower when everyone is clicking. Is this ninety-four-point eruption the official turning point for Ohio State basketball this season? Drop your takes in the comments.",
   "cards": [
    {
-    "type": "card",
-    "when": "four to three win",
-    "text": "4 - 3",
-    "label": "FINAL"
+    "type": "vs",
+    "when": "Ninety-four to seventy-six, Buckeyes roll",
+    "text": "94, BUCKEYES ; 76, DUCKS",
+    "label": "Final Score"
    },
    {
     "type": "card",
-    "when": "nineteen, eighteen, and two",
-    "text": "19-18-2",
-    "label": "RECORD"
+    "when": "prediction record at 7-4",
+    "text": "Dev's Picks: 7-4",
+    "label": "Dev Pick"
+   },
+   {
+    "type": "card",
+    "when": "Sitting at 9-6 right",
+    "text": "Ohio State: 9-6",
+    "label": "Record"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
-   "https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens"
+   "https://www.espn.com/mens-college-basketball/game/_/gameId/401921891/oregon-ohio-state",
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQTJVWC1XQjJ5TGh1aE5hNU41NUtOWmxnUlFxMDR2Ui1QejRmOUgxVFIyaFdrMTFJeE1aT0drM1ctb05ZZGJNY01TWmgxTVJPMnV6SXZpQ29Gd2NHcm53bDh4VVFRTkdiSXZzcmdITUZDN2U0VlhXc2VNaFBpbEtpZEM0WDUzaHBjUWtvcWFfMlFFcGZDRkxKSlhKcGFDZHNqSjZyag?oc=5",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQXNtM2EtT2FfekFDVldaTXVSWVBjQ3d1a3l5Z2JsSmY5M0JLM0ZTcUt0MXZ0TExtdHJGX0NFT0xhTC1ERjRkalVMYlltd2M2RlBLZ0ZIeVl1ZkxUM3otbkljQjJMeE83X09XUkVDb0ZWdXlyLXYzaWVsbmhPamlpMVZsY2VaaG5ldWs1MUVfOWZSS1pCUUo5bkpIZG8?oc=5"
   ],
   "captions": {
-   "tiktok": "Blue Jackets took down Montreal to hit win number nineteen. Are they legit this year? #BlueJackets #Columbus #NHL #Hockey #CBJ",
-   "youtube_title": "Blue Jackets Take Down Montreal For Win 19",
-   "instagram": "Blue Jackets took down Montreal to hit win number nineteen. Are they legit this year? #BlueJackets #Columbus #NHL #Hockey #CBJ #OhioSports",
-   "facebook": "Blue Jackets took down Montreal to hit win number nineteen. Are they legit this year?"
+   "tiktok": "Buckeyes drop 94 on Oregon! Are we seeing Ohio State turn the corner? #Buckeyes #OhioState #CollegeBasketball #GoBucks",
+   "youtube_title": "Buckeyes DOMINATE Oregon 94-76! Postgame Reaction",
+   "instagram": "Huge 94-76 statement win for Ohio State over Oregon to move to 9-6. Dev called it! #Buckeyes #OhioStateBasketball #GoBucks #BigTen",
+   "facebook": "Ohio State puts up 94 in a dominant victory over Oregon! Dev called the win\u2014is this team finally hitting their stride at 9-6?"
   }
  },
  "hooks": {
