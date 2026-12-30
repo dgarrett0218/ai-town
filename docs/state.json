@@ -54,7 +54,9 @@
    "Cleveland Cavaliers",
    "Columbus Blue Jackets",
    "Ohio State Buckeyes vs Oregon Ducks",
-   "final fantasy tactics ivalice chronicles"
+   "final fantasy tactics ivalice chronicles",
+   "Oregon vs Ohio State",
+   "Blue Jackets Win Over Canadiens"
   ],
   "ideas": [
    {
@@ -264,7 +266,12 @@
    "https://www.espn.com/mens-college-basketball/game/_/gameId/401921891/oregon-ohio-state",
    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCRHpWeTZhOERRaTEzWUZ5b1dmMUplajhEaGlLd3M1ZmlWcmc0Vk1nYXg4X3h1SUl5am8tc2JaMk1NdHhjdUVpUEx3TVVHRHMtU3JuQ29pXzQ1dzFtY3RxTjZBdmI5Uk1CWnVFLU5WaHRFYVB2WFhIaw?oc=5",
    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PUnJ1ZFByQ3duMWkyT29IN0VMenV2clJaX296MkIyZ0dOTkg1bzJxZzJZaWM5VG56RWJuMW0tZm9Vbm9uc0xiYVNmZGc1bDcwcncxeXhKQVNYQQ?oc=5",
-   "https://www.espn.com/college-football/game/_/gameId/401874425/oklahoma-st-clemson"
+   "https://www.espn.com/college-football/game/_/gameId/401874425/oklahoma-st-clemson",
+   "https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens",
+   "https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers",
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbks0VGxHQlF6Q3E4ZjlYd1pWTmFYUE8zT2xLTThId3BFRTNVQUlGazZLRi1iV0kxaFpNOE5LRmJEbEY3OWVyUGIxY1ZvbGI1bUg3cXdPZUdrTEZ0a3F3SE9wSGJhS29yanRRSzRtTjh2dEtvUVZNZEdSY0NkX0RYaUNfV09zTjdMNnFhN2ozN3V5QQ?oc=5",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaFVDNWJ5Smw5N1FueU0xaDljaFdQeUpXcWdwZ3ltM1lEODNNbGwzZ3RmckpUc1ZkbVJoR0lySGoxR0JRbkhNTDZUODhIVmdRUmhEMUhQd0QzMU50eWRVX2xScmNHal8wOXVIYmY3WkZQa2ktWEd2VXk2OXVzX1k2UEozVmRqTEM5cTNIN3o0SVg4ODlBZEl6ZUtOZVJhd0QyWjY2UUhGWnJXREdOWlBwVF93MTg?oc=5",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTTBEVlBmWXo3VG5ONGZxQ3N0LVh5NGdDZVJ0alZzdVdrc18wSVRXR1FKck5sUjZSem9rY2pQU01YYXc2TVdwOHdCbjRIZEtvZzExQUlaTzVhU1F2N1JueFZOalhtSjNPclJlRlVPM3ltdHdCTS13SzdhZ05EalAwSmM0Rk5nQUtzeUlsbkFaemNtTTVOQlRBcDl2RThYMDdDbjlPRUQzRXI3Zw?oc=5"
   ],
   "manager_last": {
    "results_count": 0,
@@ -327,12 +334,12 @@
    "Did Warriors Ruin Everything Trading Draymond for AD?",
    "Blue Jackets take down Canadiens!",
    "Buckeyes crush Oregon!",
-   "Oklahoma State just destroyed Clemson"
+   "Oklahoma State just destroyed Clemson",
+   "Blue Jackets grabbed 19th win",
+   "Bengals chase return and more news",
+   "George Pickens $100K Fine: Overreaction or Not?"
   ],
   "recent_formats": [
-   "nobody_talking",
-   "overreaction",
-   "rapid_three",
    "by_the_numbers",
    "hot_take",
    "report_card",
@@ -359,7 +366,10 @@
    "overreaction",
    "report_card",
    "by_the_numbers",
-   "hot_take"
+   "hot_take",
+   "nobody_talking",
+   "rapid_three",
+   "overreaction"
   ],
   "pitched": [
    "The State House Restaurant",
@@ -396,7 +406,9 @@
    "Parents face confusing choices when selecting infant car seats and toys that lac",
    "Jogging strollers are hard to choose because they require extensive lab testing ",
    "Commuters and travelers struggle to block loud transit noise with mid-tier wirel",
-   "Light sleepers and side-sleepers suffer from ear pain and poor fit caused by con"
+   "Light sleepers and side-sleepers suffer from ear pain and poor fit caused by con",
+   "Tailgate canopy tents that are difficult to open and close in open spaces",
+   "Camping tables for tailgating lack durability and easy usability"
   ],
   "channel_ids": {
    "@espn": "UCiio0ydw439X13KyZgMIcHw",
@@ -967,6 +979,14 @@
    {
     "date": "2026-12-30",
     "title": "New Columbus Latin American sports bar"
+   },
+   {
+    "date": "2026-12-30",
+    "title": "Blue Jackets grabbed 19th win"
+   },
+   {
+    "date": "2026-12-30",
+    "title": "George Pickens $100K Fine: Overreaction or Not?"
    }
   ],
   "portal_lists": {
@@ -2067,6 +2087,126 @@
     "score": 9,
     "date": "2026-12-29",
     "proof": []
+   },
+   {
+    "line": "slogan",
+    "item": "heavyweight tee",
+    "color": "vintage black",
+    "placement": "back",
+    "design_text": "NOTHING CAME IN TODAY",
+    "line2": "SAUCE DIFFERENT",
+    "look": "distressed block font, centered layout",
+    "why_now": "Fans are repeating this exact phrase all week from recent content.",
+    "title": "Nothing Came In Today Heavyweight Tee Vintage Black",
+    "tags": [
+     "streetwear",
+     "ohio sports",
+     "heavyweight tee",
+     "vintage black",
+     "mens fashion",
+     "graphic tee",
+     "casual wear",
+     "dad style",
+     "cool shirt",
+     "street style",
+     "box fit",
+     "daily wear",
+     "hype shirt"
+    ],
+    "price": "$29.99",
+    "score": 9,
+    "date": "2026-12-30",
+    "proof": []
+   },
+   {
+    "line": "sauce",
+    "item": "oversized tee",
+    "color": "sand",
+    "placement": "left chest",
+    "design_text": "TOO MUCH SAUCE",
+    "line2": "",
+    "look": "clean minimalist serif font on chest, blank back",
+    "why_now": "Minimalist branding sells best on heavy neutral blanks.",
+    "title": "Too Much Sauce Oversized Tee Sand",
+    "tags": [
+     "oversized tee",
+     "neutral colors",
+     "minimalist tee",
+     "streetwear",
+     "sand shirt",
+     "box fit",
+     "everyday style",
+     "mens tee",
+     "relaxed fit",
+     "clean look",
+     "fashion",
+     "apparel",
+     "hype"
+    ],
+    "price": "$32.99",
+    "score": 8,
+    "date": "2026-12-30",
+    "proof": []
+   },
+   {
+    "line": "slogan",
+    "item": "dad hat",
+    "color": "washed navy",
+    "placement": "front",
+    "design_text": "SAUCE DAD",
+    "line2": "",
+    "look": "low profile unstructured cap with clean embroidered text",
+    "why_now": "Dad hats are dominating current accessories sales on TikTok Shop.",
+    "title": "Sauce Dad Embroidered Dad Hat Navy",
+    "tags": [
+     "dad hat",
+     "navy cap",
+     "embroidered",
+     "streetwear hat",
+     "baseball cap",
+     "casual accessory",
+     "mens hat",
+     "everyday cap",
+     "style",
+     "ohio",
+     "hype",
+     "dad style",
+     "vintage hat"
+    ],
+    "price": "$24.99",
+    "score": 8,
+    "date": "2026-12-30",
+    "proof": []
+   },
+   {
+    "line": "sauce",
+    "item": "crewneck",
+    "color": "charcoal",
+    "placement": "back",
+    "design_text": "TOO MUCH SAUCE",
+    "line2": "NOTHING CAME IN TODAY",
+    "look": "bold collegiate block lettering across upper back",
+    "why_now": "Combines the top brand phrase with the week's favorite quote.",
+    "title": "Too Much Sauce Collegiate Crewneck Charcoal",
+    "tags": [
+     "crewneck",
+     "charcoal grey",
+     "collegiate",
+     "sweatshirt",
+     "streetwear",
+     "fall fashion",
+     "mens sweater",
+     "ohio apparel",
+     "cozy",
+     "back print",
+     "hype fashion",
+     "casual",
+     "daily fit"
+    ],
+    "price": "$42.99",
+    "score": 9,
+    "date": "2026-12-30",
+    "proof": []
    }
   ],
   "dropship_board": [
@@ -2217,9 +2357,9 @@
   ],
   "mayor_notes": {
    "Merch Studio": {
-    "note": "Generate mockup designs for the 'TOO MUCH SAUCE' tee to prep for posting.",
-    "grade": "C",
-    "date": "2026-12-29"
+    "note": "Stop pitching zero-proof generic slogans like 'SAUCE DAD' that Dev already ignored; tie merch to proven viral moments.",
+    "grade": "F",
+    "date": "2026-12-30"
    },
    "Idea Lab": {
     "note": "Abandon generic AI drama channels and focus on local sports or service monetization.",
@@ -2237,14 +2377,24 @@
     "date": "2026-12-28"
    },
    "Ohio Sports Arena": {
-    "note": "Finish the incomplete script on the Cavaliers loss before submission.",
+    "note": "Fix empty/truncated scripts like the Bengals item and stick to storylines with proven regional traction.",
     "grade": "C",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    "Game Day": {
     "note": "Never plan or suggest using live broadcast footage or game streams.",
     "grade": "F",
     "date": "2026-12-28"
+   },
+   "Problem Hunter": {
+    "note": "Tailgate canopy season is cold in January; pivot problems toward current seasonal garage, indoor tech, or winter sports prep.",
+    "grade": "C",
+    "date": "2026-12-30"
+   },
+   "Trend Scout": {
+    "note": "Strictly filter any suggestion that risks live game broadcast overlap or unauthorized footage flags.",
+    "grade": "C",
+    "date": "2026-12-30"
    }
   },
   "family_plan_date": "2026-12-29",
@@ -2461,57 +2611,115 @@
   "checkin_read": []
  },
  "totals": {
-  "videos": 89,
+  "videos": 92,
   "ideas": 20,
-  "trends": 54,
-  "runs": 22,
-  "ai_calls": 180,
-  "tokens": 525885
+  "trends": 56,
+  "runs": 23,
+  "ai_calls": 187,
+  "tokens": 547683
  },
  "last_run": {
-  "at": "2026-12-30T12:56:25+00:00",
-  "run": "morning",
-  "requests": 10,
+  "at": "2026-12-30T21:44:29+00:00",
+  "run": "afternoon",
+  "requests": 7,
   "allowance": 10,
-  "used_today": 10,
-  "tokens": 19185,
+  "used_today": 17,
+  "tokens": 21798,
   "practice": false,
   "status": {
-   "ohio_sports": "worked",
-   "game_day": "worked",
-   "kids_studio": "worked",
-   "family_channel": "worked",
-   "national_sports": "worked",
-   "manager": "worked",
-   "ad_studio": "worked",
    "trend_scout": "worked",
-   "idea_lab": "worked",
-   "doitall": "worked",
-   "bank": "worked"
+   "ohio_sports": "worked",
+   "national_sports": "worked",
+   "game_studio": "worked",
+   "problem_hunter": "worked",
+   "shirt_studio": "worked",
+   "dropship_lab": "worked"
   }
  },
  "briefing": {
-  "headline": "5 new videos this morning.",
-  "do_today": [],
+  "headline": "Cut the dead scripts and generic merch slogans; focus on fast-to-record controversy and validated high-margin gear.",
   "picks": [
    {
+    "district": "National Sports Desk",
+    "pitch": "George Pickens $100K Fine: Overreaction or Not?",
+    "why": "The script is already drafted, controversial NFL fines consistently drive strong Short/Reel retention, and it costs zero dollars.",
+    "money": "$40",
+    "minutes": 15,
+    "days_to_cash": 7,
+    "confidence": 8
+   },
+   {
+    "district": "Dropship Lab",
+    "pitch": "Sell Portable Cordless Air Duster at $29.99 ($15 margin)",
+    "why": "High-utility visual product ideal for quick demonstration videos targeting dads, car owners, and PC gamers.",
+    "money": "$75",
+    "minutes": 30,
+    "days_to_cash": 10,
+    "confidence": 6
+   },
+   {
     "district": "Ohio Sports Arena",
-    "pitch": "Blue Jackets take down Canadiens!",
-    "why": "Top find from this district (picked without AI to save budget)."
+    "pitch": "Blue Jackets grabbed 19th win",
+    "why": "Ready script requiring zero prep, keeping local sports authority alive while testing hockey audience engagement.",
+    "money": "$15",
+    "minutes": 15,
+    "days_to_cash": 14,
+    "confidence": 5
+   }
+  ],
+  "grades": [
+   {
+    "district": "Ohio Sports Arena",
+    "grade": "C",
+    "fix": "Fix empty/truncated scripts like the Bengals item and stick to storylines with proven regional traction."
    },
    {
     "district": "National Sports Desk",
-    "pitch": "Oklahoma State just destroyed Clemson",
-    "why": "Top find from this district (picked without AI to save budget)."
+    "grade": "A",
+    "fix": ""
    },
    {
-    "district": "Ad Studio",
-    "pitch": "Latin American sports bar serving viral Birria Ramen: Game-night LIVE sponsor: 'tonight's LIVE is brought to you by...' with 3 mentions during an Ohio game-night LIVE. $100 a game.",
-    "why": "Top find from this district (picked without AI to save budget)."
+    "district": "Problem Hunter",
+    "grade": "C",
+    "fix": "Tailgate canopy season is cold in January; pivot problems toward current seasonal garage, indoor tech, or winter sports prep."
+   },
+   {
+    "district": "Merch Studio",
+    "grade": "F",
+    "fix": "Stop pitching zero-proof generic slogans like 'SAUCE DAD' that Dev already ignored; tie merch to proven viral moments."
+   },
+   {
+    "district": "Trend Scout",
+    "grade": "C",
+    "fix": "Strictly filter any suggestion that risks live game broadcast overlap or unauthorized footage flags."
    }
   ],
-  "next_level": "",
-  "note": "The Mayor rested to save AI budget; this briefing was written without AI."
+  "orders": [
+   {
+    "task": "Record and post 60-second Short/Reel using the George Pickens $100K fine script with on-screen text and personal commentary (no broadcast footage).",
+    "minutes": 20,
+    "why": "Capitalizes on immediate NFL drama to drive monetization-qualifying short-form views with zero prep time."
+   },
+   {
+    "task": "Record a quick 45-second demonstration video featuring a Cordless Air Duster clearing dust from car vents and electronics, attaching an affiliate/dropship link.",
+    "minutes": 35,
+    "why": "Immediate product utility videos generate direct e-commerce affiliate commissions with no upfront inventory cost."
+   },
+   {
+    "task": "Review and prune Ohio sports backlog to clear out truncated scripts and verify all claims against final scores before recording.",
+    "minutes": 15,
+    "why": "Prevents wasted studio recording time on incomplete or inaccurate sports recaps."
+   }
+  ],
+  "do_today": [
+   "Record and post 60-second Short/Reel using the George Pickens $100K fine script with on-screen text and personal commentary (no broadcast footage).",
+   "Record a quick 45-second demonstration video featuring a Cordless Air Duster clearing dust from car vents and electronics, attaching an affiliate/dropship link.",
+   "Review and prune Ohio sports backlog to clear out truncated scripts and verify all claims against final scores before recording."
+  ],
+  "minutes": 70,
+  "next_level": "Hook viewers in the first 2 seconds with a polarizing factual question rather than generic recap statements.",
+  "note": "We are prioritizing immediate cashflow via ready-to-shoot affiliate utility clips and high-retention NFL hot takes.",
+  "week_review": null
  },
  "ideas": [
   {
@@ -2647,6 +2855,26 @@
  ],
  "trends": [
   {
+   "name": "Oregon vs Ohio State",
+   "kind": "search",
+   "why_hot": "It has over 2,000 searches right now with the game currently live.",
+   "angle": "Bucknuts are sweating through the first quarter right now. Need a live reaction up immediately while this 38-37 shootout is still happening.",
+   "format": "reaction",
+   "post_by": "tonight",
+   "source": "https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30",
+   "date": "2026-12-30"
+  },
+  {
+   "name": "Blue Jackets Win Over Canadiens",
+   "kind": "ohio_fans",
+   "why_hot": "The Blue Jackets beat the Montreal Canadiens 4 to 3, bringing their record to 19-18-2.",
+   "angle": "Columbus is sitting at 19-18-2 after taking down Montreal. Let's talk about if this squad is finally stringing some real momentum together.",
+   "format": "hot take",
+   "post_by": "tomorrow morning",
+   "source": "https://pagesix.com/2026/12/30/celebrity-news/busy-philipps-reveals-the-bizarre-symptoms-that-led-to-brain-tumor-diagnosis-i-became-hyperfocused-on-men-in-power/",
+   "date": "2026-12-30"
+  },
+  {
    "name": "Columbus Blue Jackets",
    "kind": "ohio_fans",
    "why_hot": "The Blue Jackets beat the Montreal Canadiens 4 to 3 on Tuesday, December 29, bringing their record to 19-18-2.",
@@ -2705,29 +2933,92 @@
    "post_by": "tonight",
    "source": "https://sports.yahoo.com/video/just-how-good-is-this-notre-dame-team-195810369.html",
    "date": "2026-12-29"
-  },
-  {
-   "name": "Cavs at Celtics",
-   "kind": "search",
-   "why_hot": "The Cleveland Cavaliers play the Boston Celtics tonight at 08:00 PM ET.",
-   "angle": "Time to see if the Cavs can carry that momentum from beating the Wizards straight into Boston tonight.",
-   "format": "hot take",
-   "post_by": "tonight before 8 PM ET",
-   "source": "https://arizonasports.com/haboob-blog/the-onion-holiday-bowl-arizona-duke",
-   "date": "2026-12-28"
-  },
-  {
-   "name": "Browns Loss to Ravens",
-   "kind": "search",
-   "why_hot": "The Cleveland Browns lost to the Baltimore Ravens 23-20, dropping them to an 8-7 record.",
-   "angle": "Still shaking my head over that three-point loss to Baltimore. Dropping to 8-7 hurts when every single game matters this late in the year.",
-   "format": "overreaction or not",
-   "post_by": "tonight",
-   "source": "https://nfltraderumors.co/chiefs-signing-s-justin-reid-to-practice-squad/",
-   "date": "2026-12-28"
   }
  ],
  "videos": [
+  {
+   "title": "Blue Jackets grabbed 19th win",
+   "district": "ohio_sports",
+   "format": "nobody_talking",
+   "team": "blue_jackets",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-25/2026-12-30-afternoon-blue-jackets-grabbed-19th-win.mp4",
+   "seconds": 20.6,
+   "caption": "Blue Jackets took down Montreal to hit win number nineteen. Are they legit this year?",
+   "hashtags": [
+    "BlueJackets",
+    "Columbus",
+    "NHL",
+    "Hockey",
+    "CBJ",
+    "OhioSports"
+   ],
+   "sources": [
+    "https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-30",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Bengals chase return and more news",
+   "district": "ohio_sports",
+   "format": "rapid_three",
+   "team": "bengals",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-25/2026-12-30-afternoon-bengals-chase-return-and-more-news.mp4",
+   "seconds": 22.6,
+   "caption": "Big updates for the Bengals, Buckeyes, and Cavs. Which story matters most?",
+   "hashtags": [
+    "Bengals",
+    "Buckeyes",
+    "Cavs",
+    "NFL",
+    "NBA",
+    "Ohio"
+   ],
+   "sources": [
+    "https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbks0VGxHQlF6Q3E4ZjlYd1pWTmFYUE8zT2xLTThId3BFRTNVQUlGazZLRi1iV0kxaFpNOE5LRmJEbEY3OWVyUGIxY1ZvbGI1bUg3cXdPZUdrTEZ0a3F3SE9wSGJhS29yanRRSzRtTjh2dEtvUVZNZEdSY0NkX0RYaUNfV09zTjdMNnFhN2ozN3V5QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaFVDNWJ5Smw5N1FueU0xaDljaFdQeUpXcWdwZ3ltM1lEODNNbGwzZ3RmckpUc1ZkbVJoR0lySGoxR0JRbkhNTDZUODhIVmdRUmhEMUhQd0QzMU50eWRVX2xScmNHal8wOXVIYmY3WkZQa2ktWEd2VXk2OXVzX1k2UEozVmRqTEM5cTNIN3o0SVg4ODlBZEl6ZUtOZVJhd0QyWjY2UUhGWnJXREdOWlBwVF93MTg?oc=5"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-30",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "George Pickens $100K Fine: Overreaction or Not?",
+   "district": "national_sports",
+   "format": "overreaction",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-25/2026-12-30-afternoon-george-pickens-100k-fine-overreaction-or-not.mp4",
+   "seconds": 20.4,
+   "caption": "Is a hundred grand too harsh for a media rule? Drop your thoughts below.",
+   "hashtags": [
+    "georgepickens",
+    "nflnews",
+    "football",
+    "sports",
+    "nflpolicy",
+    "overreaction"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTTBEVlBmWXo3VG5ONGZxQ3N0LVh5NGdDZVJ0alZzdVdrc18wSVRXR1FKck5sUjZSem9rY2pQU01YYXc2TVdwOHdCbjRIZEtvZzExQUlaTzVhU1F2N1JueFZOalhtSjNPclJlRlVPM3ltdHdCTS13SzdhZ05EalAwSmM0Rk5nQUtzeUlsbkFaemNtTTVOQlRBcDl2RThYMDdDbjlPRUQzRXI3Zw?oc=5"
+   ],
+   "source_names": [
+    "Bleacher Report"
+   ],
+   "date": "2026-12-30",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
   {
    "title": "Blue Jackets take down Canadiens!",
    "district": "ohio_sports",
@@ -3748,94 +4039,97 @@
    "run": "morning",
    "business": "Alokate Sports Bar",
    "pitch": "Hey! Saw the news on Alokate. Let's get some noise back in the building for the Bengals game tonight. Check my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ - let's run a live sponsor slot."
-  },
-  {
-   "title": "Espresso Air WestHouse Columbus",
-   "district": "ad_studio",
-   "format": "sample_ad",
-   "team": "ad",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-16/2026-12-26-morning-sample-ad-espresso-air-westhouse-columbus.mp4",
-   "seconds": 12.1,
-   "caption": "Where are you grabbing your morning coffee in Columbus?",
-   "hashtags": [
-    "columbus",
-    "columbusohio",
-    "614eats",
-    "columbusfood",
-    "ohio",
-    "coffee"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGg4M0IxV3d1VE1XZDF4WWdvYnphTDhTTHZYdWtOSW9kRzhzc2NremhseDdVWnFBWUVLVXljaUNyTkI0T0FwVXdFVXptREZsYW9veFdTQlVrdjU3eXVRaUJmVWJ1RGRPZU9jZFZ2X01jRVV6RWlScXk0bC1ETFhfVG9aNUdJSWhZdHNqcm5NaFFUNF85Q09ZUmxvTkNpSkww?oc=5"
-   ],
-   "source_names": [
-    "Breakfast With Nick"
-   ],
-   "date": "2026-12-26",
-   "run": "morning",
-   "business": "Espresso Air",
-   "pitch": "Hey! Huge congrats on the Espresso Air opening at WestHouse. Let's get some local traction on my TikTok. Check my media kit here: https://dgarrett0218.github.io/ai-town/mediakit/ - let's set up a Sauce Shoutout."
-  },
-  {
-   "title": "Huge AFC North Injury News Changes Everything",
-   "district": "ohio_sports",
-   "format": "rapid_three",
-   "team": "browns",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-15/2026-12-25-afternoon-huge-afc-north-injury-news-changes-everything.mp4",
-   "seconds": 33.2,
-   "caption": "Judkins is back for Cleveland, Ravens sack leader Green is out, and Chase Brown is trending to play for Cincinnati. Which update swings the weekend most?",
-   "hashtags": [
-    "browns",
-    "bengals",
-    "nfl",
-    "dawgpound",
-    "whodey",
-    "afcnorth"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkdmb20zWHctSDNaWHJPeTFoUW5DdDRXNnBPMElJTlB1RnNnTy1INC1IalJFdExJM196cExxb3NQdlpUemVHZ2RwaWR5ZXk5YzcwVnBiYUQtcHVVbVFzNkFuREluOTgxaC1LMkVzLWkwQjZVOXRIS0NRWWJnTG9WQkRFckN6aEt2UGRwTDFoYzl4VGZWU2F4UHU2cw?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS19uQzVrS1BsZGRxWUhvR2xsVklKS2NSM0xJX2k3Q3JpTXBRLU02Q3RQTFBIcjhUcGdJY05ucU5CTkdFcDhJMFFRdFJKNkZuXzhkQk5OWTRfeEZtbHJqUk9DazgwZTI2MktyeUdpQmptSlRqYjZTZUJnY1pVNkIxTG9WVUpPc0NkdWliSFFFVFZYVS1oa0VaNG01SjBNLWZBYUE?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcTl2X2ZwNEg1SEpvZ05EU2NObHp1LVpqZmtROV9ZbmNabmFlTUhuaHF3djMyN3pKeE9qdkNybzJNS2JyT3RCcmxLMzlIU3RJblliUnJmc3l5SWhQdVk5MFZhNzdhY3JYd3p3a2w2OVFRUzBaam5uc1J1SFplVTZXa2gycktJWFVOalhka1V4dGFCeE9QYURINW9UNA?oc=5"
-   ],
-   "source_names": [
-    "ESPN"
-   ],
-   "date": "2026-12-25",
-   "run": "afternoon",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "Why 4-10 Is Cincinnati's Most Dangerous Game",
-   "district": "ohio_sports",
-   "format": "by_the_numbers",
-   "team": "bengals",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-15/2026-12-25-afternoon-why-4-10-is-cincinnati-s-most-dangerous-game.mp4",
-   "seconds": 30.7,
-   "caption": "Cincinnati is treating this Colts matchup as the start of their playoff run, but Indy is 4-10 with nothing to lose. Are you worried about a trap game?",
-   "hashtags": [
-    "bengals",
-    "whodey",
-    "cincinnatibengals",
-    "nfl",
-    "colts",
-    "afc"
-   ],
-   "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnZiSzNYQkU3Y1pqbVY1RHdhUF8wTUhxclNDbFJfeEJZUWl4UFBfNV9qSXY0bl9VMXlCTWdqd09QMnp6a2dsVVZHeGk0RExWTlRUNzZoYm9SRE94eHlDQl9YVlk2UjJQNE5LRTNsUjAwRWMyX0pSaWxtbFN3Rkd0ZXdSOU9CRDJmOXBPOUNBSE9od3UzZnNJd0doMmE5MHlUQmRXaElFOVExZVlTUEcycUQzRHNxZw?oc=5"
-   ],
-   "source_names": [
-    "ESPN",
-    "theScore"
-   ],
-   "date": "2026-12-25",
-   "run": "afternoon",
-   "business": "",
-   "pitch": ""
   }
  ],
  "log": [
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Scout: post on \"Oregon vs Ohio State\" tonight: Bucknuts are sweating through the first quarter right now. Need a live reaction up immediately while this 38-37 shootout is still happening."
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Scout: post on \"Blue Jackets Win Over Canadiens\" tomorrow morning: Columbus is sitting at 19-18-2 after taking down Montreal. Let's talk about if this squad is finally stringing some real momentum together."
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Scarlet wrote (nobody talking): Blue Jackets grabbed 19th win"
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Scarlet wrote (rapid three): Bengals chase return and more news"
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Dash wrote (overreaction): George Pickens $100K Fine: Overreaction or Not?"
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Arcade Ace checked 1 game(s) and found 3 upgrade(s)"
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Hunter: don't buy standard canopy tents, buy pop-up canopy tents"
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Hunter: don't buy flimsy tailgating tables, buy camping tables"
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Merch Studio found 4 idea(s): NOTHING CAME IN TODAY (slogan, heavyweight tee); TOO MUCH SAUCE (sauce, oversized tee); SAUCE DAD (slogan, dad hat); TOO MUCH SAUCE (sauce, crewneck)"
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Merch Studio threw out 1 idea(s): a team/player/brand name, or no proof people want it."
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Dropship Lab found 3 product(s): Portable Cordless Air Duster (~$15 profit each); Desktop Cable Management Box Organizer (~$11 profit each); Rechargeable Neck Reading Light (~$12 profit each)"
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Mayor's inspector pulled 1 item(s) that broke your rules: Game Day: LIVE plan mentions showing the game broadcast"
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Mayor: Cut the dead scripts and generic merch slogans; focus on fast-to-record controversy and validated high-margin gear."
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Mayor graded Ohio Sports Arena: C (fix: Fix empty/truncated scripts like the Bengals item and stick to storylines with proven regional traction.)"
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Mayor graded National Sports Desk: A"
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Mayor graded Problem Hunter: C (fix: Tailgate canopy season is cold in January; pivot problems toward current seasonal garage, indoor tech, or winter sports prep.)"
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Mayor graded Merch Studio: F (fix: Stop pitching zero-proof generic slogans like 'SAUCE DAD' that Dev already ignored; tie merch to proven viral moments.)"
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Mayor graded Trend Scout: C (fix: Strictly filter any suggestion that risks live game broadcast overlap or unauthorized footage flags.)"
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Mayor's pick #1 (National Sports Desk): George Pickens $100K Fine: Overreaction or Not?"
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Mayor's pick #2 (Dropship Lab): Sell Portable Cordless Air Duster at $29.99 ($15 margin)"
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Mayor's pick #3 (Ohio Sports Arena): Blue Jackets grabbed 19th win"
+  },
+  {
+   "at": "2026-12-30T21:44:29+00:00",
+   "text": "Mayor's orders posted to your GitHub app (#10)."
+  },
   {
    "at": "2026-12-30T12:56:25+00:00",
    "text": "Scarlet wrote (report card): Blue Jackets take down Canadiens!"
@@ -4547,137 +4841,46 @@
   {
    "at": "2026-12-27T12:51:46+00:00",
    "text": "Mayor graded Ad Studio: A"
-  },
-  {
-   "at": "2026-12-27T12:51:46+00:00",
-   "text": "Mayor graded Trend Scout: A"
-  },
-  {
-   "at": "2026-12-27T12:51:46+00:00",
-   "text": "Mayor graded Idea Lab: C (fix: Stop producing theoretical SOP templates and focus on services that generate immediate cash.)"
-  },
-  {
-   "at": "2026-12-27T12:51:46+00:00",
-   "text": "Mayor graded Manager: C (fix: Respond immediately to the Sunday check-in comment to re-engage the 24,000 followers.)"
-  },
-  {
-   "at": "2026-12-27T12:51:46+00:00",
-   "text": "Mayor graded Mr. Do-It-All: B (fix: Secure local seasonal clients with direct door-to-door or phone outreach.)"
-  },
-  {
-   "at": "2026-12-27T12:51:46+00:00",
-   "text": "Mayor graded Bank: A"
-  },
-  {
-   "at": "2026-12-27T12:51:46+00:00",
-   "text": "Mayor's pick #1 (Ad Studio): Chef Hiro Food Truck: Sauce Shoutout"
-  },
-  {
-   "at": "2026-12-27T12:51:46+00:00",
-   "text": "Mayor's pick #2 (Ohio Sports Arena): Bengals Drop 41 on Colts: Week 16 Report Card"
-  },
-  {
-   "at": "2026-12-27T12:51:46+00:00",
-   "text": "Mayor's pick #3 (Manager): Answer Sunday check-in comment"
-  },
-  {
-   "at": "2026-12-27T12:51:46+00:00",
-   "text": "Mayor's orders posted to your GitHub app (#6)."
-  },
-  {
-   "at": "2026-12-26T21:38:00+00:00",
-   "text": "Scout: post on \"Cincinnati Bengals Game Today\" tonight: We are right in the middle of this Colts game right now, so let's see who steps up with those inactives. Time to lock in and watch how this offense handles business."
-  },
-  {
-   "at": "2026-12-26T21:38:00+00:00",
-   "text": "Scout: post on \"Anthony Richardson Work Habits\" tonight: Everyone's talking about Richardson's work habits changing while we're matching up against them today. Good for him putting in the extra work, but hopefully our defense still wrecks his afternoon."
-  },
-  {
-   "at": "2026-12-26T21:38:00+00:00",
-   "text": "Scout: post on \"Blue Jackets at Capitals\" before tonight's puck drop at 8 PM ET: We've got an 8 PM puck drop in Washington tonight to close out the Saturday night slate. Let's grab some dad fuel and see if the Jackets can steal one on the road."
-  },
-  {
-   "at": "2026-12-26T21:38:00+00:00",
-   "text": "Scarlet wrote (rapid three): Bengals lose Chase Brown, Browns get Judkins back"
-  },
-  {
-   "at": "2026-12-26T21:38:00+00:00",
-   "text": "Scarlet wrote (overreaction): Perine taking over for Brown is huge"
-  },
-  {
-   "at": "2026-12-26T21:38:00+00:00",
-   "text": "Dash wrote (by the numbers): Karl-Anthony Towns $220M Extension Reality Check"
-  },
-  {
-   "at": "2026-12-26T21:38:00+00:00",
-   "text": "Arcade Ace checked 1 game(s) and found 3 upgrade(s)"
-  },
-  {
-   "at": "2026-12-26T21:38:00+00:00",
-   "text": "Hunter couldn't read Reddit or the news this run."
-  },
-  {
-   "at": "2026-12-26T21:38:00+00:00",
-   "text": "Merch Studio found 3 idea(s): TOO MUCH SAUCE (sauce, heavyweight tee); PERINE TAKING OVER (slogan, hoodie); SAUCE DIFFERENT (sauce, crewneck)"
-  },
-  {
-   "at": "2026-12-26T21:38:00+00:00",
-   "text": "Merch Studio threw out 2 idea(s): a team/player/brand name, or no proof people want it."
-  },
-  {
-   "at": "2026-12-26T21:38:00+00:00",
-   "text": "Dropship Lab found 3 product(s): Heated Stadium Seat Cushion (~$22 profit each); LED Ambient TV Backlight (~$14 profit each); Desktop Cable Management Box (~$13 profit each)"
-  },
-  {
-   "at": "2026-12-26T21:38:00+00:00",
-   "text": "Mayor's inspector pulled 2 item(s) that broke your rules: Game Day: LIVE plan mentions showing the game broadcast; Game Day: LIVE plan mentions showing the game broadcast"
-  },
-  {
-   "at": "2026-12-26T21:38:00+00:00",
-   "text": "Mayor: 3 new videos this afternoon. (written without AI: RuntimeError gemini-flash-lite-latest: Google server error 503)"
   }
  ],
  "spent_dollars": 0,
  "pitches_to_mayor": {
   "Ohio Sports Arena": [
-   "Blue Jackets take down Canadiens!",
-   "Buckeyes crush Oregon!"
+   "Blue Jackets grabbed 19th win",
+   "Bengals chase return and more news"
   ],
   "National Sports Desk": [
-   "Oklahoma State just destroyed Clemson"
-  ],
-  "Ad Studio": [
-   "Latin American sports bar serving viral Birria Ramen: Game-night LIVE sponsor: 'tonight's LIVE is brought to you by...' with 3 mentions during an Ohio game-night LIVE. $100 a game.",
-   "New piano bar opening inside of historic Columbus-area storefront: Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial."
+   "George Pickens $100K Fine: Overreaction or Not?"
   ],
   "Trend Scout": [
-   "Columbus Blue Jackets",
-   "Ohio State Buckeyes vs Oregon Ducks",
-   "final fantasy tactics ivalice chronicles"
+   "Oregon vs Ohio State",
+   "Blue Jackets Win Over Canadiens"
   ],
-  "Idea Lab": [
-   "Part-Time Entrepreneurship AI Guide Consulting",
-   "Financial Resolutions Planning Templates",
-   "Cost-Saving Health and Fitness Planners"
+  "Problem Hunter": [
+   "Tailgate canopy tents that are difficult to open and close in open spaces",
+   "Camping tables for tailgating lack durability and easy usability"
   ],
-  "Manager": [
-   "Stop staring at that warning like it's a penalty flag, Dev. You've got 24K followers and a red-hot 2K video sitting on your page, so drop the game feeds, turn the camera on your own face, and let's cash in.",
-   "Post: Buckeyes crush Oregon! (03:15 PM)",
-   "LIVE: Start your LIVE at 3:30 PM. Use your face, a whiteboard with the live score, and your mic to react to the Ohio State vs Oregon game without showing a single frame of the broadcast. Call out every gifter by name to stack coins while we talk hoops."
+  "Dropship Lab": [
+   "Sell Portable Cordless Air Duster at $29.99: about $15 profit each, gamers and dads",
+   "Sell Desktop Cable Management Box Organizer at $24.99: about $11 profit each, gamers and parents",
+   "Sell Rechargeable Neck Reading Light at $21.99: about $12 profit each, dads and parents"
   ],
-  "Mr. Do-It-All": [
-   "Push Snow removal this week (in season right now)",
-   "Push Christmas lights this week (in season right now)"
+  "Game Studio": [
+   "Upgrade Pocket Passer: Add a Daily Challenge mode with a unique 5-play puzzle seeded by date, featuring a global leaderboard and a share button that copies a score string.",
+   "Upgrade Pocket Passer: Implement 3 unlockable ball trails (fire, lightning, neon) and 3 quarterback jersey colors unlocked by reaching score milestones (e.g., 500, 1000, 2000 total yards).",
+   "Upgrade Pocket Passer: Add a quarterback scramble mechanic: hold the spacebar after the pocket collapses to run forward for extra yards before being tackled."
   ],
-  "Bank": [
-   "Best next buy: One Printify sample order (Merch Studio), worth it the exact moment Dev has a live TikTok Shop video ready to feature the physical shirt"
+  "Merch Studio": [
+   "Merch idea: \"NOTHING CAME IN TODAY\" heavyweight tee (slogan)",
+   "Merch idea: \"TOO MUCH SAUCE\" crewneck (sauce)",
+   "Merch idea: \"TOO MUCH SAUCE\" oversized tee (sauce)"
   ]
  },
  "budget": {
   "date": "2026-12-30",
-  "used": 10,
+  "used": 17,
   "daily": 20,
-  "used_lite": 4,
+  "used_lite": 8,
   "daily_lite": 20
  },
  "coach": {
@@ -5342,6 +5545,91 @@
   ]
  },
  "archive": [
+  {
+   "title": "Espresso Air WestHouse Columbus",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-16/2026-12-26-morning-sample-ad-espresso-air-westhouse-columbus.mp4",
+   "seconds": 12.1,
+   "caption": "Where are you grabbing your morning coffee in Columbus?",
+   "hashtags": [
+    "columbus",
+    "columbusohio",
+    "614eats",
+    "columbusfood",
+    "ohio",
+    "coffee"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGg4M0IxV3d1VE1XZDF4WWdvYnphTDhTTHZYdWtOSW9kRzhzc2NremhseDdVWnFBWUVLVXljaUNyTkI0T0FwVXdFVXptREZsYW9veFdTQlVrdjU3eXVRaUJmVWJ1RGRPZU9jZFZ2X01jRVV6RWlScXk0bC1ETFhfVG9aNUdJSWhZdHNqcm5NaFFUNF85Q09ZUmxvTkNpSkww?oc=5"
+   ],
+   "source_names": [
+    "Breakfast With Nick"
+   ],
+   "date": "2026-12-26",
+   "run": "morning",
+   "business": "Espresso Air",
+   "pitch": "Hey! Huge congrats on the Espresso Air opening at WestHouse. Let's get some local traction on my TikTok. Check my media kit here: https://dgarrett0218.github.io/ai-town/mediakit/ - let's set up a Sauce Shoutout."
+  },
+  {
+   "title": "Huge AFC North Injury News Changes Everything",
+   "district": "ohio_sports",
+   "format": "rapid_three",
+   "team": "browns",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-15/2026-12-25-afternoon-huge-afc-north-injury-news-changes-everything.mp4",
+   "seconds": 33.2,
+   "caption": "Judkins is back for Cleveland, Ravens sack leader Green is out, and Chase Brown is trending to play for Cincinnati. Which update swings the weekend most?",
+   "hashtags": [
+    "browns",
+    "bengals",
+    "nfl",
+    "dawgpound",
+    "whodey",
+    "afcnorth"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkdmb20zWHctSDNaWHJPeTFoUW5DdDRXNnBPMElJTlB1RnNnTy1INC1IalJFdExJM196cExxb3NQdlpUemVHZ2RwaWR5ZXk5YzcwVnBiYUQtcHVVbVFzNkFuREluOTgxaC1LMkVzLWkwQjZVOXRIS0NRWWJnTG9WQkRFckN6aEt2UGRwTDFoYzl4VGZWU2F4UHU2cw?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS19uQzVrS1BsZGRxWUhvR2xsVklKS2NSM0xJX2k3Q3JpTXBRLU02Q3RQTFBIcjhUcGdJY05ucU5CTkdFcDhJMFFRdFJKNkZuXzhkQk5OWTRfeEZtbHJqUk9DazgwZTI2MktyeUdpQmptSlRqYjZTZUJnY1pVNkIxTG9WVUpPc0NkdWliSFFFVFZYVS1oa0VaNG01SjBNLWZBYUE?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcTl2X2ZwNEg1SEpvZ05EU2NObHp1LVpqZmtROV9ZbmNabmFlTUhuaHF3djMyN3pKeE9qdkNybzJNS2JyT3RCcmxLMzlIU3RJblliUnJmc3l5SWhQdVk5MFZhNzdhY3JYd3p3a2w2OVFRUzBaam5uc1J1SFplVTZXa2gycktJWFVOalhka1V4dGFCeE9QYURINW9UNA?oc=5"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-25",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Why 4-10 Is Cincinnati's Most Dangerous Game",
+   "district": "ohio_sports",
+   "format": "by_the_numbers",
+   "team": "bengals",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-15/2026-12-25-afternoon-why-4-10-is-cincinnati-s-most-dangerous-game.mp4",
+   "seconds": 30.7,
+   "caption": "Cincinnati is treating this Colts matchup as the start of their playoff run, but Indy is 4-10 with nothing to lose. Are you worried about a trap game?",
+   "hashtags": [
+    "bengals",
+    "whodey",
+    "cincinnatibengals",
+    "nfl",
+    "colts",
+    "afc"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnZiSzNYQkU3Y1pqbVY1RHdhUF8wTUhxclNDbFJfeEJZUWl4UFBfNV9qSXY0bl9VMXlCTWdqd09QMnp6a2dsVVZHeGk0RExWTlRUNzZoYm9SRE94eHlDQl9YVlk2UjJQNE5LRTNsUjAwRWMyX0pSaWxtbFN3Rkd0ZXdSOU9CRDJmOXBPOUNBSE9od3UzZnNJd0doMmE5MHlUQmRXaElFOVExZVlTUEcycUQzRHNxZw?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "theScore"
+   ],
+   "date": "2026-12-25",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
   {
    "title": "Wemby Just Did Something Nobody Else Did on Christmas",
    "district": "national_sports",
@@ -6804,6 +7092,48 @@
  "film_today": [
   {
    "date": "2026-12-30",
+   "run": "afternoon",
+   "title": "Blue Jackets grabbed 19th win",
+   "script": "I called it on the Blue Jackets.\nAnd they backed it up with a four to three win over Montreal.\nThey are sitting at nineteen, eighteen, and two now.\nEveryone is sleeping on how they grind out these one goal finishes.\nThey do not panic when the pressure ramps up.\nAre we finally looking at a real playoff team in Columbus?\nDrop your thoughts below.\nAm I wrong?",
+   "cards": [
+    {
+     "type": "card",
+     "when": "four to three win",
+     "text": "4 - 3",
+     "label": "FINAL"
+    },
+    {
+     "type": "card",
+     "when": "nineteen, eighteen, and two",
+     "text": "19-18-2",
+     "label": "RECORD"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens"
+   ],
+   "captions": {
+    "tiktok": "Blue Jackets took down Montreal to hit win number nineteen. Are they legit this year? #BlueJackets #Columbus #NHL #Hockey #CBJ",
+    "youtube_title": "Blue Jackets Take Down Montreal For Win 19",
+    "instagram": "Blue Jackets took down Montreal to hit win number nineteen. Are they legit this year? #BlueJackets #Columbus #NHL #Hockey #CBJ #OhioSports",
+    "facebook": "Blue Jackets took down Montreal to hit win number nineteen. Are they legit this year?"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "run": "afternoon",
+   "title": "George Pickens $100K Fine: Overreaction or Not?",
+   "script": "Is a one hundred thousand dollar fine for a media policy violation actually normal now?\nBecause the NFL just dropped that exact hammer on George Pickens.\nOne hundred thousand dollars.\nFor breaking media rules.\nThink about that.\nGuys out here making football plays don't even see fines that heavy sometimes.\nAre we really treating media policy slips like game-changing safety infractions?\nEvery reporter and fan is talking about it.\nIs this about the rule itself or just making an example out of him?\nTell me in the comments if you think the league went way too far.",
+   "cards": [],
+   "desk": "national_sports",
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTTBEVlBmWXo3VG5ONGZxQ3N0LVh5NGdDZVJ0alZzdVdrc18wSVRXR1FKck5sUjZSem9rY2pQU01YYXc2TVdwOHdCbjRIZEtvZzExQUlaTzVhU1F2N1JueFZOalhtSjNPclJlRlVPM3ltdHdCTS13SzdhZ05EalAwSmM0Rk5nQUtzeUlsbkFaemNtTTVOQlRBcDl2RThYMDdDbjlPRUQzRXI3Zw?oc=5"
+   ],
+   "captions": {}
+  },
+  {
+   "date": "2026-12-30",
    "run": "morning",
    "title": "Blue Jackets take down Canadiens!",
    "script": "Would you trust this Blue Jackets team right now?\nI sure am.\nThey just beat the Montreal Canadiens four to three.\nThat puts them at nineteen-eighteen-two on the season.\nRemember my last miss against Edmonton?\nWell, I called this one right.\nCole Sillinger scored.\nLane Hutson got a power-play goal for them.\nJakub Dobes made some big-time saves.\nBut our guys got it done.\nNow they sit at nineteen wins.\nNext up is Washington on December thirty-first.\nCan Columbus string two together against the Capitals?\nDrop your score prediction in the comments.",
@@ -6863,74 +7193,36 @@
     "instagram": "Clemson got completely dismantled by Oklahoma State. Is the dynasty officially dead? #collegefootball #clemson #oklahomastate #sports #football",
     "facebook": "Clemson got completely dismantled by Oklahoma State. Is the dynasty officially dead?"
    }
-  },
-  {
-   "date": "2026-12-30",
-   "run": "morning",
-   "title": "New Columbus Latin American sports bar",
-   "script": "Listen up Columbus,\nif you are trying to find somewhere new to watch the games this week,\nyou need to check out this new Latin American sports bar.\nThey are serving up viral birria ramen,\nand it is the exact kind of spot we need for game day.\nGrab your crew,\ngrab some food,\nand come watch the Bengals and Cavs take over the screens.\nYou will not regret stopping by.\nWho is trying this food first?",
-   "cards": [
-    {
-     "type": "card",
-     "when": "watch the games this week",
-     "text": "NEW SPORTS BAR",
-     "label": "NOW OPEN"
-    },
-    {
-     "type": "card",
-     "when": "viral birria ramen",
-     "text": "BIRRIA RAMEN",
-     "label": "MUST TRY"
-    },
-    {
-     "type": "card",
-     "when": "Bengals and Cavs",
-     "text": "GAME DAY READY",
-     "label": "COLUMBUS"
-    }
-   ],
-   "desk": "ad_studio",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVFhvaW5IRFBvRFcxOVFWT0MtMEVPN0NhdVZKbGMzNVdKZ19TRmhhUjNMSFJialZfQnlGdzRMVk9zNUJRZTZZYXg4TU9HbTM2ODNkeHBxVEpvYWRDdzZSaTUzOVE5b3dWelhhN1NKYTN3NmJmNHcyRWpGRFotSmxkSHV6dUhsY2VNaWJBZ0ZiTDJhX2Y5TUJSTTBWbW4?oc=5"
-   ],
-   "captions": {
-    "tiktok": "New spot alert in Columbus for game day. #columbusohio #columbuseats #columbusbar #birriaramen #ohiodev",
-    "youtube_title": "New Columbus Latin American Sports Bar",
-    "instagram": "New spot alert in Columbus for game day. #columbusohio #columbuseats #columbusbar #birriaramen #ohiodev",
-    "facebook": "New spot alert in Columbus for game day. Let us know what you think."
-   }
   }
  ],
  "film_this": {
   "date": "2026-12-30",
-  "run": "morning",
-  "title": "Blue Jackets take down Canadiens!",
-  "script": "Would you trust this Blue Jackets team right now?\nI sure am.\nThey just beat the Montreal Canadiens four to three.\nThat puts them at nineteen-eighteen-two on the season.\nRemember my last miss against Edmonton?\nWell, I called this one right.\nCole Sillinger scored.\nLane Hutson got a power-play goal for them.\nJakub Dobes made some big-time saves.\nBut our guys got it done.\nNow they sit at nineteen wins.\nNext up is Washington on December thirty-first.\nCan Columbus string two together against the Capitals?\nDrop your score prediction in the comments.",
+  "run": "afternoon",
+  "title": "Blue Jackets grabbed 19th win",
+  "script": "I called it on the Blue Jackets.\nAnd they backed it up with a four to three win over Montreal.\nThey are sitting at nineteen, eighteen, and two now.\nEveryone is sleeping on how they grind out these one goal finishes.\nThey do not panic when the pressure ramps up.\nAre we finally looking at a real playoff team in Columbus?\nDrop your thoughts below.\nAm I wrong?",
   "cards": [
    {
     "type": "card",
-    "when": "four to three",
-    "text": "4-3",
-    "label": "FINAL SCORE"
+    "when": "four to three win",
+    "text": "4 - 3",
+    "label": "FINAL"
    },
    {
     "type": "card",
-    "when": "nineteen-eighteen-two",
+    "when": "nineteen, eighteen, and two",
     "text": "19-18-2",
     "label": "RECORD"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
-   "https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeHpTOU9iYVpKYnRDZ21GLUpJbW9ldG9QY3ZZV3l5ZjVJdTZMb0pHa3VTc1IyWFl2MEFGUGlBM3BCSlJFRnlsa3BXUHQ4bU1yZ0dqamR2VFFfLWM?oc=5",
-   "https://news.google.com/rss/articles/CBMickFVX3lxTE9nMlZ2NTBSZzEzYVJCdWNaVXR6a3R2X2ZhSkdMU1ZUVG1lNWh6TUUxUnlkY3QwanBYNVpnNm9pZGNQMVVXR3paRjBqQ1RNTVRMZzVLQjFaM1BWRG5LS0JzWTJpQmRCS3FuU0UxbTRUM0hsQQ?oc=5"
+   "https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens"
   ],
   "captions": {
-   "tiktok": "Jackets get it done against Montreal! #BlueJackets #CBJ #Hockey #Columbus #NHL",
-   "youtube_title": "Blue Jackets Take Down Canadiens 4-3!",
-   "instagram": "Jackets grab a big win over Montreal to hit nineteen wins. #BlueJackets #CBJ #Hockey #Columbus #NHL",
-   "facebook": "Jackets grab a big win over Montreal to hit nineteen wins. Can they beat the Capitals next?"
+   "tiktok": "Blue Jackets took down Montreal to hit win number nineteen. Are they legit this year? #BlueJackets #Columbus #NHL #Hockey #CBJ",
+   "youtube_title": "Blue Jackets Take Down Montreal For Win 19",
+   "instagram": "Blue Jackets took down Montreal to hit win number nineteen. Are they legit this year? #BlueJackets #Columbus #NHL #Hockey #CBJ #OhioSports",
+   "facebook": "Blue Jackets took down Montreal to hit win number nineteen. Are they legit this year?"
   }
  },
  "hooks": {
@@ -7036,6 +7328,88 @@
   "channels_checked": 11
  },
  "problems": [
+  {
+   "problem": "Tailgate canopy tents that are difficult to open and close in open spaces",
+   "who": "Tailgaters and parents setting up game day hangouts",
+   "bad": "standard canopy tents",
+   "why_bad": "Canopy tents can be a major hassle to set up when you are trying to quickly turn open spaces into shaded hangouts.",
+   "better": "pop-up canopy tents",
+   "why_better": "Pop-up canopy tents quickly turn open spaces into shaded hangouts with ease.",
+   "hook": "Stop fighting your tailgate canopy tent in the parking lot.",
+   "script": "Stop fighting your tailgate canopy tent in the parking lot. Tons of people say standard tents are a total hassle when you are trying to quickly turn open spaces into shaded hangouts. Skip the struggle and grab a pop-up canopy tent instead. The one people keep recommending actually works to quickly turn open spaces into shaded hangouts without the headache. Save your energy for the game day fun. Check it out, it's in my showcase.",
+   "caption": "Make game day setup way easier. #TailgateGear #GameDay #CanopyTent #SmartShopping #ad \u00b7 AI host \u00b7 links may earn a commission",
+   "guide": {
+    "title": "The Ultimate Tailgate Setup Checklist",
+    "chapters": []
+   },
+   "on_screen": [
+    "Canopy setup struggles",
+    "Stop fighting your tent",
+    "Get a pop-up canopy"
+   ],
+   "pain": 7,
+   "pay": 8,
+   "score": 15,
+   "sources": [
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE85M0s4cDh0THpnZEViWUQybmpnUVl2VnN1X2E5VGhLRU8zN3p5SVEzRlQwS0lwNFNCQ1pYemRRVEYwZUFYa1UzZmh3bVlKN2hEblZKSndPcURSQkxtR2tmT0l4NzBVZ1BHUUgxSFhwS2ZXaUFlQ3psSVgxN0RNZw?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUT1Q2ZnozQWdZUnJubGRmeWF2Ynh0bncwUXhUSEFqOFR5NzkyYjBGRDh0QU1WQ3FTX0VRZDhlZzg4bTR3d3djMmJ4VloyMVVKOGRWcDZKcU1mSV9wZDBZZFJYREdEVS1wZkV4MWVNOFFzanEzZWxxOENFOFVXZw?oc=5"
+   ],
+   "better_sources": [
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE85M0s4cDh0THpnZEViWUQybmpnUVl2VnN1X2E5VGhLRU8zN3p5SVEzRlQwS0lwNFNCQ1pYemRRVEYwZUFYa1UzZmh3bVlKN2hEblZKSndPcURSQkxtR2tmT0l4NzBVZ1BHUUgxSFhwS2ZXaUFlQ3psSVgxN0RNZw?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUT1Q2ZnozQWdZUnJubGRmeWF2Ynh0bncwUXhUSEFqOFR5NzkyYjBGRDh0QU1WQ3FTX0VRZDhlZzg4bTR3d3djMmJ4VloyMVVKOGRWcDZKcU1mSV9wZDBZZFJYREdEVS1wZkV4MWVNOFFzanEzZWxxOENFOFVXZw?oc=5"
+   ],
+   "shop_links": {
+    "TikTok Shop": "https://www.tiktok.com/search?q=pop-up+canopy+tents",
+    "Amazon": "https://www.amazon.com/s?k=pop-up+canopy+tents"
+   },
+   "niche": "tailgate and game day gear",
+   "host": "Nia",
+   "date": "2026-12-30",
+   "upgrade": "Pop-up canopy tents quickly turn open spaces into shaded hangouts with ease.",
+   "invention": "pop-up canopy tents",
+   "video": "Stop fighting your tailgate canopy tent in the parking lot."
+  },
+  {
+   "problem": "Camping tables for tailgating lack durability and easy usability",
+   "who": "Everyday shoppers and game day hosts",
+   "bad": "flimsy tailgating tables",
+   "why_bad": "Generic tables fail to hold up against the daily demands of game day essentials and outdoor use.",
+   "better": "camping tables",
+   "why_better": "Top-rated camping tables provide sturdy, reliable surfaces for all your tailgating needs.",
+   "hook": "Need a better table for your game day tailgate?",
+   "script": "Need a better table for your game day tailgate? Everyday shoppers point out that flimsy tables ruin the fun when you are trying to organize food and gear. Skip the junk and grab a proper camping table instead. Reviewers recommend the best camping tables of 2026 because they give you a sturdy surface that actually lasts through the whole season. Get your game day dialed in. The link's in my bio.",
+   "caption": "Get your tailgate setup organized right. #Tailgating #GameDayEssentials #OutdoorLiving #SmartShopping #ad \u00b7 AI host \u00b7 links may earn a commission",
+   "guide": {
+    "title": "",
+    "chapters": []
+   },
+   "on_screen": [
+    "Flimsy tailgate tables",
+    "Upgrade your setup",
+    "Best camping tables"
+   ],
+   "pain": 6,
+   "pay": 7,
+   "score": 13,
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGX2RKS0hKSzE4NFdKLS1XbXg1a0VKZEVaTGxPNVFjWkV1NkhramhqNnRMZmkwX0lLZ0RYYjlRa1h0anFwRUhOTkJ2RXZVbWpydW84OEV1empEcWtENmdmUkJLbmZXcE0?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkp0Y1J2M2hraXl3eWxsSlROMHFsVzJ1NDZmT1RXWTNjaTBjUnRLNC0wdnVxcXl4b2thU2xfZXZOaUtadFpYRkJnbnlNRjZFNi1la0UwaDhOX2dsclFnSjdnczBYYUF6VC1icG5aUjZiQndNRUM4ZlRxa2lWVHBoSA?oc=5"
+   ],
+   "better_sources": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGX2RKS0hKSzE4NFdKLS1XbXg1a0VKZEVaTGxPNVFjWkV1NkhramhqNnRMZmkwX0lLZ0RYYjlRa1h0anFwRUhOTkJ2RXZVbWpydW84OEV1empEcWtENmdmUkJLbmZXcE0?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkp0Y1J2M2hraXl3eWxsSlROMHFsVzJ1NDZmT1RXWTNjaTBjUnRLNC0wdnVxcXl4b2thU2xfZXZOaUtadFpYRkJnbnlNRjZFNi1la0UwaDhOX2dsclFnSjdnczBYYUF6VC1icG5aUjZiQndNRUM4ZlRxa2lWVHBoSA?oc=5"
+   ],
+   "shop_links": {
+    "TikTok Shop": "https://www.tiktok.com/search?q=camping+tables",
+    "Amazon": "https://www.amazon.com/s?k=camping+tables"
+   },
+   "niche": "tailgate and game day gear",
+   "host": "Nia",
+   "date": "2026-12-30",
+   "upgrade": "Top-rated camping tables provide sturdy, reliable surfaces for all your tailgating needs.",
+   "invention": "camping tables",
+   "video": "Need a better table for your game day tailgate?"
+  },
   {
    "problem": "Commuters and travelers struggle to block loud transit noise with mid-tier wireless headphones that face stiff competition and fail to deliver top-tier silence.",
    "who": "Commuters, daily transit riders, and office workers",
@@ -7441,56 +7815,6 @@
    "upgrade": "Reviewers report being completely sold on these durable stainless steel containers because they safely go directly into the microwave.",
    "invention": "Stainless steel food containers that can go in the microwave",
    "video": "Buying kitchen appliances at big box stores might be a trap."
-  },
-  {
-   "problem": "Home gym builders struggle to choose safe, durable heavy machines without wasting thousands of dollars or dealing with cheap build quality.",
-   "who": "Garage gym owners looking to purchase Smith machines and large strength gear online.",
-   "pain": 8,
-   "pay": 8,
-   "post_ids": [
-    2,
-    3
-   ],
-   "guide": {
-    "title": "Garage Gym Equipment Buying Guide",
-    "chapters": [
-     "Smith Machine Versus Power Rack Space Planning",
-     "How to Inspect Steel Gauge and Bearing Quality Online",
-     "Timing Major Sales to Save Fifty Percent on Rigs"
-    ]
-   },
-   "upgrade": "Home gym manufacturers could provide modular, compact frame attachments that allow Smith machine tracks to fold flat against the wall.",
-   "invention": "A modular home Smith machine system using quick-release linear bearings and adjustable safety stops that fit standard ceiling heights without bolt-down requirements.",
-   "video": "Thinking about buying a Smith machine for your garage? Watch this before you drop two grand on a mistake.",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44emJrcDcwRXNiR2FXQk9PSkVGdmV6ZHd3d0Z6Tlk4VnI2RDJaRUhuSmUxZ2c5NkZyOFlvLWZjUlZOQ091WWJfazB4em1yU0VSVnJxRFotOXgyYnAzSnlFeA?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BVVVTRTNIMlFLNUc5c1pmaHp5aXpidFoxZzI5TnhxTkRzWm1XSDdzOWxSdlhmZjJYaEFoNUktb2JrSnNDa0g3THNSSjFLbkhweXJESmJ4U3ZPNld2a1R1eU1fWHE1ZG5ybXRqRjJVbDM0Qkw0ZVFLdg?oc=5"
-   ],
-   "score": 16
-  },
-  {
-   "problem": "Shoppers struggle to find stylish, durable workout clothing on Amazon without overpaying for high-end designer brands.",
-   "who": "Budget-conscious fitness enthusiasts seeking dependable activewear on Amazon.",
-   "pain": 7,
-   "pay": 7,
-   "post_ids": [
-    1
-   ],
-   "guide": {
-    "title": "The Amazon Activewear Value Blueprint",
-    "chapters": [
-     "Fabric Quality and Squat-Proof Checklist",
-     "Decoding Amazon Sizing and Seam Durability",
-     "Top Budget Brands That Match Premium Style"
-    ]
-   },
-   "upgrade": "Activewear brands could clearly label fabric density, opacity ratings, and inseam measurements directly on primary product image slides.",
-   "invention": "Gym apparel made with dual-ply weave technology at stress points to eliminate sheer spots and seam splitting while keeping manufacturing costs low.",
-   "video": "Stop spending one hundred dollars on leggings when Amazon has the exact same feel for twenty.",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZDFWZ2RrR2xNZUdwbWNVY1U1UHZoTlZBLWRJRmZFV3l6X21nT0ZMTEEtelYyVmpxcF9adEJRVU5GN0g4cWhJMTl4RHBOdTNVY1B0NjlWSTVjZEhBenlJYnl2eU5Lc3JOb3BaZ0pZeFF3NG9ROVAtaVV1ekk2Tk03eGVmWFg5NDlt?oc=5"
-   ],
-   "score": 14
   }
  ],
  "shirts": [
@@ -7744,7 +8068,7 @@
  },
  "inspections": {
   "date": "2026-12-30",
-  "run": "morning",
+  "run": "afternoon",
   "findings": [
    {
     "district": "Game Day",
@@ -7783,74 +8107,74 @@
    {
     "name": "Portable Cordless Air Duster",
     "who": "gamers and dads",
-    "why_now": "Winter means indoor gaming setups and electronics need routine cleaning from dust.",
+    "why_now": "Winter means dusty keyboards, consoles, and vents, and a cordless air duster handles it instantly on camera.",
     "proof": [],
-    "proof_search": "elons musk spacex nvidia deal",
-    "est_cost": 12.0,
-    "est_ship": 4.5,
-    "price": 34.99,
-    "fees": 1.31,
-    "profit": 17.18,
-    "max_ad_per_sale": 17.18,
-    "ad_room_at_target": 6.68,
+    "proof_search": "viento",
+    "est_cost": 10.0,
+    "est_ship": 4.0,
+    "price": 29.99,
+    "fees": 1.17,
+    "profit": 14.82,
+    "max_ad_per_sale": 14.82,
+    "ad_room_at_target": 5.82,
     "hooks": [
-     "Watch this tiny blower clean out my entire PC keyboard in two seconds.",
-     "Stop buying canned air for your gaming rig and use this instead.",
-     "Clearing out dust from my console vents instantly."
+     "Stop using canned air that runs out in ten seconds.",
+     "Watch how fast this blows dust out of a keyboard.",
+     "Every gamer needs one of these on their desk."
     ],
-    "description": "A compact, cordless electric air duster designed to clear dust from keyboards, consoles, and tight spaces. Features a rechargeable battery and multiple nozzle attachments for thorough cleaning without disposable cans.",
-    "risk": "Battery shipping restrictions can sometimes extend delivery times.",
+    "description": "Keep your keyboards, consoles, and desk free from dust with this rechargeable cordless air duster. It features multiple nozzle attachments and powerful airflow to reach tight spaces without the waste of disposable cans.",
+    "risk": "Battery life complaints if users expect heavy continuous shop-vac power.",
     "score": 8,
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "find_supplier": "https://www.google.com/search?q=Portable+Cordless+Air+Duster+dropshipping+supplier+US+warehouse"
+   },
+   {
+    "name": "Desktop Cable Management Box Organizer",
+    "who": "gamers and parents",
+    "why_now": "December desk setups and holiday electronics get messy fast, making cable boxes an easy sell.",
+    "proof": [],
+    "proof_search": "viento",
+    "est_cost": 8.0,
+    "est_ship": 5.0,
+    "price": 24.99,
+    "fees": 1.02,
+    "profit": 10.97,
+    "max_ad_per_sale": 10.97,
+    "ad_room_at_target": 3.47,
+    "hooks": [
+     "Hide that ugly mess of power cords behind your desk.",
+     "Clean up your gaming setup in under sixty seconds.",
+     "No more tripping over tangled charger cables."
+    ],
+    "description": "Hide ugly power strips and tangled cords out of sight with this sleek desktop cable management box. Made from durable, heat-resistant material, it keeps cords away from pets and kids while cleaning up any room.",
+    "risk": "Low perceived value if the plastic looks too basic in person.",
+    "score": 7,
+    "date": "2026-12-30",
+    "find_supplier": "https://www.google.com/search?q=Desktop+Cable+Management+Box+Organizer+dropshipping+supplier+US+warehouse"
    },
    {
     "name": "Rechargeable Neck Reading Light",
     "who": "dads and parents",
-    "why_now": "December nights are long, making it prime time for late-night reading or hobby work without waking anyone up.",
+    "why_now": "Winter nights call for reading in bed or working on projects without waking anyone up.",
     "proof": [],
-    "proof_search": "nfl week 18 scheduling challenges",
-    "est_cost": 6.5,
+    "proof_search": "viento",
+    "est_cost": 6.0,
     "est_ship": 3.0,
     "price": 21.99,
     "fees": 0.94,
-    "profit": 11.55,
-    "max_ad_per_sale": 11.55,
-    "ad_room_at_target": 4.96,
+    "profit": 12.05,
+    "max_ad_per_sale": 12.05,
+    "ad_room_at_target": 5.46,
     "hooks": [
-     "Reading in the dark without turning on the room lights.",
-     "This flexible neck light is a game changer for late-night book reading.",
-     "Hands-free lighting that actually points right at your page."
+     "Read in bed without turning on the main room lights.",
+     "This flexible neck light has three different brightness settings.",
+     "The best stocking stuffer for anyone who reads late."
     ],
-    "description": "A flexible, rechargeable LED neck light with adjustable brightness levels and color temperatures. Designed to sit comfortably around your neck for hands-free reading, crafting, or repairs.",
-    "risk": "Lower price point means tighter profit margins per unit.",
+    "description": "Direct light exactly where you need it with this flexible, rechargeable neck reading light. It features adjustable color temperatures and brightness levels, resting comfortably around your neck for hands-free illumination.",
+    "risk": "Hinges can loosen over months of heavy bending.",
     "score": 7,
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "find_supplier": "https://www.google.com/search?q=Rechargeable+Neck+Reading+Light+dropshipping+supplier+US+warehouse"
-   },
-   {
-    "name": "Magnetic Cable Management Clips",
-    "who": "gamers and Columbus locals",
-    "why_now": "Setting up new holiday tech gear creates desk clutter that needs immediate organizing.",
-    "proof": [],
-    "proof_search": "cj carr",
-    "est_cost": 4.0,
-    "est_ship": 2.5,
-    "price": 24.99,
-    "fees": 1.02,
-    "profit": 17.47,
-    "max_ad_per_sale": 17.47,
-    "ad_room_at_target": 9.97,
-    "hooks": [
-     "Never let your phone charging cable slide off the desk again.",
-     "Organizing my messy gaming desk cables in ten seconds flat.",
-     "These magnetic clips keep every single cord right where you need it."
-    ],
-    "description": "A set of small magnetic holders that anchor charging cords and cables securely to your desk surface. Keeps wires from slipping behind furniture and maintains a clean workspace.",
-    "risk": "Strong competition from similar basic desk organization items on Amazon.",
-    "score": 7,
-    "date": "2026-12-29",
-    "find_supplier": "https://www.google.com/search?q=Magnetic+Cable+Management+Clips+dropshipping+supplier+US+warehouse"
    }
   ],
   "board": [
@@ -7999,7 +8323,7 @@
     "find_supplier": "https://www.google.com/search?q=Rechargeable+Neck+Reading+Light+dropshipping+supplier+US+warehouse"
    }
   ],
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "in_store": [
    "Rechargeable Hand Warmers (2-Pack) $29.99",
    "Mini Turbo Jet Blower $39.99",
@@ -8008,6 +8332,126 @@
   ]
  },
  "merch_ideas": [
+  {
+   "line": "slogan",
+   "item": "heavyweight tee",
+   "color": "vintage black",
+   "placement": "back",
+   "design_text": "NOTHING CAME IN TODAY",
+   "line2": "SAUCE DIFFERENT",
+   "look": "distressed block font, centered layout",
+   "why_now": "Fans are repeating this exact phrase all week from recent content.",
+   "title": "Nothing Came In Today Heavyweight Tee Vintage Black",
+   "tags": [
+    "streetwear",
+    "ohio sports",
+    "heavyweight tee",
+    "vintage black",
+    "mens fashion",
+    "graphic tee",
+    "casual wear",
+    "dad style",
+    "cool shirt",
+    "street style",
+    "box fit",
+    "daily wear",
+    "hype shirt"
+   ],
+   "price": "$29.99",
+   "score": 9,
+   "date": "2026-12-30",
+   "proof": []
+  },
+  {
+   "line": "sauce",
+   "item": "oversized tee",
+   "color": "sand",
+   "placement": "left chest",
+   "design_text": "TOO MUCH SAUCE",
+   "line2": "",
+   "look": "clean minimalist serif font on chest, blank back",
+   "why_now": "Minimalist branding sells best on heavy neutral blanks.",
+   "title": "Too Much Sauce Oversized Tee Sand",
+   "tags": [
+    "oversized tee",
+    "neutral colors",
+    "minimalist tee",
+    "streetwear",
+    "sand shirt",
+    "box fit",
+    "everyday style",
+    "mens tee",
+    "relaxed fit",
+    "clean look",
+    "fashion",
+    "apparel",
+    "hype"
+   ],
+   "price": "$32.99",
+   "score": 8,
+   "date": "2026-12-30",
+   "proof": []
+  },
+  {
+   "line": "slogan",
+   "item": "dad hat",
+   "color": "washed navy",
+   "placement": "front",
+   "design_text": "SAUCE DAD",
+   "line2": "",
+   "look": "low profile unstructured cap with clean embroidered text",
+   "why_now": "Dad hats are dominating current accessories sales on TikTok Shop.",
+   "title": "Sauce Dad Embroidered Dad Hat Navy",
+   "tags": [
+    "dad hat",
+    "navy cap",
+    "embroidered",
+    "streetwear hat",
+    "baseball cap",
+    "casual accessory",
+    "mens hat",
+    "everyday cap",
+    "style",
+    "ohio",
+    "hype",
+    "dad style",
+    "vintage hat"
+   ],
+   "price": "$24.99",
+   "score": 8,
+   "date": "2026-12-30",
+   "proof": []
+  },
+  {
+   "line": "sauce",
+   "item": "crewneck",
+   "color": "charcoal",
+   "placement": "back",
+   "design_text": "TOO MUCH SAUCE",
+   "line2": "NOTHING CAME IN TODAY",
+   "look": "bold collegiate block lettering across upper back",
+   "why_now": "Combines the top brand phrase with the week's favorite quote.",
+   "title": "Too Much Sauce Collegiate Crewneck Charcoal",
+   "tags": [
+    "crewneck",
+    "charcoal grey",
+    "collegiate",
+    "sweatshirt",
+    "streetwear",
+    "fall fashion",
+    "mens sweater",
+    "ohio apparel",
+    "cozy",
+    "back print",
+    "hype fashion",
+    "casual",
+    "daily fit"
+   ],
+   "price": "$42.99",
+   "score": 9,
+   "date": "2026-12-30",
+   "proof": []
+  },
   {
    "line": "sauce",
    "item": "heavyweight tee",
@@ -8337,147 +8781,27 @@
    "score": 9,
    "date": "2026-12-25",
    "proof": []
-  },
-  {
-   "line": "slogan",
-   "item": "hoodie",
-   "color": "cream",
-   "placement": "left chest",
-   "design_text": "MOST DANGEROUS",
-   "line2": "OHIO",
-   "look": "Clean minimal typewriter font on the chest, heavy fabric weight, no drawstrings.",
-   "why_now": "Fans are locked in on dangerous matchups this week and cream hoodies sell instantly.",
-   "title": "Most Dangerous Ohio Cream Heavyweight Hoodie",
-   "tags": [
-    "most dangerous",
-    "cream hoodie",
-    "heavyweight",
-    "ohio",
-    "minimalist hoodie",
-    "streetwear hoodie",
-    "oversized fit",
-    "neutral hoodie",
-    "dad style",
-    "cozy streetwear",
-    "winter fashion",
-    "mens hoodie",
-    "hypebeast"
-   ],
-   "price": "$48.99",
-   "score": 9,
-   "date": "2026-12-25",
-   "proof": []
-  },
-  {
-   "line": "sauce",
-   "item": "oversized tee",
-   "color": "sand",
-   "placement": "back",
-   "design_text": "EXTRA SAUCE",
-   "line2": "NO PASSPORT NEEDED",
-   "look": "Drop shoulder fit, bold collegiate arch font on back with a clean front pocket hit.",
-   "why_now": "Sand colored oversized tees are a staple for anyone building a clean streetwear rotation.",
-   "title": "Extra Sauce Sand Oversized Heavyweight Tee",
-   "tags": [
-    "extra sauce",
-    "sand tee",
-    "oversized t shirt",
-    "drop shoulder",
-    "collegiate font",
-    "streetwear",
-    "ohio",
-    "neutral t-shirt",
-    "mens style",
-    "box fit",
-    "graphic shirt",
-    "dad fashion",
-    "casual wear"
-   ],
-   "price": "$32.99",
-   "score": 8,
-   "date": "2026-12-25",
-   "proof": []
-  },
-  {
-   "line": "slogan",
-   "item": "crewneck",
-   "color": "charcoal",
-   "placement": "back",
-   "design_text": "NOTHING CAME IN TODAY",
-   "line2": "SAUCE DAD",
-   "look": "Vintage athletic block letters, arched layout, charcoal fleece with a soft broken-in feel.",
-   "why_now": "Directly channels what fans are posting online right now about quiet days.",
-   "title": "Nothing Came In Today Charcoal Crewneck",
-   "tags": [
-    "nothing came in toda",
-    "charcoal crewneck",
-    "sweatshirt",
-    "vintage athletic",
-    "ohio sports",
-    "dad energy",
-    "funny shirt",
-    "streetwear crew",
-    "cozy style",
-    "mens sweatshirt",
-    "fall fashion",
-    "neutral crew",
-    "meme shirt"
-   ],
-   "price": "$42.99",
-   "score": 9,
-   "date": "2026-12-25",
-   "proof": []
-  },
-  {
-   "line": "sauce",
-   "item": "trucker hat",
-   "color": "forest green",
-   "placement": "front",
-   "design_text": "SAUCE DIFFERENT",
-   "line2": "",
-   "look": "classic foam front trucker hat with curved brim and clean embroidery",
-   "why_now": "Trucker hats with simple two-word brand hits are trending hard on daily wear videos.",
-   "title": "Sauce Different Forest Green Trucker Hat",
-   "tags": [
-    "trucker hat",
-    "green hat",
-    "snapback",
-    "streetwear hat",
-    "dad hat",
-    "sauce",
-    "ohio",
-    "hats for men",
-    "accessories",
-    "mesh hat",
-    "casual style",
-    "everyday wear",
-    "trending hat"
-   ],
-   "price": "$24.99",
-   "score": 9,
-   "date": "2026-12-24",
-   "proof": []
   }
  ],
  "studio": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "upgrades": [
    {
     "game": "Pocket Passer",
-    "change": "Finalize and package the HTML5 build zip file (index.html, assets, manifest) specifically structured for CrazyGames and Poki SDK submission, ensuring all ad break hooks and share links are fully bundled.",
-    "why_money": "Unlocks direct platform distribution on CrazyGames and Poki, giving us immediate access to massive organic portal player pools and ad revenue share.",
-    "effort": "small"
-   },
-   {
-    "game": "Pocket Passer",
-    "change": "Add a Daily Challenge mode with a fixed daily seed, giving players a unique preset set of downs and throws to beat every 24 hours.",
-    "why_money": "Creates a strong retention loop, bringing players back daily to check the new score and share their results, directly driving return visits.",
+    "change": "Add a Daily Challenge mode with a unique 5-play puzzle seeded by date, featuring a global leaderboard and a share button that copies a score string.",
+    "why_money": "Gives players a concrete reason to return every single day, boosting 7-day retention and total ad impressions.",
     "effort": "medium"
    },
    {
     "game": "Pocket Passer",
-    "change": "Implement basic unlockables: earn coin currency per completed pass and touchdown to unlock new ball trails and jersey color skins in the main menu.",
-    "why_money": "Gives players a progression goal to chase across multiple sessions, increasing average minutes played per user.",
+    "change": "Implement 3 unlockable ball trails (fire, lightning, neon) and 3 quarterback jersey colors unlocked by reaching score milestones (e.g., 500, 1000, 2000 total yards).",
+    "why_money": "Drives longer play sessions as users grind to unlock cosmetic items, directly increasing minutes played and ad revenue share.",
+    "effort": "small"
+   },
+   {
+    "game": "Pocket Passer",
+    "change": "Add a quarterback scramble mechanic: hold the spacebar after the pocket collapses to run forward for extra yards before being tackled.",
+    "why_money": "Adds depth and a higher skill ceiling, creating more \"near miss\" moments that encourage instant restarts and longer session times.",
     "effort": "medium"
    }
   ],
