@@ -51,7 +51,10 @@
    "Blue Jackets Loss to Oilers",
    "Columbus Blue Jackets at Montreal Canadiens",
    "Matt Milano",
-   "Cleveland Cavaliers"
+   "Cleveland Cavaliers",
+   "Columbus Blue Jackets",
+   "Ohio State Buckeyes vs Oregon Ducks",
+   "final fantasy tactics ivalice chronicles"
   ],
   "ideas": [
    {
@@ -254,11 +257,18 @@
    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ1JyUmNhWDhVUzdELUxEUTNNYTdsUkswQ2tMSXA2dzl1cnpNR0stbW1lUEFWT2ZVX05XTUFkSmplV3pzX2w0VWNMN2FUeGZRMkIxcmstR0VTQlhmWHA3dDU4eU16U2RnZ044b0dackhQd1U5WkdSa2xsQkRZWXR2UEtzMkpONXl1b2ItVlVfaHlkTFZsanc?oc=5",
    "https://www.espn.com/mens-college-basketball/game/_/gameId/401921891/oregon-ohio-state",
    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zaXVwcm11eV9EUUdnMENHUWVCcmJDRVcyd0xVOUN6SHA4Yi03cG9YUmhZMF9YMHhDeHhiS3VQLWpsTWloejhWSzVIbHBVdFU1SEVYM053RHhqTHVqN0dhSlBnZ1dYX0M1VFBEVEJubEpqZUhuV080MQ?oc=5",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmNpelllblpIcDZfOGJwNDNCWFpWYWVLSnpUVUlPUkRBcmFLMkZUdFJubEVtZlFXMXVEYjZKcXhpdmYzZk9oTXVhcWk4UkhPSElGQm9LTzdDVjRVT1VHeHQwTnR3SDRQUEIxbk1QT1VxWHpBVWxTT05fYkZ2a0U3SU9DZlRjakt2bWNXcUVSWFo3NVFGZWVnMjduTno0RWJS?oc=5"
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmNpelllblpIcDZfOGJwNDNCWFpWYWVLSnpUVUlPUkRBcmFLMkZUdFJubEVtZlFXMXVEYjZKcXhpdmYzZk9oTXVhcWk4UkhPSElGQm9LTzdDVjRVT1VHeHQwTnR3SDRQUEIxbk1QT1VxWHpBVWxTT05fYkZ2a0U3SU9DZlRjakt2bWNXcUVSWFo3NVFGZWVnMjduTno0RWJS?oc=5",
+   "https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeHpTOU9iYVpKYnRDZ21GLUpJbW9ldG9QY3ZZV3l5ZjVJdTZMb0pHa3VTc1IyWFl2MEFGUGlBM3BCSlJFRnlsa3BXUHQ4bU1yZ0dqamR2VFFfLWM?oc=5",
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE9nMlZ2NTBSZzEzYVJCdWNaVXR6a3R2X2ZhSkdMU1ZUVG1lNWh6TUUxUnlkY3QwanBYNVpnNm9pZGNQMVVXR3paRjBqQ1RNTVRMZzVLQjFaM1BWRG5LS0JzWTJpQmRCS3FuU0UxbTRUM0hsQQ?oc=5",
+   "https://www.espn.com/mens-college-basketball/game/_/gameId/401921891/oregon-ohio-state",
+   "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCRHpWeTZhOERRaTEzWUZ5b1dmMUplajhEaGlLd3M1ZmlWcmc0Vk1nYXg4X3h1SUl5am8tc2JaMk1NdHhjdUVpUEx3TVVHRHMtU3JuQ29pXzQ1dzFtY3RxTjZBdmI5Uk1CWnVFLU5WaHRFYVB2WFhIaw?oc=5",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PUnJ1ZFByQ3duMWkyT29IN0VMenV2clJaX296MkIyZ0dOTkg1bzJxZzJZaWM5VG56RWJuMW0tZm9Vbm9uc0xiYVNmZGc1bDcwcncxeXhKQVNYQQ?oc=5",
+   "https://www.espn.com/college-football/game/_/gameId/401874425/oklahoma-st-clemson"
   ],
   "manager_last": {
    "results_count": 0,
-   "days_quiet": 5
+   "days_quiet": 6
   },
   "covered_titles": [
    "The Columbus Blue Jackets Just Won a 6-5 Wild One",
@@ -314,12 +324,12 @@
    "Blue Jackets Face Tough Road Test",
    "The Third Quarter Run That Broke the Cavaliers",
    "Three Big Ohio Sports Matchups You Need on Your Radar",
-   "Did Warriors Ruin Everything Trading Draymond for AD?"
+   "Did Warriors Ruin Everything Trading Draymond for AD?",
+   "Blue Jackets take down Canadiens!",
+   "Buckeyes crush Oregon!",
+   "Oklahoma State just destroyed Clemson"
   ],
   "recent_formats": [
-   "by_the_numbers",
-   "hot_take",
-   "report_card",
    "nobody_talking",
    "overreaction",
    "rapid_three",
@@ -346,7 +356,10 @@
    "hot_take",
    "nobody_talking",
    "rapid_three",
-   "overreaction"
+   "overreaction",
+   "report_card",
+   "by_the_numbers",
+   "hot_take"
   ],
   "pitched": [
    "The State House Restaurant",
@@ -366,7 +379,9 @@
    "Qamaria Yemeni Coffee",
    "Butter Room 1295",
    "614Burgers",
-   "Perk Up Kitchen"
+   "Perk Up Kitchen",
+   "Latin American sports bar serving viral Birria Ramen",
+   "New piano bar opening inside of historic Columbus-area storefront"
   ],
   "problems": [
    "Home gym builders struggle to choose safe, durable heavy machines without wastin",
@@ -410,9 +425,9 @@
   "top_model_off_until": "2027-01-03",
   "follower_history": [],
   "doitall_desk": {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "alerts": [],
-   "forecast": "Today: Cloudy, 38\u00b0F; Tonight: Partly Cloudy, 27\u00b0F; Wednesday: Sunny, 41\u00b0F; Wednesday Night: Mostly Clear, 23\u00b0F; Thursday: Sunny, 42\u00b0F; Thursday Night: Partly Cloudy, 29\u00b0F",
+   "forecast": "Today: Mostly Sunny, 41\u00b0F; Tonight: Mostly Clear, 23\u00b0F; Thursday: Mostly Sunny, 43\u00b0F; Thursday Night: Partly Cloudy, 29\u00b0F; New Year's Day: Mostly Cloudy, 44\u00b0F; Friday Night: Slight Chance Light Rain, 36\u00b0F",
    "push": [
     {
      "job": "Snow removal",
@@ -747,6 +762,41 @@
     "date": "2026-12-28",
     "task": "Post a text poll on YouTube and TikTok regarding the Cavs at Celtics matchup to drive organic engagement.",
     "done": false
+   },
+   {
+    "date": "2026-12-29",
+    "task": "Send custom DM pitch to 614Burgers offering the $300 mobile-friendly website using the demo link.",
+    "done": false
+   },
+   {
+    "date": "2026-12-29",
+    "task": "Send custom DM pitch to Perk Up Kitchen offering the $300 mobile-friendly website using the demo link.",
+    "done": false
+   },
+   {
+    "date": "2026-12-29",
+    "task": "Push Snow removal local offers for immediate seasonal cash.",
+    "done": false
+   },
+   {
+    "date": "2026-12-29",
+    "task": "Record and publish a 60-second TikTok/Short reviewing the Soundcore Sleep Earbuds with affiliate link in bio.",
+    "done": false
+   },
+   {
+    "date": "2026-12-29",
+    "task": "Zip the Pocket Passer web build and submit it to CrazyGames developer portal for distribution review.",
+    "done": false
+   },
+   {
+    "date": "2026-12-29",
+    "task": "Create and schedule the 'TOO MUCH SAUCE' t-shirt graphic post for organic social media conversion.",
+    "done": false
+   },
+   {
+    "date": "2026-12-29",
+    "task": "Record and publish a short video covering the Columbus Blue Jackets at Montreal Canadiens trend.",
+    "done": false
    }
   ],
   "film_log": [
@@ -905,6 +955,18 @@
    {
     "date": "2026-12-29",
     "title": "Did Warriors Ruin Everything Trading Draymond for AD?"
+   },
+   {
+    "date": "2026-12-30",
+    "title": "Blue Jackets take down Canadiens!"
+   },
+   {
+    "date": "2026-12-30",
+    "title": "Oklahoma State just destroyed Clemson"
+   },
+   {
+    "date": "2026-12-30",
+    "title": "New Columbus Latin American sports bar"
    }
   ],
   "portal_lists": {
@@ -2390,141 +2452,66 @@
    "Long-Form Article Layout and Drafting Templates",
    "AI Short Drama Channel",
    "AI YouTube Channel Strategy",
-   "Home Energy Cost-Saving Guides"
+   "Home Energy Cost-Saving Guides",
+   "Part-Time Entrepreneurship AI Guide Consulting",
+   "Financial Resolutions Planning Templates",
+   "Cost-Saving Health and Fitness Planners"
   ],
   "checkin_posted": "2026-12-27",
   "checkin_read": []
  },
  "totals": {
-  "videos": 84,
-  "ideas": 17,
-  "trends": 51,
-  "runs": 21,
-  "ai_calls": 170,
-  "tokens": 506700
+  "videos": 89,
+  "ideas": 20,
+  "trends": 54,
+  "runs": 22,
+  "ai_calls": 180,
+  "tokens": 525885
  },
  "last_run": {
-  "at": "2026-12-29T21:45:21+00:00",
-  "run": "afternoon",
-  "requests": 5,
+  "at": "2026-12-30T12:56:25+00:00",
+  "run": "morning",
+  "requests": 10,
   "allowance": 10,
-  "used_today": 15,
-  "tokens": 38485,
+  "used_today": 10,
+  "tokens": 19185,
   "practice": false,
   "status": {
-   "trend_scout": "worked",
    "ohio_sports": "worked",
+   "game_day": "worked",
+   "kids_studio": "worked",
+   "family_channel": "worked",
    "national_sports": "worked",
-   "game_studio": "worked",
-   "problem_hunter": "worked",
-   "shirt_studio": "worked",
-   "dropship_lab": "worked"
+   "manager": "worked",
+   "ad_studio": "worked",
+   "trend_scout": "worked",
+   "idea_lab": "worked",
+   "doitall": "worked",
+   "bank": "worked"
   }
  },
  "briefing": {
-  "headline": "Zero revenue logged so far, so we execute immediate free affiliate and merch wins today.",
+  "headline": "5 new videos this morning.",
+  "do_today": [],
   "picks": [
    {
-    "district": "Problem Hunter",
-    "pitch": "Sell Soundcore Sleep Earbuds 4 (ASIN: B0DCW95Z3L) with targeted commuter and sleeper hook.",
-    "why": "Zero budget affiliate link drop via short-form video requires minimal time and converts quickly.",
-    "money": "$50",
-    "minutes": 15,
-    "days_to_cash": 3,
-    "confidence": 8
-   },
-   {
-    "district": "Dropship Lab",
-    "pitch": "Sell Portable Cordless Air Duster at $34.99 targeted to gamers and dads.",
-    "why": "High margin physical product with clear target demographic and ready profit.",
-    "money": "$100",
-    "minutes": 20,
-    "days_to_cash": 5,
-    "confidence": 7
-   },
-   {
-    "district": "Merch Studio",
-    "pitch": "Launch 'TOO MUCH SAUCE' heavyweight tee mockup and post link.",
-    "why": "Low-cost print-on-demand item capitalizing on viral phrasing without using any restricted sports logos.",
-    "money": "$40",
-    "minutes": 25,
-    "days_to_cash": 7,
-    "confidence": 6
-   }
-  ],
-  "grades": [
-   {
     "district": "Ohio Sports Arena",
-    "grade": "C",
-    "fix": "Finish the incomplete script on the Cavaliers loss before submission."
+    "pitch": "Blue Jackets take down Canadiens!",
+    "why": "Top find from this district (picked without AI to save budget)."
    },
    {
     "district": "National Sports Desk",
-    "grade": "A",
-    "fix": ""
+    "pitch": "Oklahoma State just destroyed Clemson",
+    "why": "Top find from this district (picked without AI to save budget)."
    },
    {
-    "district": "Problem Hunter",
-    "grade": "A",
-    "fix": ""
-   },
-   {
-    "district": "Merch Studio",
-    "grade": "C",
-    "fix": "Generate mockup designs for the 'TOO MUCH SAUCE' tee to prep for posting."
-   },
-   {
-    "district": "Trend Scout",
-    "grade": "A",
-    "fix": ""
-   },
-   {
-    "district": "Dropship Lab",
-    "grade": "A",
-    "fix": ""
-   },
-   {
-    "district": "Game Studio",
-    "grade": "A",
-    "fix": ""
+    "district": "Ad Studio",
+    "pitch": "Latin American sports bar serving viral Birria Ramen: Game-night LIVE sponsor: 'tonight's LIVE is brought to you by...' with 3 mentions during an Ohio game-night LIVE. $100 a game.",
+    "why": "Top find from this district (picked without AI to save budget)."
    }
   ],
-  "orders": [
-   {
-    "task": "Record and publish a 60-second TikTok/Short reviewing the Soundcore Sleep Earbuds with affiliate link in bio.",
-    "minutes": 30,
-    "why": "Drives immediate free traffic to high-commission affiliate links."
-   },
-   {
-    "task": "Zip the Pocket Passer web build and submit it to CrazyGames developer portal for distribution review.",
-    "minutes": 30,
-    "why": "Unlocks passive ad revenue potential through web gaming SDK distribution."
-   },
-   {
-    "task": "Create and schedule the 'TOO MUCH SAUCE' t-shirt graphic post for organic social media conversion.",
-    "minutes": 30,
-    "why": "Sets up print-on-demand sales without spending any upfront ad budget."
-   },
-   {
-    "task": "Record and publish a short video covering the Columbus Blue Jackets at Montreal Canadiens trend.",
-    "minutes": 30,
-    "why": "Leverages active sports search volume for organic views and channel growth."
-   }
-  ],
-  "do_today": [
-   "Record and publish a 60-second TikTok/Short reviewing the Soundcore Sleep Earbuds with affiliate link in bio.",
-   "Zip the Pocket Passer web build and submit it to CrazyGames developer portal for distribution review.",
-   "Create and schedule the 'TOO MUCH SAUCE' t-shirt graphic post for organic social media conversion.",
-   "Record and publish a short video covering the Columbus Blue Jackets at Montreal Canadiens trend."
-  ],
-  "minutes": 120,
-  "next_level": "Bundle the top-performing problem-hunter affiliate links directly into all localized sports video descriptions to compound traffic.",
-  "note": "The town focuses entirely on zero-cost affiliate content and web game distribution until cash hits the bank.",
-  "week_review": {
-   "worked": "Trend scout and problem hunter generated clean hooks and product targets.",
-   "cut": "Pitches with zero posts or incomplete script drafts.",
-   "double_down": "High-margin affiliate product recommendations paired with short-form video hooks."
-  }
+  "next_level": "",
+  "note": "The Mayor rested to save AI budget; this briefing was written without AI."
  },
  "ideas": [
   {
@@ -2660,6 +2647,36 @@
  ],
  "trends": [
   {
+   "name": "Columbus Blue Jackets",
+   "kind": "ohio_fans",
+   "why_hot": "The Blue Jackets beat the Montreal Canadiens 4 to 3 on Tuesday, December 29, bringing their record to 19-18-2.",
+   "angle": "A 4-3 win to get us over the 500 mark at 19-18-2 against Montreal? I will take that grit all day long.",
+   "format": "hot take",
+   "post_by": "tonight",
+   "source": "",
+   "date": "2026-12-30"
+  },
+  {
+   "name": "Ohio State Buckeyes vs Oregon Ducks",
+   "kind": "ohio_fans",
+   "why_hot": "The Ohio State Buckeyes with an 8-6 record play the Oregon Ducks with an 8-5 record today at 4:00 PM ET.",
+   "angle": "Buckeyes and Ducks at 4 PM today, both sitting right around eight wins. Time to show what this squad is made of.",
+   "format": "overreaction or not",
+   "post_by": "today before the 4:00 PM ET game",
+   "source": "",
+   "date": "2026-12-30"
+  },
+  {
+   "name": "final fantasy tactics ivalice chronicles",
+   "kind": "search",
+   "why_hot": "Square Enix is not yet done with Final Fantasy Tactics: The Ivalice Chronicles, as the game director confirms new content for 2027.",
+   "angle": "Getting new content for Ivalice Chronicles in 2027 means I have plenty of time to explain why this remains an absolute classic.",
+   "format": "reaction",
+   "post_by": "tomorrow",
+   "source": "https://wccftech.com/square-enix-final-fantasy-tactics-the-ivalice-chronicles-new-content-2027/",
+   "date": "2026-12-30"
+  },
+  {
    "name": "Columbus Blue Jackets at Montreal Canadiens",
    "kind": "search",
    "why_hot": "The Columbus Blue Jackets play the Montreal Canadiens tonight at 07:00 PM ET.",
@@ -2708,39 +2725,144 @@
    "post_by": "tonight",
    "source": "https://nfltraderumors.co/chiefs-signing-s-justin-reid-to-practice-squad/",
    "date": "2026-12-28"
-  },
-  {
-   "name": "Blue Jackets Loss to Oilers",
-   "kind": "search",
-   "why_hot": "The Columbus Blue Jackets lost 4-3 to the Edmonton Oilers, making their record 18-18-2.",
-   "angle": "Tough 4-3 final against Edmonton putting us right back to an even 18-18-2. We just couldn't quite close it out.",
-   "format": "reaction",
-   "post_by": "tonight",
-   "source": "https://sneakerbardetroit.com/air-jordan-72-release-date/",
-   "date": "2026-12-28"
-  },
-  {
-   "name": "Cavs at Celtics",
-   "kind": "search",
-   "why_hot": "The Cleveland Cavaliers play the Boston Celtics today at 08:00 PM ET.",
-   "angle": "Coming off that 123-104 win over the Wizards, hitting 15-17, we have to walk right into Boston against a 23-8 squad tonight.",
-   "format": "hot take",
-   "post_by": "tonight before 8 PM ET",
-   "source": "https://www.ninersnation.com/san-francisco-49ers-nfl-playoffs/167835/nfc-playoff-picture-49ers-1-seed-week-16-standings",
-   "date": "2026-12-28"
-  },
-  {
-   "name": "Browns Loss to Ravens",
-   "kind": "ohio_fans",
-   "why_hot": "The Cleveland Browns lost to the Baltimore Ravens 23-20 on Sunday, dropping to 8-7.",
-   "angle": "That 23-20 loss to Baltimore hurts, dropping us to 8-7 when we needed every inch. Tough pill to swallow for the Dawg Pound.",
-   "format": "overreaction or not",
-   "post_by": "tonight",
-   "source": "",
-   "date": "2026-12-28"
   }
  ],
  "videos": [
+  {
+   "title": "Blue Jackets take down Canadiens!",
+   "district": "ohio_sports",
+   "format": "report_card",
+   "team": "blue_jackets",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-24/2026-12-30-morning-blue-jackets-take-down-canadiens.mp4",
+   "seconds": 19.9,
+   "caption": "Jackets grab a big win over Montreal to hit nineteen wins. Can they beat the Capitals next?",
+   "hashtags": [
+    "BlueJackets",
+    "NHL",
+    "Columbus",
+    "HockeyLife",
+    "CBJ"
+   ],
+   "sources": [
+    "https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeHpTOU9iYVpKYnRDZ21GLUpJbW9ldG9QY3ZZV3l5ZjVJdTZMb0pHa3VTc1IyWFl2MEFGUGlBM3BCSlJFRnlsa3BXUHQ4bU1yZ0dqamR2VFFfLWM?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9nMlZ2NTBSZzEzYVJCdWNaVXR6a3R2X2ZhSkdMU1ZUVG1lNWh6TUUxUnlkY3QwanBYNVpnNm9pZGNQMVVXR3paRjBqQ1RNTVRMZzVLQjFaM1BWRG5LS0JzWTJpQmRCS3FuU0UxbTRUM0hsQQ?oc=5"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-30",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Buckeyes crush Oregon!",
+   "district": "ohio_sports",
+   "format": "by_the_numbers",
+   "team": "buckeyes",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-24/2026-12-30-morning-buckeyes-crush-oregon.mp4",
+   "seconds": 17.3,
+   "caption": "Buckeyes put up eighty-one points in a massive blowout win over Oregon. How far can they go?",
+   "hashtags": [
+    "Buckeyes",
+    "OhioState",
+    "CollegeBasketball",
+    "OSU",
+    "Hoops"
+   ],
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/game/_/gameId/401921891/oregon-ohio-state",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCRHpWeTZhOERRaTEzWUZ5b1dmMUplajhEaGlLd3M1ZmlWcmc0Vk1nYXg4X3h1SUl5am8tc2JaMk1NdHhjdUVpUEx3TVVHRHMtU3JuQ29pXzQ1dzFtY3RxTjZBdmI5Uk1CWnVFLU5WaHRFYVB2WFhIaw?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PUnJ1ZFByQ3duMWkyT29IN0VMenV2clJaX296MkIyZ0dOTkg1bzJxZzJZaWM5VG56RWJuMW0tZm9Vbm9uc0xiYVNmZGc1bDcwcncxeXhKQVNYQQ?oc=5"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-30",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Oklahoma State just destroyed Clemson",
+   "district": "national_sports",
+   "format": "hot_take",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-24/2026-12-30-morning-oklahoma-state-just-destroyed-clemson.mp4",
+   "seconds": 28.2,
+   "caption": "Clemson got completely dismantled by Oklahoma State. Is the dynasty officially dead?",
+   "hashtags": [
+    "collegefootball",
+    "clemson",
+    "oklahomastate",
+    "sports",
+    "football"
+   ],
+   "sources": [
+    "https://www.espn.com/college-football/game/_/gameId/401874425/oklahoma-st-clemson"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-30",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "New Columbus Latin American sports bar",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-24/2026-12-30-morning-sample-ad-new-columbus-latin-american-sports-bar.mp4",
+   "seconds": 20.8,
+   "caption": "New spot alert in Columbus for game day. Have you checked out this new bar yet?",
+   "hashtags": [
+    "columbusohio",
+    "columbuseats",
+    "columbusbar",
+    "birriaramen",
+    "ohiodev",
+    "gameday"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVFhvaW5IRFBvRFcxOVFWT0MtMEVPN0NhdVZKbGMzNVdKZ19TRmhhUjNMSFJialZfQnlGdzRMVk9zNUJRZTZZYXg4TU9HbTM2ODNkeHBxVEpvYWRDdzZSaTUzOVE5b3dWelhhN1NKYTN3NmJmNHcyRWpGRFotSmxkSHV6dUhsY2VNaWJBZ0ZiTDJhX2Y5TUJSTTBWbW4?oc=5"
+   ],
+   "source_names": [
+    "614NOW"
+   ],
+   "date": "2026-12-30",
+   "run": "morning",
+   "business": "Latin American sports bar serving viral Birria Ramen",
+   "pitch": "Hey! Saw your new Latin American sports bar and the viral birria ramen sounds awesome. With the Bengals and Cavs playing this week, let's get you packed. Check out my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ Let me know if you want to team up."
+  },
+  {
+   "title": "New piano bar in historic Columbus storefront",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-24/2026-12-30-morning-sample-ad-new-piano-bar-in-historic-columbus-storefront.mp4",
+   "seconds": 18.5,
+   "caption": "A historic storefront in Columbus just got a brand new piano bar. Are you checking it out?",
+   "hashtags": [
+    "columbusohio",
+    "columbusbar",
+    "pianobar",
+    "historiccolumbus",
+    "ohiodev"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmNuSFE3NDdWb3dtdC1wdUY1RkMzYWVETzhXRjNTZnVFRzUtNVVpeFR5bFY1Y2tNUmdaM2otczVISEJPNFc2U2ZJQmxXVm9FMzdUY3NKc2Y1LTFyN0tXZ3d4Wm1JQUI3dXBoWHRfbk5yN0k3Q2RjRk1jQWEzcEljcjRMSWhPZmx6QmlYYzBtb2hZcFl2ckVEZVF0UTFvQkNMR3c?oc=5"
+   ],
+   "source_names": [
+    "614NOW"
+   ],
+   "date": "2026-12-30",
+   "run": "morning",
+   "business": "New piano bar opening inside of historic Columbus-area storefront",
+   "pitch": "Hey! Saw the news about the new piano bar opening inside that historic Columbus storefront. Looks like an awesome addition to the area. Take a look at my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ Let me know if you want a shoutout."
+  },
   {
    "title": "The Third Quarter Run That Broke the Cavaliers",
    "district": "ohio_sports",
@@ -3711,154 +3833,93 @@
    "run": "afternoon",
    "business": "",
    "pitch": ""
-  },
-  {
-   "title": "Wemby Just Did Something Nobody Else Did on Christmas",
-   "district": "national_sports",
-   "format": "hot_take",
-   "team": "national",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-15/2026-12-25-afternoon-wemby-just-did-something-nobody-else-did-on-christ.mp4",
-   "seconds": 21.7,
-   "caption": "Wemby put on a show in New York on Christmas Day. Is he already top-five in the NBA?",
-   "hashtags": [
-    "wemby",
-    "spurs",
-    "nba",
-    "knicks",
-    "basketball",
-    "christmas"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQXdHNHExLWJLTkIyYlNvN0x3eXdlY2NGeHpJdXZoa3pOLU1TZ1MzMm1JZndUVVJWVWVma0hQZExIMlB6c3lVeGhJeWRxcGNya0hHR1RybGw2UFlMbjJHdWQ0Y1FXYndfS0I3c0FMcFFoY0lTcjJ6SFNZNC0wQTJuWDV1TEdTblZBS0RfaEg0QXdKQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWHRvd1JzSnlja19LR1NwVWM0aVRTdjUwMTN2TU9PN1hJTjRSZTlnejRlNC1UWVphQUlkUzFqSXoyc2dTYzl3am1wWkxZSXpVN3JULUtncXpveDN5NUNLMnNOM2VteGFiaWtBemJDMGdlaGdEajR2RUl3SmhpWFluNVU0eXJJMmMybm5KTXg5SS10OUVRbXVLUzZ0a01nU0JxV2huRHFHM016dU9NWjlYbVZoOER4cTB1U19V?oc=5",
-    "https://www.espn.com/nba/game/_/gameId/401909097/spurs-knicks"
-   ],
-   "source_names": [
-    "Bleacher Report",
-    "ESPN",
-    "NBA.com"
-   ],
-   "date": "2026-12-25",
-   "run": "afternoon",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "FRIDAY OVERREACTION: Harden 26 Pts For Cavs",
-   "district": "ohio_sports",
-   "format": "report_card",
-   "team": "cavaliers",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-14/2026-12-25-morning-friday-overreaction-harden-26-pts-for-cavs.mp4",
-   "seconds": 24.0,
-   "caption": "James Harden carried the Cavs past the Wizards with 26 and 11. Is this squad finally turning the corner?",
-   "hashtags": [
-    "cavaliers",
-    "clevelandcavaliers",
-    "jamesharden",
-    "nbabasketball",
-    "ohiosports",
-    "cleveland"
-   ],
-   "sources": [
-    "https://www.espn.com/nba/game/_/gameId/401910196/wizards-cavaliers",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbUdCU1M2SXhWUnNPQXhYSEllMnhrbnFUYTVCZm9rbTUtN19SNGRpQUFKYkxIclFnLU54Ym5WQmpsRTBEcllrTkxOd3pRM2FvcUJ5N0p5elZyY09ObmNXSjNweWZiNWpNX2djeFdpYVFVWW5YN2lwa2hCV09UZXhrakUzZVpCalhFY1l1c3dEdHktcmQ2RlVvbEdZeE9hVVEzLWdJYnVUd0dFMURiNXc?oc=5"
-   ],
-   "source_names": [
-    "ESPN",
-    "theScore"
-   ],
-   "date": "2026-12-25",
-   "run": "morning",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "Browns And Ravens Roles Reversed",
-   "district": "ohio_sports",
-   "format": "nobody_talking",
-   "team": "browns",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-14/2026-12-25-morning-browns-and-ravens-roles-reversed.mp4",
-   "seconds": 21.1,
-   "caption": "The playoff-chasing Browns are trying to sweep the eliminated Ravens. How are the roles completely reversed?",
-   "hashtags": [
-    "clevelandbrowns",
-    "browns",
-    "ravens",
-    "nflweek16",
-    "ohiosports",
-    "football"
-   ],
-   "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc3poLTBQdG9oQl9XR1pyN3hzUkI1UzFPYnc1STVIelNQM2NZcXJaZW1yTjhjTUZwOEtYeVZhZWFPVTBJemt1OGVjbkl3dl9RTk96ckxYcWhnQWQyeHdYME40TnducHlwSl94a3VrMGZIVlB0QkZ3Z3Zha3AtVk5GRVkwSFgzQmhhNWprRlJuVVlRS2NCNG8xZ3FtYzluWjlOaXJzZmRqcWJ5ZWZRTWZXZW81ZHNsc2RHdDd1N2JqSTU0RWVtOXFIeGFUVmpVLU1H?oc=5",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVBEVWJ5Z0UwYktJQk85ZnNNR0lKakpKYWhPSFo1XzRISGRfSTVJaGJsemluWUk0WTU2WndpS0x6ZFZCRHpSUUt5LW9PVHR2RFpHOVlhV3JSLUhrSmdVWFNublRSeE1KNjkwRXBlcTZ6ZlVnYV80XzNjZ1dqUTU5YzBTZ1F5YnJzSnlIc0M4THY1ZG5vX0QtOFRVY2RudGhZR3FDWmdBaXFHbTJ6aFM4cFF1TWRNaHhMSmhQUkdwelpaZw?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbnpKYW1OaEQzYXE5eDJUeDIxTVhHaHRVSGdZbUdTSXNVclZfbWptZ0Zwa2x6TDdXcnZfbmdWTkQ3ckNycWc3Z2YwMHdtTU9Yb19LaDEzNC1RNlVmbDgtOWpvWlBtZzVidlZHXzVPNDJna3BHanltdjJpWWphaFJEQThTbw?oc=5"
-   ],
-   "source_names": [
-    "ESPN",
-    "NFL.com",
-    "theScore"
-   ],
-   "date": "2026-12-25",
-   "run": "morning",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "Are The Eagles Done After Scoring 13 Against Houston?",
-   "district": "national_sports",
-   "format": "overreaction",
-   "team": "national",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-14/2026-12-25-morning-are-the-eagles-done-after-scoring-13-against-houst.mp4",
-   "seconds": 33.5,
-   "caption": "Houston beats Philadelphia 17-13 on Christmas Eve. Are the Eagles in real trouble or is Houston just that legit?",
-   "hashtags": [
-    "NFL",
-    "Eagles",
-    "Texans",
-    "NFLPlayoffs",
-    "Football",
-    "NFLNews"
-   ],
-   "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles"
-   ],
-   "source_names": [
-    "ESPN"
-   ],
-   "date": "2026-12-25",
-   "run": "morning",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "HangOverEasy Downtown Columbus",
-   "district": "ad_studio",
-   "format": "sample_ad",
-   "team": "ad",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-14/2026-12-25-morning-sample-ad-hangovereasy-downtown-columbus.mp4",
-   "seconds": 16.1,
-   "caption": "HangOverEasy is bringing a brand new restaurant to downtown Columbus. What is your go-to breakfast order?",
-   "hashtags": [
-    "Columbus",
-    "ColumbusOhio",
-    "HangOverEasy",
-    "DowntownColumbus",
-    "ColumbusFood"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV1JuWF9ITEZRSTI2Y2ZUUXpnc0JqLXVSQXFvZUVzX2hJbmlJbFRhcHlmbUFKSm1OQVRfeWNoVktKaVBWU0FlYURKcGV4TlpqYl93NkpUaGU0ZDJwcG5tQXVfWUZCRXVuMlVCMktHRkdNVE03NVh1UzN2M3VBLWhfelc5a2NjejAzcWx5eUN4NUk3Q0dRb3Jndkp0VjQ4OW5RdXYtZnprWVdacG8?oc=5"
-   ],
-   "source_names": [
-    "The Business Journals"
-   ],
-   "date": "2026-12-25",
-   "run": "morning",
-   "business": "HangOverEasy",
-   "pitch": "Hey! Saw HangOverEasy is opening downtown. Huge for the area. I run DevGot2MuchSauce, a local Columbus sports page with 24K followers. If you need a clean, mobile-friendly website to show off your menu and hours, check out my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ Let me know if you want to chat!"
   }
  ],
  "log": [
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Scarlet wrote (report card): Blue Jackets take down Canadiens!"
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Scarlet wrote (by the numbers): Buckeyes crush Oregon!"
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Game Day: LIVE kit ready for OSU vs Oregon Live Room! Buckeyes Game Day"
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Dev's Pick: Ohio State Buckeyes (78-75)"
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Kids Studio: no new short today. Episodes come out on Tuesday, Thursday, Saturday so each one gets real time."
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Family Channel: this week's plan is already made."
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Dash wrote (hot take): Oklahoma State just destroyed Clemson"
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Coach Sauce: Stop staring at that warning like it's a penalty flag, Dev. You've got 24K followers and a red-hot 2K video sitting on your page, so drop the game feeds, turn the camera on your own face, and let's cash in."
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Maddie found Latin American sports bar serving viral Birria Ramen (sports bar) for a live sponsor"
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Maddie found New piano bar opening inside of historic Columbus-area storefront (piano bar) for a shoutout"
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Scout: post on \"Columbus Blue Jackets\" tonight: A 4-3 win to get us over the 500 mark at 19-18-2 against Montreal? I will take that grit all day long."
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Scout: post on \"Ohio State Buckeyes vs Oregon Ducks\" today before the 4:00 PM ET game: Buckeyes and Ducks at 4 PM today, both sitting right around eight wins. Time to show what this squad is made of."
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Scout: post on \"final fantasy tactics ivalice chronicles\" tomorrow: Getting new content for Ivalice Chronicles in 2027 means I have plenty of time to explain why this remains an absolute classic."
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Idea Lab found: Part-Time Entrepreneurship AI Guide Consulting (18/25)"
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Idea Lab found: Financial Resolutions Planning Templates (18/25)"
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Idea Lab found: Cost-Saving Health and Fitness Planners (17/25)"
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Mr. Do-It-All: no storms coming; pushing in-season jobs."
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Goldie at the Bank: no new price check today (weekly on Sundays)."
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Mayor's inspector pulled 1 item(s) that broke your rules: Game Day: LIVE plan mentions showing the game broadcast"
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Mayor: 5 new videos this morning. (written without AI: OutOfRequests this run's share of today's AI budget is used up)"
+  },
+  {
+   "at": "2026-12-30T12:56:25+00:00",
+   "text": "Mayor's orders: nothing new to post."
+  },
   {
    "at": "2026-12-29T21:45:21+00:00",
    "text": "Scout: post on \"Columbus Blue Jackets at Montreal Canadiens\" tonight before puck drop at 7 PM: Time to see if the Blue Jackets can grab a win up in Montreal tonight. Let's get this road win."
@@ -4574,130 +4635,49 @@
   {
    "at": "2026-12-26T21:38:00+00:00",
    "text": "Mayor: 3 new videos this afternoon. (written without AI: RuntimeError gemini-flash-lite-latest: Google server error 503)"
-  },
-  {
-   "at": "2026-12-26T21:38:00+00:00",
-   "text": "Mayor's orders: nothing new to post."
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Scarlet wrote (report card): Bengals Trap Game Warning"
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Scarlet wrote (nobody talking): Cavaliers Trade Reality Check"
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Game Day: LIVE kit ready for BENGALS V COLTS LIVE: PLAYOFF DRIVE STARTS NOW"
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Game Day: LIVE kit ready for CBJ V CAPITALS LIVE: BLUE JACKETS ON THE HUNT"
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Dev's Pick: Cincinnati Bengals (27-20)"
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Dev's Pick: Columbus Blue Jackets (4-2)"
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Kids Studio is resting: this run's share of today's AI budget is used up. Back next run."
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Family Channel: this week's plan is already made."
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "National Sports Desk is resting: this run's share of today's AI budget is used up. Back next run."
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Manager is resting: this run's share of today's AI budget is used up. Back next run."
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Maddie found Alokate Sports Bar (Sports Bar) for a live sponsor"
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Maddie found Espresso Air (Cafe) for a shoutout"
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Scout: post on \"Bengals at Colts\" today before 4:30 PM ET: Time to see if the Bengals can take care of business against a 4-10 Colts team this afternoon."
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Scout: post on \"Blue Jackets at Capitals\" today before 8:00 PM ET: Blue Jackets hit the road to take on Washington tonight, let's grab two points in the capital."
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Scout: post on \"Ford SUV Gas Leak\" tonight: Crazy news for anyone driving a Bronco or Escape, definitely worth checking if you've got one in the driveway."
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Idea Lab is resting: this run's share of today's AI budget is used up. Back next run."
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Mr. Do-It-All: no storms coming; pushing in-season jobs."
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Goldie at the Bank: no new price check today (weekly on Sundays)."
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Mayor's inspector pulled 2 item(s) that broke your rules: Game Day: LIVE plan mentions showing the game broadcast; Game Day: LIVE plan mentions showing the game broadcast"
-  },
-  {
-   "at": "2026-12-26T12:49:28+00:00",
-   "text": "Mayor: 4 new videos this morning. (written without AI: OutOfRequests this run's share of today's AI budget is used up)"
   }
  ],
  "spent_dollars": 0,
  "pitches_to_mayor": {
   "Ohio Sports Arena": [
-   "The Third Quarter Run That Broke the Cavaliers",
-   "Three Big Ohio Sports Matchups You Need on Your Radar"
+   "Blue Jackets take down Canadiens!",
+   "Buckeyes crush Oregon!"
   ],
   "National Sports Desk": [
-   "Did Warriors Ruin Everything Trading Draymond for AD?"
+   "Oklahoma State just destroyed Clemson"
+  ],
+  "Ad Studio": [
+   "Latin American sports bar serving viral Birria Ramen: Game-night LIVE sponsor: 'tonight's LIVE is brought to you by...' with 3 mentions during an Ohio game-night LIVE. $100 a game.",
+   "New piano bar opening inside of historic Columbus-area storefront: Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial."
   ],
   "Trend Scout": [
-   "Columbus Blue Jackets at Montreal Canadiens",
-   "Matt Milano",
-   "Cleveland Cavaliers"
+   "Columbus Blue Jackets",
+   "Ohio State Buckeyes vs Oregon Ducks",
+   "final fantasy tactics ivalice chronicles"
   ],
-  "Problem Hunter": [
-   "Commuters and travelers struggle to block loud transit noise with mid-tier wireless headphones that face stiff competition and fail to deliver top-tier silence.",
-   "Light sleepers and side-sleepers suffer from ear pain and poor fit caused by conventional sleep earbuds."
+  "Idea Lab": [
+   "Part-Time Entrepreneurship AI Guide Consulting",
+   "Financial Resolutions Planning Templates",
+   "Cost-Saving Health and Fitness Planners"
   ],
-  "Dropship Lab": [
-   "Sell Portable Cordless Air Duster at $34.99: about $17 profit each, gamers and dads",
-   "Sell Rechargeable Neck Reading Light at $21.99: about $12 profit each, dads and parents",
-   "Sell Magnetic Cable Management Clips at $24.99: about $17 profit each, gamers and Columbus locals"
+  "Manager": [
+   "Stop staring at that warning like it's a penalty flag, Dev. You've got 24K followers and a red-hot 2K video sitting on your page, so drop the game feeds, turn the camera on your own face, and let's cash in.",
+   "Post: Buckeyes crush Oregon! (03:15 PM)",
+   "LIVE: Start your LIVE at 3:30 PM. Use your face, a whiteboard with the live score, and your mic to react to the Ohio State vs Oregon game without showing a single frame of the broadcast. Call out every gifter by name to stack coins while we talk hoops."
   ],
-  "Game Studio": [
-   "Upgrade Pocket Passer: Finalize and package the HTML5 build zip file (index.html, assets, manifest) specifically structured for CrazyGames and Poki SDK submission, ensuring all ad break hooks and share links are fully bundled.",
-   "Upgrade Pocket Passer: Add a Daily Challenge mode with a fixed daily seed, giving players a unique preset set of downs and throws to beat every 24 hours.",
-   "Upgrade Pocket Passer: Implement basic unlockables: earn coin currency per completed pass and touchdown to unlock new ball trails and jersey color skins in the main menu."
+  "Mr. Do-It-All": [
+   "Push Snow removal this week (in season right now)",
+   "Push Christmas lights this week (in season right now)"
   ],
-  "Merch Studio": [
-   "Merch idea: \"TOO MUCH SAUCE\" heavyweight tee (sauce)",
-   "Merch idea: \"THE THIRD QUARTER RUN\" hoodie (slogan)"
+  "Bank": [
+   "Best next buy: One Printify sample order (Merch Studio), worth it the exact moment Dev has a live TikTok Shop video ready to feature the physical shirt"
   ]
  },
  "budget": {
-  "date": "2026-12-29",
-  "used": 16,
+  "date": "2026-12-30",
+  "used": 10,
   "daily": 20,
-  "used_lite": 8,
+  "used_lite": 4,
   "daily_lite": 20
  },
  "coach": {
@@ -4708,25 +4688,25 @@
   "format_avg": {}
  },
  "game_plan": {
-  "tough_love": "Twenty-four thousand followers is sitting right there waiting to talk to you, Dev, so go reply to that Sunday check-in comment right now before you do anything else.",
+  "tough_love": "Stop staring at that warning like it's a penalty flag, Dev. You've got 24K followers and a red-hot 2K video sitting on your page, so drop the game feeds, turn the camera on your own face, and let's cash in.",
   "post_today": [
    {
-    "what": "Jarrett Allen Shoes Are Wild",
-    "when": "5:30 PM",
-    "hook": "Jarrett Allen rolled up in these and I need answers.",
-    "why": "It is fun, easy to talk about, and safe from copyright while the Cavs get ready for Boston tonight."
+    "what": "Buckeyes crush Oregon!",
+    "when": "03:15 PM",
+    "hook": "Everybody's sleeping on what the Buckeyes are about to do to Oregon today.",
+    "why": "Ohio State plays Oregon today at 4 PM, so this hits right before tip-off when people are searching for the matchup."
    }
   ],
-  "live": "Start at 7:30 PM for the Cavaliers at Celtics game. Face-only watch-along with a whiteboard for score updates and stats. Ask chat for their halftime score predictions to drive comments and gifts.",
-  "fix": "Put your face in the first frame of every video immediately so people stop scrolling past.",
-  "experiment": "Test posting at 5:30 PM instead of your usual time, and check if views double after 24 hours.",
-  "avoid": "Never put game footage or game audio on your screen or LIVE stream again.",
-  "days_quiet": 5,
+  "live": "Start your LIVE at 3:30 PM. Use your face, a whiteboard with the live score, and your mic to react to the Ohio State vs Oregon game without showing a single frame of the broadcast. Call out every gifter by name to stack coins while we talk hoops.",
+  "fix": "Put your face in the first frame of every video instead of starting with a static graphic.",
+  "experiment": "Post one NBA 2K clip using the 'was this on me' format this week, and check if it hits over 10K views by Sunday.",
+  "avoid": "Showing game footage or playing TV audio on your LIVE.",
+  "days_quiet": 6,
   "followers": 24400,
   "likes": 1100000,
   "growth": "",
   "must_do": [],
-  "date": "2026-12-28"
+  "date": "2026-12-30"
  },
  "doitall": {
   "name": "Mr. Do-It-All",
@@ -5362,6 +5342,151 @@
   ]
  },
  "archive": [
+  {
+   "title": "Wemby Just Did Something Nobody Else Did on Christmas",
+   "district": "national_sports",
+   "format": "hot_take",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-15/2026-12-25-afternoon-wemby-just-did-something-nobody-else-did-on-christ.mp4",
+   "seconds": 21.7,
+   "caption": "Wemby put on a show in New York on Christmas Day. Is he already top-five in the NBA?",
+   "hashtags": [
+    "wemby",
+    "spurs",
+    "nba",
+    "knicks",
+    "basketball",
+    "christmas"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQXdHNHExLWJLTkIyYlNvN0x3eXdlY2NGeHpJdXZoa3pOLU1TZ1MzMm1JZndUVVJWVWVma0hQZExIMlB6c3lVeGhJeWRxcGNya0hHR1RybGw2UFlMbjJHdWQ0Y1FXYndfS0I3c0FMcFFoY0lTcjJ6SFNZNC0wQTJuWDV1TEdTblZBS0RfaEg0QXdKQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWHRvd1JzSnlja19LR1NwVWM0aVRTdjUwMTN2TU9PN1hJTjRSZTlnejRlNC1UWVphQUlkUzFqSXoyc2dTYzl3am1wWkxZSXpVN3JULUtncXpveDN5NUNLMnNOM2VteGFiaWtBemJDMGdlaGdEajR2RUl3SmhpWFluNVU0eXJJMmMybm5KTXg5SS10OUVRbXVLUzZ0a01nU0JxV2huRHFHM016dU9NWjlYbVZoOER4cTB1U19V?oc=5",
+    "https://www.espn.com/nba/game/_/gameId/401909097/spurs-knicks"
+   ],
+   "source_names": [
+    "Bleacher Report",
+    "ESPN",
+    "NBA.com"
+   ],
+   "date": "2026-12-25",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "FRIDAY OVERREACTION: Harden 26 Pts For Cavs",
+   "district": "ohio_sports",
+   "format": "report_card",
+   "team": "cavaliers",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-14/2026-12-25-morning-friday-overreaction-harden-26-pts-for-cavs.mp4",
+   "seconds": 24.0,
+   "caption": "James Harden carried the Cavs past the Wizards with 26 and 11. Is this squad finally turning the corner?",
+   "hashtags": [
+    "cavaliers",
+    "clevelandcavaliers",
+    "jamesharden",
+    "nbabasketball",
+    "ohiosports",
+    "cleveland"
+   ],
+   "sources": [
+    "https://www.espn.com/nba/game/_/gameId/401910196/wizards-cavaliers",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbUdCU1M2SXhWUnNPQXhYSEllMnhrbnFUYTVCZm9rbTUtN19SNGRpQUFKYkxIclFnLU54Ym5WQmpsRTBEcllrTkxOd3pRM2FvcUJ5N0p5elZyY09ObmNXSjNweWZiNWpNX2djeFdpYVFVWW5YN2lwa2hCV09UZXhrakUzZVpCalhFY1l1c3dEdHktcmQ2RlVvbEdZeE9hVVEzLWdJYnVUd0dFMURiNXc?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "theScore"
+   ],
+   "date": "2026-12-25",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Browns And Ravens Roles Reversed",
+   "district": "ohio_sports",
+   "format": "nobody_talking",
+   "team": "browns",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-14/2026-12-25-morning-browns-and-ravens-roles-reversed.mp4",
+   "seconds": 21.1,
+   "caption": "The playoff-chasing Browns are trying to sweep the eliminated Ravens. How are the roles completely reversed?",
+   "hashtags": [
+    "clevelandbrowns",
+    "browns",
+    "ravens",
+    "nflweek16",
+    "ohiosports",
+    "football"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc3poLTBQdG9oQl9XR1pyN3hzUkI1UzFPYnc1STVIelNQM2NZcXJaZW1yTjhjTUZwOEtYeVZhZWFPVTBJemt1OGVjbkl3dl9RTk96ckxYcWhnQWQyeHdYME40TnducHlwSl94a3VrMGZIVlB0QkZ3Z3Zha3AtVk5GRVkwSFgzQmhhNWprRlJuVVlRS2NCNG8xZ3FtYzluWjlOaXJzZmRqcWJ5ZWZRTWZXZW81ZHNsc2RHdDd1N2JqSTU0RWVtOXFIeGFUVmpVLU1H?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVBEVWJ5Z0UwYktJQk85ZnNNR0lKakpKYWhPSFo1XzRISGRfSTVJaGJsemluWUk0WTU2WndpS0x6ZFZCRHpSUUt5LW9PVHR2RFpHOVlhV3JSLUhrSmdVWFNublRSeE1KNjkwRXBlcTZ6ZlVnYV80XzNjZ1dqUTU5YzBTZ1F5YnJzSnlIc0M4THY1ZG5vX0QtOFRVY2RudGhZR3FDWmdBaXFHbTJ6aFM4cFF1TWRNaHhMSmhQUkdwelpaZw?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbnpKYW1OaEQzYXE5eDJUeDIxTVhHaHRVSGdZbUdTSXNVclZfbWptZ0Zwa2x6TDdXcnZfbmdWTkQ3ckNycWc3Z2YwMHdtTU9Yb19LaDEzNC1RNlVmbDgtOWpvWlBtZzVidlZHXzVPNDJna3BHanltdjJpWWphaFJEQThTbw?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "NFL.com",
+    "theScore"
+   ],
+   "date": "2026-12-25",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Are The Eagles Done After Scoring 13 Against Houston?",
+   "district": "national_sports",
+   "format": "overreaction",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-14/2026-12-25-morning-are-the-eagles-done-after-scoring-13-against-houst.mp4",
+   "seconds": 33.5,
+   "caption": "Houston beats Philadelphia 17-13 on Christmas Eve. Are the Eagles in real trouble or is Houston just that legit?",
+   "hashtags": [
+    "NFL",
+    "Eagles",
+    "Texans",
+    "NFLPlayoffs",
+    "Football",
+    "NFLNews"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-25",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "HangOverEasy Downtown Columbus",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-14/2026-12-25-morning-sample-ad-hangovereasy-downtown-columbus.mp4",
+   "seconds": 16.1,
+   "caption": "HangOverEasy is bringing a brand new restaurant to downtown Columbus. What is your go-to breakfast order?",
+   "hashtags": [
+    "Columbus",
+    "ColumbusOhio",
+    "HangOverEasy",
+    "DowntownColumbus",
+    "ColumbusFood"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV1JuWF9ITEZRSTI2Y2ZUUXpnc0JqLXVSQXFvZUVzX2hJbmlJbFRhcHlmbUFKSm1OQVRfeWNoVktKaVBWU0FlYURKcGV4TlpqYl93NkpUaGU0ZDJwcG5tQXVfWUZCRXVuMlVCMktHRkdNVE03NVh1UzN2M3VBLWhfelc5a2NjejAzcWx5eUN4NUk3Q0dRb3Jndkp0VjQ4OW5RdXYtZnprWVdacG8?oc=5"
+   ],
+   "source_names": [
+    "The Business Journals"
+   ],
+   "date": "2026-12-25",
+   "run": "morning",
+   "business": "HangOverEasy",
+   "pitch": "Hey! Saw HangOverEasy is opening downtown. Huge for the area. I run DevGot2MuchSauce, a local Columbus sports page with 24K followers. If you need a clean, mobile-friendly website to show off your menu and hours, check out my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ Let me know if you want to chat!"
+  },
   {
    "title": "The State House Restaurant Columbus",
    "district": "ad_studio",
@@ -6651,6 +6776,14 @@
    "why": "Columbus is due to bounce back on the road and edge out Montreal in a close battle.",
    "result": "W",
    "final": "Columbus Blue Jackets 4, Montreal Canadiens 3"
+  },
+  {
+   "date": "2026-12-30",
+   "game_id": "401921891",
+   "game": "TODAY 04:00 PM ET: Ohio State Buckeyes (8-6) vs Oregon Ducks (8-5).",
+   "pick_team": "Ohio State Buckeyes",
+   "pick_score": "78-75",
+   "why": "Dev trusts the Buckeyes to pull out a close win at home."
   }
  ],
  "postgame_done": [
@@ -6670,339 +6803,234 @@
  ],
  "film_today": [
   {
-   "date": "2026-12-29",
-   "run": "postgame",
-   "title": "Dev Nails Exact Score as Blue Jackets Top Canadiens 4-3",
-   "script": "That is how you close out a hockey game! Check the receipts right now, because I called Columbus four to three on the dot, bumping my record to six and four on the season. The Blue Jackets grind out a massive four to three victory against Montreal, refusing to blink when it mattered most down the stretch. More importantly, look at the big picture: Columbus pushes their record to nineteen, eighteen, and two. Getting over that point-five-hundred mark is huge for this locker room's confidence heading deeper into winter. Gritty wins like this prove this team has the backbone to hold off pressure and protect a lead when everything is on the line. They did what they had to do to secure two points. Are the Blue Jackets legit playoff contenders now that they are sitting over five hundred, or is this just a lucky stretch? Drop your thoughts in the comments.",
+   "date": "2026-12-30",
+   "run": "morning",
+   "title": "Blue Jackets take down Canadiens!",
+   "script": "Would you trust this Blue Jackets team right now?\nI sure am.\nThey just beat the Montreal Canadiens four to three.\nThat puts them at nineteen-eighteen-two on the season.\nRemember my last miss against Edmonton?\nWell, I called this one right.\nCole Sillinger scored.\nLane Hutson got a power-play goal for them.\nJakub Dobes made some big-time saves.\nBut our guys got it done.\nNow they sit at nineteen wins.\nNext up is Washington on December thirty-first.\nCan Columbus string two together against the Capitals?\nDrop your score prediction in the comments.",
    "cards": [
     {
      "type": "card",
-     "when": "called Columbus four to three",
-     "text": "Nailed It: 4-3 CBJ",
-     "label": "Dev's Pick"
-    },
-    {
-     "type": "vs",
-     "when": "victory against Montreal",
-     "text": "4, BLUE JACKETS ; 3, CANADIENS",
-     "label": "Final Score"
+     "when": "four to three",
+     "text": "4-3",
+     "label": "FINAL SCORE"
     },
     {
      "type": "card",
-     "when": "record to nineteen, eighteen, and two",
+     "when": "nineteen-eighteen-two",
      "text": "19-18-2",
-     "label": "CBJ Record"
+     "label": "RECORD"
     }
    ],
    "desk": "ohio_sports",
    "sources": [
-    "https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens"
+    "https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeHpTOU9iYVpKYnRDZ21GLUpJbW9ldG9QY3ZZV3l5ZjVJdTZMb0pHa3VTc1IyWFl2MEFGUGlBM3BCSlJFRnlsa3BXUHQ4bU1yZ0dqamR2VFFfLWM?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9nMlZ2NTBSZzEzYVJCdWNaVXR6a3R2X2ZhSkdMU1ZUVG1lNWh6TUUxUnlkY3QwanBYNVpnNm9pZGNQMVVXR3paRjBqQ1RNTVRMZzVLQjFaM1BWRG5LS0JzWTJpQmRCS3FuU0UxbTRUM0hsQQ?oc=5"
    ],
    "captions": {
-    "tiktok": "Nailed the exact score! Blue Jackets edge Montreal 4-3 to improve to 19-18-2. #CBJ #BlueJackets #NHL #Columbus #OhioSports",
-    "youtube_title": "CBJ Wins 4-3 Over Montreal! (And I Nailed the Pick)",
-    "instagram": "Called the exact 4-3 score! Columbus Blue Jackets beat Montreal to move to 19-18-2 on the season. Are they contenders? #CBJ #BlueJackets #NHL #Ohio",
-    "facebook": "A huge 4-3 win for Columbus over Montreal puts the Blue Jackets at 19-18-2! Plus, I called the exact score."
+    "tiktok": "Jackets get it done against Montreal! #BlueJackets #CBJ #Hockey #Columbus #NHL",
+    "youtube_title": "Blue Jackets Take Down Canadiens 4-3!",
+    "instagram": "Jackets grab a big win over Montreal to hit nineteen wins. #BlueJackets #CBJ #Hockey #Columbus #NHL",
+    "facebook": "Jackets grab a big win over Montreal to hit nineteen wins. Can they beat the Capitals next?"
    }
   },
   {
-   "date": "2026-12-29",
-   "run": "afternoon",
-   "title": "The Third Quarter Run That Broke the Cavaliers",
-   "script": "I took an L picking the Cavs in Boston, but nobody is pointing out the real issue.\nWe gave up a 134 to 120 loss, falling to 15 and 18 on the year.\nEveryone points fingers at the overall defense, but look at that decisive third-quarter run by Boston.\nCleveland completely flatlined right out of the locker room.\nCoach Kenny Atkinson had to address the breakdown postgame, and Evan Mobley could not stop the bleeding inside.\nWhen you sit at 15 and 18, you cannot sleepwalk through twelve minutes against a contender and expect to survive.\nScoring 120 points on Boston's floor should be plenty to give yourself a shot, but letting the Celtics explode for 134 because of one brutal lapse is killing this team.\nMy picks record took a hit, but this roster has bigger concerns if third-quarter naps keep deciding ballgames.\nNext up is the Clippers on Thursday.\nFix the halftime reset, or stay under five hundred.\nAm I wrong?",
+   "date": "2026-12-30",
+   "run": "morning",
+   "title": "Oklahoma State just destroyed Clemson",
+   "script": "Are we finally going to admit Clemson football is completely done after getting blown out forty-four to twenty-one by Oklahoma State?\nLook at the scoreboard.\nForty-four points allowed by a program that used to win on defense alone.\nOklahoma State didn't just beat them, they exposed them.\nForty-four to twenty-one is not a close game.\nThat is an absolute beatdown.\nWhen a former powerhouse gets handled by over twenty points, you have to ask questions.\nIs this just a bad night, or is the whole system broken?\nDrop a comment.\nIs Dabo's time officially up in Clemson?",
    "cards": [
-    {
-     "type": "card",
-     "when": "We gave up a 134",
-     "text": "134-120 FINAL",
-     "label": "Score"
-    },
-    {
-     "type": "card",
-     "when": "falling to 15 and 18",
-     "text": "15-18",
-     "label": "Cavs Record"
-    },
-    {
-     "type": "card",
-     "when": "decisive third-quarter run by Boston",
-     "text": "3RD Q RUN",
-     "label": "Key Stretch"
-    },
     {
      "type": "vs",
-     "when": "Scoring 120 points on Boston's",
-     "text": "120, CAVS ; 134, CELTICS",
-     "label": "Final"
-    }
-   ],
-   "desk": "ohio_sports",
-   "sources": [
-    "https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0ZjbUhEX1pOX3RFUWZtUWxYU2ViZXZvMG82R0JwU3hKSzNYQzBkcE5fRHJ6YXV6ekNwU25Dal9xUDNjUXJncE9FNlZzejlPSlpfSmFZNzBTeE9jSExicWcyU2gxY3lUaDJ2WEgtYzFObV83RkFTbDUzYlR4UEpPSkN0dWJjbXZ2SzN6MnVyQUhXZUkxSlQxOE5pYU5ZMzE1SnQ5UER3?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM0E1Rk9kdWRGXzZKbkprdlludnhMTXpBeGpabjE3Y09Ddy04SWcxc3J5NXVNMXFZZDhwODNBUlFUUHhrd2tGZDlXeWUxWFg3NjdfRjBMV3VzSllfbEpuNlliSEEtR2tRRWpubEt4dUxsWHBYYU9qTGhFUlZTTkU2OUNuRTA3RDh5SElNS0V3UFQxaE1VZmhJRTY0U1luRmVLdVVFY05SWExYZw?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ybjJaVWxleE1aakFfaUxSM0FaUzhrdDJyc3gzdGFvbHgtTTZFNjJ5aTYyc3FDdVgzN1RJVDJmWUJYQ0VVT0QyN000RTV2SzYxS1RQZU1GLVBHaDBGc3djRUE5b1hyQzZ4OWtZbU96bTJKN0U?oc=5"
-   ],
-   "captions": {
-    "tiktok": "The third quarter run ended the Cavs in Boston. Now 15-18. Can Kenny Atkinson fix the halftime lapses before Thursday? #cavs #clevelandcavaliers #cavaliers #nba",
-    "youtube_title": "The Brutal Third Quarter That Cost the Cavaliers in Boston",
-    "instagram": "Cavs drop to 15-18 after Boston pulls away with a massive third-quarter run. Are you worried about Cleveland yet? #cavs #clevelandcavaliers #nba #letsemgocavs",
-    "facebook": "Cleveland fell 134-120 to Boston after a brutal third-quarter run decided the game. Coach Kenny Atkinson and the Cavs sit at 15-18. What needs to change?"
-   }
-  },
-  {
-   "date": "2026-12-29",
-   "run": "afternoon",
-   "title": "Did Warriors Ruin Everything Trading Draymond for AD?",
-   "script": "If you think the Warriors ruined their franchise by trading Draymond Green for Anthony Davis, you are completely overreacting. Half the internet is melting down right now. Fans are yelling that Golden State threw away their defensive anchor, their identity, and four rings worth of chemistry. I am calling it right now. Total overreaction. The news broke that Anthony Davis is reportedly traded to the Warriors in a blockbuster deal involving Draymond Green. The sports world is shocked, but you do this trade every single day of the week. Draymond brought titles, but nostalgia does not win basketball games today. You do not pass on an elite superstar like Anthony Davis because your feelings are hurt. And look, sitting here in Ohio watching my Cavs battle in the East, I could not be happier. Keep Anthony Davis out West where he belongs. The East already has enough headaches. Golden State made the bold move they needed to make. Did the Warriors just win this trade, or did they destroy their locker room? Hit the comments.",
-   "cards": [
-    {
-     "type": "card",
-     "when": "trading Draymond Green for Anthony Davis",
-     "text": "BLOCKBUSTER TRADE",
-     "label": "NBA BREAKING"
-    },
-    {
-     "type": "list",
-     "when": "their defensive anchor, their identity",
-     "text": "Defensive Anchor;Team Identity;Past Chemistry",
-     "label": "FAN FEARS"
+     "when": "forty-four to twenty-one",
+     "text": "44, OKLAHOMA STATE ; 21, CLEMSON",
+     "label": "FINAL SCORE"
     },
     {
      "type": "card",
-     "when": "calling it right now",
-     "text": "OVERREACTION",
-     "label": "VERDICT"
-    },
-    {
-     "type": "card",
-     "when": "reportedly traded to the Warriors",
-     "text": "AD TO WARRIORS",
-     "label": "TRADE REPORT"
+     "when": "Forty-four points allowed",
+     "text": "44 PTS",
+     "label": "ALLOWED"
     }
    ],
    "desk": "national_sports",
    "sources": [
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zaXVwcm11eV9EUUdnMENHUWVCcmJDRVcyd0xVOUN6SHA4Yi03cG9YUmhZMF9YMHhDeHhiS3VQLWpsTWloejhWSzVIbHBVdFU1SEVYM053RHhqTHVqN0dhSlBnZ1dYX0M1VFBEVEJubEpqZUhuV080MQ?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmNpelllblpIcDZfOGJwNDNCWFpWYWVLSnpUVUlPUkRBcmFLMkZUdFJubEVtZlFXMXVEYjZKcXhpdmYzZk9oTXVhcWk4UkhPSElGQm9LTzdDVjRVT1VHeHQwTnR3SDRQUEIxbk1QT1VxWHpBVWxTT05fYkZ2a0U3SU9DZlRjakt2bWNXcUVSWFo3NVFGZWVnMjduTno0RWJS?oc=5"
+    "https://www.espn.com/college-football/game/_/gameId/401874425/oklahoma-st-clemson"
    ],
    "captions": {
-    "tiktok": "Overreacting to the Anthony Davis Draymond Green blockbuster trade. #warriors #anthonydavis #draymondgreen #nba #nbatrade",
-    "youtube_title": "Did the Warriors Just Ruin Everything Trading Draymond for AD?",
-    "instagram": "Fans are panicking over the Anthony Davis Draymond Green trade, but here is why it is a complete overreaction. #warriors #draymondgreen #anthonydavis #nba",
-    "facebook": "Warriors fans are calling the Draymond Green trade a franchise disaster, but is that a total overreaction? Let us hear your thoughts below."
+    "tiktok": "Clemson got completely dismantled by Oklahoma State. Is the dynasty officially dead? #collegefootball #clemson #oklahomastate #sports #football",
+    "youtube_title": "Is Clemson's football dynasty officially dead?",
+    "instagram": "Clemson got completely dismantled by Oklahoma State. Is the dynasty officially dead? #collegefootball #clemson #oklahomastate #sports #football",
+    "facebook": "Clemson got completely dismantled by Oklahoma State. Is the dynasty officially dead?"
    }
   },
   {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "run": "morning",
-   "title": "Cavaliers Get Schooled in Boston",
-   "script": "Are we even surprised the Celtics dropped one hundred thirty-four points on us?\nPayton Pritchard went off for twenty-eight points.\nHe hit seven three-pointers against our defense.\nThat pushed their win streak to a staggering twelve games.\nMeanwhile, our Cavs dropped to fifteen and eighteen.\nThe final score was one hundred thirty-four to one hundred twenty.\nKenny Atkinson and the squad just could not slow them down.\nWe looked completely outmatched in that third-quarter run.\nThis team is better than fifteen and eighteen.\nSo what are we fixing first on defense?\nLet me know in the comments.",
+   "title": "New Columbus Latin American sports bar",
+   "script": "Listen up Columbus,\nif you are trying to find somewhere new to watch the games this week,\nyou need to check out this new Latin American sports bar.\nThey are serving up viral birria ramen,\nand it is the exact kind of spot we need for game day.\nGrab your crew,\ngrab some food,\nand come watch the Bengals and Cavs take over the screens.\nYou will not regret stopping by.\nWho is trying this food first?",
    "cards": [
     {
      "type": "card",
-     "when": "dropped to fifteen and eighteen",
-     "text": "15-18",
-     "label": "RECORD"
+     "when": "watch the games this week",
+     "text": "NEW SPORTS BAR",
+     "label": "NOW OPEN"
     },
     {
      "type": "card",
-     "when": "twenty-eight points",
-     "text": "28 PTS",
-     "label": "PRITCHARD"
+     "when": "viral birria ramen",
+     "text": "BIRRIA RAMEN",
+     "label": "MUST TRY"
     },
     {
      "type": "card",
-     "when": "seven three-pointers",
-     "text": "7 THREES",
-     "label": "PRITCHARD"
-    },
-    {
-     "type": "card",
-     "when": "twelve games",
-     "text": "12 WINS",
-     "label": "STREAK"
-    }
-   ],
-   "desk": "ohio_sports",
-   "sources": [
-    "https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTW8zTEtvZW9zSzNPZWc2U1pGNC0tQ3MtOUEteXJSNHRHTkpmaldkcGFYejdYVFVxSGFnQkl3NHlCYXR6RElEdWhvQWxTRl9GelZiSkMzaFJzUDBDNG5mSmhKUDBmd2tlRFAzbFRnUWk3YzE2Wk5ueG5jaVZfZFJPZQ?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmhVQkRfaFhqdElaelBMdEVUM3ZtNlZGdkNUdE82eEoycUIybFFiTFpSQXVqNUlwcE5udnFOV3Vld0RzN1lzbm1CVW1FbFB0d1RHUXJlZzFvcUVWbllGREtjcW00RDRlbzFsNUlwVUtjSFhLanc5bDNSMlRzMS1kN1g5ZUR5RkVYM1dzSVVERWF4LUFYcy05V0F4eXZVdHJMakpiLWNCYWpDMnVpSi1MU0hwQ1c?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxObXkzT1d6QXltRWExQkVwSmdIeWhBTjRwSkJqRHVxOFZuWnQ1Tzg2V2xsaXV2NkNnaFAxNlk0VHdjRUotZTBtYWZ2TXU1T1ZNLUVvM0pUX19XREx6M3M1bmh5ZHpKS0JGclZrT1BlUTVmUzhZQUE5QXU3c2IwNUtsM0k0clpTOUFrWEw1X012NVFFU01xOExCUEVaZw?oc=5"
-   ],
-   "captions": {
-    "tiktok": "Are we surprised the Celtics dropped 134 on us? #cavaliers #nba #cleveland #celtics #basketball",
-    "youtube_title": "Cavaliers Crushed By Celtics in Boston",
-    "instagram": "Are we surprised the Celtics dropped 134 on us? #cavaliers #nba #cleveland #celtics",
-    "facebook": "Are we surprised the Celtics dropped 134 on us and pushed their win streak to twelve games?"
-   }
-  },
-  {
-   "date": "2026-12-29",
-   "run": "morning",
-   "title": "New 614Burgers spot in Northeast Columbus",
-   "script": "Northeast Columbus just got a brand new spot.\n614Burgers is officially open.\nIf you are tired of the same old routine, you need to check out their new location right here in town.\nNew places pop up all the time, but a fresh burger joint is always worth a look.\nGo see what they are serving up.\nHave you tried 614Burgers yet?",
-   "cards": [
-    {
-     "type": "card",
-     "when": "614Burgers is officially open",
-     "text": "NOW OPEN",
-     "label": "Location"
-    },
-    {
-     "type": "list",
-     "when": "new location right here",
-     "text": "Northeast Columbus ; New Burger Spot ; Open Now",
-     "label": "Details"
+     "when": "Bengals and Cavs",
+     "text": "GAME DAY READY",
+     "label": "COLUMBUS"
     }
    ],
    "desk": "ad_studio",
    "sources": [
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSnV2Qi0zZUVLeHFDX0lXdDNtdWE3VklEZ3RHRkd5QkVvWDhVQUFGWWw4SkwxUzZNaV9ucmxDLWdDRXhLOFBwam1yQ01CRUFqWmtBbTVPVUF0WmtUUEtUbjUyNE9SN3A3SjVLWmxvOUlTb0hsWS03ekZ3VEQweXNHR09yTG5rVkpDMm1EV3RHZ2hmdE50WDJjM2kxZGg2d1E3bXB2MXBuODYxc2NGZ01XS3NITnpnMzVmN2FWT1ZISEFYTEJFWEx4Zw?oc=5"
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVFhvaW5IRFBvRFcxOVFWT0MtMEVPN0NhdVZKbGMzNVdKZ19TRmhhUjNMSFJialZfQnlGdzRMVk9zNUJRZTZZYXg4TU9HbTM2ODNkeHBxVEpvYWRDdzZSaTUzOVE5b3dWelhhN1NKYTN3NmJmNHcyRWpGRFotSmxkSHV6dUhsY2VNaWJBZ0ZiTDJhX2Y5TUJSTTBWbW4?oc=5"
    ],
    "captions": {
-    "tiktok": "614Burgers is officially open in Northeast Columbus! Have you stopped by yet? #ColumbusEats #614Burgers #ColumbusFood #NewRestaurant #ColumbusOH",
-    "youtube_title": "614Burgers Opens in Northeast Columbus",
-    "instagram": "614Burgers is officially open in Northeast Columbus! Have you stopped by yet? #ColumbusEats #614Burgers #ColumbusFood #NewRestaurant #ColumbusOH",
-    "facebook": "614Burgers is officially open in Northeast Columbus! Have you stopped by yet?"
+    "tiktok": "New spot alert in Columbus for game day. #columbusohio #columbuseats #columbusbar #birriaramen #ohiodev",
+    "youtube_title": "New Columbus Latin American Sports Bar",
+    "instagram": "New spot alert in Columbus for game day. #columbusohio #columbuseats #columbusbar #birriaramen #ohiodev",
+    "facebook": "New spot alert in Columbus for game day. Let us know what you think."
    }
   }
  ],
  "film_this": {
-  "date": "2026-12-29",
-  "run": "postgame",
-  "title": "Dev Nails Exact Score as Blue Jackets Top Canadiens 4-3",
-  "script": "That is how you close out a hockey game! Check the receipts right now, because I called Columbus four to three on the dot, bumping my record to six and four on the season. The Blue Jackets grind out a massive four to three victory against Montreal, refusing to blink when it mattered most down the stretch. More importantly, look at the big picture: Columbus pushes their record to nineteen, eighteen, and two. Getting over that point-five-hundred mark is huge for this locker room's confidence heading deeper into winter. Gritty wins like this prove this team has the backbone to hold off pressure and protect a lead when everything is on the line. They did what they had to do to secure two points. Are the Blue Jackets legit playoff contenders now that they are sitting over five hundred, or is this just a lucky stretch? Drop your thoughts in the comments.",
+  "date": "2026-12-30",
+  "run": "morning",
+  "title": "Blue Jackets take down Canadiens!",
+  "script": "Would you trust this Blue Jackets team right now?\nI sure am.\nThey just beat the Montreal Canadiens four to three.\nThat puts them at nineteen-eighteen-two on the season.\nRemember my last miss against Edmonton?\nWell, I called this one right.\nCole Sillinger scored.\nLane Hutson got a power-play goal for them.\nJakub Dobes made some big-time saves.\nBut our guys got it done.\nNow they sit at nineteen wins.\nNext up is Washington on December thirty-first.\nCan Columbus string two together against the Capitals?\nDrop your score prediction in the comments.",
   "cards": [
    {
     "type": "card",
-    "when": "called Columbus four to three",
-    "text": "Nailed It: 4-3 CBJ",
-    "label": "Dev's Pick"
-   },
-   {
-    "type": "vs",
-    "when": "victory against Montreal",
-    "text": "4, BLUE JACKETS ; 3, CANADIENS",
-    "label": "Final Score"
+    "when": "four to three",
+    "text": "4-3",
+    "label": "FINAL SCORE"
    },
    {
     "type": "card",
-    "when": "record to nineteen, eighteen, and two",
+    "when": "nineteen-eighteen-two",
     "text": "19-18-2",
-    "label": "CBJ Record"
+    "label": "RECORD"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
-   "https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens"
+   "https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeHpTOU9iYVpKYnRDZ21GLUpJbW9ldG9QY3ZZV3l5ZjVJdTZMb0pHa3VTc1IyWFl2MEFGUGlBM3BCSlJFRnlsa3BXUHQ4bU1yZ0dqamR2VFFfLWM?oc=5",
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE9nMlZ2NTBSZzEzYVJCdWNaVXR6a3R2X2ZhSkdMU1ZUVG1lNWh6TUUxUnlkY3QwanBYNVpnNm9pZGNQMVVXR3paRjBqQ1RNTVRMZzVLQjFaM1BWRG5LS0JzWTJpQmRCS3FuU0UxbTRUM0hsQQ?oc=5"
   ],
   "captions": {
-   "tiktok": "Nailed the exact score! Blue Jackets edge Montreal 4-3 to improve to 19-18-2. #CBJ #BlueJackets #NHL #Columbus #OhioSports",
-   "youtube_title": "CBJ Wins 4-3 Over Montreal! (And I Nailed the Pick)",
-   "instagram": "Called the exact 4-3 score! Columbus Blue Jackets beat Montreal to move to 19-18-2 on the season. Are they contenders? #CBJ #BlueJackets #NHL #Ohio",
-   "facebook": "A huge 4-3 win for Columbus over Montreal puts the Blue Jackets at 19-18-2! Plus, I called the exact score."
+   "tiktok": "Jackets get it done against Montreal! #BlueJackets #CBJ #Hockey #Columbus #NHL",
+   "youtube_title": "Blue Jackets Take Down Canadiens 4-3!",
+   "instagram": "Jackets grab a big win over Montreal to hit nineteen wins. #BlueJackets #CBJ #Hockey #Columbus #NHL",
+   "facebook": "Jackets grab a big win over Montreal to hit nineteen wins. Can they beat the Capitals next?"
   }
  },
  "hooks": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "outliers": [
    {
-    "title": "New York Giants vs Detroit Lions Game Highlights | 2026 NFL Season Week 16",
-    "views": 886451,
-    "link": "https://www.youtube.com/watch?v=rx1GOtYjOzI",
-    "published": "2026-12-29",
-    "channel": "NFL",
-    "ratio": 51.1
-   },
-   {
     "title": "Mirko Cro Cop vs Fedor Emelianenko PRIDE FC | 2026 MOST WATCHED \ud83c\udfc6",
-    "views": 1732550,
+    "views": 1764848,
     "link": "https://www.youtube.com/shorts/X7_jV4fXKaY",
     "published": "2026-12-20",
     "channel": "UFC FIGHT PASS",
-    "ratio": 41.8
-   },
-   {
-    "title": "THIS FEELS LIKE A PLAYOFF GAME! Giants vs Lions Week 16 Wild  Ending",
-    "views": 385826,
-    "link": "https://www.youtube.com/watch?v=2wKxYng_tjA",
-    "published": "2026-12-29",
-    "channel": "NFL",
-    "ratio": 22.2
+    "ratio": 64.8
    },
    {
     "title": "Kawhi Leonard wouldn\u2019t mesh with LeBron on the Lakers \u2013 Stephen A    First Take",
-    "views": 9807,
+    "views": 9810,
     "link": "https://www.youtube.com/watch?v=U27psikFjPs",
     "published": "2020-12-09",
     "channel": "FIRST TAKE",
     "ratio": 19.5
    },
    {
+    "title": "ROCKETS at LAKERS | FULL GAME HIGHLIGHTS | December 29, 2026",
+    "views": 604454,
+    "link": "https://www.youtube.com/watch?v=4G3BT_HMTNs",
+    "published": "2026-12-30",
+    "channel": "NBA",
+    "ratio": 17.4
+   },
+   {
     "title": "Jay Cinco is NASTY \ud83e\udd2f",
-    "views": 1003184,
+    "views": 1003211,
     "link": "https://www.youtube.com/shorts/rKyIee1JzNI",
     "published": "2026-09-11",
     "channel": "Creator League",
     "ratio": 15.3
    },
    {
-    "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
-    "views": 487637,
-    "link": "https://www.youtube.com/watch?v=KI8TazY9YVw",
-    "published": "2026-12-01",
-    "channel": "MLB",
-    "ratio": 11.5
-   },
-   {
-    "title": "Japanese superstar Teruaki Sato signs with the Cubs! (World Baseball Classic highlights) | \u4f50\u85e4\u8f1d\u660e\u30cf\u30a4\u30e9\u30a4\u30c8",
-    "views": 437568,
-    "link": "https://www.youtube.com/watch?v=3U9EM7ewB88",
-    "published": "2026-11-28",
-    "channel": "MLB",
-    "ratio": 10.3
-   },
-   {
-    "title": "Who Is the Best Golfer in MLB?",
-    "views": 366885,
-    "link": "https://www.youtube.com/watch?v=B76vYHy1-Yw",
-    "published": "2026-11-30",
-    "channel": "MLB",
-    "ratio": 8.7
-   },
-   {
     "title": "Go behind the scenes of the Delta Center with Utah Mammoth owner Ryan Smith",
-    "views": 22476,
+    "views": 24201,
     "link": "https://www.youtube.com/watch?v=QlbHcN5_34c",
     "published": "2026-12-22",
     "channel": "NHL Media",
-    "ratio": 7.7
+    "ratio": 13.2
    },
    {
-    "title": "CAVALIERS at CELTICS | FULL GAME HIGHLIGHTS | December 28, 2026",
-    "views": 376297,
-    "link": "https://www.youtube.com/watch?v=OQNqbLw-ufE",
+    "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
+    "views": 490188,
+    "link": "https://www.youtube.com/watch?v=KI8TazY9YVw",
+    "published": "2026-12-01",
+    "channel": "MLB",
+    "ratio": 11.4
+   },
+   {
+    "title": "Japanese superstar Teruaki Sato signs with the Cubs! (World Baseball Classic highlights) | \u4f50\u85e4\u8f1d\u660e\u30cf\u30a4\u30e9\u30a4\u30c8",
+    "views": 438470,
+    "link": "https://www.youtube.com/watch?v=3U9EM7ewB88",
+    "published": "2026-11-28",
+    "channel": "MLB",
+    "ratio": 10.2
+   },
+   {
+    "title": "Cam Heyward on Steelers\u2019 recent struggles, Mike McCarthy, QB situation & more | The Rich Eisen Show",
+    "views": 86682,
+    "link": "https://www.youtube.com/watch?v=cTVA1ICXgDM",
     "published": "2026-12-29",
+    "channel": "NFL on ESPN",
+    "ratio": 9.3
+   },
+   {
+    "title": "Who Is the Best Golfer in MLB?",
+    "views": 367734,
+    "link": "https://www.youtube.com/watch?v=B76vYHy1-Yw",
+    "published": "2026-11-30",
+    "channel": "MLB",
+    "ratio": 8.6
+   },
+   {
+    "title": "Alistair Overeem vs Vitor Belfort PRIDE: Total Elimination 2005 | Full Fight",
+    "views": 234713,
+    "link": "https://www.youtube.com/watch?v=yUlVMxOsqvA",
+    "published": "2026-12-24",
+    "channel": "UFC FIGHT PASS",
+    "ratio": 8.6
+   },
+   {
+    "title": "76ERS at KINGS | FULL GAME HIGHLIGHTS | December 29, 2026",
+    "views": 289196,
+    "link": "https://www.youtube.com/watch?v=DWuukpjQWaQ",
+    "published": "2026-12-30",
     "channel": "NBA",
-    "ratio": 7.3
+    "ratio": 8.3
    },
    {
-    "title": "JJ McCarthy Finds the Spirit of New York | Gridiron Heights | S11 E14",
-    "views": 156303,
-    "link": "https://www.youtube.com/watch?v=wfdhYTtXDcM",
-    "published": "2026-12-22",
-    "channel": "B/R Cartoons",
-    "ratio": 7.1
-   },
-   {
-    "title": "WARRIORS at SUNS | FULL GAME HIGHLIGHTS | December 28, 2026",
-    "views": 333663,
-    "link": "https://www.youtube.com/watch?v=jdubmMyv2v4",
+    "title": "GAME OF THE WEEK! Buffalo Bills vs. Denver Broncos FULL GAME | NFL 2026 Season Week 16",
+    "views": 217329,
+    "link": "https://www.youtube.com/watch?v=9N0sX1FnXaU",
     "published": "2026-12-29",
-    "channel": "NBA",
-    "ratio": 6.5
+    "channel": "NFL",
+    "ratio": 7.4
    }
   ],
   "channels_checked": 11
@@ -7582,9 +7610,9 @@
   }
  ],
  "doitall_desk": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "alerts": [],
-  "forecast": "Today: Cloudy, 38\u00b0F; Tonight: Partly Cloudy, 27\u00b0F; Wednesday: Sunny, 41\u00b0F; Wednesday Night: Mostly Clear, 23\u00b0F; Thursday: Sunny, 42\u00b0F; Thursday Night: Partly Cloudy, 29\u00b0F",
+  "forecast": "Today: Mostly Sunny, 41\u00b0F; Tonight: Mostly Clear, 23\u00b0F; Thursday: Mostly Sunny, 43\u00b0F; Thursday Night: Partly Cloudy, 29\u00b0F; New Year's Day: Mostly Cloudy, 44\u00b0F; Friday Night: Slight Chance Light Rain, 36\u00b0F",
   "push": [
    {
     "job": "Snow removal",
@@ -7715,9 +7743,16 @@
   ]
  },
  "inspections": {
-  "date": "2026-12-29",
-  "run": "afternoon",
-  "findings": []
+  "date": "2026-12-30",
+  "run": "morning",
+  "findings": [
+   {
+    "district": "Game Day",
+    "item": "TODAY 04:00 PM ET: Ohio State Buckeyes (8-6) vs Oregon Ducks (8-5).",
+    "problem": "LIVE plan mentions showing the game broadcast",
+    "severity": "hard"
+   }
+  ]
  },
  "media": {
   "followers": 24400,
@@ -7728,7 +7763,7 @@
    "name": "Piano",
    "who": "daughter",
    "start": "2026-12-25",
-   "day": 5,
+   "day": 6,
    "next": 7,
    "next_date": "2026-12-31",
    "video": "Piano Day 7: show how far she's come since day 1"
@@ -7737,7 +7772,7 @@
    "name": "Dirt bikes",
    "who": "both",
    "start": "2026-12-25",
-   "day": 5,
+   "day": 6,
    "next": 7,
    "next_date": "2026-12-31",
    "video": "Dirt Bike Day 7: first ride vs now"
@@ -8626,49 +8661,78 @@
  ],
  "live_kits": [
   {
-   "game": "TODAY 07:00 PM ET: Columbus Blue Jackets (18-18-2) at Montreal Canadiens (20-12-8).",
-   "game_id": "401893019",
-   "title": "Blue Jackets in Montreal LIVE Watch Party",
-   "stakes": "The Blue Jackets head to Montreal tonight looking to bounce back after a tight 4-3 battle against the Oilers.",
+   "game": "TODAY 04:00 PM ET: Ohio State Buckeyes (8-6) vs Oregon Ducks (8-5).",
+   "game_id": "401921891",
+   "title": "OSU vs Oregon Live Room! Buckeyes Game Day",
+   "stakes": "The Ohio State Buckeyes face the Oregon Ducks today at 4:00 PM ET with both teams sitting close at 8-6 for OSU and 8-5 for Oregon.",
    "run_of_show": [
     {
      "when": "30 min before",
-     "what": "Go live, set up the stat sheet graphic, and chat with fans about the Blue Jackets' recent matchups."
+     "what": "Go live with camera on Dev, pull up the stat sheet graphic, and check chat predictions."
     },
     {
      "when": "kickoff / tip-off",
-     "what": "Puck drop! Mute all game audio, react live on camera to chat updates and period stats."
+     "what": "Mute game audio, react live on camera to major moments using only his own voice and graphics."
     },
     {
      "when": "halftime / intermission",
-     "what": "Break down the first period stats and run the period poll with chat."
+     "what": "Break down first-half stats from the official stat sheet and run chat polls."
     },
     {
      "when": "final",
-     "what": "Wrap up the final score, review the pick accuracy, and sign off."
+     "what": "Deliver final reactions and check if the pick was correct."
     }
    ],
    "talking_points": [
-    "Columbus comes into Montreal with an 18-18-2 record while the Canadiens sit at 20-12-8.",
-    "The Blue Jackets are looking to shake off a recent 4-3 loss to the Edmonton Oilers.",
-    "Edmonton's game against Columbus featured Matthew Knies lighting the lamp.",
-    "Prior to the Oilers game, the Blue Jackets faced opponents including the Washington Capitals, New Jersey Devils, Boston Bruins, and New York Rangers.",
-    "Dev's season picks record stands at 5-4 after a recent correct call on the Cavaliers and a missed pick on the Blue Jackets-Oilers game."
+    "Ohio State enters this matchup with an 8-6 record.",
+    "Oregon comes into the game holding an 8-5 record.",
+    "The game starts at 4:00 PM ET today.",
+    "Catch all the highlights and updates through official text trackers and stat sheets since no live broadcast footage can be shown."
    ],
    "polls": [
-    "Who scores first for Columbus? Type 1 for Knies or 2 for the field",
-    "Will the Blue Jackets pull off the road win in Montreal? Type 1 for Yes, 2 for No",
-    "How many goals does Columbus score tonight? Type 1 for 1-2, 2 for 3+"
+    "Who takes this game, Buckeyes or Ducks? Type 1 or 2",
+    "Will total points go over 140? Type Yes or No",
+    "MVP of the first half? Drop names in chat"
    ],
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "pick": {
-    "team": "Columbus Blue Jackets",
-    "score": "4-3",
-    "why": "Columbus is due to bounce back on the road and edge out Montreal in a close battle."
+    "team": "Ohio State Buckeyes",
+    "score": "78-75",
+    "why": "Dev trusts the Buckeyes to pull out a close win at home."
    }
   }
  ],
  "pitch_book": [
+  {
+   "business": "Latin American sports bar serving viral Birria Ramen",
+   "city": "Columbus",
+   "type": "sports bar",
+   "why": "A new Latin American sports bar is a great fit for a game-night LIVE sponsor ahead of the upcoming Bengals and Cavaliers games.",
+   "product": "live_sponsor",
+   "offer": "Game-night LIVE sponsor: 'tonight's LIVE is brought to you by...' with 3 mentions during an Ohio game-night LIVE. $100 a game.",
+   "message": "Hey! Saw your new Latin American sports bar and the viral birria ramen sounds awesome. With the Bengals and Cavs playing this week, let's get you packed. Check out my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ Let me know if you want to team up.",
+   "followup": "Hey! Checking back in for the games this week. Let me know if you want to chat about a game-night sponsor slot.",
+   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVFhvaW5IRFBvRFcxOVFWT0MtMEVPN0NhdVZKbGMzNVdKZ19TRmhhUjNMSFJialZfQnlGdzRMVk9zNUJRZTZZYXg4TU9HbTM2ODNkeHBxVEpvYWRDdzZSaTUzOVE5b3dWelhhN1NKYTN3NmJmNHcyRWpGRFotSmxkSHV6dUhsY2VNaWJBZ0ZiTDJhX2Y5TUJSTTBWbW4?oc=5",
+   "date": "2026-12-30",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Latin+American+sports+bar+serving+viral+Birria+Ramen+Columbus+Ohio",
+   "insta": "https://www.google.com/search?q=Latin+American+sports+bar+serving+viral+Birria+Ramen+Columbus+Ohio+instagram",
+   "ad_url": "https://github.com/dgarrett0218/ai-town/releases/download/day-24/2026-12-30-morning-sample-ad-new-columbus-latin-american-sports-bar.mp4"
+  },
+  {
+   "business": "New piano bar opening inside of historic Columbus-area storefront",
+   "city": "Columbus",
+   "type": "piano bar",
+   "why": "A brand-new historic piano bar opening in the Columbus area is a fresh destination that fits well for a Sauce Shoutout.",
+   "product": "shoutout",
+   "offer": "Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial.",
+   "message": "Hey! Saw the news about the new piano bar opening inside that historic Columbus storefront. Looks like an awesome addition to the area. Take a look at my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ Let me know if you want a shoutout.",
+   "followup": "Hey! Just following up about the new piano bar. Let me know if you want to feature it on my TikTok.",
+   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmNuSFE3NDdWb3dtdC1wdUY1RkMzYWVETzhXRjNTZnVFRzUtNVVpeFR5bFY1Y2tNUmdaM2otczVISEJPNFc2U2ZJQmxXVm9FMzdUY3NKc2Y1LTFyN0tXZ3d4Wm1JQUI3dXBoWHRfbk5yN0k3Q2RjRk1jQWEzcEljcjRMSWhPZmx6QmlYYzBtb2hZcFl2ckVEZVF0UTFvQkNMR3c?oc=5",
+   "date": "2026-12-30",
+   "maps": "https://www.google.com/maps/search/?api=1&query=New+piano+bar+opening+inside+of+historic+Columbus-area+storefront+Columbus+Ohio",
+   "insta": "https://www.google.com/search?q=New+piano+bar+opening+inside+of+historic+Columbus-area+storefront+Columbus+Ohio+instagram",
+   "ad_url": "https://github.com/dgarrett0218/ai-town/releases/download/day-24/2026-12-30-morning-sample-ad-new-piano-bar-in-historic-columbus-storefront.mp4"
+  },
   {
    "business": "614Burgers",
    "city": "Northeast Columbus",
@@ -9035,82 +9099,82 @@
  },
  "ideas_new": [
   {
-   "name": "AI Short Drama Channel",
-   "how": "Create narrative short-form fiction videos using Claude AI to script and free tools to generate visuals, uploading them to video platforms to earn creator fund revenue.",
-   "proof": "Video Y8 shows creators getting 7.3x normal views using Claude AI to make short dramas that make money.",
+   "name": "Part-Time Entrepreneurship AI Guide Consulting",
+   "how": "Create and sell digital guides helping people launch part-time businesses using AI and available tax incentives, based on current entrepreneurship trends. Money comes directly from digital sales on a free platform.",
+   "proof": "TechRound reports that a rise in part-time entrepreneurship driven by AI and tax incentives is fueling a side hustle boom.",
    "cost_to_start": "$0",
-   "town_can_do": "Write scripts and generate video outlines.",
-   "risk": "Audience growth takes consistent daily posting and platform algorithm changes can alter reach.",
-   "money_in": "30 to 60 days",
+   "town_can_do": "Draft the outline and write the text for the digital guide.",
+   "risk": "Requires finding a target audience interested in side hustles since the niche can be crowded.",
+   "money_in": "Within a few weeks",
    "effort": "medium",
    "steps": [
-    "Prompt Claude AI to write a 60-second dramatic script with a cliffhanger.",
-    "Generate voiceover and visuals using free AI media tools.",
-    "Edit the clips together on your PC and publish to short-form video platforms."
+    "Draft a clear outline of AI tools and side hustle steps using free language models.",
+    "Format the text into a clean PDF guide on a Windows PC.",
+    "List the digital guide online for a small fee to capture early buyers."
    ],
-   "first_step": "Prompt Claude AI to write a 60-second dramatic script with a cliffhanger.",
+   "first_step": "Draft a clear outline of AI tools and side hustle steps using free language models.",
    "scores": {
     "easy": 4,
-    "speed": 2,
+    "speed": 3,
     "buyers": 4,
     "competition": 3,
     "long_term": 4
    },
-   "score": 17,
-   "source": "https://www.youtube.com/watch?v=FX1ER3RJEaU",
-   "date": "2026-12-28"
+   "score": 18,
+   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdERKY0Z0OEJscUJUaU5ESkIwM0szekpwTXdsYXVqd1RTLU1kU3VRQ3ZDWWZXWUd0LUN4UTY2RWdCcUlnOUE5RklKMl9OVjdyRU5hYXd5RW0zVlJIZlFRWTNNSld0X1RSRjA2VXJGVEVfbmh2THlQNGJFSGw4N1B2cVotRTZTVEJUUFEyeXhHd19LTnFDNW4wYURTd2NmTjhuRVhBNmZTUmNOc3VRWGRHdGFDZE5pTjI4dGxoOUFqX1huVHdVSHM3M0E1SQ?oc=5",
+   "date": "2026-12-30"
   },
   {
-   "name": "AI YouTube Channel Strategy",
-   "how": "Build an automated or semi-automated educational YouTube channel explaining AI tools and tutorials, earning money through platform ad revenue.",
-   "proof": "Video Y1 demonstrates a beginner tutorial format getting 42.5x normal views teaching how to create AI YouTube videos that make money.",
+   "name": "Financial Resolutions Planning Templates",
+   "how": "Design simple budgeting and financial goal worksheets for the new year to help people keep their money resolutions. Money comes from direct digital product sales.",
+   "proof": "KCRA notes a high public focus on keeping financial resolutions and setting new money goals for the year.",
    "cost_to_start": "$0",
-   "town_can_do": "Draft video titles, descriptions, and structural outlines.",
-   "risk": "Requires meeting YouTube partner program thresholds before earning ad revenue.",
-   "money_in": "60 to 90 days",
-   "effort": "high",
-   "steps": [
-    "Select a trending AI tool topic from recent tech news.",
-    "Use free AI text tools to outline a step-by-step tutorial script.",
-    "Record your screen on your Windows PC and upload the finished video."
-   ],
-   "first_step": "Select a trending AI tool topic from recent tech news.",
-   "scores": {
-    "easy": 3,
-    "speed": 1,
-    "buyers": 5,
-    "competition": 2,
-    "long_term": 5
-   },
-   "score": 16,
-   "source": "https://www.youtube.com/watch?v=72dGWuCMUyI",
-   "date": "2026-12-28"
-  },
-  {
-   "name": "Home Energy Cost-Saving Guides",
-   "how": "Package practical household cost-reduction strategies into concise digital PDF guides and sell them directly to consumers looking to lower their bills.",
-   "proof": "Article N2 highlights high cooking and household energy costs, presenting clear consumer demand for cheaper alternatives.",
-   "cost_to_start": "$0",
-   "town_can_do": "Research cost-saving tips and draft guide copy.",
-   "risk": "Requires driving organic traffic to your product link since there is no built-in marketplace audience.",
-   "money_in": "14 to 30 days",
+   "town_can_do": "Generate spreadsheet formulas and companion instruction text.",
+   "risk": "Many free templates already exist online, requiring a unique angle to stand out.",
+   "money_in": "Within a few weeks",
    "effort": "low",
    "steps": [
-    "Use free AI tools to compile practical tips on reducing household energy expenses.",
-    "Format the text into a clean PDF document checklist using free layout tools.",
-    "List the digital guide on a free-to-use digital product marketplace."
+    "Create a budget spreadsheet template or printable resolution tracker.",
+    "Write instructions using free AI to explain how to use the template.",
+    "Publish the template pack online for individuals seeking financial organization."
    ],
-   "first_step": "Use free AI tools to compile practical tips on reducing household energy expenses.",
+   "first_step": "Create a budget spreadsheet template or printable resolution tracker.",
    "scores": {
     "easy": 5,
     "speed": 3,
-    "buyers": 3,
-    "competition": 4,
+    "buyers": 4,
+    "competition": 3,
     "long_term": 3
    },
    "score": 18,
-   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR2kzOWN4aDBxdHYxWTdST0FzeWNlU1ZXWG81MXlJeGoydDhLcTVOeHpsXzVyMzV3Umc3bFYwNFk4MUtkZW5fOF9WXy1IWjB6UHFiQ2xBTXhfY0t2NXZ2NHE3c2tVbDBZY2pVT2VIV00zTUxVeVpyS1hrRjdid1lrMnlhbno3NFF5alRVMWNvUGpFbWM?oc=5",
-   "date": "2026-12-28"
+   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa0c3UkxWc3JyQ1habUh5YjM3LVY0VlV3cXhJa0FvZ0o3dmZwbTN6YkNGQVRtNzMxdDhmbDFZemJKWE11Q2RMYkVrRmg3UkZCZ3BpeWVxUnZZejA3NFowSlJDeW5ubDVGcUUtZHNTcU1Fb0huQzg3M1VpYmRlN25SY3F6QTFJcEtVeHowSU91OUk?oc=5",
+   "date": "2026-12-30"
+  },
+  {
+   "name": "Cost-Saving Health and Fitness Planners",
+   "how": "Build low-cost health and fitness tracking bundles that show people how to stay healthy without spending money. Money comes from digital sales.",
+   "proof": "PBS highlights a major public interest in keeping health and fitness resolutions without spending a ton of money.",
+   "cost_to_start": "$0",
+   "town_can_do": "Research and write budget-friendly meal ideas and workout routines.",
+   "risk": "The health and fitness niche is very crowded with free content.",
+   "money_in": "Within a month",
+   "effort": "low",
+   "steps": [
+    "Compile a list of free bodyweight exercises and low-cost meal planning strategies using AI.",
+    "Format the compiled tips into a structured printable tracker.",
+    "Share the planner digitally for a low price to budget-conscious buyers."
+   ],
+   "first_step": "Compile a list of free bodyweight exercises and low-cost meal planning strategies using AI.",
+   "scores": {
+    "easy": 5,
+    "speed": 2,
+    "buyers": 4,
+    "competition": 2,
+    "long_term": 4
+   },
+   "score": 17,
+   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUzVHTG5ReHdKMXAxX0RFQjkxblFQQVR4TElyZW4yMmNoTC1sUllISl96M3R3QnEtSWtvTnpXVFdHYlZoczVDaXNBdDVHQWlqTjR2UW10X3FQZEJXOExSR1p1TWJtRS1TS0RsUkN2LVMzcWowMHJ6dnFVTVh3R1ltWHlGRWkza0hlNm5IdVk4ckg3Z2IzRmFjbnZSZTVIcURGOFFoVk9XTEFtNmJiMndsMlVLLUx3THJIQnljNQ?oc=5",
+   "date": "2026-12-30"
   }
  ]
 }
