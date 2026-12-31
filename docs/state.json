@@ -5031,7 +5031,7 @@
  },
  "budget": {
   "date": "2026-12-31",
-  "used": 15,
+  "used": 17,
   "daily": 20,
   "used_lite": 10,
   "daily_lite": 20
@@ -7426,7 +7426,9 @@
    "game": "TODAY 03:00 PM ET: Cleveland Cavaliers (15-18) vs LA Clippers (6-26).",
    "pick_team": "Cleveland Cavaliers",
    "pick_score": "115-102",
-   "why": "Cleveland takes care of business at home against a struggling Clippers squad."
+   "why": "Cleveland takes care of business at home against a struggling Clippers squad.",
+   "result": "W",
+   "final": "Cleveland Cavaliers 135, LA Clippers 123"
   },
   {
    "date": "2026-12-31",
@@ -7452,9 +7454,43 @@
   "401910208",
   "401893019",
   "401921891",
-  "401893038"
+  "401893038",
+  "401910228"
  ],
  "film_today": [
+  {
+   "date": "2026-12-31",
+   "run": "postgame",
+   "title": "Cavaliers Take Down Clippers",
+   "script": "That is how you close out the year! 135 to 123, Cavaliers take down the Clippers and move to 16-18. I called this one beforehand, locking in Cleveland at 115-102. That makes my season picks 9-5 now, so we are rolling into the new year. Offensively, putting up 135 points is just massive for this squad, showing how high the ceiling is when everything clicks. This win gives us some serious momentum as we head toward the matchup with Houston on January 3rd. We needed a performance like this to prove we can outscore elite teams. Drop a comment below: does this offensive explosion mean the Cavs are turning the corner for good?",
+   "cards": [
+    {
+     "type": "count",
+     "when": "That is how you",
+     "text": "135",
+     "label": "Points Scored"
+    },
+    {
+     "type": "count",
+     "when": "locks in Cleveland",
+     "text": "9",
+     "label": "Correct Picks"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QSkhoZ3VIckI1RVp4WXdIZy1NN2FZNVBtckFaQ1haSFk1a0FydG1jcFBjdUkwWFlXYVhfWDEwWmc2ejNOajc4a0l6S1JCdFk3c2s5Q3JOQ0tPZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jM3dvZkhMSjNqaVNuU19QdXR6MW1NUGhwd1RZaTNmSkJncmRGUEdYd2RYRDRRNU1ObWdTY0I0WERXbTR2U2hnLVhERk1tUDlUaXBUQmpqR1JuR1U?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjlpWjZpaDFzY0dyNmRaREx6YTd2alp1UGtXYjBrODJabXBMMEFtWUFpM08zcFNQWUNjX0NTMXVHc25rNWZZenlhQzBRUDFhcmdqbHZ3UlYzdmVqYk1qSnVrRG93dFRMMGVjeUZvMjViMXVzNkNDdFlaVkZITEdEcWRrc1FuZUl2ZGtrcUcyWUZzeXRnS0ZJZ2pQUUQ0NG1rUWx6SFNOTFZDMHkzNmFITV9aMHRRZnF5STRacjFva1ZYUlk?oc=5"
+   ],
+   "captions": {
+    "tiktok": "Cavs put up 135 to beat the Clippers! #Cavs #ClevelandCavaliers #NBA #Basketball",
+    "youtube_title": "Cavaliers 135, Clippers 123: Huge Win!",
+    "instagram": "Cavs secure a big 135-123 win over the Clippers to close out the game! #Cavs #NBA #Cleveland",
+    "facebook": "Cavaliers take down the Clippers 135-123. What a win!"
+   }
+  },
   {
    "date": "2026-12-31",
    "run": "postgame",
@@ -7619,87 +7655,39 @@
     "instagram": "Ohio State rolled to a 94-76 win over Oregon to reach 9-6. Iowa is next on Saturday. Are the Buckeyes legit? #ohiostate #buckeyes #collegehoops #bigten",
     "facebook": "Ohio State drops 94 points on Oregon to move to 9-6. Can the Buckeyes keep this offense hot against Iowa on Saturday?"
    }
-  },
-  {
-   "date": "2026-12-31",
-   "run": "morning",
-   "title": "Penn State 27, Kentucky 20: Big Ten Still Runs Football?",
-   "script": "Penn State beating Kentucky 27 to 20 proves Big Ten football still runs the country.\nEverybody outside the Midwest wants to hype up the SEC like they are untouchable.\nThey talk non-stop about southern speed and SEC dominance.\nThen Penn State takes the field on Wednesday and takes care of business.\nFinal score: Penn State 27, Kentucky 20.\nA seven-point win over an SEC team that thought they were ready.\nLook, as an Ohio guy who watches Big Ten battles every Saturday, this is no surprise.\nOur conference is physical, cold, and relentless every single week.\nKentucky thought they had the edge, and Penn State held them to 20 points.\nTwenty-seven to 20 shows you the gap between these conferences is gone.\nThe Big Ten is built different, and this game proved it once again.\nPenn State got the job done, and SEC fans have zero excuses left.\nSettle this debate for me in the comments right now.\nDoes this Penn State win prove the Big Ten is the best conference in college football, or not?",
-   "cards": [
-    {
-     "type": "vs",
-     "when": "Final score: Penn State 27, Kentucky",
-     "text": "27, PENN STATE ; 20, KENTUCKY",
-     "label": "FINAL SCORE"
-    },
-    {
-     "type": "count",
-     "when": "seven-point win over an SEC",
-     "text": "7",
-     "label": "POINT MARGIN"
-    },
-    {
-     "type": "card",
-     "when": "held them to 20 points",
-     "text": "20 PTS ALLOWED",
-     "label": "DEFENSE"
-    },
-    {
-     "type": "list",
-     "when": "Big Ten is the best",
-     "text": "BIG TEN PRIDE ; SEC MYTH BUSTED ; 27-20 VICTORY",
-     "label": "TAKEAWAY"
-    }
-   ],
-   "desk": "national_sports",
-   "sources": [
-    "https://www.espn.com/college-football/game/_/gameId/401874428/penn-state-kentucky"
-   ],
-   "captions": {
-    "tiktok": "Penn State handles Kentucky 27-20 on Wednesday. Big Ten dominance on full display! #PennState #BigTen #CFB #CollegeFootball #SEC",
-    "youtube_title": "Penn State 27, Kentucky 20: Big Ten Still Runs Football?",
-    "instagram": "Penn State takes down Kentucky 27-20 on Wednesday. Does this game prove the Big Ten is still the toughest conference in college football? #PennState #BigTen #KentuckyWildcats #SEC #CFB",
-    "facebook": "Penn State held off Kentucky 27-20 on Wednesday. Does this win prove the Big Ten is the best conference in college football, or was Kentucky just overrated?"
-   }
   }
  ],
  "film_this": {
   "date": "2026-12-31",
   "run": "postgame",
-  "title": "Blue Jackets Crushed by Capitals 8-3",
-  "script": "That was an absolute disaster on the ice tonight. Giving up eight goals to the Capitals is flat-out embarrassing, and there is no sugarcoating an eight to three beating. You simply cannot expect to compete in this league when your defense completely unravels and surrenders eight goals in sixty minutes. I took Columbus to win four to three before puck drop, and I could not have been more wrong. That miss drops my prediction record to seven and five on the year, and I will take that hit right on the chin. But the bigger issue is what this means for Columbus. With this loss, the Blue Jackets drop to nineteen, nineteen, and two. Sitting right at five hundred after forty games tells you everything: this team is stuck in neutral, unable to build any real momentum when it matters most. If they cannot fix the defensive breakdowns immediately, this season will slip away fast. How do you fix this defense moving forward? Drop your thoughts in the comments.",
+  "title": "Cavaliers Take Down Clippers",
+  "script": "That is how you close out the year! 135 to 123, Cavaliers take down the Clippers and move to 16-18. I called this one beforehand, locking in Cleveland at 115-102. That makes my season picks 9-5 now, so we are rolling into the new year. Offensively, putting up 135 points is just massive for this squad, showing how high the ceiling is when everything clicks. This win gives us some serious momentum as we head toward the matchup with Houston on January 3rd. We needed a performance like this to prove we can outscore elite teams. Drop a comment below: does this offensive explosion mean the Cavs are turning the corner for good?",
   "cards": [
    {
-    "type": "vs",
-    "when": "eight to three beating",
-    "text": "3, BLUE JACKETS ; 8, CAPITALS",
-    "label": "Final Score"
+    "type": "count",
+    "when": "That is how you",
+    "text": "135",
+    "label": "Points Scored"
    },
    {
-    "type": "card",
-    "when": "drops my prediction record",
-    "text": "7-5",
-    "label": "Dev's Picks"
-   },
-   {
-    "type": "card",
-    "when": "nineteen, nineteen, and two",
-    "text": "19-19-2",
-    "label": "CBJ Record"
+    "type": "count",
+    "when": "locks in Cleveland",
+    "text": "9",
+    "label": "Correct Picks"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
-   "https://www.espn.com/nhl/game/_/gameId/401893038/capitals-blue-jackets",
-   "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5VWk2dWF5d19OT0I2WW9VLU51SGhRTDNjSUVLUlVwSl9DR1V1NUVwSERoZWxUMWRpX1hadjNCMzlYajd5TUZXZWxqclc4dnZYOEtIaWdncEEtcmtNYmVkclVUMjZsVDkwTFhTMjFR?oc=5",
-   "https://news.google.com/rss/articles/CBMickFVX3lxTE5xeExwa01Ba0NTOUJrRWpXdENIeGE2d0pmeElFLUVkb3JrQVJEQTlWOFVycGk4eVVKNzVERFFBc1ZMM01JR2lBQUZNREl3LVE2WGtrU0NVV0MyZm5xT1p2WlJ1cFZsQUdPcnpMd29VOTE5UQ?oc=5",
-   "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUzU4QUNaeC12ZmlGUzFobmhlRXFka0dfSHY4Z2s3SFZiYnZiU2dEZHY2a1l1aGRUaDdFNHptbXRDempJUDBJVXZ2TUduZUVKQktaOHgtLWM2M0NoU0tnUGVvSnBNZ3d2Wlh0MjlPa3JocFdoSkZlYlZpR3pOMmxzNEpJenQ0dHpfZW9qQQ?oc=5"
+   "https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QSkhoZ3VIckI1RVp4WXdIZy1NN2FZNVBtckFaQ1haSFk1a0FydG1jcFBjdUkwWFlXYVhfWDEwWmc2ejNOajc4a0l6S1JCdFk3c2s5Q3JOQ0tPZw?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jM3dvZkhMSjNqaVNuU19QdXR6MW1NUGhwd1RZaTNmSkJncmRGUEdYd2RYRDRRNU1ObWdTY0I0WERXbTR2U2hnLVhERk1tUDlUaXBUQmpqR1JuR1U?oc=5",
+   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjlpWjZpaDFzY0dyNmRaREx6YTd2alp1UGtXYjBrODJabXBMMEFtWUFpM08zcFNQWUNjX0NTMXVHc25rNWZZenlhQzBRUDFhcmdqbHZ3UlYzdmVqYk1qSnVrRG93dFRMMGVjeUZvMjViMXVzNkNDdFlaVkZITEdEcWRrc1FuZUl2ZGtrcUcyWUZzeXRnS0ZJZ2pQUUQ0NG1rUWx6SFNOTFZDMHkzNmFITV9aMHRRZnF5STRacjFva1ZYUlk?oc=5"
   ],
   "captions": {
-   "tiktok": "Tough 8-3 loss for the Blue Jackets against Washington. We sit at 19-19-2. #CBJ #BlueJackets #NHL #HockeyTok #OhioSports",
-   "youtube_title": "Blue Jackets Humiliated 8-3 by Capitals | Reaction",
-   "instagram": "A brutal 8-3 loss to the Capitals brings the Blue Jackets to 19-19-2 on the season. How does Columbus clean up this defense? #CBJ #BlueJackets #NHL #Hockey #Ohio",
-   "facebook": "An ugly 8-3 loss for the Columbus Blue Jackets against Washington. That drops Columbus to 19-19-2. What is your biggest concern with this team right now?"
+   "tiktok": "Cavs put up 135 to beat the Clippers! #Cavs #ClevelandCavaliers #NBA #Basketball",
+   "youtube_title": "Cavaliers 135, Clippers 123: Huge Win!",
+   "instagram": "Cavs secure a big 135-123 win over the Clippers to close out the game! #Cavs #NBA #Cleveland",
+   "facebook": "Cavaliers take down the Clippers 135-123. What a win!"
   }
  },
  "hooks": {
