@@ -5031,7 +5031,7 @@
  },
  "budget": {
   "date": "2026-12-31",
-  "used": 14,
+  "used": 15,
   "daily": 20,
   "used_lite": 10,
   "daily_lite": 20
@@ -7451,9 +7451,49 @@
   "401893006",
   "401910208",
   "401893019",
-  "401921891"
+  "401921891",
+  "401893038"
  ],
  "film_today": [
+  {
+   "date": "2026-12-31",
+   "run": "postgame",
+   "title": "Blue Jackets Crushed by Capitals 8-3",
+   "script": "That was an absolute disaster on the ice tonight. Giving up eight goals to the Capitals is flat-out embarrassing, and there is no sugarcoating an eight to three beating. You simply cannot expect to compete in this league when your defense completely unravels and surrenders eight goals in sixty minutes. I took Columbus to win four to three before puck drop, and I could not have been more wrong. That miss drops my prediction record to seven and five on the year, and I will take that hit right on the chin. But the bigger issue is what this means for Columbus. With this loss, the Blue Jackets drop to nineteen, nineteen, and two. Sitting right at five hundred after forty games tells you everything: this team is stuck in neutral, unable to build any real momentum when it matters most. If they cannot fix the defensive breakdowns immediately, this season will slip away fast. How do you fix this defense moving forward? Drop your thoughts in the comments.",
+   "cards": [
+    {
+     "type": "vs",
+     "when": "eight to three beating",
+     "text": "3, BLUE JACKETS ; 8, CAPITALS",
+     "label": "Final Score"
+    },
+    {
+     "type": "card",
+     "when": "drops my prediction record",
+     "text": "7-5",
+     "label": "Dev's Picks"
+    },
+    {
+     "type": "card",
+     "when": "nineteen, nineteen, and two",
+     "text": "19-19-2",
+     "label": "CBJ Record"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nhl/game/_/gameId/401893038/capitals-blue-jackets",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5VWk2dWF5d19OT0I2WW9VLU51SGhRTDNjSUVLUlVwSl9DR1V1NUVwSERoZWxUMWRpX1hadjNCMzlYajd5TUZXZWxqclc4dnZYOEtIaWdncEEtcmtNYmVkclVUMjZsVDkwTFhTMjFR?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5xeExwa01Ba0NTOUJrRWpXdENIeGE2d0pmeElFLUVkb3JrQVJEQTlWOFVycGk4eVVKNzVERFFBc1ZMM01JR2lBQUZNREl3LVE2WGtrU0NVV0MyZm5xT1p2WlJ1cFZsQUdPcnpMd29VOTE5UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUzU4QUNaeC12ZmlGUzFobmhlRXFka0dfSHY4Z2s3SFZiYnZiU2dEZHY2a1l1aGRUaDdFNHptbXRDempJUDBJVXZ2TUduZUVKQktaOHgtLWM2M0NoU0tnUGVvSnBNZ3d2Wlh0MjlPa3JocFdoSkZlYlZpR3pOMmxzNEpJenQ0dHpfZW9qQQ?oc=5"
+   ],
+   "captions": {
+    "tiktok": "Tough 8-3 loss for the Blue Jackets against Washington. We sit at 19-19-2. #CBJ #BlueJackets #NHL #HockeyTok #OhioSports",
+    "youtube_title": "Blue Jackets Humiliated 8-3 by Capitals | Reaction",
+    "instagram": "A brutal 8-3 loss to the Capitals brings the Blue Jackets to 19-19-2 on the season. How does Columbus clean up this defense? #CBJ #BlueJackets #NHL #Hockey #Ohio",
+    "facebook": "An ugly 8-3 loss for the Columbus Blue Jackets against Washington. That drops Columbus to 19-19-2. What is your biggest concern with this team right now?"
+   }
+  },
   {
    "date": "2026-12-31",
    "run": "afternoon",
@@ -7625,46 +7665,41 @@
  ],
  "film_this": {
   "date": "2026-12-31",
-  "run": "afternoon",
-  "title": "Blue Jackets Stumble, Bengals Primed, Browns Fighting",
-  "script": "I was completely wrong about the Blue Jackets, and that eight to three blowout against Washington was an absolute disaster.\nI picked Columbus to take care of business, and instead Washington hangs eight goals on us to drop our record to nineteen, nineteen, and two.\nGiving up eight goals in sixty minutes is impossible to defend.\nNext up, Cincinnati.\nThe ten and five Bengals take on the five, nine, and one Ravens tonight, wearing all-white uniforms.\nJoe Burrow was a full participant in practice all week dealing with those ribs, and he already announced he has his victory cigars ready for an AFC North title.\nDon't count your chickens before they hatch, Joe.\nFinally, the Cleveland Browns have zero margin for error.\nCleveland needs a victory over Indianapolis and outside help just to scrape into the playoffs, while Shedeur Sanders says he is tuning out all the outside noise.\nWhich of these three teams has you sweating the most right now?",
+  "run": "postgame",
+  "title": "Blue Jackets Crushed by Capitals 8-3",
+  "script": "That was an absolute disaster on the ice tonight. Giving up eight goals to the Capitals is flat-out embarrassing, and there is no sugarcoating an eight to three beating. You simply cannot expect to compete in this league when your defense completely unravels and surrenders eight goals in sixty minutes. I took Columbus to win four to three before puck drop, and I could not have been more wrong. That miss drops my prediction record to seven and five on the year, and I will take that hit right on the chin. But the bigger issue is what this means for Columbus. With this loss, the Blue Jackets drop to nineteen, nineteen, and two. Sitting right at five hundred after forty games tells you everything: this team is stuck in neutral, unable to build any real momentum when it matters most. If they cannot fix the defensive breakdowns immediately, this season will slip away fast. How do you fix this defense moving forward? Drop your thoughts in the comments.",
   "cards": [
    {
     "type": "vs",
-    "when": "eight to three blowout",
+    "when": "eight to three beating",
     "text": "3, BLUE JACKETS ; 8, CAPITALS",
-    "label": "FINAL"
+    "label": "Final Score"
+   },
+   {
+    "type": "card",
+    "when": "drops my prediction record",
+    "text": "7-5",
+    "label": "Dev's Picks"
    },
    {
     "type": "card",
     "when": "nineteen, nineteen, and two",
     "text": "19-19-2",
-    "label": "CBJ RECORD"
-   },
-   {
-    "type": "list",
-    "when": "victory cigars ready for",
-    "text": "10-5 Record;All-White Unis;Burrow Cigars Ready",
-    "label": "BENGALS TONIGHT"
-   },
-   {
-    "type": "card",
-    "when": "needs a victory over Indianapolis",
-    "text": "MUST WIN + HELP",
-    "label": "BROWNS PLAYOFFS"
+    "label": "CBJ Record"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
    "https://www.espn.com/nhl/game/_/gameId/401893038/capitals-blue-jackets",
-   "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTHNOVlJGcURNUklFdTBkVUg2X2xvbk40TDRZajA0S2lxMjV4Uzk0REMxZVJVSVNiZ3lQVVdSb0tBV2RVZmJ5STNYNHZ4dFdvX1FYWG5RNmdxV2ZYRlJNNDE2VDQxLV9DYW5DckI0V3hELVZxbE9McVNnT1NHWUNMX3c5UTlaWU1aWE9zV3VFMnRmbzQtVlFnalZHamJ2QU1sWUVPMWd1Z0h5RXlBcEZUR2FhVXUtZ3Z5dlltOG9xM21vZ0h3ZlNUT2JCN2Y?oc=5",
-   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSzNJWDFOal9PZDVUTmhuN0ZhRkJ0S0pzbk5aT01nWndncDgteC1XWDFfLUhGdTBSX0JaMTJrUTdGYmpBM1laam1oQ3RBWjBvdUJ3dnFqTl9PQ3pnMzJyRFFpVDNsSVNxOWtOdHQtTXEtem9Dbmo2N3lsajdKY2w2WGppVzZORkxkeEd6ZTA5bHRPRy1WOUYtczRQSk85U0dOdWktel83aUlqQ0pZUzZzYUI0cVNXa0VnelN1VFh6bzNtUQ?oc=5"
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5VWk2dWF5d19OT0I2WW9VLU51SGhRTDNjSUVLUlVwSl9DR1V1NUVwSERoZWxUMWRpX1hadjNCMzlYajd5TUZXZWxqclc4dnZYOEtIaWdncEEtcmtNYmVkclVUMjZsVDkwTFhTMjFR?oc=5",
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE5xeExwa01Ba0NTOUJrRWpXdENIeGE2d0pmeElFLUVkb3JrQVJEQTlWOFVycGk4eVVKNzVERFFBc1ZMM01JR2lBQUZNREl3LVE2WGtrU0NVV0MyZm5xT1p2WlJ1cFZsQUdPcnpMd29VOTE5UQ?oc=5",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUzU4QUNaeC12ZmlGUzFobmhlRXFka0dfSHY4Z2s3SFZiYnZiU2dEZHY2a1l1aGRUaDdFNHptbXRDempJUDBJVXZ2TUduZUVKQktaOHgtLWM2M0NoU0tnUGVvSnBNZ3d2Wlh0MjlPa3JocFdoSkZlYlZpR3pOMmxzNEpJenQ0dHpfZW9qQQ?oc=5"
   ],
   "captions": {
-   "tiktok": "Tough night for Columbus, but huge nights ahead for Cincy and Cleveland. Which Ohio team makes you the most nervous? #BlueJackets #Bengals #Browns #OhioSports #JoeBurrow",
-   "youtube_title": "Blue Jackets Blown Out, Bengals Primed, Browns on the Brink",
-   "instagram": "Eight goals allowed in Columbus, Burrow pulling out cigars, and Cleveland clinging to postseason life. Who delivers this week? #OhioSports #BlueJackets #Bengals #Browns",
-   "facebook": "Tough night for the Blue Jackets giving up eight to Washington, while Cincinnati and Cleveland face massive moments ahead. Who are you backing?"
+   "tiktok": "Tough 8-3 loss for the Blue Jackets against Washington. We sit at 19-19-2. #CBJ #BlueJackets #NHL #HockeyTok #OhioSports",
+   "youtube_title": "Blue Jackets Humiliated 8-3 by Capitals | Reaction",
+   "instagram": "A brutal 8-3 loss to the Capitals brings the Blue Jackets to 19-19-2 on the season. How does Columbus clean up this defense? #CBJ #BlueJackets #NHL #Hockey #Ohio",
+   "facebook": "An ugly 8-3 loss for the Columbus Blue Jackets against Washington. That drops Columbus to 19-19-2. What is your biggest concern with this team right now?"
   }
  },
  "hooks": {
