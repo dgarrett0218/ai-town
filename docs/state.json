@@ -1,9 +1,6 @@
 {
  "memory": {
   "known_trends": [
-   "Platform Revenue Share Differences",
-   "Browns and Bengals Week 15",
-   "AFC North Battle",
    "YouTube Monetization 2027",
    "Cavs Back-to-Back",
    "Blue Jackets in Philly",
@@ -60,7 +57,10 @@
    "Cincinnati Bengals vs Baltimore Ravens",
    "afc playoff picture entering week 17",
    "cavaliers win over clippers",
-   "bengals win over ravens"
+   "bengals win over ravens",
+   "Cavaliers Win Over Clippers",
+   "Bengals Win Over Ravens",
+   "Blue Jackets Loss to Capitals"
   ],
   "ideas": [
    {
@@ -306,7 +306,17 @@
    "https://www.espn.com/nba/game/_/gameId/401910241/cavaliers-hornets",
    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMzRlckRyWjc4Z1RrQzliVDBDd25lNFBTN19LNTBGRkl3eHlKVnF6dEllUzRrQ2k3WlNyUWVuUVp5TUMxTHZ4NzN3OV8xTUJTVjZac3RFNXhmSVVyWGVudGZQQ1Y4dXJGYkxiWVFnQmgtR1I4d2FOWWNIQzRRVnhmWE5KNTlPUmRxREg5dGF1eWtEWmFS?oc=5",
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVM5eE9hVGYwTHAzaVJPcXk5U0FKRnNPMDBDSnZhWUtLMVNiS0RYV1FaYi1IMGRBWkJNNnpnRWh4bGFsVzZ4YWhqVlBMWHJyX195djdnWS1QVnJNV21JZFg2YXlvUUFpWFpsdl9JUWozcnc1SEg1aEpERVZSbGZ4VGZhZzBRUXJBTGlBbENtRE5rT3A0bzdlSXdrQWNpTVAtdHp0N3NMZ0Z1QQ?oc=5",
-   "https://www.espn.com/nfl/story/_/id/50924441/bills-joe-brady-coach-year-josh-allen"
+   "https://www.espn.com/nfl/story/_/id/50924441/bills-joe-brady-coach-year-josh-allen",
+   "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
+   "https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers",
+   "https://www.espn.com/nhl/game/_/gameId/401893038/capitals-blue-jackets",
+   "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaWVwU2dLM1AtLUY2MGlITER5bTlGczVSZWh3NURDYXR3aG9KN3VMV2JVMVFWUjhjRjNFT1lqbkI2dzZqT21mbjFMTDNvQVotZnpjSWVxcW5jSWxnSE9LSWRzXzloRzBuTDNQRWNDNklkbzM2SHh0U0VnV2VCcTRpTzhwVXZwNlh3WHBnN1dLWnNIWVJrMmxCc3lzLTFpWV9jajBmb0hpaVFxVDFxVTZVWVhiSGZIQVBmRkZNWkxFTHdBU2lzUjlYYzN6OA?oc=5",
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa1MxU09yWE9oVVdWOEpLNGhrNHI0YldyaVc1Z3FlRnQ5RlRWUHkyUVFHNC03ak1ERE5EQVEzdi1PaUd2X2xXUHh5NDBUaWJNYlZJNVRCWVd3WnRZUWpxVll1YzFMN1o2ckM4QmJDVEhOcV9kSUVKTmU2MmNfbTNmNGpYU0cyUWstWUtobTNmdFM?oc=5",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRkpJb1Iwb1NMekV5cTA5UWFDQWxZYnpxR2N2VzZmcjB6SDhYaDh3U3ZZSGVyT3BIQnpWLXBjMmJWZDVEeUQ1eVl6WFpXTHBBSUxTUFNNZVhONmhvSFFWcjFBTzkxb2F2Y3lySEtVeUJ2aEZtTThvcHRLX2xQOUUtSnFYbVdpU01sZzlLWE9LVDNLUy1iaTkwSzB6UnB1dTR4UklOQmxSOE8tNG5pcERpSVFNWHBKY1kyVHpPMkdYcURyZw?oc=5",
+   "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0S0FMSGJLUTZ1Nm9rZEdnZHlqWXdCbW5OaHl3UmJEejZNcGdtZ0stWUFLUUtnTloxM3U3R3hYVE5CZVFxV0k5Y2VoT21jajcybDY4MFB3?oc=5",
+   "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDVWZnR1QVZOYUR3dWg0ZGpCYzJxeHlQYVhzTjdNVnV3VEI1dG9MNGtGQnNpMnhlT2JzcXloS0kyT3BvNjJVWmlnYzFYSVdkRjBoT2hiUVNNd3RIMlpLc0lJS0VwRXNnV2t1YmV0Vk9hNE5oalQ0YXNVUUZ4bE95cU5hb3p3WHlWTlk0Rk1GUDdyNkZWMTZkX0MwMjlnRmZxRGJqYlB6UQ?oc=5",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQm9jS3BrY0g3Y0U5WFh2QkU2OU1uTUlXTU90OGFvempvcjhnTWhFX2cwZzdyQjJ6dThOU3dMZ0RVVUgyUEJDandkbnhQTjFualpneUlfVFNhN1ZOSmlRVml5akp0QTlTOEUyelA2d0dnS2FTRjVuUUN6Y1VkemZxd3VqNU84R2lWNDNNN19EYm9BbmFJSERyakFBcHJya0U?oc=5",
+   "https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notre-dame"
   ],
   "manager_last": {
    "results_count": 0,
@@ -381,12 +391,12 @@
    "Every Florida and Nebraska Player Got Penalized?! Overreaction or Not",
    "Bengals Clinch AFC North After OT Thriller",
    "Cavs Drop 135 On Clippers",
-   "Is Joe Brady actually Coach of the Year?"
+   "Is Joe Brady actually Coach of the Year?",
+   "Ohio Sports Round-Up: Bengals, Cavs, and Jackets",
+   "The Dexter Lawrence Play That Won the AFC North",
+   "Is Notre Dame Winning It All After Cotton Bowl Win?"
   ],
   "recent_formats": [
-   "nobody_talking",
-   "rapid_three",
-   "overreaction",
    "by_the_numbers",
    "report_card",
    "hot_take",
@@ -413,7 +423,10 @@
    "overreaction",
    "by_the_numbers",
    "report_card",
-   "hot_take"
+   "hot_take",
+   "rapid_three",
+   "nobody_talking",
+   "overreaction"
   ],
   "pitched": [
    "The State House Restaurant",
@@ -454,7 +467,9 @@
    "Commuters and travelers struggle to block loud transit noise with mid-tier wirel",
    "Light sleepers and side-sleepers suffer from ear pain and poor fit caused by con",
    "Tailgate canopy tents that are difficult to open and close in open spaces",
-   "Camping tables for tailgating lack durability and easy usability"
+   "Camping tables for tailgating lack durability and easy usability",
+   "Backyard grillers waste money on mediocre mid-range gas grills that fail rigorou",
+   "Indoor cooks and apartment grillers are tired of gimmicky microwave grill pans a"
   ],
   "channel_ids": {
    "@espn": "UCiio0ydw439X13KyZgMIcHw",
@@ -1087,6 +1102,14 @@
    {
     "date": "2027-01-01",
     "title": "Is Joe Brady actually Coach of the Year?"
+   },
+   {
+    "date": "2027-01-01",
+    "title": "Ohio Sports Round-Up: Bengals, Cavs, and Jackets"
+   },
+   {
+    "date": "2027-01-01",
+    "title": "Is Notre Dame Winning It All After Cotton Bowl Win?"
    }
   ],
   "portal_lists": {
@@ -1796,7 +1819,8 @@
     "price": "$29.99",
     "score": 9,
     "date": "2026-12-25",
-    "proof": []
+    "proof": [],
+    "dropped": true
    },
    {
     "line": "slogan",
@@ -1826,7 +1850,8 @@
     "price": "$48.99",
     "score": 9,
     "date": "2026-12-25",
-    "proof": []
+    "proof": [],
+    "dropped": true
    },
    {
     "line": "sauce",
@@ -2036,7 +2061,8 @@
     "price": "$29.99",
     "score": 10,
     "date": "2026-12-27",
-    "proof": []
+    "proof": [],
+    "dropped": true
    },
    {
     "line": "slogan",
@@ -2397,6 +2423,66 @@
     "score": 9,
     "date": "2026-12-31",
     "proof": []
+   },
+   {
+    "line": "sauce",
+    "item": "heavyweight tee",
+    "color": "vintage black",
+    "placement": "back",
+    "design_text": "GOT 2 MUCH SAUCE",
+    "line2": "EST. OHIO",
+    "look": "distressed block font, small chest hit on front left",
+    "why_now": "Heavyweight vintage black tees are what everyone wears right now for that effortless streetwear fit.",
+    "title": "Got 2 Much Sauce Heavyweight Vintage Black Tee",
+    "tags": [
+     "too much sauce",
+     "streetwear tee",
+     "heavyweight shirt",
+     "vintage black",
+     "ohio style",
+     "dad streetwear",
+     "box fit tee",
+     "graphic tee",
+     "mens streetwear",
+     "cool shirts",
+     "oversized fit",
+     "apparel",
+     "tiktok shop"
+    ],
+    "price": "$29.99",
+    "score": 9,
+    "date": "2027-01-01",
+    "proof": []
+   },
+   {
+    "line": "slogan",
+    "item": "oversized tee",
+    "color": "sand",
+    "placement": "back",
+    "design_text": "IS JOE BRADY ACTUALLY",
+    "line2": "COACH OF THE YEAR",
+    "look": "bold retro varsity font arched across the back, blank front",
+    "why_now": "Fans are repeating this exact question everywhere online after the latest massive coaching debates.",
+    "title": "Coach of the Year Sand Oversized Tee",
+    "tags": [
+     "coach of the year",
+     "sand tee",
+     "oversized shirt",
+     "football fan tee",
+     "sports debate",
+     "boxy fit",
+     "mens style",
+     "graphic tee",
+     "streetwear",
+     "neutral shirt",
+     "funny sports",
+     "dad shirt",
+     "tiktok fashion"
+    ],
+    "price": "$32.99",
+    "score": 8,
+    "date": "2027-01-01",
+    "proof": []
    }
   ],
   "dropship_board": [
@@ -2547,9 +2633,9 @@
   ],
   "mayor_notes": {
    "Merch Studio": {
-    "note": "Stop pitching unproven slogans with zero social proof; tie merch directly to confirmed viral moments.",
-    "grade": "C",
-    "date": "2026-12-31"
+    "note": "Stop pitching unproven slogans with zero social proof or tie-in to Dev's audience.",
+    "grade": "F",
+    "date": "2027-01-01"
    },
    "Idea Lab": {
     "note": "Abandon generic AI drama channels and focus on local sports or service monetization.",
@@ -2567,9 +2653,9 @@
     "date": "2026-12-28"
    },
    "Ohio Sports Arena": {
-    "note": "Ensure all scripts are fully generated; 'The Massive Bengals Concern' was submitted blank.",
+    "note": "Ensure script text generates fully without blank or half-truncated lines.",
     "grade": "C",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
    },
    "Game Day": {
     "note": "Never plan or suggest using live broadcast footage or game streams.",
@@ -2577,14 +2663,19 @@
     "date": "2026-12-28"
    },
    "Problem Hunter": {
-    "note": "Tailgate canopy season is cold in January; pivot problems toward current seasonal garage, indoor tech, or winter sports prep.",
-    "grade": "C",
-    "date": "2026-12-30"
+    "note": "Focus on high-converting winter/indoor consumer pain points with exact Amazon affiliate tags.",
+    "grade": "B",
+    "date": "2027-01-01"
    },
    "Trend Scout": {
-    "note": "Strictly filter any suggestion that risks live game broadcast overlap or unauthorized footage flags.",
-    "grade": "C",
-    "date": "2026-12-30"
+    "note": "Deliver specific hot takes and debate angles rather than generic game recaps.",
+    "grade": "B",
+    "date": "2027-01-01"
+   },
+   "National Sports Desk": {
+    "note": "Add an immediate affiliate or merch hook so sports takes can monetize immediately.",
+    "grade": "B",
+    "date": "2027-01-01"
    }
   },
   "family_plan_date": "2026-12-29",
@@ -2801,57 +2892,121 @@
   "checkin_read": []
  },
  "totals": {
-  "videos": 104,
+  "videos": 107,
   "ideas": 20,
-  "trends": 62,
-  "runs": 26,
-  "ai_calls": 210,
-  "tokens": 638249
+  "trends": 65,
+  "runs": 27,
+  "ai_calls": 214,
+  "tokens": 673863
  },
  "last_run": {
-  "at": "2027-01-01T12:54:52+00:00",
-  "run": "morning",
-  "requests": 9,
-  "allowance": 9,
-  "used_today": 10,
-  "tokens": 17339,
+  "at": "2027-01-01T21:40:25+00:00",
+  "run": "afternoon",
+  "requests": 4,
+  "allowance": 10,
+  "used_today": 14,
+  "tokens": 35614,
   "practice": false,
   "status": {
-   "ohio_sports": "worked",
-   "game_day": "worked",
-   "kids_studio": "worked",
-   "family_channel": "worked",
-   "national_sports": "worked",
-   "manager": "worked",
-   "ad_studio": "worked",
    "trend_scout": "worked",
-   "idea_lab": "resting",
-   "doitall": "worked",
-   "bank": "worked"
+   "ohio_sports": "worked",
+   "national_sports": "worked",
+   "game_studio": "worked",
+   "problem_hunter": "worked",
+   "shirt_studio": "worked",
+   "dropship_lab": "worked"
   }
  },
  "briefing": {
-  "headline": "5 new videos this morning.",
-  "do_today": [],
+  "headline": "Focus on rapid Ohio sports content and low-friction affiliate hooks while zero-revenue pitches get shelved.",
   "picks": [
    {
     "district": "Ohio Sports Arena",
-    "pitch": "Bengals Clinch AFC North After OT Thriller",
-    "why": "Top find from this district (picked without AI to save budget)."
+    "pitch": "Ohio Sports Round-Up: Bengals, Cavs, and Jackets short video",
+    "why": "Fast turnaround local sports recap drives high regional organic engagement and channel growth.",
+    "money": "$35",
+    "minutes": 25,
+    "days_to_cash": 7,
+    "confidence": 7
    },
    {
     "district": "National Sports Desk",
-    "pitch": "Is Joe Brady actually Coach of the Year?",
-    "why": "Top find from this district (picked without AI to save budget)."
+    "pitch": "Is Notre Dame Winning It All After Cotton Bowl Win? short video",
+    "why": "Notre Dame bowl reactions command huge national view volume with minimal production effort.",
+    "money": "$40",
+    "minutes": 20,
+    "days_to_cash": 7,
+    "confidence": 7
    },
    {
-    "district": "Ad Studio",
-    "pitch": "Mary Means Business: A clean, mobile-friendly website for a new business (home, menu or services, hours, map, contact, photos): $300 to build, they pay about $12 a year for their own domain name. Optional $25 a month for updates. Best for new businesses with no website or only a Facebook page. Example to show them: https://dgarrett0218.github.io/ai-town/sites/demo/",
-    "why": "Top find from this district (picked without AI to save budget)."
+    "district": "Problem Hunter",
+    "pitch": "Don't buy Forty-dollar microwave grill pans -> buy Our Place Electric Grill",
+    "why": "Direct comparison review hooks solve a real consumer gripe and convert affiliate sales without upfront inventory.",
+    "money": "$50",
+    "minutes": 30,
+    "days_to_cash": 14,
+    "confidence": 6
    }
   ],
-  "next_level": "",
-  "note": "The Mayor rested to save AI budget; this briefing was written without AI."
+  "grades": [
+   {
+    "district": "Ohio Sports Arena",
+    "grade": "C",
+    "fix": "Ensure script text generates fully without blank or half-truncated lines."
+   },
+   {
+    "district": "National Sports Desk",
+    "grade": "B",
+    "fix": "Add an immediate affiliate or merch hook so sports takes can monetize immediately."
+   },
+   {
+    "district": "Problem Hunter",
+    "grade": "B",
+    "fix": "Focus on high-converting winter/indoor consumer pain points with exact Amazon affiliate tags."
+   },
+   {
+    "district": "Merch Studio",
+    "grade": "F",
+    "fix": "Stop pitching unproven slogans with zero social proof or tie-in to Dev's audience."
+   },
+   {
+    "district": "Trend Scout",
+    "grade": "B",
+    "fix": "Deliver specific hot takes and debate angles rather than generic game recaps."
+   }
+  ],
+  "orders": [
+   {
+    "task": "Record and publish a 60-second Short on the Notre Dame Cotton Bowl reaction using your own voice and graphics.",
+    "minutes": 25,
+    "why": "Taps into massive organic search traffic right after the game for ad revenue and follower growth."
+   },
+   {
+    "task": "Record and post the Ohio Sports Round-Up covering the Bengals win, Cavs explosion, and Blue Jackets blowout.",
+    "minutes": 30,
+    "why": "Captures local Ohio sports viewers across three teams in one punchy video."
+   },
+   {
+    "task": "Draft a short script/review comparing gimmicky microwave pans to electric indoor grills with an affiliate bio link.",
+    "minutes": 35,
+    "why": "Builds high-intent affiliate revenue from buyers tired of wasted kitchen gadgets."
+   },
+   {
+    "task": "Review video descriptions and pin comments with active affiliate links on today's new uploads.",
+    "minutes": 15,
+    "why": "Ensures every eyeball generated today has a direct, frictionless path to cash."
+   }
+  ],
+  "do_today": [
+   "Record and publish a 60-second Short on the Notre Dame Cotton Bowl reaction using your own voice and graphics.",
+   "Record and post the Ohio Sports Round-Up covering the Bengals win, Cavs explosion, and Blue Jackets blowout.",
+   "Draft a short script/review comparing gimmicky microwave pans to electric indoor grills with an affiliate bio link.",
+   "Review video descriptions and pin comments with active affiliate links on today's new uploads."
+  ],
+  "minutes": 105,
+  "next_level": "Attach a relevant affiliate link or pinned product pitch directly to every high-engagement sports reaction short.",
+  "note": "We are cutting out dead merch designs and prioritizing zero-cost affiliate and short-form video monetization.",
+  "week_review": null
  },
  "ideas": [
   {
@@ -2987,6 +3142,36 @@
  ],
  "trends": [
   {
+   "name": "Cavaliers Win Over Clippers",
+   "kind": "search",
+   "why_hot": "The Cleveland Cavaliers defeated the LA Clippers 135 to 123, bringing their record to 16-18.",
+   "angle": "Dropping 135 on the Clippers is the kind of offensive explosion we needed to see. Let's talk about whether this squad is finally figuring it out.",
+   "format": "hot take",
+   "post_by": "tonight",
+   "source": "https://goracers.com/news/2026/12/31/mens-basketball-racers-set-to-ring-in-the-new-year-friday-afternoon",
+   "date": "2027-01-01"
+  },
+  {
+   "name": "Bengals Win Over Ravens",
+   "kind": "search",
+   "why_hot": "The Cincinnati Bengals beat the Baltimore Ravens 37 to 30, bringing their record to 11-5.",
+   "angle": "Putting up 37 points against Baltimore to get to 11-5 is huge. I am breaking down how the offense carried us through this one.",
+   "format": "reaction",
+   "post_by": "tonight",
+   "source": "https://www.cagesideseats.com/aew/494390/aew-dynamite-results-live-discussion-jan-1-2027-the-alpha-takes-his-shot",
+   "date": "2027-01-01"
+  },
+  {
+   "name": "Blue Jackets Loss to Capitals",
+   "kind": "search",
+   "why_hot": "The Columbus Blue Jackets lost to the Washington Capitals 8 to 3, dropping their record to 19-19-2.",
+   "angle": "Giving up 8 goals to Washington is rough after getting to 19-19-2. Time to look at what went wrong on defense.",
+   "format": "overreaction or not",
+   "post_by": "tonight",
+   "source": "https://www.si.com/college-football/cfp-quarterfinals-mid-postseason-live-winners-and-losers-welcome-to-utah-century",
+   "date": "2027-01-01"
+  },
+  {
    "name": "afc playoff picture entering week 17",
    "kind": "search",
    "why_hot": "NFL Week 17 playoff scenarios show the Bengals clinched the AFC North and the Browns are in must-win mode.",
@@ -3035,39 +3220,99 @@
    "post_by": "today before 3:00 PM ET",
    "source": "",
    "date": "2026-12-31"
-  },
-  {
-   "name": "Cincinnati Bengals vs Baltimore Ravens",
-   "kind": "ohio_fans",
-   "why_hot": "The Cincinnati Bengals play the Baltimore Ravens tonight at 08:15 PM ET with the Bengals at 10-5 and Ravens at 5-9-1.",
-   "angle": "Prime time primetime. 10-5 Bengals facing Baltimore tonight at 8:15, let's get this dub.",
-   "format": "hot take",
-   "post_by": "today before 8:15 PM ET",
-   "source": "",
-   "date": "2026-12-31"
-  },
-  {
-   "name": "Oregon vs Ohio State",
-   "kind": "search",
-   "why_hot": "It has over 2,000 searches right now with the game currently live.",
-   "angle": "Bucknuts are sweating through the first quarter right now. Need a live reaction up immediately while this 38-37 shootout is still happening.",
-   "format": "reaction",
-   "post_by": "tonight",
-   "source": "https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30",
-   "date": "2026-12-30"
-  },
-  {
-   "name": "Blue Jackets Win Over Canadiens",
-   "kind": "ohio_fans",
-   "why_hot": "The Blue Jackets beat the Montreal Canadiens 4 to 3, bringing their record to 19-18-2.",
-   "angle": "Columbus is sitting at 19-18-2 after taking down Montreal. Let's talk about if this squad is finally stringing some real momentum together.",
-   "format": "hot take",
-   "post_by": "tomorrow morning",
-   "source": "https://pagesix.com/2026/12/30/celebrity-news/busy-philipps-reveals-the-bizarre-symptoms-that-led-to-brain-tumor-diagnosis-i-became-hyperfocused-on-men-in-power/",
-   "date": "2026-12-30"
   }
  ],
  "videos": [
+  {
+   "title": "Ohio Sports Round-Up: Bengals, Cavs, and Jackets",
+   "district": "ohio_sports",
+   "format": "rapid_three",
+   "team": "bengals",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-29/2027-01-01-afternoon-ohio-sports-round-up-bengals-cavs-and-jackets.mp4",
+   "seconds": 37.4,
+   "caption": "A wild Thursday across Ohio sports with two huge wins and one tough road loss. Which outcome surprised you most?",
+   "hashtags": [
+    "bengals",
+    "cavaliers",
+    "bluejackets",
+    "nfl",
+    "nba",
+    "nhl",
+    "ohiosports"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
+    "https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers",
+    "https://www.espn.com/nhl/game/_/gameId/401893038/capitals-blue-jackets"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2027-01-01",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "The Dexter Lawrence Play That Won the AFC North",
+   "district": "ohio_sports",
+   "format": "nobody_talking",
+   "team": "bengals",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-29/2027-01-01-afternoon-the-dexter-lawrence-play-that-won-the-afc-north.mp4",
+   "seconds": 35.7,
+   "caption": "Dexter Lawrence sealed the AFC North title with that overtime sack. Is Lawrence the biggest reason this team can make a deep run?",
+   "hashtags": [
+    "bengals",
+    "cincinnatibengals",
+    "dexterlawrence",
+    "afcnorth",
+    "nfl",
+    "bengalsnation"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaWVwU2dLM1AtLUY2MGlITER5bTlGczVSZWh3NURDYXR3aG9KN3VMV2JVMVFWUjhjRjNFT1lqbkI2dzZqT21mbjFMTDNvQVotZnpjSWVxcW5jSWxnSE9LSWRzXzloRzBuTDNQRWNDNklkbzM2SHh0U0VnV2VCcTRpTzhwVXZwNlh3WHBnN1dLWnNIWVJrMmxCc3lzLTFpWV9jajBmb0hpaVFxVDFxVTZVWVhiSGZIQVBmRkZNWkxFTHdBU2lzUjlYYzN6OA?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa1MxU09yWE9oVVdWOEpLNGhrNHI0YldyaVc1Z3FlRnQ5RlRWUHkyUVFHNC03ak1ERE5EQVEzdi1PaUd2X2xXUHh5NDBUaWJNYlZJNVRCWVd3WnRZUWpxVll1YzFMN1o2ckM4QmJDVEhOcV9kSUVKTmU2MmNfbTNmNGpYU0cyUWstWUtobTNmdFM?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRkpJb1Iwb1NMekV5cTA5UWFDQWxZYnpxR2N2VzZmcjB6SDhYaDh3U3ZZSGVyT3BIQnpWLXBjMmJWZDVEeUQ1eVl6WFpXTHBBSUxTUFNNZVhONmhvSFFWcjFBTzkxb2F2Y3lySEtVeUJ2aEZtTThvcHRLX2xQOUUtSnFYbVdpU01sZzlLWE9LVDNLUy1iaTkwSzB6UnB1dTR4UklOQmxSOE8tNG5pcERpSVFNWHBKY1kyVHpPMkdYcURyZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0S0FMSGJLUTZ1Nm9rZEdnZHlqWXdCbW5OaHl3UmJEejZNcGdtZ0stWUFLUUtnTloxM3U3R3hYVE5CZVFxV0k5Y2VoT21jajcybDY4MFB3?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "NFL.com"
+   ],
+   "date": "2027-01-01",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Is Notre Dame Winning It All After Cotton Bowl Win?",
+   "district": "national_sports",
+   "format": "overreaction",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-29/2027-01-01-afternoon-is-notre-dame-winning-it-all-after-cotton-bowl-win.mp4",
+   "seconds": 36.6,
+   "caption": "Notre Dame survives Iowa 34-21 to make the CFP semifinals against Utah. Are the Irish actually going all the way?",
+   "hashtags": [
+    "CFBPlayoff",
+    "NotreDame",
+    "CottonBowl",
+    "CollegeFootball",
+    "UtahFootball",
+    "CFB"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDVWZnR1QVZOYUR3dWg0ZGpCYzJxeHlQYVhzTjdNVnV3VEI1dG9MNGtGQnNpMnhlT2JzcXloS0kyT3BvNjJVWmlnYzFYSVdkRjBoT2hiUVNNd3RIMlpLc0lJS0VwRXNnV2t1YmV0Vk9hNE5oalQ0YXNVUUZ4bE95cU5hb3p3WHlWTlk0Rk1GUDdyNkZWMTZkX0MwMjlnRmZxRGJqYlB6UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQm9jS3BrY0g3Y0U5WFh2QkU2OU1uTUlXTU90OGFvempvcjhnTWhFX2cwZzdyQjJ6dThOU3dMZ0RVVUgyUEJDandkbnhQTjFualpneUlfVFNhN1ZOSmlRVml5akp0QTlTOEUyelA2d0dnS2FTRjVuUUN6Y1VkemZxd3VqNU84R2lWNDNNN19EYm9BbmFJSERyakFBcHJya0U?oc=5",
+    "https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notre-dame"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2027-01-01",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
   {
    "title": "Bengals Clinch AFC North After OT Thriller",
    "district": "ohio_sports",
@@ -4109,99 +4354,101 @@
    "run": "afternoon",
    "business": "",
    "pitch": ""
-  },
-  {
-   "title": "Browns OT loss to Ravens means the season is over",
-   "district": "ohio_sports",
-   "format": "overreaction",
-   "team": "browns",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-19/2026-12-27-afternoon-browns-ot-loss-to-ravens-means-the-season-is-over.mp4",
-   "seconds": 21.6,
-   "caption": "Is the Browns season over after that brutal overtime loss to Baltimore? Overreaction or not?",
-   "hashtags": [
-    "browns",
-    "ravens",
-    "nflweek16",
-    "cleveland",
-    "football",
-    "afcnorth"
-   ],
-   "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZ3hJUGZiYzN0R2FPVnVQSzhuT3pFeUhfUjZBSzZBX1p6aWZpYTlYcHFDM3ZldzVMMENuVlVpS3ZiM3RvZWJvSE5iYThfdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDNQTlptczFhVEZoMERpdE51VkUzOU1lYjJYR1VWNDBVQldxWnZ3dkdabm9kdlBncFJPcFRPekNyTnhQQktGdE5LQ1RkUzBNUzBuOEJXTVNZcVJobEtwYXVIdDFEZzR2TlhoZDF2T3RnNDl1TXFSWlV2SWpWZlllSEs0eEUteVFaTUpsUzZsMHFQTjVlT0wxS3hQSC1YTkpzSnM4?oc=5"
-   ],
-   "source_names": [
-    "ESPN",
-    "NFL.com",
-    "theScore"
-   ],
-   "date": "2026-12-27",
-   "run": "afternoon",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "Broncos Clinch Playoff Spot",
-   "district": "national_sports",
-   "format": "by_the_numbers",
-   "team": "national",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-19/2026-12-27-afternoon-broncos-clinch-playoff-spot.mp4",
-   "seconds": 23.7,
-   "caption": "Broncos lock it in. Are they a real threat or an easy out?",
-   "hashtags": [
-    "nfl",
-    "broncos",
-    "playoffs",
-    "football",
-    "patriots",
-    "sports"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3dnBnU1JLNlYza1RUQ3RDN01UaFcwSkYteGxWQTBUb1BmcGpFS0U2eDdlWFVDU1I0d0N2b3ZJN1hRN3NudHQwazljbWVNdXZBbFNwZy1oT0RkTFY4MVd0NlJTTQ?oc=5"
-   ],
-   "source_names": [
-    "NFL.com"
-   ],
-   "date": "2026-12-27",
-   "run": "afternoon",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "Bengals Drop 41 on Colts: Week 16 Report Card",
-   "district": "ohio_sports",
-   "format": "report_card",
-   "team": "bengals",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-bengals-drop-41-on-colts-week-16-report-card.mp4",
-   "seconds": 33.8,
-   "caption": "Cincinnati rolls to 10-5 with a 41-23 win over the Colts behind 4 Burrow TDs and 5 forced turnovers. What grade do you give this squad?",
-   "hashtags": [
-    "Bengals",
-    "WhoDey",
-    "RuleTheJungle",
-    "NFL",
-    "JoeBurrow",
-    "BengalsNation"
-   ],
-   "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY2hTamJIczE3dTcyUGJtVnNmUDJtVjR0V0h1RG1KWXNyMzFIM3hKLUc3Nm1kSF95UWd2NGNOSnpkRDNNS19kdzItNHhJZmQzTG9oMUxIRGtodnV0R1VBYzdHRGxkWXZHN3ZJQWdMaGlYejM4M1Z4M2hoVG5DLUF0N3BJRXhqeTVmVGN4Q0FEdTY5ajI5SXUzSWhuN20zZFQwVUlycVFCZUZIZDhSeEE?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1RJUEhvanBIQkVRajEwWG40aWg4OVhWbWVXM0R4WUx4b3pNWXd1SzhHREVfcXpmWXp3eW9iRnlWRmRNTjdhUkp5V3pibFVjWnQyZk15LUNia2prc2VWY25hVTljODRiaXRTa2xCa2ZlcHQ5YU9jX0t3OVM3VHdTYTgtX3ZsNGpoQjJwZXNmcDh5bnpwS1NoZFhocFMxQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS1kxT2hSbGpkckhNRE1WRTl4TUlleXhFRUUxdEJ0ZV9ZcW9HWExyemZ0c3lLeFVQNTFYTTZFTnJzS0NQbG83cFRRcm92VGdpSDNiem5wZE5MUlNZZUEyTHQwUXJkd2ZTSnFvWVc0N28yWS1SWmpHTE1qbVhVQkNhMEpnWldBWV9VQTZQNDk1ZDNXdTA3endUUkw4em9JX2xy?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1doaGUwbF9vWVBwR1N0MHhCN1VlMHhsa2VwWDlxaVVFZXMySTFMbTRCTUtWbk1CUzdpYkE1MldFakJQbW5wcHRrWmk1cm9OLVRpd20xSTliWGdMQ2hjdnBjRmY4VVRsS1lBRHMxaVN2M3VsZzAwVGx1TTQ1OU0xb0N3cw?oc=5"
-   ],
-   "source_names": [
-    "ESPN",
-    "theScore"
-   ],
-   "date": "2026-12-27",
-   "run": "morning",
-   "business": "",
-   "pitch": ""
   }
  ],
  "log": [
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Scout: post on \"Cavaliers Win Over Clippers\" tonight: Dropping 135 on the Clippers is the kind of offensive explosion we needed to see. Let's talk about whether this squad is finally figuring it out."
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Scout: post on \"Bengals Win Over Ravens\" tonight: Putting up 37 points against Baltimore to get to 11-5 is huge. I am breaking down how the offense carried us through this one."
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Scout: post on \"Blue Jackets Loss to Capitals\" tonight: Giving up 8 goals to Washington is rough after getting to 19-19-2. Time to look at what went wrong on defense."
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Scarlet wrote (rapid three): Ohio Sports Round-Up: Bengals, Cavs, and Jackets"
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Scarlet wrote (nobody talking): The Dexter Lawrence Play That Won the AFC North"
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Dash wrote (overreaction): Is Notre Dame Winning It All After Cotton Bowl Win?"
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Arcade Ace checked 1 game(s) and found 3 upgrade(s)"
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Hunter: don't buy Generic mid-range gas grills, buy Weber Genesis E-330 Gas Grill"
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Hunter: don't buy Forty-dollar microwave grill pans and no, buy Our Place Electric Grill"
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Merch Studio found 2 idea(s): GOT 2 MUCH SAUCE (sauce, heavyweight tee); IS JOE BRADY ACTUALLY (slogan, oversized tee)"
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Merch Studio threw out 3 idea(s): a team/player/brand name, or no proof people want it."
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Merch drop day: NOTHING CAME IN TODAY, TOO MUCH SAUCE, MOST DANGEROUS"
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Dropship Lab found 3 product(s): Portable Cordless Air Duster (~$17 profit each); Magnetic Heated Stadium Seat Cushion (~$24 profit each); Desktop Cable Management Box Organizer (~$12 profit each)"
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Mayor: Focus on rapid Ohio sports content and low-friction affiliate hooks while zero-revenue pitches get shelved."
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Mayor graded Ohio Sports Arena: C (fix: Ensure script text generates fully without blank or half-truncated lines.)"
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Mayor graded National Sports Desk: B (fix: Add an immediate affiliate or merch hook so sports takes can monetize immediately.)"
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Mayor graded Problem Hunter: B (fix: Focus on high-converting winter/indoor consumer pain points with exact Amazon affiliate tags.)"
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Mayor graded Merch Studio: F (fix: Stop pitching unproven slogans with zero social proof or tie-in to Dev's audience.)"
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Mayor graded Trend Scout: B (fix: Deliver specific hot takes and debate angles rather than generic game recaps.)"
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Mayor's pick #1 (Ohio Sports Arena): Ohio Sports Round-Up: Bengals, Cavs, and Jackets short video"
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Mayor's pick #2 (National Sports Desk): Is Notre Dame Winning It All After Cotton Bowl Win? short video"
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Mayor's pick #3 (Problem Hunter): Don't buy Forty-dollar microwave grill pans -> buy Our Place Electric Grill"
+  },
+  {
+   "at": "2027-01-01T21:40:25+00:00",
+   "text": "Mayor's orders posted to your GitHub app (#12)."
+  },
   {
    "at": "2027-01-01T12:54:52+00:00",
    "text": "Scarlet wrote (by the numbers): Bengals Clinch AFC North After OT Thriller"
@@ -4909,135 +5156,47 @@
   {
    "at": "2026-12-28T12:59:05+00:00",
    "text": "Dev's Pick: Cleveland Cavaliers (112-109)"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Kids Studio: no new short today. Episodes come out on Tuesday, Thursday, Saturday so each one gets real time."
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Family Channel: this week's plan is already made."
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Dash wrote (nobody talking): Ravens Overtime Win Shows The Truth About AFC North"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Coach Sauce: Twenty-four thousand followers is sitting right there waiting to talk to you, Dev, so go reply to that Sunday check-in comment right now before you do anything else."
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Maddie found Qamaria Yemeni Coffee (Coffee Shop) for a website"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Maddie found Butter Room 1295 (Dinner Lounge) for a shoutout"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Scout: post on \"Cavs at Celtics\" tonight before 8 PM ET: Coming off that 123-104 win over the Wizards, hitting 15-17, we have to walk right into Boston against a 23-8 squad tonight."
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Scout: post on \"Browns Loss to Ravens\" tonight: That 23-20 loss to Baltimore hurts, dropping us to 8-7 when we needed every inch. Tough pill to swallow for the Dawg Pound."
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Scout: post on \"Blue Jackets Loss to Oilers\" tonight: Dropping a tight 4-3 game to the Oilers puts us right at 18-18-2. We need to bounce back fast."
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Idea Lab found: AI Short Drama Channel (17/25)"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Idea Lab found: AI YouTube Channel Strategy (16/25)"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Idea Lab found: Home Energy Cost-Saving Guides (18/25)"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Mr. Do-It-All: no storms coming; pushing in-season jobs."
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Mr. Do-It-All lined up 12 pro(s) for Snow removal, Christmas lights, TV mounting, Plumbing and wrote this week's posts"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Goldie at the Bank: no new price check today (weekly on Sundays)."
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Mayor's inspector pulled 1 item(s) that broke your rules: Game Day: LIVE plan mentions showing the game broadcast"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Mayor: Zero dollars earned yet, so free local business outreach and direct-to-camera sports shorts are the immediate focus."
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Mayor graded Ohio Sports Arena: B (fix: Finish the Jarrett Allen story completely without cutting off mid-sentence.)"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Mayor graded National Sports Desk: A"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Mayor graded Ad Studio: A"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Mayor graded Trend Scout: A"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Mayor graded Idea Lab: C (fix: Abandon generic AI drama channels and focus on local sports or service monetization.)"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Mayor graded Manager: B (fix: Drop the scheduled live stream watch-along to avoid any risk of game broadcast warnings.)"
   }
  ],
  "spent_dollars": 0,
  "pitches_to_mayor": {
   "Ohio Sports Arena": [
-   "Bengals Clinch AFC North After OT Thriller",
-   "Cavs Drop 135 On Clippers"
+   "Ohio Sports Round-Up: Bengals, Cavs, and Jackets",
+   "The Dexter Lawrence Play That Won the AFC North"
   ],
   "National Sports Desk": [
-   "Is Joe Brady actually Coach of the Year?"
-  ],
-  "Ad Studio": [
-   "Mary Means Business: A clean, mobile-friendly website for a new business (home, menu or services, hours, map, contact, photos): $300 to build, they pay about $12 a year for their own domain name. Optional $25 a month for updates. Best for new businesses with no website or only a Facebook page. Example to show them: https://dgarrett0218.github.io/ai-town/sites/demo/",
-   "Qamaria Yemeni Coffee: Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial."
+   "Is Notre Dame Winning It All After Cotton Bowl Win?"
   ],
   "Trend Scout": [
-   "afc playoff picture entering week 17",
-   "cavaliers win over clippers",
-   "bengals win over ravens"
+   "Cavaliers Win Over Clippers",
+   "Bengals Win Over Ravens",
+   "Blue Jackets Loss to Capitals"
   ],
-  "Manager": [
-   "Twenty-four thousand followers is a great start, Dev, but you can't build an empire if you're sitting on the bench scared of a copyright strike.",
-   "Post: Bengals Clinch AFC North After OT Thriller (5:30 PM)"
+  "Problem Hunter": [
+   "Backyard grillers waste money on mediocre mid-range gas grills that fail rigorous durability and performance standards.",
+   "Indoor cooks and apartment grillers are tired of gimmicky microwave grill pans and problematic nonstick grill surfaces that trigger consumer backlash."
   ],
-  "Mr. Do-It-All": [
-   "Push Snow removal this week (in season right now)",
-   "Push Christmas lights takedown this week (in season right now)"
+  "Dropship Lab": [
+   "Sell Portable Cordless Air Duster at $34.99: about $17 profit each, gamers and dads",
+   "Sell Magnetic Heated Stadium Seat Cushion at $49.99: about $24 profit each, Ohio sports fans and dads",
+   "Sell Desktop Cable Management Box Organizer at $24.99: about $12 profit each, gamers and parents"
   ],
-  "Bank": [
-   "Best next buy: One Printify sample order (Merch Studio), worth it the exact moment Dev has a live TikTok Shop video ready to feature the physical shirt"
+  "Game Studio": [
+   "Upgrade Pocket Passer: Add a daily challenge mode with a seed-based schedule and a dedicated main menu button showing a timer and reward badge.",
+   "Upgrade Pocket Passer: Implement unlockable ball skins, stadium lighting presets, and receiver gloves purchasable with in-game yards gained.",
+   "Upgrade Pocket Passer: Add a pre-snap play selection screen where holding key 1-4 chooses between short, deep, run-fake, or quick-out routes before the pocket clock starts."
+  ],
+  "Merch Studio": [
+   "Drop: \"NOTHING CAME IN TODAY\" heavyweight tee",
+   "Drop: \"TOO MUCH SAUCE\" heavyweight tee",
+   "Drop: \"MOST DANGEROUS\" hoodie"
   ]
  },
  "budget": {
   "date": "2027-01-01",
-  "used": 10,
+  "used": 14,
   "daily": 20,
-  "used_lite": 2,
+  "used_lite": 7,
   "daily_lite": 20
  },
  "coach": {
@@ -5702,6 +5861,96 @@
   ]
  },
  "archive": [
+  {
+   "title": "Browns OT loss to Ravens means the season is over",
+   "district": "ohio_sports",
+   "format": "overreaction",
+   "team": "browns",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-19/2026-12-27-afternoon-browns-ot-loss-to-ravens-means-the-season-is-over.mp4",
+   "seconds": 21.6,
+   "caption": "Is the Browns season over after that brutal overtime loss to Baltimore? Overreaction or not?",
+   "hashtags": [
+    "browns",
+    "ravens",
+    "nflweek16",
+    "cleveland",
+    "football",
+    "afcnorth"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZ3hJUGZiYzN0R2FPVnVQSzhuT3pFeUhfUjZBSzZBX1p6aWZpYTlYcHFDM3ZldzVMMENuVlVpS3ZiM3RvZWJvSE5iYThfdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDNQTlptczFhVEZoMERpdE51VkUzOU1lYjJYR1VWNDBVQldxWnZ3dkdabm9kdlBncFJPcFRPekNyTnhQQktGdE5LQ1RkUzBNUzBuOEJXTVNZcVJobEtwYXVIdDFEZzR2TlhoZDF2T3RnNDl1TXFSWlV2SWpWZlllSEs0eEUteVFaTUpsUzZsMHFQTjVlT0wxS3hQSC1YTkpzSnM4?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "NFL.com",
+    "theScore"
+   ],
+   "date": "2026-12-27",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Broncos Clinch Playoff Spot",
+   "district": "national_sports",
+   "format": "by_the_numbers",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-19/2026-12-27-afternoon-broncos-clinch-playoff-spot.mp4",
+   "seconds": 23.7,
+   "caption": "Broncos lock it in. Are they a real threat or an easy out?",
+   "hashtags": [
+    "nfl",
+    "broncos",
+    "playoffs",
+    "football",
+    "patriots",
+    "sports"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3dnBnU1JLNlYza1RUQ3RDN01UaFcwSkYteGxWQTBUb1BmcGpFS0U2eDdlWFVDU1I0d0N2b3ZJN1hRN3NudHQwazljbWVNdXZBbFNwZy1oT0RkTFY4MVd0NlJTTQ?oc=5"
+   ],
+   "source_names": [
+    "NFL.com"
+   ],
+   "date": "2026-12-27",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Bengals Drop 41 on Colts: Week 16 Report Card",
+   "district": "ohio_sports",
+   "format": "report_card",
+   "team": "bengals",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-bengals-drop-41-on-colts-week-16-report-card.mp4",
+   "seconds": 33.8,
+   "caption": "Cincinnati rolls to 10-5 with a 41-23 win over the Colts behind 4 Burrow TDs and 5 forced turnovers. What grade do you give this squad?",
+   "hashtags": [
+    "Bengals",
+    "WhoDey",
+    "RuleTheJungle",
+    "NFL",
+    "JoeBurrow",
+    "BengalsNation"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY2hTamJIczE3dTcyUGJtVnNmUDJtVjR0V0h1RG1KWXNyMzFIM3hKLUc3Nm1kSF95UWd2NGNOSnpkRDNNS19kdzItNHhJZmQzTG9oMUxIRGtodnV0R1VBYzdHRGxkWXZHN3ZJQWdMaGlYejM4M1Z4M2hoVG5DLUF0N3BJRXhqeTVmVGN4Q0FEdTY5ajI5SXUzSWhuN20zZFQwVUlycVFCZUZIZDhSeEE?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1RJUEhvanBIQkVRajEwWG40aWg4OVhWbWVXM0R4WUx4b3pNWXd1SzhHREVfcXpmWXp3eW9iRnlWRmRNTjdhUkp5V3pibFVjWnQyZk15LUNia2prc2VWY25hVTljODRiaXRTa2xCa2ZlcHQ5YU9jX0t3OVM3VHdTYTgtX3ZsNGpoQjJwZXNmcDh5bnpwS1NoZFhocFMxQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS1kxT2hSbGpkckhNRE1WRTl4TUlleXhFRUUxdEJ0ZV9ZcW9HWExyemZ0c3lLeFVQNTFYTTZFTnJzS0NQbG83cFRRcm92VGdpSDNiem5wZE5MUlNZZUEyTHQwUXJkd2ZTSnFvWVc0N28yWS1SWmpHTE1qbVhVQkNhMEpnWldBWV9VQTZQNDk1ZDNXdTA3endUUkw4em9JX2xy?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1doaGUwbF9vWVBwR1N0MHhCN1VlMHhsa2VwWDlxaVVFZXMySTFMbTRCTUtWbk1CUzdpYkE1MldFakJQbW5wcHRrWmk1cm9OLVRpd20xSTliWGdMQ2hjdnBjRmY4VVRsS1lBRHMxaVN2M3VsZzAwVGx1TTQ1OU0xb0N3cw?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "theScore"
+   ],
+   "date": "2026-12-27",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
   {
    "title": "Can Columbus Survive Edmonton After Capitals Meltdown?",
    "district": "ohio_sports",
@@ -7601,6 +7850,94 @@
  "film_today": [
   {
    "date": "2027-01-01",
+   "run": "afternoon",
+   "title": "Ohio Sports Round-Up: Bengals, Cavs, and Jackets",
+   "script": "Thursday night in Ohio was pure fireworks and absolute heartbreak.\nThree games. Two massive wins. One total disaster.\nStart in Cincinnati.\nThe Bengals took down Baltimore thirty-seven to thirty in overtime.\nThey are now eleven and five and officially AFC North champions.\nI called that one on my picks record, and Joe Burrow delivered.\nThen roll up to Cleveland.\nThe Cavaliers dropped one hundred thirty-five on the LA Clippers, winning one hundred thirty-five to one hundred twenty-three.\nCleveland pushes to sixteen and eighteen, and that offense looked completely unstoppable.\nI called that one too.\nNow for the ugly part.\nThe Columbus Blue Jackets went into Washington and got smoked eight to three.\nEight goals allowed.\nColumbus drops to nineteen, nineteen, and two on the year.\nMy picks missed that one, and honestly, the defense never showed up.\nTwo electric wins, one terrible beatdown.\nWhich Ohio squad showed you the most Thursday night?\nDrop your answer below.",
+   "cards": [
+    {
+     "type": "list",
+     "when": "Two massive wins. One total",
+     "text": "Bengals Win (11-5);Cavs Win (16-18);Jackets Fall (19-19-2)",
+     "label": "OHIO RECAP"
+    },
+    {
+     "type": "card",
+     "when": "thirty-seven to thirty in overtime",
+     "text": "CIN 37, BAL 30 (OT)",
+     "label": "FINAL"
+    },
+    {
+     "type": "card",
+     "when": "winning one hundred thirty-five to",
+     "text": "CLE 135, LAC 123",
+     "label": "FINAL"
+    },
+    {
+     "type": "card",
+     "when": "smoked eight to three",
+     "text": "CBJ 3, WSH 8",
+     "label": "FINAL"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
+    "https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers",
+    "https://www.espn.com/nhl/game/_/gameId/401893038/capitals-blue-jackets"
+   ],
+   "captions": {
+    "tiktok": "Thursday night Ohio sports recap: Bengals clinch the North, Cavs put up 135, and Jackets fall hard. Which game shocked you? #Bengals #Cavs #CBJ #OhioSports",
+    "youtube_title": "Bengals Clinch, Cavs Drop 135, Jackets Stumble",
+    "instagram": "Two big wins and one tough beatdown for Ohio on Thursday night. Who impressed you most? #Bengals #Cavaliers #BlueJackets #Ohio #Sports",
+    "facebook": "A wild Thursday for Ohio sports: Bengals take the AFC North in OT, Cavs drop 135, and the Blue Jackets struggle in Washington. What stood out to you?"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "run": "afternoon",
+   "title": "Is Notre Dame Winning It All After Cotton Bowl Win?",
+   "script": "Overreaction or not: Notre Dame is winning the national championship.\nFighting Irish fans are losing their minds right now.\nThey held off an Iowa comeback to take the Cotton Bowl thirty-four to twenty-one.\nNow they are marching straight into the College Football Playoff semifinals.\nAnd who is waiting for them next? Utah.\nEveryone in South Bend is already fitting themselves for championship rings.\nHere is my ruling: massive overreaction.\nYeah, Notre Dame put thirty-four points up on the board against Iowa.\nAnd yeah, they handled business when Iowa tried to make that push.\nRespect where it is due.\nHolding off a Big Ten team in a massive bowl game is tough.\nBut let us pump the brakes before we hand them the trophy.\nUtah in the semifinals is not going down easy.\nSurviving Iowa is one thing; winning two more playoff games is another.\nSo hit the comments and tell me.\nIs Notre Dame actually national title bound, or does Utah knock them out?",
+   "cards": [
+    {
+     "type": "vs",
+     "when": "thirty-four to twenty-one",
+     "text": "34, NOTRE DAME ; 21, IOWA",
+     "label": "COTTON BOWL"
+    },
+    {
+     "type": "card",
+     "when": "College Football Playoff semifinals",
+     "text": "CFP SEMIS",
+     "label": "ADVANCING"
+    },
+    {
+     "type": "card",
+     "when": "waiting for them next? Utah",
+     "text": "VS UTAH",
+     "label": "NEXT MATCHUP"
+    },
+    {
+     "type": "card",
+     "when": "Here is my ruling: massive overreaction",
+     "text": "OVERREACTION",
+     "label": "VERDICT"
+    }
+   ],
+   "desk": "national_sports",
+   "sources": [
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDVWZnR1QVZOYUR3dWg0ZGpCYzJxeHlQYVhzTjdNVnV3VEI1dG9MNGtGQnNpMnhlT2JzcXloS0kyT3BvNjJVWmlnYzFYSVdkRjBoT2hiUVNNd3RIMlpLc0lJS0VwRXNnV2t1YmV0Vk9hNE5oalQ0YXNVUUZ4bE95cU5hb3p3WHlWTlk0Rk1GUDdyNkZWMTZkX0MwMjlnRmZxRGJqYlB6UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQm9jS3BrY0g3Y0U5WFh2QkU2OU1uTUlXTU90OGFvempvcjhnTWhFX2cwZzdyQjJ6dThOU3dMZ0RVVUgyUEJDandkbnhQTjFualpneUlfVFNhN1ZOSmlRVml5akp0QTlTOEUyelA2d0dnS2FTRjVuUUN6Y1VkemZxd3VqNU84R2lWNDNNN19EYm9BbmFJSERyakFBcHJya0U?oc=5",
+    "https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notre-dame"
+   ],
+   "captions": {
+    "tiktok": "Notre Dame takes down Iowa 34-21 in the Cotton Bowl and heads to the CFP semifinals against Utah! Overreaction or not: are the Irish winning it all? #CFBPlayoff #NotreDame #CottonBowl #CollegeFootball",
+    "youtube_title": "Is Notre Dame Winning the National Championship? Cotton Bowl Reaction",
+    "instagram": "Notre Dame holds off Iowa 34-21 to advance to the CFP semifinals against Utah. Are the Irish legit title favorites or is this hype out of control? Drop your take below. #CFBPlayoff #NotreDame #CottonBowl #CollegeFootball #CFB",
+    "facebook": "Notre Dame holds off an Iowa comeback to win the Cotton Bowl 34-21 and punch their ticket to the CFP semifinals against Utah. Overreaction or not: are the Irish winning the national championship?"
+   }
+  },
+  {
+   "date": "2027-01-01",
    "run": "morning",
    "title": "Bengals Clinch AFC North After OT Thriller",
    "script": "Joe Burrow just dropped four hundred and ten passing yards.\nThat is not a typo.\nFour hundred and ten yards to drag the Bengals past the Ravens in overtime.\nCinicinati is now eleven and five.\nThey just clinched the AFC North.\nJoe Burrow calls it a stepping stone.\nThink about that.\nJacoby Brissett fumbled late and Baltimore choked another fourth quarter lead.\nThey love to do that.\nIs this the year Cincinnati finally gets the whole thing?\nTell me in the comments.",
@@ -7669,86 +8006,50 @@
     "instagram": "Is Joe Brady actually Coach of the Year? #JoeBrady #BuffaloBills #JoshAllen #NFL #Football",
     "facebook": "Is Joe Brady actually Coach of the Year in his very first season in Buffalo?"
    }
-  },
-  {
-   "date": "2027-01-01",
-   "run": "postgame",
-   "title": "Bengals Outlast Ravens 37-30 in Week 17 Thriller",
-   "script": "That is how you close out a massive division rivalry! Cincinnati walks out with a thrilling 37 to 30 victory over Baltimore, and yes, yours truly called this win to move our season record to 9 and 5. Tee Higgins completely stepped up with a massive 106-yard night, while Joe Burrow kept preaching the winning formula: find number one. Baltimore gave us everything they had behind Zay Flowers racking up 159 yards and Derrick Henry scoring twice, but Cincinnati's firepower simply refused to be denied down the stretch. Sitting at 11 and 5 after Week 17, this team is peaking right when everything matters most. Stacking 37 points against that Baltimore defense sends a clear message that nobody in the AFC wants to see Burrow and this offense rolling into January with this kind of momentum. Did this offensive shootout prove the Bengals are the team to beat right now? Drop your thoughts in the comments.",
-   "cards": [
-    {
-     "type": "vs",
-     "when": "thrilling 37 to 30 victory",
-     "text": "37, BENGALS ; 30, RAVENS",
-     "label": "FINAL"
-    },
-    {
-     "type": "count",
-     "when": "massive 106-yard night",
-     "text": "106",
-     "label": "HIGGINS YDS"
-    },
-    {
-     "type": "card",
-     "when": "Sitting at 11 and 5",
-     "text": "11-5 RECORD",
-     "label": "WEEK 17"
-    }
-   ],
-   "desk": "ohio_sports",
-   "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FckZYMk1pMTFyZDJ6QVlPbC1aVDJ4SlUzSlVvQ3JENDBXR3NYbUJvaWNpRnBfdGRKZGtqR19Ka1NXLXlWeHltamVzY0JIbEMwbTZTbGk2UG9yUnZiN3R3NEhESzEwZEpQaUp6VFhmSVNFbHpBX3E4?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE02LWt3MndhRl9qTU9zNjZJa0tIMGczeU40TjBkODhLdFgyTTR3ejBtV1JiRlM1ZVpyazliWk8xZld6NjlJdnM0NXhCVlRXa3lUR1RySXJfQlJRZnhGVVNLUXhMeG5JNVpEclVjamExdw?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWlhaVTBNZWpCeFZoR2t4OVVRRWNBdDNoWWd2NThOUnlQT2N2cmxfaXJlSXJLS21IeEZPWnpxRm4yeFBYcjB3ektPMU10WXpxdkxvQTFMQXZlTVFzYy1ldWZCdDNzc2x4UmhwazBoWjlmMXFMUHVhSzM2M296TG11NmVGWG56WGZBWG9iRUZrVk9VcmJiV3o4?oc=5"
-   ],
-   "captions": {
-    "tiktok": "Bengals take down Baltimore 37-30! Who can stop this offense right now? #Bengals #NFL #RuleTheJungle #Ravens #WhoDey",
-    "youtube_title": "Bengals Outlast Ravens 37-30! Week 17 Reaction",
-    "instagram": "Cincinnati grinds out a huge 37-30 win over Baltimore to hit 11-5. Drop your postgame grades below! #Bengals #NFL #WhoDey #RuleTheJungle",
-    "facebook": "Final: Bengals 37, Ravens 30. Cincinnati improves to 11-5 after a wild Week 17 shootout! Are the Bengals the team to beat?"
-   }
   }
  ],
  "film_this": {
   "date": "2027-01-01",
-  "run": "morning",
-  "title": "Bengals Clinch AFC North After OT Thriller",
-  "script": "Joe Burrow just dropped four hundred and ten passing yards.\nThat is not a typo.\nFour hundred and ten yards to drag the Bengals past the Ravens in overtime.\nCinicinati is now eleven and five.\nThey just clinched the AFC North.\nJoe Burrow calls it a stepping stone.\nThink about that.\nJacoby Brissett fumbled late and Baltimore choked another fourth quarter lead.\nThey love to do that.\nIs this the year Cincinnati finally gets the whole thing?\nTell me in the comments.",
+  "run": "afternoon",
+  "title": "Ohio Sports Round-Up: Bengals, Cavs, and Jackets",
+  "script": "Thursday night in Ohio was pure fireworks and absolute heartbreak.\nThree games. Two massive wins. One total disaster.\nStart in Cincinnati.\nThe Bengals took down Baltimore thirty-seven to thirty in overtime.\nThey are now eleven and five and officially AFC North champions.\nI called that one on my picks record, and Joe Burrow delivered.\nThen roll up to Cleveland.\nThe Cavaliers dropped one hundred thirty-five on the LA Clippers, winning one hundred thirty-five to one hundred twenty-three.\nCleveland pushes to sixteen and eighteen, and that offense looked completely unstoppable.\nI called that one too.\nNow for the ugly part.\nThe Columbus Blue Jackets went into Washington and got smoked eight to three.\nEight goals allowed.\nColumbus drops to nineteen, nineteen, and two on the year.\nMy picks missed that one, and honestly, the defense never showed up.\nTwo electric wins, one terrible beatdown.\nWhich Ohio squad showed you the most Thursday night?\nDrop your answer below.",
   "cards": [
    {
-    "type": "count",
-    "when": "four hundred and ten passing yards",
-    "text": "410",
-    "label": "YARDS"
+    "type": "list",
+    "when": "Two massive wins. One total",
+    "text": "Bengals Win (11-5);Cavs Win (16-18);Jackets Fall (19-19-2)",
+    "label": "OHIO RECAP"
    },
    {
     "type": "card",
-    "when": "eleven and five",
-    "text": "11-5",
-    "label": "RECORD"
+    "when": "thirty-seven to thirty in overtime",
+    "text": "CIN 37, BAL 30 (OT)",
+    "label": "FINAL"
    },
    {
     "type": "card",
-    "when": "clinched the AFC North",
-    "text": "AFC NORTH",
-    "label": "CHAMPIONS"
+    "when": "winning one hundred thirty-five to",
+    "text": "CLE 135, LAC 123",
+    "label": "FINAL"
+   },
+   {
+    "type": "card",
+    "when": "smoked eight to three",
+    "text": "CBJ 3, WSH 8",
+    "label": "FINAL"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
    "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
-   "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17",
-   "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcm5FalBYMjJxTy1IMkJJZnZIekJ2ZGZJd2hGQk4zaXR3VjZkSlBJVTdaNlpBTTh0aXlfUUF4OUc2b0lKSTdMT1hTUnd5R2ZZaUpsWW1KVktqaFZvdG1hMllVNEphNE9uTzE4a1pUbnp0djg3NUVYNFI0a1dPOUNzaHJ0ZmZQaUVqUDNNWkVETjRyVDU1NHRFNS1QcUV3Qzk5UVFnTFRfWFFnYVF3cHc?oc=5",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkbllzX19tbGtnUF9zTnJ4c2Q3TjdhazFONDBXSnpaQkJnUHNmaEZhbk9SY2FkUXVuS19MZGZBWXNfcDdmcUVQVUF3ODRLNnRLeGxfYXh2bklJOHM?oc=5",
-   "https://www.espn.com/nfl/story/_/id/50936077/joe-burrow-rallies-bengals-afc-north-title-see-stepping-stone",
-   "https://www.espn.com/nfl/story/_/id/50936139/ravens-drop-another-heartbreaker-fall-bengals-over"
+   "https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers",
+   "https://www.espn.com/nhl/game/_/gameId/401893038/capitals-blue-jackets"
   ],
   "captions": {
-   "tiktok": "Joe Burrow just dropped 410 yards to win the AFC North. Is this our year? #bengals #joeburrow #afcnorth #nfl",
-   "youtube_title": "Bengals Clinch AFC North After OT Thriller",
-   "instagram": "Joe Burrow is playing out of his mind. Are the Bengals going all the way? #bengals #joeburrow #afcnorth #nfl",
-   "facebook": "Joe Burrow just dropped 410 yards to win the AFC North in overtime."
+   "tiktok": "Thursday night Ohio sports recap: Bengals clinch the North, Cavs put up 135, and Jackets fall hard. Which game shocked you? #Bengals #Cavs #CBJ #OhioSports",
+   "youtube_title": "Bengals Clinch, Cavs Drop 135, Jackets Stumble",
+   "instagram": "Two big wins and one tough beatdown for Ohio on Thursday night. Who impressed you most? #Bengals #Cavaliers #BlueJackets #Ohio #Sports",
+   "facebook": "A wild Thursday for Ohio sports: Bengals take the AFC North in OT, Cavs drop 135, and the Blue Jackets struggle in Washington. What stood out to you?"
   }
  },
  "hooks": {
@@ -7854,6 +8155,86 @@
   "channels_checked": 11
  },
  "problems": [
+  {
+   "problem": "Backyard grillers waste money on mediocre mid-range gas grills that fail rigorous durability and performance standards.",
+   "who": "Dads, patio cooks, and winter outdoor grillers wanting lasting equipment",
+   "bad": "Generic mid-range gas grills",
+   "why_bad": "Testing dozens of gas grills proves most mid-range models fail to perform consistently or justify their high price tags.",
+   "better": "Weber Genesis E-330 Gas Grill",
+   "why_better": "Longtime grillers report it is the rare mid-range upgrade that genuinely feels worth the investment.",
+   "hook": "Most mid-range gas grills are a total waste of money.",
+   "script": "Before you drop hundreds on a random mid-tier gas grill this season, listen up. Testers spent over a month burning through twenty-four different gas grills just to find a few that do not disappoint, and backyard cooks constantly complain that mid-range upgrades never feel worth the cash. They heat unevenly and fall apart fast. The one people who grill constantly keep recommending is the Weber Genesis E-330. Owners report this is the rare mid-range upgrade that actually feels worth the price tag. It gives you heavy-duty build quality, rock-solid heat retention, and reliable performance season after season. Stop gambling on flimsy big-box grills that leave you frustrated and needing a replacement in two years. Get the workhorse people actually stand behind. It's in my showcase.",
+   "caption": "Do not waste cash on flimsy mid-tier grills that rust out in two seasons. Get the one that is actually worth it. #bbqtiktok #grillmaster #gasgrill #patiofinds #ad \u00b7 AI host \u00b7 links may earn a commission",
+   "guide": {
+    "title": "",
+    "chapters": []
+   },
+   "on_screen": [
+    "24 gas grills tested for a month",
+    "Most mid-range grills fail the test",
+    "Weber Genesis E-330 is worth the upgrade"
+   ],
+   "pain": 8,
+   "pay": 9,
+   "score": 17,
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fNmJEeklCYTFxOFFac1AwZFVsUm5pOTRvWEhqcXhIMEtmbWRpSF8zQ3Z4UWRhSDJWRlBfZm4xUlNtZlFib0gtSWhaaWpta1h6QnQzc0ZoRWU1YXEzaW5scg?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZE5GZ3F0R1VHcnpINzNYWk93MkgwM3Q5WVpjSzdBUWZJNUN0MHVWd2pNR3J4Sml2UmhBUWtXS1M5LVBFelZlTTJSTWl5VjhVRjY2RXNvMmphdnoyVWFDWXIzS04tZ2NYR2JWSzNYNXZhcUFOcUZveGlTbEtLYUZiOQ?oc=5"
+   ],
+   "better_sources": [
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZE5GZ3F0R1VHcnpINzNYWk93MkgwM3Q5WVpjSzdBUWZJNUN0MHVWd2pNR3J4Sml2UmhBUWtXS1M5LVBFelZlTTJSTWl5VjhVRjY2RXNvMmphdnoyVWFDWXIzS04tZ2NYR2JWSzNYNXZhcUFOcUZveGlTbEtLYUZiOQ?oc=5"
+   ],
+   "shop_links": {
+    "TikTok Shop": "https://www.tiktok.com/search?q=Weber+Genesis+E-330+Gas+Grill",
+    "Amazon": "https://www.amazon.com/s?k=Weber+Genesis+E-330+Gas+Grill"
+   },
+   "niche": "grills and grilling tools",
+   "host": "Nia",
+   "date": "2027-01-01",
+   "upgrade": "Longtime grillers report it is the rare mid-range upgrade that genuinely feels worth the investment.",
+   "invention": "Weber Genesis E-330 Gas Grill",
+   "video": "Most mid-range gas grills are a total waste of money."
+  },
+  {
+   "problem": "Indoor cooks and apartment grillers are tired of gimmicky microwave grill pans and problematic nonstick grill surfaces that trigger consumer backlash.",
+   "who": "Indoor cooks, apartment dwellers, and winter grillers avoiding the outdoor cold",
+   "bad": "Forty-dollar microwave grill pans and nonstick grill surfaces",
+   "why_bad": "Cheap microwave grill pans produce subpar meat and nonstick grill surfaces face heavy consumer backlash over surface coatings.",
+   "better": "Our Place Electric Grill",
+   "why_better": "It delivers authentic indoor grilling performance that reviewers report converts even dedicated charcoal grill lovers.",
+   "hook": "Stop trying to grill your steaks in the microwave.",
+   "script": "Stop buying forty-dollar microwave grill pans and sketchy nonstick indoor plates. People are already fed up with nonstick grill surfaces causing customer backlash, and nobody actually wants microwave-steamed meat pretending to have grill marks. If you want real grilled flavor without standing in freezing Ohio snow, the one people keep recommending is the Our Place Electric Grill. Reviewers say it gets hot enough to convert die-hard charcoal grill lovers, and you can use it right on your kitchen counter. You get real sear, zero winter frostbite, and no weird chemical peeling that shoppers are complaining about everywhere right now. Ditch the novelty microwave pans and get an indoor setup that actually cooks like a real grill. The link is in my bio.",
+   "caption": "Say goodbye to sad microwave meat and peeling grill coatings. Here is the indoor electric grill people swear by. #grillingtips #indoorgrill #kitchengadgets #cookingtiktok #ad \u00b7 AI host \u00b7 links may earn a commission",
+   "guide": {
+    "title": "",
+    "chapters": []
+   },
+   "on_screen": [
+    "Skip the $40 microwave grill pan",
+    "Backlash against cheap nonstick surfaces",
+    "Our Place Electric Grill converts charcoal fans"
+   ],
+   "pain": 7,
+   "pay": 8,
+   "score": 15,
+   "sources": [
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS09sdmdEN3JpX196SEFoQnpabjBOZnY5eGdmekRiRm9JZzZEMmhrWHI2aGVMb08zMUdQdkx6VFRIR3BBYk9JUkNETzBXVmZ2QW0wUXpjellTOVA2Y2hkSGJkWXFvTXlPSk96RWMyRjRCV3BMdmVvZjY4TC1feGllWEJVaHAyczVpWGwxLVdrSjA3dDBNeXh3RC01c0tpZjdROGVtSldBYWl6WHUwbXJtTXE3SnNXUFE?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWk1LbVpPUC10cC1oRkNvTXZ5MThOV2ZXc3FRTEF4bzdSZXpiUDdPQWZwZGVrRU9qWXhCemJ4dmRmS1AwcVVGVDZneVJ3U2gtMkduVVJhdERvMTZ1LVg0SzhQanZTNGlTZFUzZWJPNWxzc2VyOUpKYXZDMll6RVktSi1JRjJXSHhnV2tCdi0yVWJ0eFIxai04MTRuc19oTS1LdzVvWWhWcXlpT3ZWRzJWR3gxZldfdw?oc=5"
+   ],
+   "better_sources": [
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE96VWlMSnJiSFFMU1p2cVh3Q2NDTWhIOHBjOHF0UUIyVU03R2lLOGRSX0hSejY5RnVfUTc4eXg5a3ZuNlRRbktkWTRiUE81clFlZXBRWmpZeHdXU1lpcUh5YkNycnVzRDg1c3NmdXB2X1hiVm5KME1YaGdOdHlwZw?oc=5"
+   ],
+   "shop_links": {
+    "TikTok Shop": "https://www.tiktok.com/search?q=Our+Place+Electric+Grill",
+    "Amazon": "https://www.amazon.com/s?k=Our+Place+Electric+Grill"
+   },
+   "niche": "grills and grilling tools",
+   "host": "Nia",
+   "date": "2027-01-01",
+   "upgrade": "It delivers authentic indoor grilling performance that reviewers report converts even dedicated charcoal grill lovers.",
+   "invention": "Our Place Electric Grill",
+   "video": "Stop trying to grill your steaks in the microwave."
+  },
   {
    "problem": "Tailgate canopy tents that are difficult to open and close in open spaces",
    "who": "Tailgaters and parents setting up game day hangouts",
@@ -8261,89 +8642,123 @@
    "upgrade": "Wirecutter tested options to find specific pairs that reliably keep hands warm while letting you use screens.",
    "invention": "Wirecutter tested top touchscreen winter gloves",
    "video": "Tired of taking your gloves off just to use your phone?"
-  },
-  {
-   "problem": "Smart kitchen gadgets and AI cooking tools carry hidden security vulnerabilities and unreliable guidance that can ruin meals.",
-   "who": "Everyday home cooks, parents, and tech shoppers wanting simple meal prep.",
-   "bad": "Smart kitchen gadgets and AI cooking assistants",
-   "why_bad": "Reports indicate holiday gadgets introduce hidden security risks into the home, while AI cooking assistants can fail and nearly ruin recipes.",
-   "better": "Turbo Grill microwave grill pan",
-   "why_better": "Reviewers highlight this $40 grill pan as an easy, reliable tool for cooking meat directly in the microwave without tech headaches.",
-   "hook": "Stop buying smart kitchen gadgets that secretly ruin dinner.",
-   "script": "Tons of people are warning against smart kitchen gadgets and AI assistants right now. Reports show connected holiday gadgets can bring hidden security risks straight into your house. On top of that, people say AI cooking tools can mess up simple recipes and nearly ruin dinner. If you just want fast, hot meals without buggy software or privacy headaches, skip the smart appliances. The one people keep recommending is the Turbo Grill. It is a forty-dollar grill pan made specifically for cooking meat right in your microwave. Shoppers say it gives you that grilled finish quickly without dealing with apps, Wi-Fi connections, or unpredictable AI advice. It keeps dinner simple, fast, and completely stress-free. It's in my showcase.",
-   "caption": "Tired of high-tech gadgets causing headaches? Check out this microwave grill instead. #KitchenGadgets #CookingHacks #TurboGrill #ad \u00b7 AI host \u00b7 links may earn a commission",
-   "guide": {
-    "title": "",
-    "chapters": []
-   },
-   "on_screen": [
-    "Skip smart kitchen tech",
-    "Hidden risks & ruined food",
-    "Try the $40 Turbo Grill"
-   ],
-   "pain": 8,
-   "pay": 7,
-   "score": 15,
-   "sources": [
-    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcGszTHNQTHIycnlONURqT1J0dEJ3YXpFaFhhS2hzZnptTG9yUnRRbWowSEZYSUVxVXJIcHN3b0h5QkJGRm0wYWUyODEtcnZNa2FYX3MxTGNkdnYxM2FmcVR6NzhkbFZTTXI5TGNEVGhSWEp2eUpuMXcyWGU5R21wckJCZHQwNHE2bm1oZlNrLVFnaHBfb29CQUI3NnBPOUlGT0ZFd1FiN04wTTFYcFQzbWxpbnZTV2tYLWdCN05XTjJJdVkzbUR6QTZsMDR0dWFEYzUyMnN6WktQQUlQN2s5cXVNdk95dnM0bzY2Sy1MOWU3WW43?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrc2NBamlMdERCVTZuX2txQVl6bjQzR19yNXFTTlN2SDNnbjRqcFB6b2xGeGdXM0Y4ZEJ2cERDWi1GZWMxWnUxa3BVREtJN2dUZWdiQ0xrOFBfRnlrekp5VnhSdTFsUU9hVEViWjZYS2h5WHNzX3VLUw?oc=5"
-   ],
-   "better_sources": [
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS09sdmdEN3JpX196SEFoQnpabjBOZnY5eGdmekRiRm9JZzZEMmhrWHI2aGVMb08zMUdQdkx6VFRIR3BBYk9JUkNETzBXVmZ2QW0wUXpjellTOVA2Y2hkSGJkWXFvTXlPSk96RWMyRjRCV3BMdmVvZjY4TC1feGllWEJVaHAyczVpWGwxLVdrSjA3dDBNeXh3RC01c0tpZjdROGVtSldBYWl6WHUwbXJtTXE3SnNXUFE?oc=5"
-   ],
-   "shop_links": {
-    "TikTok Shop": "https://www.tiktok.com/search?q=Turbo+Grill+microwave+grill+pan",
-    "Amazon": "https://www.amazon.com/s?k=Turbo+Grill+microwave+grill+pan"
-   },
-   "niche": "kitchen gadgets",
-   "host": "Nia",
-   "date": "2026-12-23",
-   "upgrade": "Reviewers highlight this $40 grill pan as an easy, reliable tool for cooking meat directly in the microwave without tech headaches.",
-   "invention": "Turbo Grill microwave grill pan",
-   "video": "Stop buying smart kitchen gadgets that secretly ruin dinner."
-  },
-  {
-   "problem": "Mass-market retail appliances and gadgets present major buying disadvantages and hidden risks in home kitchens.",
-   "who": "Everyday shoppers, dads, and busy parents upgrading kitchen gear.",
-   "bad": "Big box store kitchen appliances and holiday gadgets",
-   "why_bad": "Shoppers encounter notable disadvantages buying appliances at Home Depot, while holiday gadgets can introduce hidden security risks.",
-   "better": "Stainless steel food containers that can go in the microwave",
-   "why_better": "Reviewers report being completely sold on these durable stainless steel containers because they safely go directly into the microwave.",
-   "hook": "Buying kitchen appliances at big box stores might be a trap.",
-   "script": "Before you run out to buy appliances at big box stores, you need to hear this. Shoppers are pointing out major disadvantages to buying kitchen appliances at Home Depot, and holiday gadgets can come with hidden security risks for your home. You do not need to spend huge money on complicated hardware that causes hassles down the road. Instead, reviewers are raving about stainless steel food containers that can actually go right in the microwave. People who tried them say they are completely sold because they handle food storage and microwave reheating without chipping, staining, or dealing with big appliance issues. They keep everyday meal prep durable, clean, and simple. Stop overcomplicating your kitchen setup with bulky purchases. Link's in my bio.",
-   "caption": "Ditch big appliance headaches for simpler food prep solutions. #KitchenTips #MealPrep #StainlessSteel #ad \u00b7 AI host \u00b7 links may earn a commission",
-   "guide": {
-    "title": "",
-    "chapters": []
-   },
-   "on_screen": [
-    "Big box appliance traps",
-    "Hidden risks to avoid",
-    "Microwave-safe stainless steel"
-   ],
-   "pain": 7,
-   "pay": 8,
-   "score": 15,
-   "sources": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTXlKeU42YlY3NmtfUE1TcG9OMEdGZlVISWRHY1B4dFB6RWpnRUFsYVZSR0h4eDFpbUhqS09VZEVzMkpvV2lmWk8wdHhjd3lhNFpXQmZ6MEZKWGlrOHhhVHZOMGVqb3VhVVpVeGppWURrNm56VXdaN2w3VndVUWhwb3NGN2JfLVBMdHlxd00xNTdRUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcGszTHNQTHIycnlONURqT1J0dEJ3YXpFaFhhS2hzZnptTG9yUnRRbWowSEZYSUVxVXJIcHN3b0h5QkJGRm0wYWUyODEtcnZNa2FYX3MxTGNkdnYxM2FmcVR6NzhkbFZTTXI5TGNEVGhSWEp2eUpuMXcyWGU5R21wckJCZHQwNHE2bm1oZlNrLVFnaHBfb29CQUI3NnBPOUlGT0ZFd1FiN04wTTFYcFQzbWxpbnZTV2tYLWdCN05XTjJJdVkzbUR6QTZsMDR0dWFEYzUyMnN6WktQQUlQN2s5cXVNdk95dnM0bzY2Sy1MOWU3WW43?oc=5"
-   ],
-   "better_sources": [
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2WGZ3YVRSd0EyVFVlQlRIT19ibUR2U25zSEtFQlJxMmdGUExEMXRiRE1iMW9ZVmxxM3dBdXN3ekpmN2FZMWt6dHVNU25ZT091NmtJTUI4NUtfbG5GcE1tSFlVdw?oc=5"
-   ],
-   "shop_links": {
-    "TikTok Shop": "https://www.tiktok.com/search?q=Stainless+steel+food+containers+that+can+go+in+the+microwave",
-    "Amazon": "https://www.amazon.com/s?k=Stainless+steel+food+containers+that+can+go+in+the+microwave"
-   },
-   "niche": "kitchen gadgets",
-   "host": "Nia",
-   "date": "2026-12-23",
-   "upgrade": "Reviewers report being completely sold on these durable stainless steel containers because they safely go directly into the microwave.",
-   "invention": "Stainless steel food containers that can go in the microwave",
-   "video": "Buying kitchen appliances at big box stores might be a trap."
   }
  ],
  "shirts": [
+  {
+   "line": "slogan",
+   "item": "heavyweight tee",
+   "color": "forest green",
+   "placement": "back",
+   "design_text": "NOTHING CAME IN TODAY",
+   "line2": "EXTRA SAUCE",
+   "look": "retro athletic arched lettering in cream ink on forest green",
+   "why_now": "Fans are repeating this exact phrase nonstop after a frustrating week of sports news.",
+   "title": "Nothing Came In Today Forest Green Tee",
+   "tags": [
+    "nothing came in",
+    "forest green",
+    "heavyweight",
+    "funny tee",
+    "sports fan",
+    "retro style",
+    "arched text",
+    "streetwear",
+    "ohio sports",
+    "dad jokes",
+    "casual tee",
+    "graphic shirt",
+    "mens fashion"
+   ],
+   "price": "$29.99",
+   "score": 10,
+   "date": "2026-12-27",
+   "proof": [],
+   "dropped": true,
+   "files": {
+    "dark-ink": "2027-01-01-nothing-came-in-today-dark-ink.png",
+    "white-ink": "2027-01-01-nothing-came-in-today-white-ink.png",
+    "mockup": "2027-01-01-nothing-came-in-today-mockup.jpg"
+   },
+   "slogan": "NOTHING CAME IN TODAY",
+   "made": "2027-01-01"
+  },
+  {
+   "line": "sauce",
+   "item": "heavyweight tee",
+   "color": "vintage black",
+   "placement": "back",
+   "design_text": "TOO MUCH SAUCE",
+   "line2": "EST. OHIO",
+   "look": "Distressed block lettering, small chest hit with a large centered back graphic, vintage washed fade.",
+   "why_now": "Heavyweight boxy tees in washed vintage black are the exact fit people want right now.",
+   "title": "Too Much Sauce Heavyweight Vintage Black Tee",
+   "tags": [
+    "too much sauce",
+    "heavyweight tee",
+    "vintage black",
+    "ohio streetwear",
+    "boxy fit",
+    "streetwear tee",
+    "mens streetwear",
+    "washed tee",
+    "graphic tee",
+    "sauce dad",
+    "dad streetwear",
+    "streetwear fashion",
+    "cool tees"
+   ],
+   "price": "$29.99",
+   "score": 9,
+   "date": "2026-12-25",
+   "proof": [],
+   "dropped": true,
+   "files": {
+    "dark-ink": "2027-01-01-too-much-sauce-dark-ink.png",
+    "white-ink": "2027-01-01-too-much-sauce-white-ink.png",
+    "mockup": "2027-01-01-too-much-sauce-mockup.jpg"
+   },
+   "slogan": "TOO MUCH SAUCE",
+   "made": "2027-01-01"
+  },
+  {
+   "line": "slogan",
+   "item": "hoodie",
+   "color": "cream",
+   "placement": "left chest",
+   "design_text": "MOST DANGEROUS",
+   "line2": "OHIO",
+   "look": "Clean minimal typewriter font on the chest, heavy fabric weight, no drawstrings.",
+   "why_now": "Fans are locked in on dangerous matchups this week and cream hoodies sell instantly.",
+   "title": "Most Dangerous Ohio Cream Heavyweight Hoodie",
+   "tags": [
+    "most dangerous",
+    "cream hoodie",
+    "heavyweight",
+    "ohio",
+    "minimalist hoodie",
+    "streetwear hoodie",
+    "oversized fit",
+    "neutral hoodie",
+    "dad style",
+    "cozy streetwear",
+    "winter fashion",
+    "mens hoodie",
+    "hypebeast"
+   ],
+   "price": "$48.99",
+   "score": 9,
+   "date": "2026-12-25",
+   "proof": [],
+   "dropped": true,
+   "files": {
+    "dark-ink": "2027-01-01-most-dangerous-dark-ink.png",
+    "white-ink": "2027-01-01-most-dangerous-white-ink.png",
+    "mockup": "2027-01-01-most-dangerous-mockup.jpg"
+   },
+   "slogan": "MOST DANGEROUS",
+   "made": "2027-01-01"
+  },
   {
    "line": "sauce",
    "item": "heavyweight tee",
@@ -8594,7 +9009,7 @@
  },
  "inspections": {
   "date": "2027-01-01",
-  "run": "morning",
+  "run": "afternoon",
   "findings": []
  },
  "media": {
@@ -8624,76 +9039,76 @@
  "dropship": {
   "new": [
    {
-    "name": "Heated Stadium Seat Cushion",
-    "who": "Ohio sports fans and dads",
-    "why_now": "December weather makes outdoor seating freezing cold.",
+    "name": "Portable Cordless Air Duster",
+    "who": "gamers and dads",
+    "why_now": "Winter means dusty consoles and dusty keyboard setups while staying indoors.",
     "proof": [],
-    "proof_search": "lsu football",
+    "proof_search": "lions injury report",
     "est_cost": 12.5,
     "est_ship": 4.5,
-    "price": 39.99,
-    "fees": 1.46,
-    "profit": 21.53,
-    "max_ad_per_sale": 21.53,
-    "ad_room_at_target": 9.53,
-    "hooks": [
-     "Stop freezing your tail off at the game.",
-     "This cushion actually heats up on cold bleachers.",
-     "Never leave early from a December game again."
-    ],
-    "description": "Stay warm through the entire game with this portable heated seat cushion. It features adjustable warmth settings and a comfortable padded design for metal or concrete bleachers. Lightweight and easy to carry to any stadium or outdoor event.",
-    "risk": "Bulkier item to ship, which increases shipping costs.",
-    "score": 8,
-    "date": "2026-12-31",
-    "find_supplier": "https://www.google.com/search?q=Heated+Stadium+Seat+Cushion+dropshipping+supplier+US+warehouse"
-   },
-   {
-    "name": "Portable Cordless Air Duster",
-    "who": "gamers (NBA 2K) and dads",
-    "why_now": "Great for cleaning out dusty PC rigs and gaming consoles during winter break.",
-    "proof": [],
-    "proof_search": "grok 5",
-    "est_cost": 10.0,
-    "est_ship": 3.5,
     "price": 34.99,
     "fees": 1.31,
-    "profit": 20.18,
-    "max_ad_per_sale": 20.18,
-    "ad_room_at_target": 9.68,
+    "profit": 16.68,
+    "max_ad_per_sale": 16.68,
+    "ad_room_at_target": 6.18,
     "hooks": [
-     "Blast the dust right out of your keyboard.",
-     "Stop buying canned air for your gaming setup.",
-     "This little blower cleans your console in seconds."
+     "Watch how fast this blows the dust out of a dirty console.",
+     "Stop using canned air that runs out, get a rechargeable duster.",
+     "Clean your entire desk setup in ten seconds."
     ],
-    "description": "Keep your electronics dust-free with this rechargeable cordless air duster. It delivers high-pressure air to clean keyboards, PC towers, and tight spaces safely. Compact design with multiple nozzle attachments.",
-    "risk": "Battery shipping restrictions can sometimes cause minor delivery delays.",
-    "score": 9,
-    "date": "2026-12-31",
+    "description": "A powerful rechargeable cordless air duster designed to blast dust out of keyboards, consoles, and tight spaces. Features multiple speed settings and a compact design for easy storage. Keep your gaming gear clean all winter long without buying endless cans of compressed air.",
+    "risk": "motor can burn out if run continuously for too long",
+    "score": 8,
+    "date": "2027-01-01",
     "find_supplier": "https://www.google.com/search?q=Portable+Cordless+Air+Duster+dropshipping+supplier+US+warehouse"
    },
    {
-    "name": "Rechargeable Neck Reading Light",
-    "who": "parents and gamers",
-    "why_now": "Long winter nights mean more indoor reading and late-night gaming sessions.",
+    "name": "Magnetic Heated Stadium Seat Cushion",
+    "who": "Ohio sports fans and dads",
+    "why_now": "January football playoffs and cold weather outdoor games call for extra heat.",
     "proof": [],
-    "proof_search": "svengoolie",
-    "est_cost": 5.0,
-    "est_ship": 2.5,
-    "price": 21.99,
-    "fees": 0.94,
-    "profit": 13.55,
-    "max_ad_per_sale": 13.55,
-    "ad_room_at_target": 6.96,
+    "proof_search": "commanders vs jaguars",
+    "est_cost": 18.0,
+    "est_ship": 6.0,
+    "price": 49.99,
+    "fees": 1.75,
+    "profit": 24.24,
+    "max_ad_per_sale": 24.24,
+    "ad_room_at_target": 9.24,
     "hooks": [
-     "Read in bed without waking anyone up.",
-     "This light hangs right around your neck.",
-     "Hands-free lighting for books or late-night projects."
+     "Never freeze your seat off at a January game again.",
+     "This heated cushion attaches magnetically to metal stadium bleachers.",
+     "Three heat settings to keep you warm through the whole fourth quarter."
     ],
-    "description": "Direct light exactly where you need it without disturbing others using this flexible neck reading light. Features multiple brightness levels and rechargeable battery power. Comfortable, lightweight fit for reading, crafting, or repairs.",
-    "risk": "Low profit margin due to lower retail price point.",
+    "description": "A portable heated seat cushion with integrated magnetic attachment points designed specifically for metal stadium benches. Powered by a standard USB power bank to deliver consistent warmth during cold weather events. Folds up easily with a carry strap for convenient transport.",
+    "risk": "customer must provide their own power bank",
+    "score": 9,
+    "date": "2027-01-01",
+    "find_supplier": "https://www.google.com/search?q=Magnetic+Heated+Stadium+Seat+Cushion+dropshipping+supplier+US+warehouse"
+   },
+   {
+    "name": "Desktop Cable Management Box Organizer",
+    "who": "gamers and parents",
+    "why_now": "Post-holiday indoor setup upgrades and organizing messy entertainment centers.",
+    "proof": [],
+    "proof_search": "jack smith",
+    "est_cost": 8.0,
+    "est_ship": 4.0,
+    "price": 24.99,
+    "fees": 1.02,
+    "profit": 11.97,
+    "max_ad_per_sale": 11.97,
+    "ad_room_at_target": 4.47,
+    "hooks": [
+     "Hide that messy tangle of wires behind your TV instantly.",
+     "The easiest way to clean up your gaming desk setup in seconds.",
+     "Stop letting pets and kids chew on loose power cords."
+    ],
+    "description": "A sleek ABS plastic cable management box designed to hide power strips and messy cords off your floor or desk. Features side cable slots and a ventilated lid for safe heat dissipation. Keeps curious pets and kids away from dangerous plugs while cleaning up your room's aesthetic.",
+    "risk": "plastic can crack if stepped on",
     "score": 7,
-    "date": "2026-12-31",
-    "find_supplier": "https://www.google.com/search?q=Rechargeable+Neck+Reading+Light+dropshipping+supplier+US+warehouse"
+    "date": "2027-01-01",
+    "find_supplier": "https://www.google.com/search?q=Desktop+Cable+Management+Box+Organizer+dropshipping+supplier+US+warehouse"
    }
   ],
   "board": [
@@ -8842,7 +9257,7 @@
     "find_supplier": "https://www.google.com/search?q=Rechargeable+Neck+Reading+Light+dropshipping+supplier+US+warehouse"
    }
   ],
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "in_store": [
    "Rechargeable Hand Warmers (2-Pack) $29.99",
    "Mini Turbo Jet Blower $39.99",
@@ -8851,6 +9266,66 @@
   ]
  },
  "merch_ideas": [
+  {
+   "line": "sauce",
+   "item": "heavyweight tee",
+   "color": "vintage black",
+   "placement": "back",
+   "design_text": "GOT 2 MUCH SAUCE",
+   "line2": "EST. OHIO",
+   "look": "distressed block font, small chest hit on front left",
+   "why_now": "Heavyweight vintage black tees are what everyone wears right now for that effortless streetwear fit.",
+   "title": "Got 2 Much Sauce Heavyweight Vintage Black Tee",
+   "tags": [
+    "too much sauce",
+    "streetwear tee",
+    "heavyweight shirt",
+    "vintage black",
+    "ohio style",
+    "dad streetwear",
+    "box fit tee",
+    "graphic tee",
+    "mens streetwear",
+    "cool shirts",
+    "oversized fit",
+    "apparel",
+    "tiktok shop"
+   ],
+   "price": "$29.99",
+   "score": 9,
+   "date": "2027-01-01",
+   "proof": []
+  },
+  {
+   "line": "slogan",
+   "item": "oversized tee",
+   "color": "sand",
+   "placement": "back",
+   "design_text": "IS JOE BRADY ACTUALLY",
+   "line2": "COACH OF THE YEAR",
+   "look": "bold retro varsity font arched across the back, blank front",
+   "why_now": "Fans are repeating this exact question everywhere online after the latest massive coaching debates.",
+   "title": "Coach of the Year Sand Oversized Tee",
+   "tags": [
+    "coach of the year",
+    "sand tee",
+    "oversized shirt",
+    "football fan tee",
+    "sports debate",
+    "boxy fit",
+    "mens style",
+    "graphic tee",
+    "streetwear",
+    "neutral shirt",
+    "funny sports",
+    "dad shirt",
+    "tiktok fashion"
+   ],
+   "price": "$32.99",
+   "score": 8,
+   "date": "2027-01-01",
+   "proof": []
+  },
   {
    "line": "slogan",
    "item": "heavyweight tee",
@@ -9240,87 +9715,27 @@
    "score": 9,
    "date": "2026-12-27",
    "proof": []
-  },
-  {
-   "line": "slogan",
-   "item": "heavyweight tee",
-   "color": "forest green",
-   "placement": "back",
-   "design_text": "NOTHING CAME IN TODAY",
-   "line2": "EXTRA SAUCE",
-   "look": "retro athletic arched lettering in cream ink on forest green",
-   "why_now": "Fans are repeating this exact phrase nonstop after a frustrating week of sports news.",
-   "title": "Nothing Came In Today Forest Green Tee",
-   "tags": [
-    "nothing came in",
-    "forest green",
-    "heavyweight",
-    "funny tee",
-    "sports fan",
-    "retro style",
-    "arched text",
-    "streetwear",
-    "ohio sports",
-    "dad jokes",
-    "casual tee",
-    "graphic shirt",
-    "mens fashion"
-   ],
-   "price": "$29.99",
-   "score": 10,
-   "date": "2026-12-27",
-   "proof": []
-  },
-  {
-   "line": "sauce",
-   "item": "heavyweight tee",
-   "color": "vintage black",
-   "placement": "back",
-   "design_text": "TOO MUCH SAUCE",
-   "line2": "EST. OHIO",
-   "look": "Distressed block lettering, small chest hit with large back print, washed vintage black look",
-   "why_now": "The core brand identity that people want in a washed heavy tee.",
-   "title": "Too Much Sauce Vintage Heavyweight Tee Ohio Streetwear",
-   "tags": [
-    "too much sauce",
-    "ohio streetwear",
-    "heavyweight tee",
-    "vintage black",
-    "box fit",
-    "dad style",
-    "sauce dad",
-    "streetwear tee",
-    "mens fashion",
-    "casual apparel",
-    "ohio sports",
-    "trendy shirt",
-    "graphic tee"
-   ],
-   "price": "$29.99",
-   "score": 9,
-   "date": "2026-12-26",
-   "proof": []
   }
  ],
  "studio": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "upgrades": [
    {
     "game": "Pocket Passer",
-    "change": "Add a Daily Challenge mode with a unique route layout and defensive speed modifier that changes every 24 hours, tracked locally with a streak counter.",
-    "why_money": "Players return every single day to maintain their streak, directly boosting return visits and daily active minutes on the portal.",
+    "change": "Add a daily challenge mode with a seed-based schedule and a dedicated main menu button showing a timer and reward badge.",
+    "why_money": "Forces players to return every day to check the new layout, directly driving player retention and daily ad impressions.",
     "effort": "medium"
    },
    {
     "game": "Pocket Passer",
-    "change": "Add a QB Scramble mechanic: holding the spacebar after the pocket clock expires allows the quarterback to tuck and run forward until tackled, dodging blitzers.",
-    "why_money": "Adds depth and high-retry value to gameplay, making sessions longer and reducing early frustration when all receivers are covered.",
+    "change": "Implement unlockable ball skins, stadium lighting presets, and receiver gloves purchasable with in-game yards gained.",
+    "why_money": "Gives players a long-term progression goal, keeping them in matches longer to grind yards for cosmetic upgrades.",
     "effort": "medium"
    },
    {
     "game": "Pocket Passer",
-    "change": "Implement unlockable ball trails (fire, electricity, neon) and custom jersey colors earned by reaching score milestones of 10, 25, and 50 touchdowns.",
-    "why_money": "Gives players a concrete progression goal, driving higher completion rates and more ad breaks watched per session.",
+    "change": "Add a pre-snap play selection screen where holding key 1-4 chooses between short, deep, run-fake, or quick-out routes before the pocket clock starts.",
+    "why_money": "Deepens the gameplay loop from pure reaction to basic strategy, increasing average session length and ad revenue per user.",
     "effort": "small"
    }
   ],
