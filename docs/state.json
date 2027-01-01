@@ -1,8 +1,6 @@
 {
  "memory": {
   "known_trends": [
-   "YouTube Shorts Originality Focus",
-   "Higher YouTube Monetization Requirements",
    "Platform Revenue Share Differences",
    "Browns and Bengals Week 15",
    "AFC North Battle",
@@ -59,7 +57,10 @@
    "Blue Jackets Win Over Canadiens",
    "Columbus Blue Jackets vs Washington Capitals",
    "Cleveland Cavaliers vs LA Clippers",
-   "Cincinnati Bengals vs Baltimore Ravens"
+   "Cincinnati Bengals vs Baltimore Ravens",
+   "afc playoff picture entering week 17",
+   "cavaliers win over clippers",
+   "bengals win over ravens"
   ],
   "ideas": [
    {
@@ -294,11 +295,22 @@
    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTHNOVlJGcURNUklFdTBkVUg2X2xvbk40TDRZajA0S2lxMjV4Uzk0REMxZVJVSVNiZ3lQVVdSb0tBV2RVZmJ5STNYNHZ4dFdvX1FYWG5RNmdxV2ZYRlJNNDE2VDQxLV9DYW5DckI0V3hELVZxbE9McVNnT1NHWUNMX3c5UTlaWU1aWE9zV3VFMnRmbzQtVlFnalZHamJ2QU1sWUVPMWd1Z0h5RXlBcEZUR2FhVXUtZ3Z5dlltOG9xM21vZ0h3ZlNUT2JCN2Y?oc=5",
    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLXd5QllVQUtoUVJ5VURWWTNLZEg2TWdPNHJJcE53bFg4emhhOFFTRk44OEdGUjNKazI0NVp1QmdXdm5mVnpNS1hIZlFOTzFHTldFRlE4TGYtY18tNHZrNHh3bklhMWxmQW9INnFtSmU4VTI0dnVrVldGNzh4RkFBSmNRbXllMVk1RTJDVjc4MWhwNlVQU3ZGamhDbWdJOEdURHByemZELUZ6bzNleTJJazRn?oc=5",
    "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
-   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaXF0MDZEM0tnVjJBTDlENXhvWEJXaDU5TWo5a21XTVNhYmxKZzlmM01aTGRzcEtRUnNibnVsMFdmdmxaTnFsTWZEU3g0QkNLdWxfZTFrZ0lha2RiWmExZHpnUFlWcW1UM2pib2VRcDN4MU9TbFlYcDR4cXNXakZ5WWFLakJ0eF9jRnNQRFZCbnhXUkdGVjlGa3R3MF9xQkNKVy1HaWdHdk8yY0sxNUZIcG5yLU1nOTVtZHg3TW0wQUlsRjc4eDh3TndKTzdaMUVS?oc=5"
+   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaXF0MDZEM0tnVjJBTDlENXhvWEJXaDU5TWo5a21XTVNhYmxKZzlmM01aTGRzcEtRUnNibnVsMFdmdmxaTnFsTWZEU3g0QkNLdWxfZTFrZ0lha2RiWmExZHpnUFlWcW1UM2pib2VRcDN4MU9TbFlYcDR4cXNXakZ5WWFLakJ0eF9jRnNQRFZCbnhXUkdGVjlGa3R3MF9xQkNKVy1HaWdHdk8yY0sxNUZIcG5yLU1nOTVtZHg3TW0wQUlsRjc4eDh3TndKTzdaMUVS?oc=5",
+   "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
+   "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcm5FalBYMjJxTy1IMkJJZnZIekJ2ZGZJd2hGQk4zaXR3VjZkSlBJVTdaNlpBTTh0aXlfUUF4OUc2b0lKSTdMT1hTUnd5R2ZZaUpsWW1KVktqaFZvdG1hMllVNEphNE9uTzE4a1pUbnp0djg3NUVYNFI0a1dPOUNzaHJ0ZmZQaUVqUDNNWkVETjRyVDU1NHRFNS1QcUV3Qzk5UVFnTFRfWFFnYVF3cHc?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkbllzX19tbGtnUF9zTnJ4c2Q3TjdhazFONDBXSnpaQkJnUHNmaEZhbk9SY2FkUXVuS19MZGZBWXNfcDdmcUVQVUF3ODRLNnRLeGxfYXh2bklJOHM?oc=5",
+   "https://www.espn.com/nfl/story/_/id/50936077/joe-burrow-rallies-bengals-afc-north-title-see-stepping-stone",
+   "https://www.espn.com/nfl/story/_/id/50936139/ravens-drop-another-heartbreaker-fall-bengals-over",
+   "https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers",
+   "https://www.espn.com/nba/game/_/gameId/401910241/cavaliers-hornets",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMzRlckRyWjc4Z1RrQzliVDBDd25lNFBTN19LNTBGRkl3eHlKVnF6dEllUzRrQ2k3WlNyUWVuUVp5TUMxTHZ4NzN3OV8xTUJTVjZac3RFNXhmSVVyWGVudGZQQ1Y4dXJGYkxiWVFnQmgtR1I4d2FOWWNIQzRRVnhmWE5KNTlPUmRxREg5dGF1eWtEWmFS?oc=5",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVM5eE9hVGYwTHAzaVJPcXk5U0FKRnNPMDBDSnZhWUtLMVNiS0RYV1FaYi1IMGRBWkJNNnpnRWh4bGFsVzZ4YWhqVlBMWHJyX195djdnWS1QVnJNV21JZFg2YXlvUUFpWFpsdl9JUWozcnc1SEg1aEpERVZSbGZ4VGZhZzBRUXJBTGlBbENtRE5rT3A0bzdlSXdrQWNpTVAtdHp0N3NMZ0Z1QQ?oc=5",
+   "https://www.espn.com/nfl/story/_/id/50924441/bills-joe-brady-coach-year-josh-allen"
   ],
   "manager_last": {
    "results_count": 0,
-   "days_quiet": 7
+   "days_quiet": 8
   },
   "covered_titles": [
    "The Columbus Blue Jackets Just Won a 6-5 Wild One",
@@ -366,12 +378,12 @@
    "Penn State 27, Kentucky 20: Big Ten Still Runs Football?",
    "Blue Jackets Stumble, Bengals Primed, Browns Fighting",
    "The Massive Bengals Concern Nobody Is Mentioning",
-   "Every Florida and Nebraska Player Got Penalized?! Overreaction or Not"
+   "Every Florida and Nebraska Player Got Penalized?! Overreaction or Not",
+   "Bengals Clinch AFC North After OT Thriller",
+   "Cavs Drop 135 On Clippers",
+   "Is Joe Brady actually Coach of the Year?"
   ],
   "recent_formats": [
-   "by_the_numbers",
-   "report_card",
-   "hot_take",
    "nobody_talking",
    "rapid_three",
    "overreaction",
@@ -398,7 +410,10 @@
    "hot_take",
    "rapid_three",
    "nobody_talking",
-   "overreaction"
+   "overreaction",
+   "by_the_numbers",
+   "report_card",
+   "hot_take"
   ],
   "pitched": [
    "The State House Restaurant",
@@ -420,7 +435,9 @@
    "614Burgers",
    "Perk Up Kitchen",
    "Latin American sports bar serving viral Birria Ramen",
-   "New piano bar opening inside of historic Columbus-area storefront"
+   "New piano bar opening inside of historic Columbus-area storefront",
+   "Mary Means Business",
+   "Qamaria Yemeni Coffee"
   ],
   "problems": [
    "Home gym builders struggle to choose safe, durable heavy machines without wastin",
@@ -466,9 +483,9 @@
   "top_model_off_until": "2027-01-03",
   "follower_history": [],
   "doitall_desk": {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "alerts": [],
-   "forecast": "Today: Areas Of Fog then Partly Sunny, 42\u00b0F; Tonight: Mostly Cloudy, 28\u00b0F; New Year's Day: Partly Sunny, 45\u00b0F; Friday Night: Mostly Cloudy, 35\u00b0F; Saturday: Mostly Sunny, 44\u00b0F; Saturday Night: Mostly Clear, 28\u00b0F",
+   "forecast": "New Year's Day: Mostly Cloudy, 44\u00b0F; Tonight: Mostly Cloudy, 31\u00b0F; Saturday: Mostly Sunny, 43\u00b0F; Saturday Night: Partly Cloudy, 27\u00b0F; Sunday: Sunny, 44\u00b0F; Sunday Night: Partly Cloudy, 31\u00b0F",
    "push": [
     {
      "job": "Snow removal",
@@ -476,12 +493,12 @@
      "when": "this week"
     },
     {
-     "job": "Christmas lights",
+     "job": "Christmas lights takedown",
      "why": "in season right now",
      "when": "this week"
     },
     {
-     "job": "TV mounting",
+     "job": "Junk removal",
      "why": "in season right now",
      "when": "this week"
     }
@@ -853,6 +870,21 @@
     "date": "2026-12-30",
     "task": "Review and prune Ohio sports backlog to clear out truncated scripts and verify all claims against final scores before re",
     "done": false
+   },
+   {
+    "date": "2026-12-31",
+    "task": "Record and publish a 60-second Short on the Florida vs Nebraska penalty controversy using the National Sports Desk hook.",
+    "done": false
+   },
+   {
+    "date": "2026-12-31",
+    "task": "Record and post Ohio Sports Arena recap covering Blue Jackets blowout and Bengals positioning.",
+    "done": false
+   },
+   {
+    "date": "2026-12-31",
+    "task": "Create a 30-second organic video/post pitching the Heated Stadium Seat Cushion for cold high school/stadium bleachers.",
+    "done": false
    }
   ],
   "film_log": [
@@ -1047,6 +1079,14 @@
    {
     "date": "2026-12-31",
     "title": "Every Florida and Nebraska Player Got Penalized?! Overreaction or Not"
+   },
+   {
+    "date": "2027-01-01",
+    "title": "Bengals Clinch AFC North After OT Thriller"
+   },
+   {
+    "date": "2027-01-01",
+    "title": "Is Joe Brady actually Coach of the Year?"
    }
   ],
   "portal_lists": {
@@ -2761,105 +2801,57 @@
   "checkin_read": []
  },
  "totals": {
-  "videos": 99,
+  "videos": 104,
   "ideas": 20,
-  "trends": 59,
-  "runs": 25,
-  "ai_calls": 201,
-  "tokens": 620910
+  "trends": 62,
+  "runs": 26,
+  "ai_calls": 210,
+  "tokens": 638249
  },
  "last_run": {
-  "at": "2026-12-31T21:41:31+00:00",
-  "run": "afternoon",
-  "requests": 4,
-  "allowance": 10,
-  "used_today": 14,
-  "tokens": 32805,
+  "at": "2027-01-01T12:54:52+00:00",
+  "run": "morning",
+  "requests": 9,
+  "allowance": 9,
+  "used_today": 10,
+  "tokens": 17339,
   "practice": false,
   "status": {
-   "trend_scout": "problem",
    "ohio_sports": "worked",
+   "game_day": "worked",
+   "kids_studio": "worked",
+   "family_channel": "worked",
    "national_sports": "worked",
-   "game_studio": "worked",
-   "problem_hunter": "worked",
-   "shirt_studio": "worked",
-   "dropship_lab": "worked"
+   "manager": "worked",
+   "ad_studio": "worked",
+   "trend_scout": "worked",
+   "idea_lab": "resting",
+   "doitall": "worked",
+   "bank": "worked"
   }
  },
  "briefing": {
-  "headline": "Focus on high-engagement sports shorts and winter stadium dropship demand while fixing empty scripts.",
+  "headline": "5 new videos this morning.",
+  "do_today": [],
   "picks": [
    {
-    "district": "National Sports Desk",
-    "pitch": "Record short on Florida and Nebraska entire teams penalized",
-    "why": "Bizarre college football officiating moments drive heavy viral comments and algorithmic traffic quickly.",
-    "money": "$40",
-    "minutes": 20,
-    "days_to_cash": 7,
-    "confidence": 8
-   },
-   {
-    "district": "Dropship Lab",
-    "pitch": "Market Heated Stadium Seat Cushion to Ohio sports parents and fans",
-    "why": "Current freezing Ohio winter weather makes heated stadium seats an urgent, practical purchase for parents.",
-    "money": "$110",
-    "minutes": 30,
-    "days_to_cash": 5,
-    "confidence": 6
-   },
-   {
     "district": "Ohio Sports Arena",
-    "pitch": "Blue Jackets Stumble, Bengals Primed, Browns Fighting short",
-    "why": "Local Ohio sports recaps convert loyal core viewers and establish regular engagement with zero cost.",
-    "money": "$35",
-    "minutes": 20,
-    "days_to_cash": 7,
-    "confidence": 7
-   }
-  ],
-  "grades": [
-   {
-    "district": "Ohio Sports Arena",
-    "grade": "C",
-    "fix": "Ensure all scripts are fully generated; 'The Massive Bengals Concern' was submitted blank."
+    "pitch": "Bengals Clinch AFC North After OT Thriller",
+    "why": "Top find from this district (picked without AI to save budget)."
    },
    {
     "district": "National Sports Desk",
-    "grade": "A",
-    "fix": ""
+    "pitch": "Is Joe Brady actually Coach of the Year?",
+    "why": "Top find from this district (picked without AI to save budget)."
    },
    {
-    "district": "Merch Studio",
-    "grade": "C",
-    "fix": "Stop pitching unproven slogans with zero social proof; tie merch directly to confirmed viral moments."
+    "district": "Ad Studio",
+    "pitch": "Mary Means Business: A clean, mobile-friendly website for a new business (home, menu or services, hours, map, contact, photos): $300 to build, they pay about $12 a year for their own domain name. Optional $25 a month for updates. Best for new businesses with no website or only a Facebook page. Example to show them: https://dgarrett0218.github.io/ai-town/sites/demo/",
+    "why": "Top find from this district (picked without AI to save budget)."
    }
   ],
-  "orders": [
-   {
-    "task": "Record and publish a 60-second Short on the Florida vs Nebraska penalty controversy using the National Sports Desk hook.",
-    "minutes": 25,
-    "why": "Captures instant viral search and comment debates while the bowl game controversy is fresh."
-   },
-   {
-    "task": "Record and post Ohio Sports Arena recap covering Blue Jackets blowout and Bengals positioning.",
-    "minutes": 25,
-    "why": "Maintains daily Ohio viewer retention and builds consistent ad revenue pipeline."
-   },
-   {
-    "task": "Create a 30-second organic video/post pitching the Heated Stadium Seat Cushion for cold high school/stadium bleachers.",
-    "minutes": 30,
-    "why": "High-margin seasonal impulse purchase with immediate relevance to freezing local fans."
-   }
-  ],
-  "do_today": [
-   "Record and publish a 60-second Short on the Florida vs Nebraska penalty controversy using the National Sports Desk hook.",
-   "Record and post Ohio Sports Arena recap covering Blue Jackets blowout and Bengals positioning.",
-   "Create a 30-second organic video/post pitching the Heated Stadium Seat Cushion for cold high school/stadium bleachers."
-  ],
-  "minutes": 80,
-  "next_level": "Hook viewers in the first 3 seconds with a visual on-screen question rather than generic team introductions.",
-  "note": "We are prioritizing timely sports hot takes and seasonal cold-weather gear to secure initial cash flow.",
-  "week_review": null
+  "next_level": "",
+  "note": "The Mayor rested to save AI budget; this briefing was written without AI."
  },
  "ideas": [
   {
@@ -2995,6 +2987,36 @@
  ],
  "trends": [
   {
+   "name": "afc playoff picture entering week 17",
+   "kind": "search",
+   "why_hot": "NFL Week 17 playoff scenarios show the Bengals clinched the AFC North and the Browns are in must-win mode.",
+   "angle": "Bengals fans are celebrating the AFC North crown, but us Browns fans have our backs against the wall in must-win mode.",
+   "format": "hot take",
+   "post_by": "before Sunday's games",
+   "source": "https://sports.yahoo.com/nfl/breaking-news/article/nfl-week-17-playoff-scenarios-bengals-clinch-afc-north-bills-can-lock-down-afcs-no-1-seed-browns-in-must-win-mode-045037876.html",
+   "date": "2027-01-01"
+  },
+  {
+   "name": "cavaliers win over clippers",
+   "kind": "search",
+   "why_hot": "The Cleveland Cavaliers beat the LA Clippers 135-123 to improve to 16-18.",
+   "angle": "Putting up 135 points on the Clippers means our offense is finally clicking and getting us back to the right side of .500.",
+   "format": "overreaction or not",
+   "post_by": "tonight",
+   "source": "",
+   "date": "2027-01-01"
+  },
+  {
+   "name": "bengals win over ravens",
+   "kind": "search",
+   "why_hot": "The Cincinnati Bengals defeated the Baltimore Ravens 37-30 to move to 11-5.",
+   "angle": "Dropping 37 points on the Ravens to grab win number 11 is how you send a serious message heading into the playoffs.",
+   "format": "reaction",
+   "post_by": "tonight",
+   "source": "",
+   "date": "2027-01-01"
+  },
+  {
    "name": "Columbus Blue Jackets vs Washington Capitals",
    "kind": "ohio_fans",
    "why_hot": "The Blue Jackets play the Washington Capitals today at 02:00 PM ET.",
@@ -3043,39 +3065,150 @@
    "post_by": "tomorrow morning",
    "source": "https://pagesix.com/2026/12/30/celebrity-news/busy-philipps-reveals-the-bizarre-symptoms-that-led-to-brain-tumor-diagnosis-i-became-hyperfocused-on-men-in-power/",
    "date": "2026-12-30"
-  },
-  {
-   "name": "Columbus Blue Jackets",
-   "kind": "ohio_fans",
-   "why_hot": "The Blue Jackets beat the Montreal Canadiens 4 to 3 on Tuesday, December 29, bringing their record to 19-18-2.",
-   "angle": "A 4-3 win to get us over the 500 mark at 19-18-2 against Montreal? I will take that grit all day long.",
-   "format": "hot take",
-   "post_by": "tonight",
-   "source": "",
-   "date": "2026-12-30"
-  },
-  {
-   "name": "Ohio State Buckeyes vs Oregon Ducks",
-   "kind": "ohio_fans",
-   "why_hot": "The Ohio State Buckeyes with an 8-6 record play the Oregon Ducks with an 8-5 record today at 4:00 PM ET.",
-   "angle": "Buckeyes and Ducks at 4 PM today, both sitting right around eight wins. Time to show what this squad is made of.",
-   "format": "overreaction or not",
-   "post_by": "today before the 4:00 PM ET game",
-   "source": "",
-   "date": "2026-12-30"
-  },
-  {
-   "name": "final fantasy tactics ivalice chronicles",
-   "kind": "search",
-   "why_hot": "Square Enix is not yet done with Final Fantasy Tactics: The Ivalice Chronicles, as the game director confirms new content for 2027.",
-   "angle": "Getting new content for Ivalice Chronicles in 2027 means I have plenty of time to explain why this remains an absolute classic.",
-   "format": "reaction",
-   "post_by": "tomorrow",
-   "source": "https://wccftech.com/square-enix-final-fantasy-tactics-the-ivalice-chronicles-new-content-2027/",
-   "date": "2026-12-30"
   }
  ],
  "videos": [
+  {
+   "title": "Bengals Clinch AFC North After OT Thriller",
+   "district": "ohio_sports",
+   "format": "by_the_numbers",
+   "team": "bengals",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-28/2027-01-01-morning-bengals-clinch-afc-north-after-ot-thriller.mp4",
+   "seconds": 21.7,
+   "caption": "Joe Burrow is playing out of his mind right now. Are the Bengals true Super Bowl contenders?",
+   "hashtags": [
+    "bengals",
+    "joeburrow",
+    "afcnorth",
+    "nflplayoffs",
+    "cincinnati"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
+    "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcm5FalBYMjJxTy1IMkJJZnZIekJ2ZGZJd2hGQk4zaXR3VjZkSlBJVTdaNlpBTTh0aXlfUUF4OUc2b0lKSTdMT1hTUnd5R2ZZaUpsWW1KVktqaFZvdG1hMllVNEphNE9uTzE4a1pUbnp0djg3NUVYNFI0a1dPOUNzaHJ0ZmZQaUVqUDNNWkVETjRyVDU1NHRFNS1QcUV3Qzk5UVFnTFRfWFFnYVF3cHc?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkbllzX19tbGtnUF9zTnJ4c2Q3TjdhazFONDBXSnpaQkJnUHNmaEZhbk9SY2FkUXVuS19MZGZBWXNfcDdmcUVQVUF3ODRLNnRLeGxfYXh2bklJOHM?oc=5",
+    "https://www.espn.com/nfl/story/_/id/50936077/joe-burrow-rallies-bengals-afc-north-title-see-stepping-stone",
+    "https://www.espn.com/nfl/story/_/id/50936139/ravens-drop-another-heartbreaker-fall-bengals-over"
+   ],
+   "source_names": [
+    "ESPN",
+    "theScore"
+   ],
+   "date": "2027-01-01",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Cavs Drop 135 On Clippers",
+   "district": "ohio_sports",
+   "format": "report_card",
+   "team": "cavaliers",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-28/2027-01-01-morning-cavs-drop-135-on-clippers.mp4",
+   "seconds": 14.9,
+   "caption": "One hundred thirty-five points is no joke. Are the Cavs turning their season around?",
+   "hashtags": [
+    "cavaliers",
+    "clevelandcavs",
+    "nba",
+    "basketball",
+    "letemknow"
+   ],
+   "sources": [
+    "https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers",
+    "https://www.espn.com/nba/game/_/gameId/401910241/cavaliers-hornets",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMzRlckRyWjc4Z1RrQzliVDBDd25lNFBTN19LNTBGRkl3eHlKVnF6dEllUzRrQ2k3WlNyUWVuUVp5TUMxTHZ4NzN3OV8xTUJTVjZac3RFNXhmSVVyWGVudGZQQ1Y4dXJGYkxiWVFnQmgtR1I4d2FOWWNIQzRRVnhmWE5KNTlPUmRxREg5dGF1eWtEWmFS?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVM5eE9hVGYwTHAzaVJPcXk5U0FKRnNPMDBDSnZhWUtLMVNiS0RYV1FaYi1IMGRBWkJNNnpnRWh4bGFsVzZ4YWhqVlBMWHJyX195djdnWS1QVnJNV21JZFg2YXlvUUFpWFpsdl9JUWozcnc1SEg1aEpERVZSbGZ4VGZhZzBRUXJBTGlBbENtRE5rT3A0bzdlSXdrQWNpTVAtdHp0N3NMZ0Z1QQ?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "NBA.com"
+   ],
+   "date": "2027-01-01",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Is Joe Brady actually Coach of the Year?",
+   "district": "national_sports",
+   "format": "hot_take",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-28/2027-01-01-morning-is-joe-brady-actually-coach-of-the-year.mp4",
+   "seconds": 21.3,
+   "caption": "Joe Brady has the Bills tied for the most wins in franchise history at 13-2. Is he your Coach of the Year?",
+   "hashtags": [
+    "JoeBrady",
+    "BuffaloBills",
+    "JoshAllen",
+    "NFL",
+    "Football",
+    "Sports"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/story/_/id/50924441/bills-joe-brady-coach-year-josh-allen"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2027-01-01",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "New Mediterranean spot in Columbus",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-28/2027-01-01-morning-sample-ad-new-mediterranean-spot-in-columbus.mp4",
+   "seconds": 14.8,
+   "caption": "New Mediterranean spot just opened up in Columbus. What is your go-to order?",
+   "hashtags": [
+    "Columbus",
+    "ColumbusFood",
+    "ColumbusEats",
+    "MediterraneanFood",
+    "NewRestaurant"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbm1kM25sWUpXdFIzTGdEV05ycEM5Z2U1TlVfSFJvSzBHZzN6dUY0Q0RhdkIyWnJHOVYwNDhMSlZsT1B4R21zcmxLS2pNSXFmeDB5d0tjQUE1c3AxOFJGTG9LdXVnLVJ6RzhGQUVMQzJjcFpMQkpCbUd3SktyM3lrME1QaUswUnlFM185VGRVRmIwU0kxWU5XbA?oc=5"
+   ],
+   "source_names": [
+    "Commercial Dispatch"
+   ],
+   "date": "2027-01-01",
+   "run": "morning",
+   "business": "Mary Means Business",
+   "pitch": "Saw you just opened Mary Means Business in Columbus. Congrats! If you need a clean, mobile-friendly site so locals can find your menu and hours, check out my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ No pressure at all!"
+  },
+  {
+   "title": "Qamaria Yemeni Coffee Pickerington",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-28/2027-01-01-morning-sample-ad-qamaria-yemeni-coffee-pickerington.mp4",
+   "seconds": 12.1,
+   "caption": "Qamaria Yemeni Coffee opened up in Pickerington. Have you been yet?",
+   "hashtags": [
+    "Pickerington",
+    "ColumbusCoffee",
+    "CentralOhio",
+    "CoffeeShop",
+    "YemeniCoffee"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd1VOcVpEeF9ZaThWYWt0aW1VZTRudEFFZExYbktxbDZ0bUEtd1JncWpCbG5nM21LaEJreWowYzRfN2djd0M2X192UVJyakRoLUpSTnVnVUlaY1g5XzVrYy1BZy1YU3lkQVBrdjVWY1BnSkZyTFdHNU5ET3Y1YVJtcDQ5aVRkT0x3YXVxSWs0OVlBVVBvLTluY3lOcjYxRjVjdGJENXYwdzc5Rlpwb3pEVm5sOU5YMXViS2xPSy1LdnNuME03TGVIcG9na0tFbEFmMktv?oc=5"
+   ],
+   "source_names": [
+    "NewsBreak: Local News & Alerts"
+   ],
+   "date": "2027-01-01",
+   "run": "morning",
+   "business": "Qamaria Yemeni Coffee",
+   "pitch": "Saw Qamaria Yemeni Coffee opened its fourth Central Ohio shop in Pickerington. Huge deal! I run a local sports and food page here. Check my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ Let me know if you want a shoutout."
+  },
   {
    "title": "Blue Jackets Stumble, Bengals Primed, Browns Fighting",
    "district": "ohio_sports",
@@ -4066,143 +4199,77 @@
    "run": "morning",
    "business": "",
    "pitch": ""
-  },
-  {
-   "title": "Can Columbus Survive Edmonton After Capitals Meltdown?",
-   "district": "ohio_sports",
-   "format": "hot_take",
-   "team": "blue_jackets",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-can-columbus-survive-edmonton-after-capitals-meltd.mp4",
-   "seconds": 36.0,
-   "caption": "Alex Tuch's hat trick sends Columbus to 18-18-1, and the 27-8-4 Oilers visit tonight. Can the Blue Jackets shock Edmonton?",
-   "hashtags": [
-    "BlueJackets",
-    "CBJ",
-    "NHL",
-    "EdmontonOilers",
-    "HockeyTikTok",
-    "Columbus"
-   ],
-   "sources": [
-    "https://www.espn.com/nhl/game/_/gameId/401892998/blue-jackets-capitals",
-    "https://www.espn.com/nhl/game/_/gameId/401893006/oilers-blue-jackets",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU3dWUEpXUU5SVXN1NjB2VThobmI3anVnMWNaS1BJVnVlVEhOSjlDTVprR1cxOGN2U2FxU0JncFBBYld2anRveFZrN25ZUTgtOU5Jc2NIZDdocWpIeV9ZV211Y1M2alJkaXVzN2NzOUdNZ0tpLTR3N1lJZWhtd2xJVGNTOXVzNnNkTFB4RnUyY0hFTS11dVdNYTJEUTR6a2h0RGFB?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeTZTLUpfbDlDOTlfVVhrekpsM3JzNmZwT2c2MFFhWXFwaUdHRG5Pejh2SWZLV3BIam9RTEg1TnNUUHpYanZQdEZKOTZTLW8xN3BjYktfM2dlaGdZalZZUlJuS21oS3BWcXNHMDdibmc5OTdiNTV3VEx1T2MyNmVCNDVFNnV5LS1ob1l2cG1qdGtwY293RHpTYnptM0Z0Nkp4bEhvXzcwMnRMU0ZUUlRBdmtpMGpjX1hIYnk0?oc=5"
-   ],
-   "source_names": [
-    "ESPN",
-    "theScore"
-   ],
-   "date": "2026-12-27",
-   "run": "morning",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "What Nobody's Saying About Commanders vs Vikings 17-10",
-   "district": "national_sports",
-   "format": "nobody_talking",
-   "team": "national",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-what-nobody-s-saying-about-commanders-vs-vikings-1.mp4",
-   "seconds": 30.0,
-   "caption": "Washington walked out of Saturday with a 17-10 win over Minnesota. Does gritty defense still beat high-flying offense when it counts?",
-   "hashtags": [
-    "NFL",
-    "Commanders",
-    "Vikings",
-    "NFLSaturday",
-    "FootballTalk",
-    "NFLHighlights"
-   ],
-   "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings"
-   ],
-   "source_names": [
-    "ESPN"
-   ],
-   "date": "2026-12-27",
-   "run": "morning",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "Chef Hiro serving up the best on Parsons Avenue",
-   "district": "ad_studio",
-   "format": "sample_ad",
-   "team": "ad",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-sample-ad-chef-hiro-serving-up-the-best-on-parsons-avenue.mp4",
-   "seconds": 12.3,
-   "caption": "Best food truck in Columbus right on Parsons Avenue. Have you guys tried Chef Hiro yet?",
-   "hashtags": [
-    "columbusfood",
-    "columbuseats",
-    "foodtrucks",
-    "parsonsave",
-    "614eats"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPakVOTktHNElieFpuUU1TaHlqM0JuYWFBc3gwdklwbVYxYnZqb0o3QUp1bDhzbFJCbEs1cTZORDk3NHplYmhRcjI1YzJNUjlXSGF1Y1QzWS1kRG5XOEVSaUNRNHhiQUU2VDNsUVIyQTl4dFA2cGRlejVTMFJzWHdDNDZGNXREYzF5WlFhOUswNVh4RFVYRlkxeGIza0pDVjFKV2hyUG1qTGJCdlJ0cnNNdGpIR1pJRzdNV2FTUXJrdVRpUGpkVUVpLVJSNXlFWjhwMUNKY2lfQQ?oc=5"
-   ],
-   "source_names": [
-    "NewsBreak: Local News & Alerts"
-   ],
-   "date": "2026-12-27",
-   "run": "morning",
-   "business": "Chef Hiro Food Truck",
-   "pitch": "Saw you were out on Parsons Avenue serving free meals on Christmas, Chef Hiro. Mad respect for what you do. I'm Dev, I run a 24K follower Columbus sports and local food page. Let's get more eyes on your truck. Check out my media kit: https://dgarrett0218.github.io/ai-town/mediakit/"
-  },
-  {
-   "title": "Knot and Vine Mercantile is officially in Columbus",
-   "district": "ad_studio",
-   "format": "sample_ad",
-   "team": "ad",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-sample-ad-knot-and-vine-mercantile-is-officially-in-columbus.mp4",
-   "seconds": 11.1,
-   "caption": "Knot and Vine Mercantile is open in Columbus. Have you checked out their new spot yet?",
-   "hashtags": [
-    "columbuslocal",
-    "columbusretail",
-    "shoplocal614",
-    "mercantile",
-    "columbusohio"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPamRsQUEyNnVGcnY3LW01eVQ4c3l0VFRKN0xGMDNzMzIzLXN2UFBJQ2YzR2JPZXFaOVM5aWlQcWxYb05lZjN4emhPTGpEc0FURVNmZTZyY2pTaFpWUWxWMWdmN0dyMVRjbEVmNmE2VUFvYjMtams0cVJZVGZhTG9TbHEtT01tTEgtYmQ2NWVTX2xqSVgtTEhla3o3MkhZOXROOENaanZnMWxaTHdVTm13?oc=5"
-   ],
-   "source_names": [
-    "The Republic News"
-   ],
-   "date": "2026-12-27",
-   "run": "morning",
-   "business": "Knot & Vine Mercantile",
-   "pitch": "Saw Knot & Vine Mercantile just expanded and made the move to Columbus. Huge congrats. I build clean, mobile-friendly sites for local spots starting at $300 if you need an online home. Here is my media kit and info: https://dgarrett0218.github.io/ai-town/mediakit/"
-  },
-  {
-   "title": "Nana and Berry: Who Planted That Tiny Tree? (full episode)",
-   "district": "kids_studio",
-   "format": "kids_long",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-nana-and-berry-who-planted-that-tiny-tree-full-episode.mp4",
-   "seconds": 226.9,
-   "caption": "Nana and Berry discover how forgetful little squirrels accidentally plant giant oak trees in our gardens and forests.",
-   "hashtags": [
-    "squirrels",
-    "natureforkids",
-    "scienceforkids",
-    "kidsshow",
-    "earlylearning",
-    "preschoolfun",
-    "wildlifefacts"
-   ],
-   "sources": [],
-   "fact_check": "Squirrels bury thousands of nuts every autumn to prepare for winter. Because they do not find every buried acorn, the forgotten seeds sprout and grow into new oak trees, making squirrels key forest planters.",
-   "date": "2026-12-27",
-   "run": "morning",
-   "footage": [
-    "Pixabay"
-   ]
   }
  ],
  "log": [
+  {
+   "at": "2027-01-01T12:54:52+00:00",
+   "text": "Scarlet wrote (by the numbers): Bengals Clinch AFC North After OT Thriller"
+  },
+  {
+   "at": "2027-01-01T12:54:52+00:00",
+   "text": "Scarlet wrote (report card): Cavs Drop 135 On Clippers"
+  },
+  {
+   "at": "2027-01-01T12:54:52+00:00",
+   "text": "Game Day: no Ohio games today, so no LIVE kit."
+  },
+  {
+   "at": "2027-01-01T12:54:52+00:00",
+   "text": "Kids Studio: no new short today. Episodes come out on Tuesday, Thursday, Saturday so each one gets real time."
+  },
+  {
+   "at": "2027-01-01T12:54:52+00:00",
+   "text": "Family Channel: this week's plan is already made."
+  },
+  {
+   "at": "2027-01-01T12:54:52+00:00",
+   "text": "Dash wrote (hot take): Is Joe Brady actually Coach of the Year?"
+  },
+  {
+   "at": "2027-01-01T12:54:52+00:00",
+   "text": "Coach Sauce: Twenty-four thousand followers is a great start, Dev, but you can't build an empire if you're sitting on the bench scared of a copyright strike."
+  },
+  {
+   "at": "2027-01-01T12:54:52+00:00",
+   "text": "Maddie found Mary Means Business (Mediterranean restaurant) for a website"
+  },
+  {
+   "at": "2027-01-01T12:54:52+00:00",
+   "text": "Maddie found Qamaria Yemeni Coffee (Coffee shop) for a shoutout"
+  },
+  {
+   "at": "2027-01-01T12:54:52+00:00",
+   "text": "Scout: post on \"afc playoff picture entering week 17\" before Sunday's games: Bengals fans are celebrating the AFC North crown, but us Browns fans have our backs against the wall in must-win mode."
+  },
+  {
+   "at": "2027-01-01T12:54:52+00:00",
+   "text": "Scout: post on \"cavaliers win over clippers\" tonight: Putting up 135 points on the Clippers means our offense is finally clicking and getting us back to the right side of .500."
+  },
+  {
+   "at": "2027-01-01T12:54:52+00:00",
+   "text": "Scout: post on \"bengals win over ravens\" tonight: Dropping 37 points on the Ravens to grab win number 11 is how you send a serious message heading into the playoffs."
+  },
+  {
+   "at": "2027-01-01T12:54:52+00:00",
+   "text": "Idea Lab is resting: this run's share of today's AI budget is used up. Back next run."
+  },
+  {
+   "at": "2027-01-01T12:54:52+00:00",
+   "text": "Mr. Do-It-All: no storms coming; pushing in-season jobs."
+  },
+  {
+   "at": "2027-01-01T12:54:52+00:00",
+   "text": "Goldie at the Bank: no new price check today (weekly on Sundays)."
+  },
+  {
+   "at": "2027-01-01T12:54:52+00:00",
+   "text": "Mayor: 5 new videos this morning. (written without AI: OutOfRequests this run's share of today's AI budget is used up)"
+  },
+  {
+   "at": "2027-01-01T12:54:52+00:00",
+   "text": "Mayor's orders: nothing new to post."
+  },
   {
    "at": "2026-12-31T21:41:31+00:00",
    "text": "Dev's Pick graded: missed, picked Columbus Blue Jackets (Columbus Blue Jackets 3, Washington Capitals 8)"
@@ -4934,106 +5001,43 @@
   {
    "at": "2026-12-28T12:59:05+00:00",
    "text": "Mayor graded Manager: B (fix: Drop the scheduled live stream watch-along to avoid any risk of game broadcast warnings.)"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Mayor graded Mr. Do-It-All: C (fix: Stick strictly to digital and local media services that require zero upfront physical labor.)"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Mayor graded Bank: A"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Mayor's pick #1 (Ad Studio): Butter Room 1295 $40 Shoutout"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Mayor's pick #2 (Ad Studio): Qamaria Yemeni Coffee Website"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Mayor's pick #3 (Ohio Sports Arena): Jarrett Allen Shoes Short"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Mayor's orders posted to your GitHub app (#8)."
-  },
-  {
-   "at": "2026-12-27T21:38:33+00:00",
-   "text": "Dev's Pick graded: missed, picked Cleveland Browns (Cleveland Browns 20, Baltimore Ravens 23)"
-  },
-  {
-   "at": "2026-12-27T21:38:33+00:00",
-   "text": "Scout: post on \"browns playoff chances\" tonight: Tough 23-20 loss to the Ravens drops us to 8-7, but we are still talking playoff scenarios."
-  },
-  {
-   "at": "2026-12-27T21:38:33+00:00",
-   "text": "Scout: post on \"cavaliers vs wizards\" before Sunday's game at 6:00 PM ET: Need the Cavs at 14-17 to bounce back against the Wizards tonight at six."
-  },
-  {
-   "at": "2026-12-27T21:38:33+00:00",
-   "text": "Scout: post on \"blue jackets vs oilers\" before Sunday's game at 6:00 PM ET: Blue Jackets sitting at 18-18-1 have to turn around and face the 27-8-4 Oilers right after that Capitals loss."
-  },
-  {
-   "at": "2026-12-27T21:38:33+00:00",
-   "text": "Scarlet wrote (rapid three): Browns OT heartbreak, Jackets drop six, Burrow rumors"
-  },
-  {
-   "at": "2026-12-27T21:38:33+00:00",
-   "text": "Scarlet wrote (overreaction): Browns OT loss to Ravens means the season is over"
-  },
-  {
-   "at": "2026-12-27T21:38:33+00:00",
-   "text": "Dash wrote (by the numbers): Broncos Clinch Playoff Spot"
-  },
-  {
-   "at": "2026-12-27T21:38:33+00:00",
-   "text": "Arcade Ace checked 1 game(s) and found 3 upgrade(s)"
-  },
-  {
-   "at": "2026-12-27T21:38:33+00:00",
-   "text": "Hunter: don't buy Generic off-the-rack laptop backpacks, buy Wired-recommended dedicated laptop backp"
-  },
-  {
-   "at": "2026-12-27T21:38:33+00:00",
-   "text": "Hunter: don't buy Standard flimsy school backpacks, buy Parents-recommended teen backpacks"
-  },
-  {
-   "at": "2026-12-27T21:38:33+00:00",
-   "text": "Merch Studio found 2 idea(s): TOO MUCH SAUCE (sauce, heavyweight tee); NOTHING CAME IN TODAY (slogan, heavyweight tee)"
   }
  ],
  "spent_dollars": 0,
  "pitches_to_mayor": {
   "Ohio Sports Arena": [
-   "Blue Jackets Stumble, Bengals Primed, Browns Fighting",
-   "The Massive Bengals Concern Nobody Is Mentioning"
+   "Bengals Clinch AFC North After OT Thriller",
+   "Cavs Drop 135 On Clippers"
   ],
   "National Sports Desk": [
-   "Every Florida and Nebraska Player Got Penalized?! Overreaction or Not"
+   "Is Joe Brady actually Coach of the Year?"
   ],
-  "Dropship Lab": [
-   "Sell Heated Stadium Seat Cushion at $39.99: about $22 profit each, Ohio sports fans and dads",
-   "Sell Portable Cordless Air Duster at $34.99: about $20 profit each, gamers (NBA 2K) and dads",
-   "Sell Rechargeable Neck Reading Light at $21.99: about $14 profit each, parents and gamers"
+  "Ad Studio": [
+   "Mary Means Business: A clean, mobile-friendly website for a new business (home, menu or services, hours, map, contact, photos): $300 to build, they pay about $12 a year for their own domain name. Optional $25 a month for updates. Best for new businesses with no website or only a Facebook page. Example to show them: https://dgarrett0218.github.io/ai-town/sites/demo/",
+   "Qamaria Yemeni Coffee: Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial."
   ],
-  "Game Studio": [
-   "Upgrade Pocket Passer: Add a Daily Challenge mode with a unique route layout and defensive speed modifier that changes every 24 hours, tracked locally with a streak counter.",
-   "Upgrade Pocket Passer: Add a QB Scramble mechanic: holding the spacebar after the pocket clock expires allows the quarterback to tuck and run forward until tackled, dodging blitzers.",
-   "Upgrade Pocket Passer: Implement unlockable ball trails (fire, electricity, neon) and custom jersey colors earned by reaching score milestones of 10, 25, and 50 touchdowns."
+  "Trend Scout": [
+   "afc playoff picture entering week 17",
+   "cavaliers win over clippers",
+   "bengals win over ravens"
   ],
-  "Merch Studio": [
-   "Merch idea: \"THE MASSIVE CONCERN\" heavyweight tee (slogan)",
-   "Merch idea: \"GOT 2 MUCH SAUCE\" crewneck (sauce)",
-   "Merch idea: \"PRIMED\" trucker hat (slogan)"
+  "Manager": [
+   "Twenty-four thousand followers is a great start, Dev, but you can't build an empire if you're sitting on the bench scared of a copyright strike.",
+   "Post: Bengals Clinch AFC North After OT Thriller (5:30 PM)"
+  ],
+  "Mr. Do-It-All": [
+   "Push Snow removal this week (in season right now)",
+   "Push Christmas lights takedown this week (in season right now)"
+  ],
+  "Bank": [
+   "Best next buy: One Printify sample order (Merch Studio), worth it the exact moment Dev has a live TikTok Shop video ready to feature the physical shirt"
   ]
  },
  "budget": {
   "date": "2027-01-01",
-  "used": 1,
+  "used": 10,
   "daily": 20,
-  "used_lite": 0,
+  "used_lite": 2,
   "daily_lite": 20
  },
  "coach": {
@@ -5044,25 +5048,25 @@
   "format_avg": {}
  },
  "game_plan": {
-  "tough_love": "You are sitting at 24.4K with zero excuse to stay quiet while the Bengals and Jackets play today.",
+  "tough_love": "Twenty-four thousand followers is a great start, Dev, but you can't build an empire if you're sitting on the bench scared of a copyright strike.",
   "post_today": [
    {
-    "what": "Bengals Playoff Drought on the Line Tonight",
-    "when": "5:00 PM ET",
-    "hook": "The Bengals have zero room for error tonight against the Ravens.",
-    "why": "Prime-time Bengals football gets people into the comments fast."
+    "what": "Bengals Clinch AFC North After OT Thriller",
+    "when": "5:30 PM",
+    "hook": "Nobody outside of Cincinnati thought this team had overtime magic left.",
+    "why": "It plays right into your Ohio sports strength and uses the by_the_numbers format that people love."
    }
   ],
-  "live": "Go live at 7:30 PM ET for the Bengals game-day watch-along. Use your face, a whiteboard for stats, and your chat\u2014no game broadcast on screen. Call out the chat by name every five minutes to drive gifts and follows.",
-  "fix": "Put your face in the first frame of every video because your pinned 2K clips proved people stay for your reactions.",
-  "experiment": "Post one video using a handwritten whiteboard instead of a digital graphic and check if your comment count doubles by tomorrow.",
-  "avoid": "Showing or playing any game broadcast, TV clip, or league logo on your screen.",
-  "days_quiet": 7,
+  "live": "",
+  "fix": "Put your face in the top corner of every screen grab or stat graphic so TikTok knows it's 100 percent your original commentary.",
+  "experiment": "Post one 2K gameplay clip with a text question on screen and check if comments double by Friday.",
+  "avoid": "Never show game broadcasts, TV clips, or game audio on your screen or LIVE again.",
+  "days_quiet": 8,
   "followers": 24400,
   "likes": 1100000,
   "growth": "",
   "must_do": [],
-  "date": "2026-12-31"
+  "date": "2027-01-01"
  },
  "doitall": {
   "name": "Mr. Do-It-All",
@@ -5698,6 +5702,140 @@
   ]
  },
  "archive": [
+  {
+   "title": "Can Columbus Survive Edmonton After Capitals Meltdown?",
+   "district": "ohio_sports",
+   "format": "hot_take",
+   "team": "blue_jackets",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-can-columbus-survive-edmonton-after-capitals-meltd.mp4",
+   "seconds": 36.0,
+   "caption": "Alex Tuch's hat trick sends Columbus to 18-18-1, and the 27-8-4 Oilers visit tonight. Can the Blue Jackets shock Edmonton?",
+   "hashtags": [
+    "BlueJackets",
+    "CBJ",
+    "NHL",
+    "EdmontonOilers",
+    "HockeyTikTok",
+    "Columbus"
+   ],
+   "sources": [
+    "https://www.espn.com/nhl/game/_/gameId/401892998/blue-jackets-capitals",
+    "https://www.espn.com/nhl/game/_/gameId/401893006/oilers-blue-jackets",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU3dWUEpXUU5SVXN1NjB2VThobmI3anVnMWNaS1BJVnVlVEhOSjlDTVprR1cxOGN2U2FxU0JncFBBYld2anRveFZrN25ZUTgtOU5Jc2NIZDdocWpIeV9ZV211Y1M2alJkaXVzN2NzOUdNZ0tpLTR3N1lJZWhtd2xJVGNTOXVzNnNkTFB4RnUyY0hFTS11dVdNYTJEUTR6a2h0RGFB?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeTZTLUpfbDlDOTlfVVhrekpsM3JzNmZwT2c2MFFhWXFwaUdHRG5Pejh2SWZLV3BIam9RTEg1TnNUUHpYanZQdEZKOTZTLW8xN3BjYktfM2dlaGdZalZZUlJuS21oS3BWcXNHMDdibmc5OTdiNTV3VEx1T2MyNmVCNDVFNnV5LS1ob1l2cG1qdGtwY293RHpTYnptM0Z0Nkp4bEhvXzcwMnRMU0ZUUlRBdmtpMGpjX1hIYnk0?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "theScore"
+   ],
+   "date": "2026-12-27",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "What Nobody's Saying About Commanders vs Vikings 17-10",
+   "district": "national_sports",
+   "format": "nobody_talking",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-what-nobody-s-saying-about-commanders-vs-vikings-1.mp4",
+   "seconds": 30.0,
+   "caption": "Washington walked out of Saturday with a 17-10 win over Minnesota. Does gritty defense still beat high-flying offense when it counts?",
+   "hashtags": [
+    "NFL",
+    "Commanders",
+    "Vikings",
+    "NFLSaturday",
+    "FootballTalk",
+    "NFLHighlights"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-27",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Chef Hiro serving up the best on Parsons Avenue",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-sample-ad-chef-hiro-serving-up-the-best-on-parsons-avenue.mp4",
+   "seconds": 12.3,
+   "caption": "Best food truck in Columbus right on Parsons Avenue. Have you guys tried Chef Hiro yet?",
+   "hashtags": [
+    "columbusfood",
+    "columbuseats",
+    "foodtrucks",
+    "parsonsave",
+    "614eats"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPakVOTktHNElieFpuUU1TaHlqM0JuYWFBc3gwdklwbVYxYnZqb0o3QUp1bDhzbFJCbEs1cTZORDk3NHplYmhRcjI1YzJNUjlXSGF1Y1QzWS1kRG5XOEVSaUNRNHhiQUU2VDNsUVIyQTl4dFA2cGRlejVTMFJzWHdDNDZGNXREYzF5WlFhOUswNVh4RFVYRlkxeGIza0pDVjFKV2hyUG1qTGJCdlJ0cnNNdGpIR1pJRzdNV2FTUXJrdVRpUGpkVUVpLVJSNXlFWjhwMUNKY2lfQQ?oc=5"
+   ],
+   "source_names": [
+    "NewsBreak: Local News & Alerts"
+   ],
+   "date": "2026-12-27",
+   "run": "morning",
+   "business": "Chef Hiro Food Truck",
+   "pitch": "Saw you were out on Parsons Avenue serving free meals on Christmas, Chef Hiro. Mad respect for what you do. I'm Dev, I run a 24K follower Columbus sports and local food page. Let's get more eyes on your truck. Check out my media kit: https://dgarrett0218.github.io/ai-town/mediakit/"
+  },
+  {
+   "title": "Knot and Vine Mercantile is officially in Columbus",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-sample-ad-knot-and-vine-mercantile-is-officially-in-columbus.mp4",
+   "seconds": 11.1,
+   "caption": "Knot and Vine Mercantile is open in Columbus. Have you checked out their new spot yet?",
+   "hashtags": [
+    "columbuslocal",
+    "columbusretail",
+    "shoplocal614",
+    "mercantile",
+    "columbusohio"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPamRsQUEyNnVGcnY3LW01eVQ4c3l0VFRKN0xGMDNzMzIzLXN2UFBJQ2YzR2JPZXFaOVM5aWlQcWxYb05lZjN4emhPTGpEc0FURVNmZTZyY2pTaFpWUWxWMWdmN0dyMVRjbEVmNmE2VUFvYjMtams0cVJZVGZhTG9TbHEtT01tTEgtYmQ2NWVTX2xqSVgtTEhla3o3MkhZOXROOENaanZnMWxaTHdVTm13?oc=5"
+   ],
+   "source_names": [
+    "The Republic News"
+   ],
+   "date": "2026-12-27",
+   "run": "morning",
+   "business": "Knot & Vine Mercantile",
+   "pitch": "Saw Knot & Vine Mercantile just expanded and made the move to Columbus. Huge congrats. I build clean, mobile-friendly sites for local spots starting at $300 if you need an online home. Here is my media kit and info: https://dgarrett0218.github.io/ai-town/mediakit/"
+  },
+  {
+   "title": "Nana and Berry: Who Planted That Tiny Tree? (full episode)",
+   "district": "kids_studio",
+   "format": "kids_long",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-18/2026-12-27-morning-nana-and-berry-who-planted-that-tiny-tree-full-episode.mp4",
+   "seconds": 226.9,
+   "caption": "Nana and Berry discover how forgetful little squirrels accidentally plant giant oak trees in our gardens and forests.",
+   "hashtags": [
+    "squirrels",
+    "natureforkids",
+    "scienceforkids",
+    "kidsshow",
+    "earlylearning",
+    "preschoolfun",
+    "wildlifefacts"
+   ],
+   "sources": [],
+   "fact_check": "Squirrels bury thousands of nuts every autumn to prepare for winter. Because they do not find every buried acorn, the forgotten seeds sprout and grow into new oak trees, making squirrels key forest planters.",
+   "date": "2026-12-27",
+   "run": "morning",
+   "footage": [
+    "Pixabay"
+   ]
+  },
   {
    "title": "Nana and Berry: 3 episodes in one (weekly compilation)",
    "district": "kids_studio",
@@ -7463,6 +7601,77 @@
  "film_today": [
   {
    "date": "2027-01-01",
+   "run": "morning",
+   "title": "Bengals Clinch AFC North After OT Thriller",
+   "script": "Joe Burrow just dropped four hundred and ten passing yards.\nThat is not a typo.\nFour hundred and ten yards to drag the Bengals past the Ravens in overtime.\nCinicinati is now eleven and five.\nThey just clinched the AFC North.\nJoe Burrow calls it a stepping stone.\nThink about that.\nJacoby Brissett fumbled late and Baltimore choked another fourth quarter lead.\nThey love to do that.\nIs this the year Cincinnati finally gets the whole thing?\nTell me in the comments.",
+   "cards": [
+    {
+     "type": "count",
+     "when": "four hundred and ten passing yards",
+     "text": "410",
+     "label": "YARDS"
+    },
+    {
+     "type": "card",
+     "when": "eleven and five",
+     "text": "11-5",
+     "label": "RECORD"
+    },
+    {
+     "type": "card",
+     "when": "clinched the AFC North",
+     "text": "AFC NORTH",
+     "label": "CHAMPIONS"
+    }
+   ],
+   "desk": "ohio_sports",
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
+    "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcm5FalBYMjJxTy1IMkJJZnZIekJ2ZGZJd2hGQk4zaXR3VjZkSlBJVTdaNlpBTTh0aXlfUUF4OUc2b0lKSTdMT1hTUnd5R2ZZaUpsWW1KVktqaFZvdG1hMllVNEphNE9uTzE4a1pUbnp0djg3NUVYNFI0a1dPOUNzaHJ0ZmZQaUVqUDNNWkVETjRyVDU1NHRFNS1QcUV3Qzk5UVFnTFRfWFFnYVF3cHc?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkbllzX19tbGtnUF9zTnJ4c2Q3TjdhazFONDBXSnpaQkJnUHNmaEZhbk9SY2FkUXVuS19MZGZBWXNfcDdmcUVQVUF3ODRLNnRLeGxfYXh2bklJOHM?oc=5",
+    "https://www.espn.com/nfl/story/_/id/50936077/joe-burrow-rallies-bengals-afc-north-title-see-stepping-stone",
+    "https://www.espn.com/nfl/story/_/id/50936139/ravens-drop-another-heartbreaker-fall-bengals-over"
+   ],
+   "captions": {
+    "tiktok": "Joe Burrow just dropped 410 yards to win the AFC North. Is this our year? #bengals #joeburrow #afcnorth #nfl",
+    "youtube_title": "Bengals Clinch AFC North After OT Thriller",
+    "instagram": "Joe Burrow is playing out of his mind. Are the Bengals going all the way? #bengals #joeburrow #afcnorth #nfl",
+    "facebook": "Joe Burrow just dropped 410 yards to win the AFC North in overtime."
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "run": "morning",
+   "title": "Is Joe Brady actually Coach of the Year?",
+   "script": "Is Joe Brady actually Coach of the Year in his very first season in Buffalo?\nAt thirteen and two heading into Week seventeen,\nBrady is already tied for the most wins by a head coach in franchise history.\nJosh Allen and the Bills certainly think he deserves it.\nThink about that.\nA first-year head coach stepping in\nand instantly matching the franchise win record.\nIs he locking up the award right now,\nor are we moving way too fast?\nTell me what you think in the comments.",
+   "cards": [
+    {
+     "type": "card",
+     "when": "At thirteen and two",
+     "text": "13-2",
+     "label": "RECORD"
+    },
+    {
+     "type": "card",
+     "when": "most wins by a head coach",
+     "text": "TIED RECORD",
+     "label": "HISTORY"
+    }
+   ],
+   "desk": "national_sports",
+   "sources": [
+    "https://www.espn.com/nfl/story/_/id/50924441/bills-joe-brady-coach-year-josh-allen"
+   ],
+   "captions": {
+    "tiktok": "Is Joe Brady actually Coach of the Year? #JoeBrady #BuffaloBills #JoshAllen #NFL #Football",
+    "youtube_title": "Is Joe Brady Locking Up Coach of the Year?",
+    "instagram": "Is Joe Brady actually Coach of the Year? #JoeBrady #BuffaloBills #JoshAllen #NFL #Football",
+    "facebook": "Is Joe Brady actually Coach of the Year in his very first season in Buffalo?"
+   }
+  },
+  {
+   "date": "2027-01-01",
    "run": "postgame",
    "title": "Bengals Outlast Ravens 37-30 in Week 17 Thriller",
    "script": "That is how you close out a massive division rivalry! Cincinnati walks out with a thrilling 37 to 30 victory over Baltimore, and yes, yours truly called this win to move our season record to 9 and 5. Tee Higgins completely stepped up with a massive 106-yard night, while Joe Burrow kept preaching the winning formula: find number one. Baltimore gave us everything they had behind Zay Flowers racking up 159 yards and Derrick Henry scoring twice, but Cincinnati's firepower simply refused to be denied down the stretch. Sitting at 11 and 5 after Week 17, this team is peaking right when everything matters most. Stacking 37 points against that Baltimore defense sends a clear message that nobody in the AFC wants to see Burrow and this offense rolling into January with this kind of momentum. Did this offensive shootout prove the Bengals are the team to beat right now? Drop your thoughts in the comments.",
@@ -7503,65 +7712,67 @@
  ],
  "film_this": {
   "date": "2027-01-01",
-  "run": "postgame",
-  "title": "Bengals Outlast Ravens 37-30 in Week 17 Thriller",
-  "script": "That is how you close out a massive division rivalry! Cincinnati walks out with a thrilling 37 to 30 victory over Baltimore, and yes, yours truly called this win to move our season record to 9 and 5. Tee Higgins completely stepped up with a massive 106-yard night, while Joe Burrow kept preaching the winning formula: find number one. Baltimore gave us everything they had behind Zay Flowers racking up 159 yards and Derrick Henry scoring twice, but Cincinnati's firepower simply refused to be denied down the stretch. Sitting at 11 and 5 after Week 17, this team is peaking right when everything matters most. Stacking 37 points against that Baltimore defense sends a clear message that nobody in the AFC wants to see Burrow and this offense rolling into January with this kind of momentum. Did this offensive shootout prove the Bengals are the team to beat right now? Drop your thoughts in the comments.",
+  "run": "morning",
+  "title": "Bengals Clinch AFC North After OT Thriller",
+  "script": "Joe Burrow just dropped four hundred and ten passing yards.\nThat is not a typo.\nFour hundred and ten yards to drag the Bengals past the Ravens in overtime.\nCinicinati is now eleven and five.\nThey just clinched the AFC North.\nJoe Burrow calls it a stepping stone.\nThink about that.\nJacoby Brissett fumbled late and Baltimore choked another fourth quarter lead.\nThey love to do that.\nIs this the year Cincinnati finally gets the whole thing?\nTell me in the comments.",
   "cards": [
    {
-    "type": "vs",
-    "when": "thrilling 37 to 30 victory",
-    "text": "37, BENGALS ; 30, RAVENS",
-    "label": "FINAL"
-   },
-   {
     "type": "count",
-    "when": "massive 106-yard night",
-    "text": "106",
-    "label": "HIGGINS YDS"
+    "when": "four hundred and ten passing yards",
+    "text": "410",
+    "label": "YARDS"
    },
    {
     "type": "card",
-    "when": "Sitting at 11 and 5",
-    "text": "11-5 RECORD",
-    "label": "WEEK 17"
+    "when": "eleven and five",
+    "text": "11-5",
+    "label": "RECORD"
+   },
+   {
+    "type": "card",
+    "when": "clinched the AFC North",
+    "text": "AFC NORTH",
+    "label": "CHAMPIONS"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
    "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
-   "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FckZYMk1pMTFyZDJ6QVlPbC1aVDJ4SlUzSlVvQ3JENDBXR3NYbUJvaWNpRnBfdGRKZGtqR19Ka1NXLXlWeHltamVzY0JIbEMwbTZTbGk2UG9yUnZiN3R3NEhESzEwZEpQaUp6VFhmSVNFbHpBX3E4?oc=5",
-   "https://news.google.com/rss/articles/CBMib0FVX3lxTE02LWt3MndhRl9qTU9zNjZJa0tIMGczeU40TjBkODhLdFgyTTR3ejBtV1JiRlM1ZVpyazliWk8xZld6NjlJdnM0NXhCVlRXa3lUR1RySXJfQlJRZnhGVVNLUXhMeG5JNVpEclVjamExdw?oc=5",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWlhaVTBNZWpCeFZoR2t4OVVRRWNBdDNoWWd2NThOUnlQT2N2cmxfaXJlSXJLS21IeEZPWnpxRm4yeFBYcjB3ektPMU10WXpxdkxvQTFMQXZlTVFzYy1ldWZCdDNzc2x4UmhwazBoWjlmMXFMUHVhSzM2M296TG11NmVGWG56WGZBWG9iRUZrVk9VcmJiV3o4?oc=5"
+   "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcm5FalBYMjJxTy1IMkJJZnZIekJ2ZGZJd2hGQk4zaXR3VjZkSlBJVTdaNlpBTTh0aXlfUUF4OUc2b0lKSTdMT1hTUnd5R2ZZaUpsWW1KVktqaFZvdG1hMllVNEphNE9uTzE4a1pUbnp0djg3NUVYNFI0a1dPOUNzaHJ0ZmZQaUVqUDNNWkVETjRyVDU1NHRFNS1QcUV3Qzk5UVFnTFRfWFFnYVF3cHc?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkbllzX19tbGtnUF9zTnJ4c2Q3TjdhazFONDBXSnpaQkJnUHNmaEZhbk9SY2FkUXVuS19MZGZBWXNfcDdmcUVQVUF3ODRLNnRLeGxfYXh2bklJOHM?oc=5",
+   "https://www.espn.com/nfl/story/_/id/50936077/joe-burrow-rallies-bengals-afc-north-title-see-stepping-stone",
+   "https://www.espn.com/nfl/story/_/id/50936139/ravens-drop-another-heartbreaker-fall-bengals-over"
   ],
   "captions": {
-   "tiktok": "Bengals take down Baltimore 37-30! Who can stop this offense right now? #Bengals #NFL #RuleTheJungle #Ravens #WhoDey",
-   "youtube_title": "Bengals Outlast Ravens 37-30! Week 17 Reaction",
-   "instagram": "Cincinnati grinds out a huge 37-30 win over Baltimore to hit 11-5. Drop your postgame grades below! #Bengals #NFL #WhoDey #RuleTheJungle",
-   "facebook": "Final: Bengals 37, Ravens 30. Cincinnati improves to 11-5 after a wild Week 17 shootout! Are the Bengals the team to beat?"
+   "tiktok": "Joe Burrow just dropped 410 yards to win the AFC North. Is this our year? #bengals #joeburrow #afcnorth #nfl",
+   "youtube_title": "Bengals Clinch AFC North After OT Thriller",
+   "instagram": "Joe Burrow is playing out of his mind. Are the Bengals going all the way? #bengals #joeburrow #afcnorth #nfl",
+   "facebook": "Joe Burrow just dropped 410 yards to win the AFC North in overtime."
   }
  },
  "hooks": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "outliers": [
    {
     "title": "Mirko Cro Cop vs Fedor Emelianenko PRIDE FC | 2026 MOST WATCHED \ud83c\udfc6",
-    "views": 1791624,
+    "views": 1820390,
     "link": "https://www.youtube.com/shorts/X7_jV4fXKaY",
     "published": "2026-12-20",
     "channel": "UFC FIGHT PASS",
-    "ratio": 65.5
+    "ratio": 66.3
    },
    {
-    "title": "Extended deep dive into the Ice Rink Build for the 2027 NHL Winter Classic",
-    "views": 18614,
-    "link": "https://www.youtube.com/watch?v=CxqUSP-PnEE",
-    "published": "2026-12-28",
-    "channel": "NHL Media",
-    "ratio": 25.1
+    "title": "Baltimore Ravens vs Cincinnati Bengals Game Highlights | 2026 NFL Season Week 17",
+    "views": 1004777,
+    "link": "https://www.youtube.com/watch?v=gHRX_kkJCtE",
+    "published": "2027-01-01",
+    "channel": "NFL",
+    "ratio": 35.6
    },
    {
     "title": "Kawhi Leonard wouldn\u2019t mesh with LeBron on the Lakers \u2013 Stephen A    First Take",
-    "views": 9811,
+    "views": 9814,
     "link": "https://www.youtube.com/watch?v=U27psikFjPs",
     "published": "2020-12-09",
     "channel": "FIRST TAKE",
@@ -7569,75 +7780,75 @@
    },
    {
     "title": "Jay Cinco is NASTY \ud83e\udd2f",
-    "views": 1003233,
+    "views": 1003251,
     "link": "https://www.youtube.com/shorts/rKyIee1JzNI",
     "published": "2026-09-11",
     "channel": "Creator League",
     "ratio": 15.3
    },
    {
-    "title": "Maple Leafs name Gerard Gallant interim head coach",
-    "views": 10888,
-    "link": "https://www.youtube.com/watch?v=MPl0i8Dwodg",
+    "title": "Reacting to Jerry Jones applauding Brian Schottenheimer for his coaching this season \ud83d\udc40 | First Take",
+    "views": 54420,
+    "link": "https://www.youtube.com/watch?v=VKUub3tTBUo",
+    "published": "2026-12-31",
+    "channel": "NFL on ESPN",
+    "ratio": 13.8
+   },
+   {
+    "title": "Any minute now #goldenstatewarriors #washingtonwizards #nba #basketball",
+    "views": 147849,
+    "link": "https://www.youtube.com/shorts/4qHpiY3R7Iw",
     "published": "2026-12-29",
-    "channel": "NHL Media",
-    "ratio": 14.7
+    "channel": "B/R Cartoons",
+    "ratio": 11.6
    },
    {
     "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
-    "views": 492582,
+    "views": 494924,
     "link": "https://www.youtube.com/watch?v=KI8TazY9YVw",
     "published": "2026-12-01",
     "channel": "MLB",
-    "ratio": 11.4
+    "ratio": 11.3
+   },
+   {
+    "title": "LAKERS at PELICANS | FULL GAME HIGHLIGHTS | December 31, 2026",
+    "views": 687390,
+    "link": "https://www.youtube.com/watch?v=tA9avSXDVsw",
+    "published": "2027-01-01",
+    "channel": "NBA",
+    "ratio": 10.5
    },
    {
     "title": "Japanese superstar Teruaki Sato signs with the Cubs! (World Baseball Classic highlights) | \u4f50\u85e4\u8f1d\u660e\u30cf\u30a4\u30e9\u30a4\u30c8",
-    "views": 439087,
+    "views": 439764,
     "link": "https://www.youtube.com/watch?v=3U9EM7ewB88",
     "published": "2026-11-28",
     "channel": "MLB",
     "ratio": 10.1
    },
    {
-    "title": "ROCKETS at WARRIORS | FULL GAME HIGHLIGHTS | December 30, 2026",
-    "views": 471599,
-    "link": "https://www.youtube.com/watch?v=BSvSyElUxLg",
-    "published": "2026-12-31",
-    "channel": "NBA",
-    "ratio": 9.5
-   },
-   {
     "title": "Alistair Overeem vs Vitor Belfort PRIDE: Total Elimination 2005 | Full Fight",
-    "views": 247819,
+    "views": 257655,
     "link": "https://www.youtube.com/watch?v=yUlVMxOsqvA",
     "published": "2026-12-24",
     "channel": "UFC FIGHT PASS",
-    "ratio": 9.1
+    "ratio": 9.4
    },
    {
     "title": "Who Is the Best Golfer in MLB?",
-    "views": 368622,
+    "views": 369533,
     "link": "https://www.youtube.com/watch?v=B76vYHy1-Yw",
     "published": "2026-11-30",
     "channel": "MLB",
     "ratio": 8.5
    },
    {
-    "title": "What Is Going On Between Cam Skattebo & John Harbaugh?",
-    "views": 1344210,
-    "link": "https://www.youtube.com/watch?v=mWMe_2IliqI",
+    "title": "Maple Leafs name Gerard Gallant interim head coach",
+    "views": 10999,
+    "link": "https://www.youtube.com/watch?v=MPl0i8Dwodg",
     "published": "2026-12-29",
-    "channel": "The Pat McAfee Show",
-    "ratio": 7.4
-   },
-   {
-    "title": "Full Pro Bowl Selection Show \ud83c\udfc6 | NFL on ESPN",
-    "views": 26469,
-    "link": "https://www.youtube.com/watch?v=11poVCQTY0I",
-    "published": "2026-12-31",
-    "channel": "NFL on ESPN",
-    "ratio": 7.0
+    "channel": "NHL Media",
+    "ratio": 7.2
    }
   ],
   "channels_checked": 11
@@ -8249,9 +8460,9 @@
   }
  ],
  "doitall_desk": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "alerts": [],
-  "forecast": "Today: Areas Of Fog then Partly Sunny, 42\u00b0F; Tonight: Mostly Cloudy, 28\u00b0F; New Year's Day: Partly Sunny, 45\u00b0F; Friday Night: Mostly Cloudy, 35\u00b0F; Saturday: Mostly Sunny, 44\u00b0F; Saturday Night: Mostly Clear, 28\u00b0F",
+  "forecast": "New Year's Day: Mostly Cloudy, 44\u00b0F; Tonight: Mostly Cloudy, 31\u00b0F; Saturday: Mostly Sunny, 43\u00b0F; Saturday Night: Partly Cloudy, 27\u00b0F; Sunday: Sunny, 44\u00b0F; Sunday Night: Partly Cloudy, 31\u00b0F",
   "push": [
    {
     "job": "Snow removal",
@@ -8259,12 +8470,12 @@
     "when": "this week"
    },
    {
-    "job": "Christmas lights",
+    "job": "Christmas lights takedown",
     "why": "in season right now",
     "when": "this week"
    },
    {
-    "job": "TV mounting",
+    "job": "Junk removal",
     "why": "in season right now",
     "when": "this week"
    }
@@ -8382,8 +8593,8 @@
   ]
  },
  "inspections": {
-  "date": "2026-12-31",
-  "run": "afternoon",
+  "date": "2027-01-01",
+  "run": "morning",
   "findings": []
  },
  "media": {
@@ -8395,19 +8606,19 @@
    "name": "Piano",
    "who": "daughter",
    "start": "2026-12-25",
-   "day": 7,
-   "next": 7,
-   "next_date": "2026-12-31",
-   "video": "Piano Day 7: show how far she's come since day 1"
+   "day": 8,
+   "next": 14,
+   "next_date": "2027-01-07",
+   "video": "Piano Day 14: show how far she's come since day 1"
   },
   {
    "name": "Dirt bikes",
    "who": "both",
    "start": "2026-12-25",
-   "day": 7,
-   "next": 7,
-   "next_date": "2026-12-31",
-   "video": "Dirt Bike Day 7: first ride vs now"
+   "day": 8,
+   "next": 14,
+   "next_date": "2027-01-07",
+   "video": "Dirt Bike Day 14: first ride vs now"
   }
  ],
  "dropship": {
@@ -9418,6 +9629,36 @@
   }
  ],
  "pitch_book": [
+  {
+   "business": "Mary Means Business",
+   "city": "Columbus",
+   "type": "Mediterranean restaurant",
+   "why": "They are a newly opened restaurant in Columbus looking for local customers.",
+   "product": "website",
+   "offer": "A clean, mobile-friendly website for a new business (home, menu or services, hours, map, contact, photos): $300 to build, they pay about $12 a year for their own domain name. Optional $25 a month for updates. Best for new businesses with no website or only a Facebook page. Example to show them: https://dgarrett0218.github.io/ai-town/sites/demo/",
+   "message": "Saw you just opened Mary Means Business in Columbus. Congrats! If you need a clean, mobile-friendly site so locals can find your menu and hours, check out my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ No pressure at all!",
+   "followup": "Hey! Just circling back on Mary Means Business in Columbus. Let me know if you want to chat about a simple website.",
+   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbm1kM25sWUpXdFIzTGdEV05ycEM5Z2U1TlVfSFJvSzBHZzN6dUY0Q0RhdkIyWnJHOVYwNDhMSlZsT1B4R21zcmxLS2pNSXFmeDB5d0tjQUE1c3AxOFJGTG9LdXVnLVJ6RzhGQUVMQzJjcFpMQkpCbUd3SktyM3lrME1QaUswUnlFM185VGRVRmIwU0kxWU5XbA?oc=5",
+   "date": "2027-01-01",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mary+Means+Business+Columbus+Ohio",
+   "insta": "https://www.google.com/search?q=Mary+Means+Business+Columbus+Ohio+instagram",
+   "ad_url": "https://github.com/dgarrett0218/ai-town/releases/download/day-28/2027-01-01-morning-sample-ad-new-mediterranean-spot-in-columbus.mp4"
+  },
+  {
+   "business": "Qamaria Yemeni Coffee",
+   "city": "Pickerington",
+   "type": "Coffee shop",
+   "why": "They just opened their fourth Central Ohio shop and would benefit from a quick shoutout.",
+   "product": "shoutout",
+   "offer": "Sauce Shoutout: Dev mentions and shows the business in one of his Ohio sports videos (24K Ohio sports followers). Starter price $75, first one $40 to get a testimonial.",
+   "message": "Saw Qamaria Yemeni Coffee opened its fourth Central Ohio shop in Pickerington. Huge deal! I run a local sports and food page here. Check my media kit: https://dgarrett0218.github.io/ai-town/mediakit/ Let me know if you want a shoutout.",
+   "followup": "Hey! Still loving the new Pickerington shop for Qamaria Yemeni Coffee. Let me know if you want to team up.",
+   "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd1VOcVpEeF9ZaThWYWt0aW1VZTRudEFFZExYbktxbDZ0bUEtd1JncWpCbG5nM21LaEJreWowYzRfN2djd0M2X192UVJyakRoLUpSTnVnVUlaY1g5XzVrYy1BZy1YU3lkQVBrdjVWY1BnSkZyTFdHNU5ET3Y1YVJtcDQ5aVRkT0x3YXVxSWs0OVlBVVBvLTluY3lOcjYxRjVjdGJENXYwdzc5Rlpwb3pEVm5sOU5YMXViS2xPSy1LdnNuME03TGVIcG9na0tFbEFmMktv?oc=5",
+   "date": "2027-01-01",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Qamaria+Yemeni+Coffee+Pickerington+Ohio",
+   "insta": "https://www.google.com/search?q=Qamaria+Yemeni+Coffee+Pickerington+Ohio+instagram",
+   "ad_url": "https://github.com/dgarrett0218/ai-town/releases/download/day-28/2027-01-01-morning-sample-ad-qamaria-yemeni-coffee-pickerington.mp4"
+  },
   {
    "business": "Latin American sports bar serving viral Birria Ramen",
    "city": "Columbus",
