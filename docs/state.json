@@ -5030,10 +5030,10 @@
   ]
  },
  "budget": {
-  "date": "2026-12-31",
-  "used": 17,
+  "date": "2027-01-01",
+  "used": 1,
   "daily": 20,
-  "used_lite": 10,
+  "used_lite": 0,
   "daily_lite": 20
  },
  "coach": {
@@ -7436,7 +7436,9 @@
    "game": "TODAY 08:15 PM ET: Cincinnati Bengals (10-5) vs Baltimore Ravens (5-9-1).",
    "pick_team": "Cincinnati Bengals",
    "pick_score": "27-20",
-   "why": "With Chase Brown back and the division title right there, the Bengals get it done under the lights."
+   "why": "With Chase Brown back and the division title right there, the Bengals get it done under the lights.",
+   "result": "W",
+   "final": "Cincinnati Bengals 37, Baltimore Ravens 30"
   }
  ],
  "postgame_done": [
@@ -7455,239 +7457,87 @@
   "401893019",
   "401921891",
   "401893038",
-  "401910228"
+  "401910228",
+  "401873156"
  ],
  "film_today": [
   {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "run": "postgame",
-   "title": "Cavaliers Take Down Clippers",
-   "script": "That is how you close out the year! 135 to 123, Cavaliers take down the Clippers and move to 16-18. I called this one beforehand, locking in Cleveland at 115-102. That makes my season picks 9-5 now, so we are rolling into the new year. Offensively, putting up 135 points is just massive for this squad, showing how high the ceiling is when everything clicks. This win gives us some serious momentum as we head toward the matchup with Houston on January 3rd. We needed a performance like this to prove we can outscore elite teams. Drop a comment below: does this offensive explosion mean the Cavs are turning the corner for good?",
-   "cards": [
-    {
-     "type": "count",
-     "when": "That is how you",
-     "text": "135",
-     "label": "Points Scored"
-    },
-    {
-     "type": "count",
-     "when": "locks in Cleveland",
-     "text": "9",
-     "label": "Correct Picks"
-    }
-   ],
-   "desk": "ohio_sports",
-   "sources": [
-    "https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QSkhoZ3VIckI1RVp4WXdIZy1NN2FZNVBtckFaQ1haSFk1a0FydG1jcFBjdUkwWFlXYVhfWDEwWmc2ejNOajc4a0l6S1JCdFk3c2s5Q3JOQ0tPZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jM3dvZkhMSjNqaVNuU19QdXR6MW1NUGhwd1RZaTNmSkJncmRGUEdYd2RYRDRRNU1ObWdTY0I0WERXbTR2U2hnLVhERk1tUDlUaXBUQmpqR1JuR1U?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjlpWjZpaDFzY0dyNmRaREx6YTd2alp1UGtXYjBrODJabXBMMEFtWUFpM08zcFNQWUNjX0NTMXVHc25rNWZZenlhQzBRUDFhcmdqbHZ3UlYzdmVqYk1qSnVrRG93dFRMMGVjeUZvMjViMXVzNkNDdFlaVkZITEdEcWRrc1FuZUl2ZGtrcUcyWUZzeXRnS0ZJZ2pQUUQ0NG1rUWx6SFNOTFZDMHkzNmFITV9aMHRRZnF5STRacjFva1ZYUlk?oc=5"
-   ],
-   "captions": {
-    "tiktok": "Cavs put up 135 to beat the Clippers! #Cavs #ClevelandCavaliers #NBA #Basketball",
-    "youtube_title": "Cavaliers 135, Clippers 123: Huge Win!",
-    "instagram": "Cavs secure a big 135-123 win over the Clippers to close out the game! #Cavs #NBA #Cleveland",
-    "facebook": "Cavaliers take down the Clippers 135-123. What a win!"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "run": "postgame",
-   "title": "Blue Jackets Crushed by Capitals 8-3",
-   "script": "That was an absolute disaster on the ice tonight. Giving up eight goals to the Capitals is flat-out embarrassing, and there is no sugarcoating an eight to three beating. You simply cannot expect to compete in this league when your defense completely unravels and surrenders eight goals in sixty minutes. I took Columbus to win four to three before puck drop, and I could not have been more wrong. That miss drops my prediction record to seven and five on the year, and I will take that hit right on the chin. But the bigger issue is what this means for Columbus. With this loss, the Blue Jackets drop to nineteen, nineteen, and two. Sitting right at five hundred after forty games tells you everything: this team is stuck in neutral, unable to build any real momentum when it matters most. If they cannot fix the defensive breakdowns immediately, this season will slip away fast. How do you fix this defense moving forward? Drop your thoughts in the comments.",
+   "title": "Bengals Outlast Ravens 37-30 in Week 17 Thriller",
+   "script": "That is how you close out a massive division rivalry! Cincinnati walks out with a thrilling 37 to 30 victory over Baltimore, and yes, yours truly called this win to move our season record to 9 and 5. Tee Higgins completely stepped up with a massive 106-yard night, while Joe Burrow kept preaching the winning formula: find number one. Baltimore gave us everything they had behind Zay Flowers racking up 159 yards and Derrick Henry scoring twice, but Cincinnati's firepower simply refused to be denied down the stretch. Sitting at 11 and 5 after Week 17, this team is peaking right when everything matters most. Stacking 37 points against that Baltimore defense sends a clear message that nobody in the AFC wants to see Burrow and this offense rolling into January with this kind of momentum. Did this offensive shootout prove the Bengals are the team to beat right now? Drop your thoughts in the comments.",
    "cards": [
     {
      "type": "vs",
-     "when": "eight to three beating",
-     "text": "3, BLUE JACKETS ; 8, CAPITALS",
-     "label": "Final Score"
-    },
-    {
-     "type": "card",
-     "when": "drops my prediction record",
-     "text": "7-5",
-     "label": "Dev's Picks"
-    },
-    {
-     "type": "card",
-     "when": "nineteen, nineteen, and two",
-     "text": "19-19-2",
-     "label": "CBJ Record"
-    }
-   ],
-   "desk": "ohio_sports",
-   "sources": [
-    "https://www.espn.com/nhl/game/_/gameId/401893038/capitals-blue-jackets",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5VWk2dWF5d19OT0I2WW9VLU51SGhRTDNjSUVLUlVwSl9DR1V1NUVwSERoZWxUMWRpX1hadjNCMzlYajd5TUZXZWxqclc4dnZYOEtIaWdncEEtcmtNYmVkclVUMjZsVDkwTFhTMjFR?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5xeExwa01Ba0NTOUJrRWpXdENIeGE2d0pmeElFLUVkb3JrQVJEQTlWOFVycGk4eVVKNzVERFFBc1ZMM01JR2lBQUZNREl3LVE2WGtrU0NVV0MyZm5xT1p2WlJ1cFZsQUdPcnpMd29VOTE5UQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUzU4QUNaeC12ZmlGUzFobmhlRXFka0dfSHY4Z2s3SFZiYnZiU2dEZHY2a1l1aGRUaDdFNHptbXRDempJUDBJVXZ2TUduZUVKQktaOHgtLWM2M0NoU0tnUGVvSnBNZ3d2Wlh0MjlPa3JocFdoSkZlYlZpR3pOMmxzNEpJenQ0dHpfZW9qQQ?oc=5"
-   ],
-   "captions": {
-    "tiktok": "Tough 8-3 loss for the Blue Jackets against Washington. We sit at 19-19-2. #CBJ #BlueJackets #NHL #HockeyTok #OhioSports",
-    "youtube_title": "Blue Jackets Humiliated 8-3 by Capitals | Reaction",
-    "instagram": "A brutal 8-3 loss to the Capitals brings the Blue Jackets to 19-19-2 on the season. How does Columbus clean up this defense? #CBJ #BlueJackets #NHL #Hockey #Ohio",
-    "facebook": "An ugly 8-3 loss for the Columbus Blue Jackets against Washington. That drops Columbus to 19-19-2. What is your biggest concern with this team right now?"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "run": "afternoon",
-   "title": "Blue Jackets Stumble, Bengals Primed, Browns Fighting",
-   "script": "I was completely wrong about the Blue Jackets, and that eight to three blowout against Washington was an absolute disaster.\nI picked Columbus to take care of business, and instead Washington hangs eight goals on us to drop our record to nineteen, nineteen, and two.\nGiving up eight goals in sixty minutes is impossible to defend.\nNext up, Cincinnati.\nThe ten and five Bengals take on the five, nine, and one Ravens tonight, wearing all-white uniforms.\nJoe Burrow was a full participant in practice all week dealing with those ribs, and he already announced he has his victory cigars ready for an AFC North title.\nDon't count your chickens before they hatch, Joe.\nFinally, the Cleveland Browns have zero margin for error.\nCleveland needs a victory over Indianapolis and outside help just to scrape into the playoffs, while Shedeur Sanders says he is tuning out all the outside noise.\nWhich of these three teams has you sweating the most right now?",
-   "cards": [
-    {
-     "type": "vs",
-     "when": "eight to three blowout",
-     "text": "3, BLUE JACKETS ; 8, CAPITALS",
+     "when": "thrilling 37 to 30 victory",
+     "text": "37, BENGALS ; 30, RAVENS",
      "label": "FINAL"
     },
     {
-     "type": "card",
-     "when": "nineteen, nineteen, and two",
-     "text": "19-19-2",
-     "label": "CBJ RECORD"
-    },
-    {
-     "type": "list",
-     "when": "victory cigars ready for",
-     "text": "10-5 Record;All-White Unis;Burrow Cigars Ready",
-     "label": "BENGALS TONIGHT"
+     "type": "count",
+     "when": "massive 106-yard night",
+     "text": "106",
+     "label": "HIGGINS YDS"
     },
     {
      "type": "card",
-     "when": "needs a victory over Indianapolis",
-     "text": "MUST WIN + HELP",
-     "label": "BROWNS PLAYOFFS"
+     "when": "Sitting at 11 and 5",
+     "text": "11-5 RECORD",
+     "label": "WEEK 17"
     }
    ],
    "desk": "ohio_sports",
    "sources": [
-    "https://www.espn.com/nhl/game/_/gameId/401893038/capitals-blue-jackets",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTHNOVlJGcURNUklFdTBkVUg2X2xvbk40TDRZajA0S2lxMjV4Uzk0REMxZVJVSVNiZ3lQVVdSb0tBV2RVZmJ5STNYNHZ4dFdvX1FYWG5RNmdxV2ZYRlJNNDE2VDQxLV9DYW5DckI0V3hELVZxbE9McVNnT1NHWUNMX3c5UTlaWU1aWE9zV3VFMnRmbzQtVlFnalZHamJ2QU1sWUVPMWd1Z0h5RXlBcEZUR2FhVXUtZ3Z5dlltOG9xM21vZ0h3ZlNUT2JCN2Y?oc=5",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSzNJWDFOal9PZDVUTmhuN0ZhRkJ0S0pzbk5aT01nWndncDgteC1XWDFfLUhGdTBSX0JaMTJrUTdGYmpBM1laam1oQ3RBWjBvdUJ3dnFqTl9PQ3pnMzJyRFFpVDNsSVNxOWtOdHQtTXEtem9Dbmo2N3lsajdKY2w2WGppVzZORkxkeEd6ZTA5bHRPRy1WOUYtczRQSk85U0dOdWktel83aUlqQ0pZUzZzYUI0cVNXa0VnelN1VFh6bzNtUQ?oc=5"
+    "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FckZYMk1pMTFyZDJ6QVlPbC1aVDJ4SlUzSlVvQ3JENDBXR3NYbUJvaWNpRnBfdGRKZGtqR19Ka1NXLXlWeHltamVzY0JIbEMwbTZTbGk2UG9yUnZiN3R3NEhESzEwZEpQaUp6VFhmSVNFbHpBX3E4?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE02LWt3MndhRl9qTU9zNjZJa0tIMGczeU40TjBkODhLdFgyTTR3ejBtV1JiRlM1ZVpyazliWk8xZld6NjlJdnM0NXhCVlRXa3lUR1RySXJfQlJRZnhGVVNLUXhMeG5JNVpEclVjamExdw?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWlhaVTBNZWpCeFZoR2t4OVVRRWNBdDNoWWd2NThOUnlQT2N2cmxfaXJlSXJLS21IeEZPWnpxRm4yeFBYcjB3ektPMU10WXpxdkxvQTFMQXZlTVFzYy1ldWZCdDNzc2x4UmhwazBoWjlmMXFMUHVhSzM2M296TG11NmVGWG56WGZBWG9iRUZrVk9VcmJiV3o4?oc=5"
    ],
    "captions": {
-    "tiktok": "Tough night for Columbus, but huge nights ahead for Cincy and Cleveland. Which Ohio team makes you the most nervous? #BlueJackets #Bengals #Browns #OhioSports #JoeBurrow",
-    "youtube_title": "Blue Jackets Blown Out, Bengals Primed, Browns on the Brink",
-    "instagram": "Eight goals allowed in Columbus, Burrow pulling out cigars, and Cleveland clinging to postseason life. Who delivers this week? #OhioSports #BlueJackets #Bengals #Browns",
-    "facebook": "Tough night for the Blue Jackets giving up eight to Washington, while Cincinnati and Cleveland face massive moments ahead. Who are you backing?"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "run": "afternoon",
-   "title": "Every Florida and Nebraska Player Got Penalized?! Overreaction or Not",
-   "script": "Every single player on Florida and Nebraska getting flagged in a bowl game is peak college football, not a disaster.\nFans are screaming that bowl season is dead and the sport has zero discipline.\nOverreaction or not?\nMassive overreaction.\nHere is the fact: the officials assessed an unsportsmanlike conduct penalty to every single player on Florida and Nebraska.\nThink about that.\nThe refs did not just flag two guys shoving after a whistle.\nThey penalized two entire rosters at the exact same time.\nPeople are crying that this is embarrassing for Nebraska and the Big Ten.\nI see it the complete opposite way.\nFans complain every winter that non-playoff bowl games are pointless exhibitions where nobody cares.\nWell, Florida and Nebraska showed up with so much fire that the referees had to blanket-foul both benches to keep control.\nThat is not broken football. That is pride.\nSo tell me in the comments: was this penalty an embarrassment for college football, or proof bowl games still matter?",
-   "cards": [
-    {
-     "type": "card",
-     "when": "Overreaction or not? Massive overreaction.",
-     "text": "MASSIVE OVERREACTION",
-     "label": "THE VERDICT"
-    },
-    {
-     "type": "card",
-     "when": "assessed an unsportsmanlike conduct penalty to",
-     "text": "UNSPORTSMANLIKE CONDUCT",
-     "label": "EVERY SINGLE PLAYER"
-    },
-    {
-     "type": "list",
-     "when": "penalized two entire rosters at the",
-     "text": "FLORIDA ROSTER; NEBRASKA ROSTER",
-     "label": "PENALIZED"
-    },
-    {
-     "type": "card",
-     "when": "proof bowl games still matter?",
-     "text": "DO BOWLS STILL MATTER?",
-     "label": "SOUND OFF"
-    }
-   ],
-   "desk": "national_sports",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaXF0MDZEM0tnVjJBTDlENXhvWEJXaDU5TWo5a21XTVNhYmxKZzlmM01aTGRzcEtRUnNibnVsMFdmdmxaTnFsTWZEU3g0QkNLdWxfZTFrZ0lha2RiWmExZHpnUFlWcW1UM2pib2VRcDN4MU9TbFlYcDR4cXNXakZ5WWFLakJ0eF9jRnNQRFZCbnhXUkdGVjlGa3R3MF9xQkNKVy1HaWdHdk8yY0sxNUZIcG5yLU1nOTVtZHg3TW0wQUlsRjc4eDh3TndKTzdaMUVS?oc=5"
-   ],
-   "captions": {
-    "tiktok": "Every single player on Florida and Nebraska got flagged?! \ud83d\ude33 Are bowl games out of control or does this prove players still care? Drop your take below. #collegefootball #nebraska #floridagators #cfb",
-    "youtube_title": "Every Florida and Nebraska Player Got Penalized?! Overreaction or Not",
-    "instagram": "Every single player on Florida and Nebraska got hit with an unsportsmanlike conduct penalty in their bowl game. Are bowl games broken, or does this prove the passion is still alive? Drop your take in the comments. #collegefootball #cfb #nebraskafb #floridagators #bigten",
-    "facebook": "Every single player on Florida and Nebraska was assessed an unsportsmanlike conduct penalty in their bowl game. Fans are calling it a disgrace, but does it actually prove players still care about bowl season? Tell me your thoughts."
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "run": "morning",
-   "title": "Grading Ohio State Basketball After Dominating Oregon",
-   "script": "Ohio State basketball just handed out an absolute clinic, and I am handing this squad an easy A-plus. I called this win, pushing my record to seven and four on the season, but even I did not expect ninety-four points on the board. Ninety-four to seventy-six over Oregon. That moves the Buckeyes to nine and six on the year. Oregon got a couple monster dunks from Malique Ewin and Sean Stewart, but Ohio State controlled the tempo from start to finish. When this offense gets rolling like that, they look like a completely different group than what we saw earlier this month. Now sitting at nine and six, the real test is staring them right in the face this Saturday on the road at ten and four Iowa. If this team brings that same firepower into Iowa City, the rest of the conference better watch out. I gave them an A-plus for dropping ninety-four on Oregon, but can they keep this momentum going on the road against Iowa, or was this just a one-game flash?",
-   "cards": [
-    {
-     "type": "vs",
-     "when": "Ninety-four to seventy-six over Oregon",
-     "text": "94, BUCKEYES ; 76, DUCKS",
-     "label": "FINAL SCORE"
-    },
-    {
-     "type": "card",
-     "when": "moves the Buckeyes to nine",
-     "text": "9-6 OVERALL",
-     "label": "SEASON RECORD"
-    },
-    {
-     "type": "vs",
-     "when": "road at ten and four",
-     "text": "9-6, BUCKEYES ; 10-4, HAWKEYES",
-     "label": "SATURDAY MATCHUP"
-    }
-   ],
-   "desk": "ohio_sports",
-   "sources": [
-    "https://www.espn.com/mens-college-basketball/game/_/gameId/401921891/oregon-ohio-state",
-    "https://www.espn.com/mens-college-basketball/game/_/gameId/401921893/ohio-state-iowa",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4T0E0d3h1QWxKem0tLVV2ZHNZMkJobWdjRjVLTXJpQURkU21aMEpmTUo0aW0wQ2RYaEF6Zk9tTnBCaWdyOGV2cm1GWUJ1OFU3bVhHaWwySHFxVjRTLXp6YXltMWVQYkZuV0dxdmlDUnhxLUMyLWc?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQTJVWC1XQjJ5TGh1aE5hNU41NUtOWmxnUlFxMDR2Ui1QejRmOUgxVFIyaFdrMTFJeE1aT0drM1ctb05ZZGJNY01TWmgxTVJPMnV6SXZpQ29Gd2NHcm53bDh4VVFRTkdiSXZzcmdITUZDN2U0VlhXc2VNaFBpbEtpZEM0WDUzaHBjUWtvcWFfMlFFcGZDRkxKSlhKcGFDZHNqSjZyag?oc=5",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vWFdDTnA5VVV4dlktMjdNZUZlcTd6d2R4WlZtckZhOE83Y2xYVk1zR3gxRDU4Q1ZMblB4WFZqOU9PaElfWXg1SGstVDN4aVJkRHNHcTN3ajQ?oc=5"
-   ],
-   "captions": {
-    "tiktok": "Giving Ohio State an easy A+ after putting up 94 on Oregon! Can they do it at Iowa? #ohiostate #buckeyes #collegebasketball #bigten",
-    "youtube_title": "Ohio State Basketball Earns an A+ vs Oregon",
-    "instagram": "Ohio State rolled to a 94-76 win over Oregon to reach 9-6. Iowa is next on Saturday. Are the Buckeyes legit? #ohiostate #buckeyes #collegehoops #bigten",
-    "facebook": "Ohio State drops 94 points on Oregon to move to 9-6. Can the Buckeyes keep this offense hot against Iowa on Saturday?"
+    "tiktok": "Bengals take down Baltimore 37-30! Who can stop this offense right now? #Bengals #NFL #RuleTheJungle #Ravens #WhoDey",
+    "youtube_title": "Bengals Outlast Ravens 37-30! Week 17 Reaction",
+    "instagram": "Cincinnati grinds out a huge 37-30 win over Baltimore to hit 11-5. Drop your postgame grades below! #Bengals #NFL #WhoDey #RuleTheJungle",
+    "facebook": "Final: Bengals 37, Ravens 30. Cincinnati improves to 11-5 after a wild Week 17 shootout! Are the Bengals the team to beat?"
    }
   }
  ],
  "film_this": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "run": "postgame",
-  "title": "Cavaliers Take Down Clippers",
-  "script": "That is how you close out the year! 135 to 123, Cavaliers take down the Clippers and move to 16-18. I called this one beforehand, locking in Cleveland at 115-102. That makes my season picks 9-5 now, so we are rolling into the new year. Offensively, putting up 135 points is just massive for this squad, showing how high the ceiling is when everything clicks. This win gives us some serious momentum as we head toward the matchup with Houston on January 3rd. We needed a performance like this to prove we can outscore elite teams. Drop a comment below: does this offensive explosion mean the Cavs are turning the corner for good?",
+  "title": "Bengals Outlast Ravens 37-30 in Week 17 Thriller",
+  "script": "That is how you close out a massive division rivalry! Cincinnati walks out with a thrilling 37 to 30 victory over Baltimore, and yes, yours truly called this win to move our season record to 9 and 5. Tee Higgins completely stepped up with a massive 106-yard night, while Joe Burrow kept preaching the winning formula: find number one. Baltimore gave us everything they had behind Zay Flowers racking up 159 yards and Derrick Henry scoring twice, but Cincinnati's firepower simply refused to be denied down the stretch. Sitting at 11 and 5 after Week 17, this team is peaking right when everything matters most. Stacking 37 points against that Baltimore defense sends a clear message that nobody in the AFC wants to see Burrow and this offense rolling into January with this kind of momentum. Did this offensive shootout prove the Bengals are the team to beat right now? Drop your thoughts in the comments.",
   "cards": [
    {
-    "type": "count",
-    "when": "That is how you",
-    "text": "135",
-    "label": "Points Scored"
+    "type": "vs",
+    "when": "thrilling 37 to 30 victory",
+    "text": "37, BENGALS ; 30, RAVENS",
+    "label": "FINAL"
    },
    {
     "type": "count",
-    "when": "locks in Cleveland",
-    "text": "9",
-    "label": "Correct Picks"
+    "when": "massive 106-yard night",
+    "text": "106",
+    "label": "HIGGINS YDS"
+   },
+   {
+    "type": "card",
+    "when": "Sitting at 11 and 5",
+    "text": "11-5 RECORD",
+    "label": "WEEK 17"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
-   "https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers",
-   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QSkhoZ3VIckI1RVp4WXdIZy1NN2FZNVBtckFaQ1haSFk1a0FydG1jcFBjdUkwWFlXYVhfWDEwWmc2ejNOajc4a0l6S1JCdFk3c2s5Q3JOQ0tPZw?oc=5",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jM3dvZkhMSjNqaVNuU19QdXR6MW1NUGhwd1RZaTNmSkJncmRGUEdYd2RYRDRRNU1ObWdTY0I0WERXbTR2U2hnLVhERk1tUDlUaXBUQmpqR1JuR1U?oc=5",
-   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjlpWjZpaDFzY0dyNmRaREx6YTd2alp1UGtXYjBrODJabXBMMEFtWUFpM08zcFNQWUNjX0NTMXVHc25rNWZZenlhQzBRUDFhcmdqbHZ3UlYzdmVqYk1qSnVrRG93dFRMMGVjeUZvMjViMXVzNkNDdFlaVkZITEdEcWRrc1FuZUl2ZGtrcUcyWUZzeXRnS0ZJZ2pQUUQ0NG1rUWx6SFNOTFZDMHkzNmFITV9aMHRRZnF5STRacjFva1ZYUlk?oc=5"
+   "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
+   "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FckZYMk1pMTFyZDJ6QVlPbC1aVDJ4SlUzSlVvQ3JENDBXR3NYbUJvaWNpRnBfdGRKZGtqR19Ka1NXLXlWeHltamVzY0JIbEMwbTZTbGk2UG9yUnZiN3R3NEhESzEwZEpQaUp6VFhmSVNFbHpBX3E4?oc=5",
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTE02LWt3MndhRl9qTU9zNjZJa0tIMGczeU40TjBkODhLdFgyTTR3ejBtV1JiRlM1ZVpyazliWk8xZld6NjlJdnM0NXhCVlRXa3lUR1RySXJfQlJRZnhGVVNLUXhMeG5JNVpEclVjamExdw?oc=5",
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWlhaVTBNZWpCeFZoR2t4OVVRRWNBdDNoWWd2NThOUnlQT2N2cmxfaXJlSXJLS21IeEZPWnpxRm4yeFBYcjB3ektPMU10WXpxdkxvQTFMQXZlTVFzYy1ldWZCdDNzc2x4UmhwazBoWjlmMXFMUHVhSzM2M296TG11NmVGWG56WGZBWG9iRUZrVk9VcmJiV3o4?oc=5"
   ],
   "captions": {
-   "tiktok": "Cavs put up 135 to beat the Clippers! #Cavs #ClevelandCavaliers #NBA #Basketball",
-   "youtube_title": "Cavaliers 135, Clippers 123: Huge Win!",
-   "instagram": "Cavs secure a big 135-123 win over the Clippers to close out the game! #Cavs #NBA #Cleveland",
-   "facebook": "Cavaliers take down the Clippers 135-123. What a win!"
+   "tiktok": "Bengals take down Baltimore 37-30! Who can stop this offense right now? #Bengals #NFL #RuleTheJungle #Ravens #WhoDey",
+   "youtube_title": "Bengals Outlast Ravens 37-30! Week 17 Reaction",
+   "instagram": "Cincinnati grinds out a huge 37-30 win over Baltimore to hit 11-5. Drop your postgame grades below! #Bengals #NFL #WhoDey #RuleTheJungle",
+   "facebook": "Final: Bengals 37, Ravens 30. Cincinnati improves to 11-5 after a wild Week 17 shootout! Are the Bengals the team to beat?"
   }
  },
  "hooks": {
