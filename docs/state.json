@@ -1,9 +1,6 @@
 {
  "memory": {
   "known_trends": [
-   "YouTube Monetization 2027",
-   "Cavs Back-to-Back",
-   "Blue Jackets in Philly",
    "Guardians Minor League Depth",
    "Cavs vs Knicks",
    "Blue Jackets in Philly",
@@ -60,7 +57,10 @@
    "bengals win over ravens",
    "Cavaliers Win Over Clippers",
    "Bengals Win Over Ravens",
-   "Blue Jackets Loss to Capitals"
+   "Blue Jackets Loss to Capitals",
+   "Buckeyes at Iowa",
+   "Cavaliers at Hornets",
+   "Blue Jackets vs Bruins"
   ],
   "ideas": [
    {
@@ -118,7 +118,8 @@
    "fish",
    "squirrels",
    "trees",
-   "penguins"
+   "penguins",
+   "stars"
   ],
   "covered_links": [
    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYnNHVjB6VS04bUtxQVVRVUlFOVltQXlLd2RWbzRfdklIcWhPbk1SMlNCb29RQjJmbHpxdmNBbHp1ek9tSEJCUjZjU245eXNVRUZPTjlFT1hNUDA?oc=5",
@@ -316,7 +317,17 @@
    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0S0FMSGJLUTZ1Nm9rZEdnZHlqWXdCbW5OaHl3UmJEejZNcGdtZ0stWUFLUUtnTloxM3U3R3hYVE5CZVFxV0k5Y2VoT21jajcybDY4MFB3?oc=5",
    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDVWZnR1QVZOYUR3dWg0ZGpCYzJxeHlQYVhzTjdNVnV3VEI1dG9MNGtGQnNpMnhlT2JzcXloS0kyT3BvNjJVWmlnYzFYSVdkRjBoT2hiUVNNd3RIMlpLc0lJS0VwRXNnV2t1YmV0Vk9hNE5oalQ0YXNVUUZ4bE95cU5hb3p3WHlWTlk0Rk1GUDdyNkZWMTZkX0MwMjlnRmZxRGJqYlB6UQ?oc=5",
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQm9jS3BrY0g3Y0U5WFh2QkU2OU1uTUlXTU90OGFvempvcjhnTWhFX2cwZzdyQjJ6dThOU3dMZ0RVVUgyUEJDandkbnhQTjFualpneUlfVFNhN1ZOSmlRVml5akp0QTlTOEUyelA2d0dnS2FTRjVuUUN6Y1VkemZxd3VqNU84R2lWNDNNN19EYm9BbmFJSERyakFBcHJya0U?oc=5",
-   "https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notre-dame"
+   "https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notre-dame",
+   "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTzNmVWZkam43TEU4d1FDVlFsaDBWeXJQNFV4WG5tWkYxd2xfellxRnZhbVRYWHBjZnlIYVNoOGx4SGx3eDZfNDJpa01tZHZRcDJwcURTLUtMbGRuRlRUMGxvLUdEeEhiTDc3UC1FRldHUm9XYTNkRW1EVnJjcmh6Y20yWk1rcmZieTVZeUk0S1c1Y2V0ekFmVGdmSDJYamdkOHgtMGo1LWliRklqV0VKTHFQelM4eHAyS0xJM1dTMG1ZN2ZucjI1Xzhadw?oc=5",
+   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcklKdDhrMjFXRHJkRjh0cDZEUExhVVphNFcxT2JpZ1kxSlRGdndmVjZ2RER3aUc5RWZwR3EyZ2pzUFYySm1wM0s5TUhfWlY1OGhaM3kxQ3NrdWJqTHRPTEs0LXRwdzc1SWFMUTdSZzZaUEFoelphb1FLdHBaRWZVaTU2VFNNR3F6SDhTY3pYZ0FhUHRaRERObm9tTklKU0o4dHVpcERIQzJuVVYyT05SSjhFRDhKcXNfZlBlRGxLTTVPUl9SY2sxRFNlUVF4VnFJTFBINDFB?oc=5",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTTZ2YmZoaE1OWHUzeHdpbm9OeXRmY3BCM1pLMEdqWnd5VWdsYWw4VGdJclpiczZ6M0NxWnBNRkc3UGJ3M2N4aU12U1dlVS01NGttWTI3TmhoQnNSSW55OTllaUtVTEhpeDJET3RwYkcxdnhLRlEzdVRTdmVVeEhqUExsUzcyMjRYeXZjZVRWMUlrRDJyUGVRNW1Bdmo?oc=5",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVE83dmxtUi1qRTJ3LV9aYVdVa3gwRHFlWUVDaVdJX3FSSzViUHNoNXYtYnNLU2ttYng3Z0ZFVHZmMjBxRjBVcnNGa2ZrZ2ZFRFlpN3lLN29pc0c4dHlacUYzY1NTcU9LTlhYVklzOVhBOGJ1NnRZN1Znaksxb1pwMXBWRQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OdjNrV0JvU00waHFkMl9QcS0ta3p5ZDBrZE02UHYtOFpqVmNWanhvQjBKWXpEc3ByUVpqeENLdnItN2pucTJUMEdtaXEtRXBmamxzSU43QjFJa3lDcHJn?oc=5",
+   "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUExZMDl3TVpubnN0R3kwRXVHNG4yaWczUW5kcnBLTFQtNVFmWVdaaktlOHRuLW5ZYjJQcWZGRXBQRkJrZEdoVklhSE8yYndfcXNSRi1kN0N2dmZSeDJPdnBLWE5kSDVYaVp2TnBVZFRibVgtVTlTN1VrTUV2RFhxX2k3MUN2Ym1RWnJZc1dVMmRwTEIzcHd1OVQxSQ?oc=5",
+   "https://www.espn.com/nba/game/_/gameId/401910241/cavaliers-hornets",
+   "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqWG5rc1hSU1FFNnVsVGZhZ3I0Z0V4cWUxYTk0ZmwyLWVLaWhBbnhGcVUzeVcxR2UyTUE4WTJtQkFyQkdlZVN5NWV0NDI0emhsSEVuZDY1STZIV1hGZURTN2ZkZkt2MEstalZOeGo1dExobFBCcnl5NW9CVzlTZw?oc=5",
+   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TZmJQZFFVNXhOcU9yWVRGV200OW91VTJZQ3NiR0tXZ1dELXdqcThmZ1J4OTQ2Z1ctQXQzcW9FSmhwMjdHTUJITHRkeWFaRjN0S256QmZ0MV85SVVxU2JKR01WdGZFUzh4?oc=5",
+   "https://www.espn.com/college-football/game/_/gameId/401874342/byu-georgia"
   ],
   "manager_last": {
    "results_count": 0,
@@ -394,12 +405,12 @@
    "Is Joe Brady actually Coach of the Year?",
    "Ohio Sports Round-Up: Bengals, Cavs, and Jackets",
    "The Dexter Lawrence Play That Won the AFC North",
-   "Is Notre Dame Winning It All After Cotton Bowl Win?"
+   "Is Notre Dame Winning It All After Cotton Bowl Win?",
+   "Bengals AFC North title: Grade it",
+   "Cavs fine and road trip reality",
+   "Georgia Just Sent A Message To Everybody"
   ],
   "recent_formats": [
-   "by_the_numbers",
-   "report_card",
-   "hot_take",
    "nobody_talking",
    "rapid_three",
    "overreaction",
@@ -426,7 +437,10 @@
    "hot_take",
    "rapid_three",
    "nobody_talking",
-   "overreaction"
+   "overreaction",
+   "report_card",
+   "by_the_numbers",
+   "hot_take"
   ],
   "pitched": [
    "The State House Restaurant",
@@ -498,9 +512,9 @@
   "top_model_off_until": "2027-01-03",
   "follower_history": [],
   "doitall_desk": {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "alerts": [],
-   "forecast": "New Year's Day: Mostly Cloudy, 44\u00b0F; Tonight: Mostly Cloudy, 31\u00b0F; Saturday: Mostly Sunny, 43\u00b0F; Saturday Night: Partly Cloudy, 27\u00b0F; Sunday: Sunny, 44\u00b0F; Sunday Night: Partly Cloudy, 31\u00b0F",
+   "forecast": "Today: Mostly Sunny, 42\u00b0F; Tonight: Mostly Clear, 27\u00b0F; Sunday: Sunny, 43\u00b0F; Sunday Night: Partly Cloudy, 29\u00b0F; Monday: Partly Sunny, 47\u00b0F; Monday Night: Mostly Cloudy, 34\u00b0F",
    "push": [
     {
      "job": "Snow removal",
@@ -900,6 +914,26 @@
     "date": "2026-12-31",
     "task": "Create a 30-second organic video/post pitching the Heated Stadium Seat Cushion for cold high school/stadium bleachers.",
     "done": false
+   },
+   {
+    "date": "2027-01-01",
+    "task": "Record and publish a 60-second Short on the Notre Dame Cotton Bowl reaction using your own voice and graphics.",
+    "done": false
+   },
+   {
+    "date": "2027-01-01",
+    "task": "Record and post the Ohio Sports Round-Up covering the Bengals win, Cavs explosion, and Blue Jackets blowout.",
+    "done": false
+   },
+   {
+    "date": "2027-01-01",
+    "task": "Draft a short script/review comparing gimmicky microwave pans to electric indoor grills with an affiliate bio link.",
+    "done": false
+   },
+   {
+    "date": "2027-01-01",
+    "task": "Review video descriptions and pin comments with active affiliate links on today's new uploads.",
+    "done": false
    }
   ],
   "film_log": [
@@ -1110,6 +1144,14 @@
    {
     "date": "2027-01-01",
     "title": "Is Notre Dame Winning It All After Cotton Bowl Win?"
+   },
+   {
+    "date": "2027-01-02",
+    "title": "Bengals AFC North title: Grade it"
+   },
+   {
+    "date": "2027-01-02",
+    "title": "Georgia Just Sent A Message To Everybody"
    }
   ],
   "portal_lists": {
@@ -2643,9 +2685,9 @@
     "date": "2026-12-28"
    },
    "Kids Studio": {
-    "note": "Complete the Nana and Berry story content so it is ready for review.",
+    "note": "Ensure first names only and no personal details are referenced in Nana and Berry.",
     "grade": "C",
-    "date": "2026-12-29"
+    "date": "2027-01-02"
    },
    "Manager": {
     "note": "Drop the scheduled live stream watch-along to avoid any risk of game broadcast warnings.",
@@ -2653,9 +2695,9 @@
     "date": "2026-12-28"
    },
    "Ohio Sports Arena": {
-    "note": "Ensure script text generates fully without blank or half-truncated lines.",
-    "grade": "C",
-    "date": "2027-01-01"
+    "note": "Complete the cut-off Bengals script using only the provided 37-30 overtime score against Baltimore.",
+    "grade": "B",
+    "date": "2027-01-02"
    },
    "Game Day": {
     "note": "Never plan or suggest using live broadcast footage or game streams.",
@@ -2668,14 +2710,9 @@
     "date": "2027-01-01"
    },
    "Trend Scout": {
-    "note": "Deliver specific hot takes and debate angles rather than generic game recaps.",
-    "grade": "B",
-    "date": "2027-01-01"
-   },
-   "National Sports Desk": {
-    "note": "Add an immediate affiliate or merch hook so sports takes can monetize immediately.",
-    "grade": "B",
-    "date": "2027-01-01"
+    "note": "Remove all references to showing live game broadcast footage.",
+    "grade": "C",
+    "date": "2027-01-02"
    }
   },
   "family_plan_date": "2026-12-29",
@@ -2892,121 +2929,124 @@
   "checkin_read": []
  },
  "totals": {
-  "videos": 107,
+  "videos": 111,
   "ideas": 20,
-  "trends": 65,
-  "runs": 27,
-  "ai_calls": 214,
-  "tokens": 673863
+  "trends": 68,
+  "runs": 28,
+  "ai_calls": 224,
+  "tokens": 699000
  },
  "last_run": {
-  "at": "2027-01-01T21:40:25+00:00",
-  "run": "afternoon",
-  "requests": 4,
+  "at": "2027-01-02T12:48:30+00:00",
+  "run": "morning",
+  "requests": 10,
   "allowance": 10,
-  "used_today": 14,
-  "tokens": 35614,
+  "used_today": 10,
+  "tokens": 25137,
   "practice": false,
   "status": {
-   "trend_scout": "worked",
    "ohio_sports": "worked",
+   "game_day": "worked",
+   "kids_studio": "worked",
+   "family_channel": "worked",
    "national_sports": "worked",
-   "game_studio": "worked",
-   "problem_hunter": "worked",
-   "shirt_studio": "worked",
-   "dropship_lab": "worked"
+   "manager": "resting",
+   "ad_studio": "worked",
+   "trend_scout": "worked",
+   "idea_lab": "resting",
+   "doitall": "worked",
+   "bank": "worked"
   }
  },
  "briefing": {
-  "headline": "Focus on rapid Ohio sports content and low-friction affiliate hooks while zero-revenue pitches get shelved.",
+  "headline": "Zero revenue so far; we need to ship immediate cash pitches with zero budget.",
   "picks": [
    {
-    "district": "Ohio Sports Arena",
-    "pitch": "Ohio Sports Round-Up: Bengals, Cavs, and Jackets short video",
-    "why": "Fast turnaround local sports recap drives high regional organic engagement and channel growth.",
-    "money": "$35",
-    "minutes": 25,
-    "days_to_cash": 7,
-    "confidence": 7
-   },
-   {
-    "district": "National Sports Desk",
-    "pitch": "Is Notre Dame Winning It All After Cotton Bowl Win? short video",
-    "why": "Notre Dame bowl reactions command huge national view volume with minimal production effort.",
-    "money": "$40",
-    "minutes": 20,
-    "days_to_cash": 7,
-    "confidence": 7
-   },
-   {
-    "district": "Problem Hunter",
-    "pitch": "Don't buy Forty-dollar microwave grill pans -> buy Our Place Electric Grill",
-    "why": "Direct comparison review hooks solve a real consumer gripe and convert affiliate sales without upfront inventory.",
-    "money": "$50",
+    "district": "Mr. Do-It-All",
+    "pitch": "Push Snow removal this week",
+    "why": "Immediate local cash service with zero inventory cost.",
+    "money": "$150",
     "minutes": 30,
+    "days_to_cash": 1,
+    "confidence": 9
+   },
+   {
+    "district": "Mr. Do-It-All",
+    "pitch": "Push Christmas lights takedown this week",
+    "why": "In-season physical labor service that pays cash immediately upon completion.",
+    "money": "$200",
+    "minutes": 45,
+    "days_to_cash": 2,
+    "confidence": 8
+   },
+   {
+    "district": "Ohio Sports Arena",
+    "pitch": "Bengals AFC North title: Grade it",
+    "why": "Leverages verified 37-30 OT win over Baltimore for organic ad-supported short.",
+    "money": "$50",
+    "minutes": 20,
     "days_to_cash": 14,
-    "confidence": 6
+    "confidence": 7
    }
   ],
   "grades": [
    {
     "district": "Ohio Sports Arena",
-    "grade": "C",
-    "fix": "Ensure script text generates fully without blank or half-truncated lines."
+    "grade": "B",
+    "fix": "Complete the cut-off Bengals script using only the provided 37-30 overtime score against Baltimore."
    },
    {
     "district": "National Sports Desk",
-    "grade": "B",
-    "fix": "Add an immediate affiliate or merch hook so sports takes can monetize immediately."
+    "grade": "A",
+    "fix": ""
    },
    {
-    "district": "Problem Hunter",
-    "grade": "B",
-    "fix": "Focus on high-converting winter/indoor consumer pain points with exact Amazon affiliate tags."
-   },
-   {
-    "district": "Merch Studio",
-    "grade": "F",
-    "fix": "Stop pitching unproven slogans with zero social proof or tie-in to Dev's audience."
+    "district": "Kids Studio",
+    "grade": "C",
+    "fix": "Ensure first names only and no personal details are referenced in Nana and Berry."
    },
    {
     "district": "Trend Scout",
-    "grade": "B",
-    "fix": "Deliver specific hot takes and debate angles rather than generic game recaps."
+    "grade": "C",
+    "fix": "Remove all references to showing live game broadcast footage."
    }
   ],
   "orders": [
    {
-    "task": "Record and publish a 60-second Short on the Notre Dame Cotton Bowl reaction using your own voice and graphics.",
-    "minutes": 25,
-    "why": "Taps into massive organic search traffic right after the game for ad revenue and follower growth."
+    "task": "Contact local neighbors for snow removal jobs to generate immediate cash.",
+    "minutes": 40,
+    "why": "Brings in direct cash today with zero budget."
    },
    {
-    "task": "Record and post the Ohio Sports Round-Up covering the Bengals win, Cavs explosion, and Blue Jackets blowout.",
+    "task": "Record and post the Bengals AFC North title short using only verified facts.",
     "minutes": 30,
-    "why": "Captures local Ohio sports viewers across three teams in one punchy video."
+    "why": "Builds organic reach for ad revenue."
    },
    {
-    "task": "Draft a short script/review comparing gimmicky microwave pans to electric indoor grills with an affiliate bio link.",
-    "minutes": 35,
-    "why": "Builds high-intent affiliate revenue from buyers tired of wasted kitchen gadgets."
+    "task": "Draft local outreach for Christmas lights takedown service.",
+    "minutes": 30,
+    "why": "Secures high-margin local service revenue."
    },
    {
-    "task": "Review video descriptions and pin comments with active affiliate links on today's new uploads.",
-    "minutes": 15,
-    "why": "Ensures every eyeball generated today has a direct, frictionless path to cash."
+    "task": "Verify all National Sports Desk claims against final scores before publishing.",
+    "minutes": 20,
+    "why": "Prevents factual errors and maintains audience trust."
    }
   ],
   "do_today": [
-   "Record and publish a 60-second Short on the Notre Dame Cotton Bowl reaction using your own voice and graphics.",
-   "Record and post the Ohio Sports Round-Up covering the Bengals win, Cavs explosion, and Blue Jackets blowout.",
-   "Draft a short script/review comparing gimmicky microwave pans to electric indoor grills with an affiliate bio link.",
-   "Review video descriptions and pin comments with active affiliate links on today's new uploads."
+   "Contact local neighbors for snow removal jobs to generate immediate cash.",
+   "Record and post the Bengals AFC North title short using only verified facts.",
+   "Draft local outreach for Christmas lights takedown service.",
+   "Verify all National Sports Desk claims against final scores before publishing."
   ],
-  "minutes": 105,
-  "next_level": "Attach a relevant affiliate link or pinned product pitch directly to every high-engagement sports reaction short.",
-  "note": "We are cutting out dead merch designs and prioritizing zero-cost affiliate and short-form video monetization.",
-  "week_review": null
+  "minutes": 120,
+  "next_level": "Focus strictly on local service cash generation until the bank account hits a safe threshold for merch samples.",
+  "note": "The town is shifting focus entirely to immediate local cash services and verified sports takes to get out of zero revenue.",
+  "week_review": {
+   "worked": "Nothing logged yet.",
+   "cut": "Live game broadcast plans that violate TikTok rules.",
+   "double_down": "Mr. Do-It-All local physical services for fast cash."
+  }
  },
  "ideas": [
   {
@@ -3142,6 +3182,36 @@
  ],
  "trends": [
   {
+   "name": "Buckeyes at Iowa",
+   "kind": "ohio_fans",
+   "why_hot": "The Ohio State Buckeyes (9-6) play away against the Iowa Hawkeyes (10-4) today at 12:00 PM ET.",
+   "angle": "Time to see if this squad can actually string some wins together on the road in a tough environment against a 10-4 Iowa team. If they drop to 9-7, I'm hitting the panic button on this season.",
+   "format": "hot take",
+   "post_by": "today before noon tip-off",
+   "source": "",
+   "date": "2027-01-02"
+  },
+  {
+   "name": "Cavaliers at Hornets",
+   "kind": "ohio_fans",
+   "why_hot": "The Cleveland Cavaliers (16-18) play away against the Charlotte Hornets (14-19) today at 01:00 PM ET.",
+   "angle": "A 16-18 record means we are desperately fighting to get back over .500 against a sub-500 Hornets team. No excuses today, we need this road win to turn the vibe around.",
+   "format": "overreaction or not",
+   "post_by": "today before 1:00 PM",
+   "source": "",
+   "date": "2027-01-02"
+  },
+  {
+   "name": "Blue Jackets vs Bruins",
+   "kind": "ohio_fans",
+   "why_hot": "The Columbus Blue Jackets (19-19-2) play home against the Boston Bruins (21-19-1) today at 07:00 PM ET.",
+   "angle": "Sitting right at .500 at 19-19-2 and drawing the 21-19-1 Bruins at home under the lights. Nationwide Arena needs to be rocking tonight to push us past Boston.",
+   "format": "reaction",
+   "post_by": "today before 7:00 PM puck drop",
+   "source": "",
+   "date": "2027-01-02"
+  },
+  {
    "name": "Cavaliers Win Over Clippers",
    "kind": "search",
    "why_hot": "The Cleveland Cavaliers defeated the LA Clippers 135 to 123, bringing their record to 16-18.",
@@ -3190,39 +3260,119 @@
    "post_by": "tonight",
    "source": "",
    "date": "2027-01-01"
-  },
-  {
-   "name": "bengals win over ravens",
-   "kind": "search",
-   "why_hot": "The Cincinnati Bengals defeated the Baltimore Ravens 37-30 to move to 11-5.",
-   "angle": "Dropping 37 points on the Ravens to grab win number 11 is how you send a serious message heading into the playoffs.",
-   "format": "reaction",
-   "post_by": "tonight",
-   "source": "",
-   "date": "2027-01-01"
-  },
-  {
-   "name": "Columbus Blue Jackets vs Washington Capitals",
-   "kind": "ohio_fans",
-   "why_hot": "The Blue Jackets play the Washington Capitals today at 02:00 PM ET.",
-   "angle": "Giving my quick thoughts on the matchup before puck drop this afternoon, need the squad to pull through.",
-   "format": "hot take",
-   "post_by": "today before 2:00 PM ET",
-   "source": "",
-   "date": "2026-12-31"
-  },
-  {
-   "name": "Cleveland Cavaliers vs LA Clippers",
-   "kind": "ohio_fans",
-   "why_hot": "The Cleveland Cavaliers face the LA Clippers today at 03:00 PM ET.",
-   "angle": "Cavs sitting at 15-18 heading into an afternoon matchup against the 6-26 Clippers. Time to take care of business.",
-   "format": "by the numbers",
-   "post_by": "today before 3:00 PM ET",
-   "source": "",
-   "date": "2026-12-31"
   }
  ],
  "videos": [
+  {
+   "title": "Bengals AFC North title: Grade it",
+   "district": "ohio_sports",
+   "format": "report_card",
+   "team": "bengals",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-30/2027-01-02-morning-bengals-afc-north-title-grade-it.mp4",
+   "seconds": 22.1,
+   "caption": "Are the Bengals true contenders or what? Drop your grade in the comments.",
+   "hashtags": [
+    "bengals",
+    "ravens",
+    "afcnorth",
+    "nfl",
+    "football",
+    "cincinnati"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTzNmVWZkam43TEU4d1FDVlFsaDBWeXJQNFV4WG5tWkYxd2xfellxRnZhbVRYWHBjZnlIYVNoOGx4SGx3eDZfNDJpa01tZHZRcDJwcURTLUtMbGRuRlRUMGxvLUdEeEhiTDc3UC1FRldHUm9XYTNkRW1EVnJjcmh6Y20yWk1rcmZieTVZeUk0S1c1Y2V0ekFmVGdmSDJYamdkOHgtMGo1LWliRklqV0VKTHFQelM4eHAyS0xJM1dTMG1ZN2ZucjI1Xzhadw?oc=5",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcklKdDhrMjFXRHJkRjh0cDZEUExhVVphNFcxT2JpZ1kxSlRGdndmVjZ2RER3aUc5RWZwR3EyZ2pzUFYySm1wM0s5TUhfWlY1OGhaM3kxQ3NrdWJqTHRPTEs0LXRwdzc1SWFMUTdSZzZaUEFoelphb1FLdHBaRWZVaTU2VFNNR3F6SDhTY3pYZ0FhUHRaRERObm9tTklKU0o4dHVpcERIQzJuVVYyT05SSjhFRDhKcXNfZlBlRGxLTTVPUl9SY2sxRFNlUVF4VnFJTFBINDFB?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTTZ2YmZoaE1OWHUzeHdpbm9OeXRmY3BCM1pLMEdqWnd5VWdsYWw4VGdJclpiczZ6M0NxWnBNRkc3UGJ3M2N4aU12U1dlVS01NGttWTI3TmhoQnNSSW55OTllaUtVTEhpeDJET3RwYkcxdnhLRlEzdVRTdmVVeEhqUExsUzcyMjRYeXZjZVRWMUlrRDJyUGVRNW1Bdmo?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVE83dmxtUi1qRTJ3LV9aYVdVa3gwRHFlWUVDaVdJX3FSSzViUHNoNXYtYnNLU2ttYng3Z0ZFVHZmMjBxRjBVcnNGa2ZrZ2ZFRFlpN3lLN29pc0c4dHlacUYzY1NTcU9LTlhYVklzOVhBOGJ1NnRZN1Znaksxb1pwMXBWRQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OdjNrV0JvU00waHFkMl9QcS0ta3p5ZDBrZE02UHYtOFpqVmNWanhvQjBKWXpEc3ByUVpqeENLdnItN2pucTJUMEdtaXEtRXBmamxzSU43QjFJa3lDcHJn?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUExZMDl3TVpubnN0R3kwRXVHNG4yaWczUW5kcnBLTFQtNVFmWVdaaktlOHRuLW5ZYjJQcWZGRXBQRkJrZEdoVklhSE8yYndfcXNSRi1kN0N2dmZSeDJPdnBLWE5kSDVYaVp2TnBVZFRibVgtVTlTN1VrTUV2RFhxX2k3MUN2Ym1RWnJZc1dVMmRwTEIzcHd1OVQxSQ?oc=5"
+   ],
+   "source_names": [
+    "Bleacher Report",
+    "ESPN"
+   ],
+   "date": "2027-01-02",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Cavs fine and road trip reality",
+   "district": "ohio_sports",
+   "format": "by_the_numbers",
+   "team": "cavaliers",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-30/2027-01-02-morning-cavs-fine-and-road-trip-reality.mp4",
+   "seconds": 17.0,
+   "caption": "Can the Cavs turn this season around on the road? Tell me what you think.",
+   "hashtags": [
+    "cavaliers",
+    "hornets",
+    "nba",
+    "basketball",
+    "cleveland"
+   ],
+   "sources": [
+    "https://www.espn.com/nba/game/_/gameId/401910241/cavaliers-hornets",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqWG5rc1hSU1FFNnVsVGZhZ3I0Z0V4cWUxYTk0ZmwyLWVLaWhBbnhGcVUzeVcxR2UyTUE4WTJtQkFyQkdlZVN5NWV0NDI0emhsSEVuZDY1STZIV1hGZURTN2ZkZkt2MEstalZOeGo1dExobFBCcnl5NW9CVzlTZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TZmJQZFFVNXhOcU9yWVRGV200OW91VTJZQ3NiR0tXZ1dELXdqcThmZ1J4OTQ2Z1ctQXQzcW9FSmhwMjdHTUJITHRkeWFaRjN0S256QmZ0MV85SVVxU2JKR01WdGZFUzh4?oc=5"
+   ],
+   "source_names": [
+    "ESPN",
+    "NBA.com"
+   ],
+   "date": "2027-01-02",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Georgia Just Sent A Message To Everybody",
+   "district": "national_sports",
+   "format": "hot_take",
+   "team": "national",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-30/2027-01-02-morning-georgia-just-sent-a-message-to-everybody.mp4",
+   "seconds": 25.8,
+   "caption": "Georgia took care of business against BYU. Are they back on top?",
+   "hashtags": [
+    "collegefootball",
+    "georgiabulldogs",
+    "byucougars",
+    "bowlseason",
+    "sports"
+   ],
+   "sources": [
+    "https://www.espn.com/college-football/game/_/gameId/401874342/byu-georgia"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2027-01-02",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "Nana and Berry: Why Do Stars Twinkle?",
+   "district": "kids_studio",
+   "format": "kids_short",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-30/2027-01-02-morning-nana-and-berry-why-do-stars-twinkle-short.mp4",
+   "seconds": 70.6,
+   "caption": "Nana and Berry discover why stars appear to blink and twinkle in the night sky!",
+   "hashtags": [
+    "nanaandberry",
+    "scienceforkids",
+    "spacefacts",
+    "whydostarstwinkle",
+    "preschoollearning"
+   ],
+   "sources": [],
+   "fact_check": "Stars twinkle because their light passes through shifting layers of Earth's atmosphere, bending the light before it reaches our eyes.",
+   "date": "2027-01-02",
+   "run": "morning",
+   "footage": [
+    "Pixabay"
+   ]
+  },
   {
    "title": "Ohio Sports Round-Up: Bengals, Cavs, and Jackets",
    "district": "ohio_sports",
@@ -4245,118 +4395,121 @@
    "run": "morning",
    "business": "",
    "pitch": ""
-  },
-  {
-   "title": "Ravens Overtime Win Shows The Truth About AFC North",
-   "district": "national_sports",
-   "format": "nobody_talking",
-   "team": "browns",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-20/2026-12-28-morning-ravens-overtime-win-shows-the-truth-about-afc-nort.mp4",
-   "seconds": 14.4,
-   "caption": "Another brutal overtime finish in the division. Is the gap actually this close?",
-   "hashtags": [
-    "browns",
-    "ravens",
-    "afcnorth",
-    "nfl",
-    "football",
-    "cleveland"
-   ],
-   "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens"
-   ],
-   "source_names": [
-    "ESPN"
-   ],
-   "date": "2026-12-28",
-   "run": "morning",
-   "business": "",
-   "pitch": ""
-  },
-  {
-   "title": "New Qamaria Yemeni Coffee spot in Pickerington",
-   "district": "ad_studio",
-   "format": "sample_ad",
-   "team": "ad",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-20/2026-12-28-morning-sample-ad-new-qamaria-yemeni-coffee-spot-in-pickerington.mp4",
-   "seconds": 13.0,
-   "caption": "Qamaria Yemeni Coffee opened their fourth Central Ohio shop in Pickerington. Have you stopped by yet?",
-   "hashtags": [
-    "ColumbusCoffee",
-    "Pickerington",
-    "YemeniCoffee",
-    "CentralOhio",
-    "CoffeeShop"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd1VOcVpEeF9ZaThWYWt0aW1VZTRudEFFZExYbktxbDZ0bUEtd1JncWpCbG5nM21LaEJreWowYzRfN2djd0M2X192UVJyakRoLUpSTnVnVUlaY1g5XzVrYy1BZy1YU3lkQVBrdjVWY1BnSkZyTFdHNU5ET3Y1YVJtcDQ5aVRkT0x3YXVxSWs0OVlBVVBvLTluY3lOcjYxRjVjdGJENXYwdzc5Rlpwb3pEVm5sOU5YMXViS2xPSy1LdnNuME03TGVIcG9na0tFbEFmMktv?oc=5"
-   ],
-   "source_names": [
-    "NewsBreak: Local News & Alerts"
-   ],
-   "date": "2026-12-28",
-   "run": "morning",
-   "business": "Qamaria Yemeni Coffee",
-   "pitch": "Hey! Saw Qamaria Yemeni Coffee just opened that new Pickerington spot. Huge congrats. If you guys need a clean, mobile-friendly website so locals can easily check your menu and hours, I build those for local spots. Check my media kit here: https://dgarrett0218.github.io/ai-town/mediakit/ - no pressure at all!"
-  },
-  {
-   "title": "Butter Room 1295 opening in Grandview",
-   "district": "ad_studio",
-   "format": "sample_ad",
-   "team": "ad",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-20/2026-12-28-morning-sample-ad-butter-room-1295-opening-in-grandview.mp4",
-   "seconds": 16.0,
-   "caption": "Butter Room 1295 dinner lounge is opening in the former Agave & Rye Grandview space. Who are you taking here first?",
-   "hashtags": [
-    "ColumbusFoodie",
-    "GrandviewOhio",
-    "DinnerLounge",
-    "CbusEats",
-    "ColumbusBars"
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMimANBVV95cUxQcVlCRFFUWXI3b3RCaWFScEVpZl9felBhSk5TaUpFUTZNRGVUVGpmQ2pDa3FhU1RKaDZxVVZzalZOdGNHaWNJMTlXV2c1eDZtbm9UcmU2OWxCS3V2WmoyRHNjc0h0V0RyZXVQME9RQlpRYTFHbXV2VGVNM1NsdXdvQ1kxT3VMdlYtSGhpWXB6bk1OUmdDYlMxNXhiYThnMjNOdUxMYVdZR04yaVJEcmlGUS1BNjRFTDBhZUwyN2dIcWJmMF9GZURLLUZMaEYzOWt0UW1RVmVQRDVwMi0xU3BPa1FsMmpza0tIM3BFekNGUkFrTlJpdFY2R1ZlbkY2VFZWUExaQTE4dzdBUHpaZHBONnJROFpoLWxnYUE2WVcybGt5SjN4Wlpjd29sc3BEUDB2TkdicjJkYVcwTlBUc0FnVUF1aWNXQ1JzWkFfQWxfRElKdXNHM2dlVGM2NG9hRlh6c0ZpU19RV2dLSEdjdkdEY3VPZVlfZ0xhU0t1aU1pRy1KM19HRURpVG5IVzM0dG50a0NMN3FlODI?oc=5"
-   ],
-   "source_names": [
-    "WSYX"
-   ],
-   "date": "2026-12-28",
-   "run": "morning",
-   "business": "Butter Room 1295",
-   "pitch": "Hey! Saw Butter Room 1295 is opening up in that old Agave & Rye space in Grandview. If you want a quick shoutout to 24K local sports fans to pack the lounge, let's talk. Check my media kit here: https://dgarrett0218.github.io/ai-town/mediakit/ - first shoutout is just $40 to try it out."
-  },
-  {
-   "title": "Browns OT heartbreak, Jackets drop six, Burrow rumors",
-   "district": "ohio_sports",
-   "format": "rapid_three",
-   "team": "browns",
-   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-19/2026-12-27-afternoon-browns-ot-heartbreak-jackets-drop-six-burrow-rumor.mp4",
-   "seconds": 21.3,
-   "caption": "Three brutal updates from across Ohio sports. Which one hurts the most?",
-   "hashtags": [
-    "browns",
-    "bluejackets",
-    "bengals",
-    "nfl",
-    "ohiosports",
-    "ravens"
-   ],
-   "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
-    "https://www.espn.com/nhl/game/_/gameId/401892998/blue-jackets-capitals",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOG02eWRFMXJHTEt2LXVNSzNuVWpzMFRDMGtPc3hGdmZVNEtKRG81clluUlRMWGxla0FRWlFCZFVzVlQ0OVFuRnAzVlVvTGowSDB1LW5rTFVFMzZOQWNOdDdHOWlSMEk2SE9Cem9KZjNuZzQ1Vk9wWjFORmw5MUpuUGdvV3Z0eGtNbmlvOFFlamcwRng2VUc2UTNVVVp1cHB2blQ0SDBlMzd1aGUwYUVpV2kybzFTVmhfeGNTS1k2UWVJTEo3X1VzSzdJbHYtb2ZG?oc=5"
-   ],
-   "source_names": [
-    "Bleacher Report",
-    "ESPN"
-   ],
-   "date": "2026-12-27",
-   "run": "afternoon",
-   "business": "",
-   "pitch": ""
   }
  ],
  "log": [
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Scarlet wrote (report card): Bengals AFC North title: Grade it"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Scarlet wrote (by the numbers): Cavs fine and road trip reality"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Game Day: LIVE kit ready for Buckeyes at Hawkeyes LIVE Hangout"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Game Day: LIVE kit ready for Cavaliers at Hornets LIVE Reaction"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Game Day: LIVE kit ready for Blue Jackets vs Bruins LIVE Den"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Dev's Pick: Ohio State Buckeyes (74-71)"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Dev's Pick: Cleveland Cavaliers (118-112)"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Dev's Pick: Columbus Blue Jackets (4-3)"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Nana made a new episode (brainstormed, written, reviewed and rewritten): Nana and Berry: Why Do Stars Twinkle?"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Family Channel: this week's plan is already made."
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Dash wrote (hot take): Georgia Just Sent A Message To Everybody"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Manager is resting: this run's share of today's AI budget is used up. Back next run."
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Scout: post on \"Buckeyes at Iowa\" today before noon tip-off: Time to see if this squad can actually string some wins together on the road in a tough environment against a 10-4 Iowa team. If they drop to 9-7, I'm hitting the panic button on this season."
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Scout: post on \"Cavaliers at Hornets\" today before 1:00 PM: A 16-18 record means we are desperately fighting to get back over .500 against a sub-500 Hornets team. No excuses today, we need this road win to turn the vibe around."
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Scout: post on \"Blue Jackets vs Bruins\" today before 7:00 PM puck drop: Sitting right at .500 at 19-19-2 and drawing the 21-19-1 Bruins at home under the lights. Nationwide Arena needs to be rocking tonight to push us past Boston."
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Idea Lab is resting: this run's share of today's AI budget is used up. Back next run."
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Mr. Do-It-All: no storms coming; pushing in-season jobs."
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Goldie at the Bank: no new price check today (weekly on Sundays)."
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Mayor's inspector pulled 2 item(s) that broke your rules: Game Day: LIVE plan mentions showing the game broadcast; Game Day: LIVE plan mentions showing the game broadcast"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Mayor: Zero revenue so far; we need to ship immediate cash pitches with zero budget."
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Mayor graded Ohio Sports Arena: B (fix: Complete the cut-off Bengals script using only the provided 37-30 overtime score against Baltimore.)"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Mayor graded National Sports Desk: A"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Mayor graded Kids Studio: C (fix: Ensure first names only and no personal details are referenced in Nana and Berry.)"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Mayor graded Trend Scout: C (fix: Remove all references to showing live game broadcast footage.)"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Mayor's pick #1 (Mr. Do-It-All): Push Snow removal this week"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Mayor's pick #2 (Mr. Do-It-All): Push Christmas lights takedown this week"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Mayor's pick #3 (Ohio Sports Arena): Bengals AFC North title: Grade it"
+  },
+  {
+   "at": "2027-01-02T12:48:30+00:00",
+   "text": "Mayor's orders posted to your GitHub app (#13)."
+  },
   {
    "at": "2027-01-01T21:40:25+00:00",
    "text": "Scout: post on \"Cavaliers Win Over Clippers\" tonight: Dropping 135 on the Clippers is the kind of offensive explosion we needed to see. Let's talk about whether this squad is finally figuring it out."
@@ -5044,159 +5197,38 @@
   {
    "at": "2026-12-28T21:43:32+00:00",
    "text": "Scout: post on \"Browns Loss to Ravens\" tonight: Still shaking my head over that three-point loss to Baltimore. Dropping to 8-7 hurts when every single game matters this late in the year."
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Scout: post on \"Blue Jackets Loss to Oilers\" tonight: Tough 4-3 final against Edmonton putting us right back to an even 18-18-2. We just couldn't quite close it out."
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Scarlet wrote (rapid three): Three Ohio Sports Updates You Missed"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Scarlet wrote (overreaction): Are The Browns Done After Ravens Loss?"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Dash wrote (by the numbers): DeMar DeRozan Is Finally Free"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Portal Scout read 6 portal page(s)"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Arcade Ace checked 1 game(s) and found 3 upgrade(s)"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Hunter: don't buy unvetted infant car seats and developmen, buy expert-reviewed infant car seats and dev"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Hunter: don't buy generic jogging strollers, buy lab-tested and ranked jogging strollers"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Merch Studio found 3 idea(s): OVERTIME THRILLER (slogan, hoodie); TOO MUCH SAUCE (sauce, trucker hat); NOTHING CAME IN TODAY (slogan, crewneck)"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Merch Studio threw out 2 idea(s): a team/player/brand name, or no proof people want it."
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Dropship Lab found 0 product(s): "
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Dropship Lab threw out 3: no proof, or too little profit after costs."
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Mayor's inspector pulled 1 item(s) that broke your rules: Game Day: LIVE plan mentions showing the game broadcast"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Mayor: Cut the fake sports rumors and focus on high-commission dad gear and rapid local sports shorts."
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Mayor graded Ohio Sports Arena: C (fix: Never output an empty script; ensure every pitch includes full spoken lines ready to record.)"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Mayor graded National Sports Desk: F (fix: Stick strictly to verified real-world facts without fabricating player rosters or quotes.)"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Mayor graded Problem Hunter: B (fix: Identify specific high-converting Amazon affiliate ASINs rather than broad product categories.)"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Mayor graded Merch Studio: C (fix: Tie merch slogans directly to proven viral local moments instead of unvalidated generic text.)"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Mayor graded Trend Scout: A"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Mayor graded Game Day: F (fix: Never plan or suggest using live broadcast footage or game streams.)"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Mayor's pick #1 (Ohio Sports Arena): Three Ohio Sports Updates You Missed"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Mayor's pick #2 (Problem Hunter): Lab-Tested Jogging Strollers Guide"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Mayor's pick #3 (Game Studio): Submit Pocket Passer to Poki and CrazyGames"
-  },
-  {
-   "at": "2026-12-28T21:43:32+00:00",
-   "text": "Mayor's orders: added to today's list in the GitHub app (#8)."
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Scarlet wrote (report card): Jarrett Allen Shoes Are Wild"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Scarlet wrote (hot take): Calais Campbell Broke The Browns"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Game Day: LIVE kit ready for Cavs at Celtics LIVE! Let's Go Cleveland"
-  },
-  {
-   "at": "2026-12-28T12:59:05+00:00",
-   "text": "Dev's Pick: Cleveland Cavaliers (112-109)"
   }
  ],
  "spent_dollars": 0,
  "pitches_to_mayor": {
   "Ohio Sports Arena": [
-   "Ohio Sports Round-Up: Bengals, Cavs, and Jackets",
-   "The Dexter Lawrence Play That Won the AFC North"
+   "Bengals AFC North title: Grade it",
+   "Cavs fine and road trip reality"
   ],
   "National Sports Desk": [
-   "Is Notre Dame Winning It All After Cotton Bowl Win?"
+   "Georgia Just Sent A Message To Everybody"
+  ],
+  "Kids Studio": [
+   "Nana and Berry: Why Do Stars Twinkle?"
   ],
   "Trend Scout": [
-   "Cavaliers Win Over Clippers",
-   "Bengals Win Over Ravens",
-   "Blue Jackets Loss to Capitals"
+   "Buckeyes at Iowa",
+   "Cavaliers at Hornets",
+   "Blue Jackets vs Bruins"
   ],
-  "Problem Hunter": [
-   "Backyard grillers waste money on mediocre mid-range gas grills that fail rigorous durability and performance standards.",
-   "Indoor cooks and apartment grillers are tired of gimmicky microwave grill pans and problematic nonstick grill surfaces that trigger consumer backlash."
+  "Mr. Do-It-All": [
+   "Push Snow removal this week (in season right now)",
+   "Push Christmas lights takedown this week (in season right now)"
   ],
-  "Dropship Lab": [
-   "Sell Portable Cordless Air Duster at $34.99: about $17 profit each, gamers and dads",
-   "Sell Magnetic Heated Stadium Seat Cushion at $49.99: about $24 profit each, Ohio sports fans and dads",
-   "Sell Desktop Cable Management Box Organizer at $24.99: about $12 profit each, gamers and parents"
-  ],
-  "Game Studio": [
-   "Upgrade Pocket Passer: Add a daily challenge mode with a seed-based schedule and a dedicated main menu button showing a timer and reward badge.",
-   "Upgrade Pocket Passer: Implement unlockable ball skins, stadium lighting presets, and receiver gloves purchasable with in-game yards gained.",
-   "Upgrade Pocket Passer: Add a pre-snap play selection screen where holding key 1-4 chooses between short, deep, run-fake, or quick-out routes before the pocket clock starts."
-  ],
-  "Merch Studio": [
-   "Drop: \"NOTHING CAME IN TODAY\" heavyweight tee",
-   "Drop: \"TOO MUCH SAUCE\" heavyweight tee",
-   "Drop: \"MOST DANGEROUS\" hoodie"
+  "Bank": [
+   "Best next buy: One Printify sample order (Merch Studio), worth it the exact moment Dev has a live TikTok Shop video ready to feature the physical shirt"
   ]
  },
  "budget": {
-  "date": "2027-01-01",
-  "used": 14,
+  "date": "2027-01-02",
+  "used": 10,
   "daily": 20,
-  "used_lite": 7,
+  "used_lite": 3,
   "daily_lite": 20
  },
  "coach": {
@@ -5861,6 +5893,115 @@
   ]
  },
  "archive": [
+  {
+   "title": "Ravens Overtime Win Shows The Truth About AFC North",
+   "district": "national_sports",
+   "format": "nobody_talking",
+   "team": "browns",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-20/2026-12-28-morning-ravens-overtime-win-shows-the-truth-about-afc-nort.mp4",
+   "seconds": 14.4,
+   "caption": "Another brutal overtime finish in the division. Is the gap actually this close?",
+   "hashtags": [
+    "browns",
+    "ravens",
+    "afcnorth",
+    "nfl",
+    "football",
+    "cleveland"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens"
+   ],
+   "source_names": [
+    "ESPN"
+   ],
+   "date": "2026-12-28",
+   "run": "morning",
+   "business": "",
+   "pitch": ""
+  },
+  {
+   "title": "New Qamaria Yemeni Coffee spot in Pickerington",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-20/2026-12-28-morning-sample-ad-new-qamaria-yemeni-coffee-spot-in-pickerington.mp4",
+   "seconds": 13.0,
+   "caption": "Qamaria Yemeni Coffee opened their fourth Central Ohio shop in Pickerington. Have you stopped by yet?",
+   "hashtags": [
+    "ColumbusCoffee",
+    "Pickerington",
+    "YemeniCoffee",
+    "CentralOhio",
+    "CoffeeShop"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd1VOcVpEeF9ZaThWYWt0aW1VZTRudEFFZExYbktxbDZ0bUEtd1JncWpCbG5nM21LaEJreWowYzRfN2djd0M2X192UVJyakRoLUpSTnVnVUlaY1g5XzVrYy1BZy1YU3lkQVBrdjVWY1BnSkZyTFdHNU5ET3Y1YVJtcDQ5aVRkT0x3YXVxSWs0OVlBVVBvLTluY3lOcjYxRjVjdGJENXYwdzc5Rlpwb3pEVm5sOU5YMXViS2xPSy1LdnNuME03TGVIcG9na0tFbEFmMktv?oc=5"
+   ],
+   "source_names": [
+    "NewsBreak: Local News & Alerts"
+   ],
+   "date": "2026-12-28",
+   "run": "morning",
+   "business": "Qamaria Yemeni Coffee",
+   "pitch": "Hey! Saw Qamaria Yemeni Coffee just opened that new Pickerington spot. Huge congrats. If you guys need a clean, mobile-friendly website so locals can easily check your menu and hours, I build those for local spots. Check my media kit here: https://dgarrett0218.github.io/ai-town/mediakit/ - no pressure at all!"
+  },
+  {
+   "title": "Butter Room 1295 opening in Grandview",
+   "district": "ad_studio",
+   "format": "sample_ad",
+   "team": "ad",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-20/2026-12-28-morning-sample-ad-butter-room-1295-opening-in-grandview.mp4",
+   "seconds": 16.0,
+   "caption": "Butter Room 1295 dinner lounge is opening in the former Agave & Rye Grandview space. Who are you taking here first?",
+   "hashtags": [
+    "ColumbusFoodie",
+    "GrandviewOhio",
+    "DinnerLounge",
+    "CbusEats",
+    "ColumbusBars"
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMimANBVV95cUxQcVlCRFFUWXI3b3RCaWFScEVpZl9felBhSk5TaUpFUTZNRGVUVGpmQ2pDa3FhU1RKaDZxVVZzalZOdGNHaWNJMTlXV2c1eDZtbm9UcmU2OWxCS3V2WmoyRHNjc0h0V0RyZXVQME9RQlpRYTFHbXV2VGVNM1NsdXdvQ1kxT3VMdlYtSGhpWXB6bk1OUmdDYlMxNXhiYThnMjNOdUxMYVdZR04yaVJEcmlGUS1BNjRFTDBhZUwyN2dIcWJmMF9GZURLLUZMaEYzOWt0UW1RVmVQRDVwMi0xU3BPa1FsMmpza0tIM3BFekNGUkFrTlJpdFY2R1ZlbkY2VFZWUExaQTE4dzdBUHpaZHBONnJROFpoLWxnYUE2WVcybGt5SjN4Wlpjd29sc3BEUDB2TkdicjJkYVcwTlBUc0FnVUF1aWNXQ1JzWkFfQWxfRElKdXNHM2dlVGM2NG9hRlh6c0ZpU19RV2dLSEdjdkdEY3VPZVlfZ0xhU0t1aU1pRy1KM19HRURpVG5IVzM0dG50a0NMN3FlODI?oc=5"
+   ],
+   "source_names": [
+    "WSYX"
+   ],
+   "date": "2026-12-28",
+   "run": "morning",
+   "business": "Butter Room 1295",
+   "pitch": "Hey! Saw Butter Room 1295 is opening up in that old Agave & Rye space in Grandview. If you want a quick shoutout to 24K local sports fans to pack the lounge, let's talk. Check my media kit here: https://dgarrett0218.github.io/ai-town/mediakit/ - first shoutout is just $40 to try it out."
+  },
+  {
+   "title": "Browns OT heartbreak, Jackets drop six, Burrow rumors",
+   "district": "ohio_sports",
+   "format": "rapid_three",
+   "team": "browns",
+   "url": "https://github.com/dgarrett0218/ai-town/releases/download/day-19/2026-12-27-afternoon-browns-ot-heartbreak-jackets-drop-six-burrow-rumor.mp4",
+   "seconds": 21.3,
+   "caption": "Three brutal updates from across Ohio sports. Which one hurts the most?",
+   "hashtags": [
+    "browns",
+    "bluejackets",
+    "bengals",
+    "nfl",
+    "ohiosports",
+    "ravens"
+   ],
+   "sources": [
+    "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+    "https://www.espn.com/nhl/game/_/gameId/401892998/blue-jackets-capitals",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOG02eWRFMXJHTEt2LXVNSzNuVWpzMFRDMGtPc3hGdmZVNEtKRG81clluUlRMWGxla0FRWlFCZFVzVlQ0OVFuRnAzVlVvTGowSDB1LW5rTFVFMzZOQWNOdDdHOWlSMEk2SE9Cem9KZjNuZzQ1Vk9wWjFORmw5MUpuUGdvV3Z0eGtNbmlvOFFlamcwRng2VUc2UTNVVVp1cHB2blQ0SDBlMzd1aGUwYUVpV2kybzFTVmhfeGNTS1k2UWVJTEo3X1VzSzdJbHYtb2ZG?oc=5"
+   ],
+   "source_names": [
+    "Bleacher Report",
+    "ESPN"
+   ],
+   "date": "2026-12-27",
+   "run": "afternoon",
+   "business": "",
+   "pitch": ""
+  },
   {
    "title": "Browns OT loss to Ravens means the season is over",
    "district": "ohio_sports",
@@ -7826,6 +7967,30 @@
    "why": "With Chase Brown back and the division title right there, the Bengals get it done under the lights.",
    "result": "W",
    "final": "Cincinnati Bengals 37, Baltimore Ravens 30"
+  },
+  {
+   "date": "2027-01-02",
+   "game_id": "401921893",
+   "game": "TODAY 12:00 PM ET: Ohio State Buckeyes (9-6) at Iowa Hawkeyes (10-4).",
+   "pick_team": "Ohio State Buckeyes",
+   "pick_score": "74-71",
+   "why": "Buckeyes find a way to edge out a tough road win."
+  },
+  {
+   "date": "2027-01-02",
+   "game_id": "401910241",
+   "game": "TODAY 01:00 PM ET: Cleveland Cavaliers (16-18) at Charlotte Hornets (14-19).",
+   "pick_team": "Cleveland Cavaliers",
+   "pick_score": "118-112",
+   "why": "Cleveland's offense steps up on the road to secure the win."
+  },
+  {
+   "date": "2027-01-02",
+   "game_id": "401893052",
+   "game": "TODAY 07:00 PM ET: Columbus Blue Jackets (19-19-2) vs Boston Bruins (21-19-1).",
+   "pick_team": "Columbus Blue Jackets",
+   "pick_score": "4-3",
+   "why": "Blue Jackets bounce back at home with a tight win."
   }
  ],
  "postgame_done": [
@@ -7849,215 +8014,124 @@
  ],
  "film_today": [
   {
-   "date": "2027-01-01",
-   "run": "afternoon",
-   "title": "Ohio Sports Round-Up: Bengals, Cavs, and Jackets",
-   "script": "Thursday night in Ohio was pure fireworks and absolute heartbreak.\nThree games. Two massive wins. One total disaster.\nStart in Cincinnati.\nThe Bengals took down Baltimore thirty-seven to thirty in overtime.\nThey are now eleven and five and officially AFC North champions.\nI called that one on my picks record, and Joe Burrow delivered.\nThen roll up to Cleveland.\nThe Cavaliers dropped one hundred thirty-five on the LA Clippers, winning one hundred thirty-five to one hundred twenty-three.\nCleveland pushes to sixteen and eighteen, and that offense looked completely unstoppable.\nI called that one too.\nNow for the ugly part.\nThe Columbus Blue Jackets went into Washington and got smoked eight to three.\nEight goals allowed.\nColumbus drops to nineteen, nineteen, and two on the year.\nMy picks missed that one, and honestly, the defense never showed up.\nTwo electric wins, one terrible beatdown.\nWhich Ohio squad showed you the most Thursday night?\nDrop your answer below.",
-   "cards": [
-    {
-     "type": "list",
-     "when": "Two massive wins. One total",
-     "text": "Bengals Win (11-5);Cavs Win (16-18);Jackets Fall (19-19-2)",
-     "label": "OHIO RECAP"
-    },
-    {
-     "type": "card",
-     "when": "thirty-seven to thirty in overtime",
-     "text": "CIN 37, BAL 30 (OT)",
-     "label": "FINAL"
-    },
-    {
-     "type": "card",
-     "when": "winning one hundred thirty-five to",
-     "text": "CLE 135, LAC 123",
-     "label": "FINAL"
-    },
-    {
-     "type": "card",
-     "when": "smoked eight to three",
-     "text": "CBJ 3, WSH 8",
-     "label": "FINAL"
-    }
-   ],
-   "desk": "ohio_sports",
-   "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
-    "https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers",
-    "https://www.espn.com/nhl/game/_/gameId/401893038/capitals-blue-jackets"
-   ],
-   "captions": {
-    "tiktok": "Thursday night Ohio sports recap: Bengals clinch the North, Cavs put up 135, and Jackets fall hard. Which game shocked you? #Bengals #Cavs #CBJ #OhioSports",
-    "youtube_title": "Bengals Clinch, Cavs Drop 135, Jackets Stumble",
-    "instagram": "Two big wins and one tough beatdown for Ohio on Thursday night. Who impressed you most? #Bengals #Cavaliers #BlueJackets #Ohio #Sports",
-    "facebook": "A wild Thursday for Ohio sports: Bengals take the AFC North in OT, Cavs drop 135, and the Blue Jackets struggle in Washington. What stood out to you?"
-   }
-  },
-  {
-   "date": "2027-01-01",
-   "run": "afternoon",
-   "title": "Is Notre Dame Winning It All After Cotton Bowl Win?",
-   "script": "Overreaction or not: Notre Dame is winning the national championship.\nFighting Irish fans are losing their minds right now.\nThey held off an Iowa comeback to take the Cotton Bowl thirty-four to twenty-one.\nNow they are marching straight into the College Football Playoff semifinals.\nAnd who is waiting for them next? Utah.\nEveryone in South Bend is already fitting themselves for championship rings.\nHere is my ruling: massive overreaction.\nYeah, Notre Dame put thirty-four points up on the board against Iowa.\nAnd yeah, they handled business when Iowa tried to make that push.\nRespect where it is due.\nHolding off a Big Ten team in a massive bowl game is tough.\nBut let us pump the brakes before we hand them the trophy.\nUtah in the semifinals is not going down easy.\nSurviving Iowa is one thing; winning two more playoff games is another.\nSo hit the comments and tell me.\nIs Notre Dame actually national title bound, or does Utah knock them out?",
+   "date": "2027-01-02",
+   "run": "morning",
+   "title": "Bengals AFC North title: Grade it",
+   "script": "Are we really pumping the brakes on the Bengals already?\nThey just beat the Ravens 37 to 30 in an overtime thriller.\nJoe Burrow says winning the AFC North isn't their ultimate goal.\nCalais Campbell called it an interesting year after another fourth quarter collapse.\nBrissett had a late fumble that handed us the game.\nI am giving this team an A minus for the grit.\nDonte Whitner wants everybody to slow down.\nI say let us celebrate.\nIs this team going all the way or heading for a first round exit?",
    "cards": [
     {
      "type": "vs",
-     "when": "thirty-four to twenty-one",
-     "text": "34, NOTRE DAME ; 21, IOWA",
-     "label": "COTTON BOWL"
+     "when": "beat the Ravens 37 to 30",
+     "text": "37, BENGALS ; 30, RAVENS",
+     "label": "OT THRILLER"
     },
     {
      "type": "card",
-     "when": "College Football Playoff semifinals",
-     "text": "CFP SEMIS",
-     "label": "ADVANCING"
+     "when": "giving this team an A minus",
+     "text": "A-",
+     "label": "TEAM GRADE"
     },
     {
-     "type": "card",
-     "when": "waiting for them next? Utah",
-     "text": "VS UTAH",
-     "label": "NEXT MATCHUP"
-    },
-    {
-     "type": "card",
-     "when": "Here is my ruling: massive overreaction",
-     "text": "OVERREACTION",
-     "label": "VERDICT"
-    }
-   ],
-   "desk": "national_sports",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDVWZnR1QVZOYUR3dWg0ZGpCYzJxeHlQYVhzTjdNVnV3VEI1dG9MNGtGQnNpMnhlT2JzcXloS0kyT3BvNjJVWmlnYzFYSVdkRjBoT2hiUVNNd3RIMlpLc0lJS0VwRXNnV2t1YmV0Vk9hNE5oalQ0YXNVUUZ4bE95cU5hb3p3WHlWTlk0Rk1GUDdyNkZWMTZkX0MwMjlnRmZxRGJqYlB6UQ?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQm9jS3BrY0g3Y0U5WFh2QkU2OU1uTUlXTU90OGFvempvcjhnTWhFX2cwZzdyQjJ6dThOU3dMZ0RVVUgyUEJDandkbnhQTjFualpneUlfVFNhN1ZOSmlRVml5akp0QTlTOEUyelA2d0dnS2FTRjVuUUN6Y1VkemZxd3VqNU84R2lWNDNNN19EYm9BbmFJSERyakFBcHJya0U?oc=5",
-    "https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notre-dame"
-   ],
-   "captions": {
-    "tiktok": "Notre Dame takes down Iowa 34-21 in the Cotton Bowl and heads to the CFP semifinals against Utah! Overreaction or not: are the Irish winning it all? #CFBPlayoff #NotreDame #CottonBowl #CollegeFootball",
-    "youtube_title": "Is Notre Dame Winning the National Championship? Cotton Bowl Reaction",
-    "instagram": "Notre Dame holds off Iowa 34-21 to advance to the CFP semifinals against Utah. Are the Irish legit title favorites or is this hype out of control? Drop your take below. #CFBPlayoff #NotreDame #CottonBowl #CollegeFootball #CFB",
-    "facebook": "Notre Dame holds off an Iowa comeback to win the Cotton Bowl 34-21 and punch their ticket to the CFP semifinals against Utah. Overreaction or not: are the Irish winning the national championship?"
-   }
-  },
-  {
-   "date": "2027-01-01",
-   "run": "morning",
-   "title": "Bengals Clinch AFC North After OT Thriller",
-   "script": "Joe Burrow just dropped four hundred and ten passing yards.\nThat is not a typo.\nFour hundred and ten yards to drag the Bengals past the Ravens in overtime.\nCinicinati is now eleven and five.\nThey just clinched the AFC North.\nJoe Burrow calls it a stepping stone.\nThink about that.\nJacoby Brissett fumbled late and Baltimore choked another fourth quarter lead.\nThey love to do that.\nIs this the year Cincinnati finally gets the whole thing?\nTell me in the comments.",
-   "cards": [
-    {
-     "type": "count",
-     "when": "four hundred and ten passing yards",
-     "text": "410",
-     "label": "YARDS"
-    },
-    {
-     "type": "card",
-     "when": "eleven and five",
-     "text": "11-5",
-     "label": "RECORD"
-    },
-    {
-     "type": "card",
-     "when": "clinched the AFC North",
-     "text": "AFC NORTH",
-     "label": "CHAMPIONS"
+     "type": "list",
+     "when": "Brissett had a late fumble",
+     "text": "BRISSETT FUMBLE ; OT COLLAPSE ; DIVISION CROWN",
+     "label": "KEY MOMENTS"
     }
    ],
    "desk": "ohio_sports",
    "sources": [
-    "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
-    "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcm5FalBYMjJxTy1IMkJJZnZIekJ2ZGZJd2hGQk4zaXR3VjZkSlBJVTdaNlpBTTh0aXlfUUF4OUc2b0lKSTdMT1hTUnd5R2ZZaUpsWW1KVktqaFZvdG1hMllVNEphNE9uTzE4a1pUbnp0djg3NUVYNFI0a1dPOUNzaHJ0ZmZQaUVqUDNNWkVETjRyVDU1NHRFNS1QcUV3Qzk5UVFnTFRfWFFnYVF3cHc?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkbllzX19tbGtnUF9zTnJ4c2Q3TjdhazFONDBXSnpaQkJnUHNmaEZhbk9SY2FkUXVuS19MZGZBWXNfcDdmcUVQVUF3ODRLNnRLeGxfYXh2bklJOHM?oc=5",
-    "https://www.espn.com/nfl/story/_/id/50936077/joe-burrow-rallies-bengals-afc-north-title-see-stepping-stone",
-    "https://www.espn.com/nfl/story/_/id/50936139/ravens-drop-another-heartbreaker-fall-bengals-over"
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTzNmVWZkam43TEU4d1FDVlFsaDBWeXJQNFV4WG5tWkYxd2xfellxRnZhbVRYWHBjZnlIYVNoOGx4SGx3eDZfNDJpa01tZHZRcDJwcURTLUtMbGRuRlRUMGxvLUdEeEhiTDc3UC1FRldHUm9XYTNkRW1EVnJjcmh6Y20yWk1rcmZieTVZeUk0S1c1Y2V0ekFmVGdmSDJYamdkOHgtMGo1LWliRklqV0VKTHFQelM4eHAyS0xJM1dTMG1ZN2ZucjI1Xzhadw?oc=5",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcklKdDhrMjFXRHJkRjh0cDZEUExhVVphNFcxT2JpZ1kxSlRGdndmVjZ2RER3aUc5RWZwR3EyZ2pzUFYySm1wM0s5TUhfWlY1OGhaM3kxQ3NrdWJqTHRPTEs0LXRwdzc1SWFMUTdSZzZaUEFoelphb1FLdHBaRWZVaTU2VFNNR3F6SDhTY3pYZ0FhUHRaRERObm9tTklKU0o4dHVpcERIQzJuVVYyT05SSjhFRDhKcXNfZlBlRGxLTTVPUl9SY2sxRFNlUVF4VnFJTFBINDFB?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTTZ2YmZoaE1OWHUzeHdpbm9OeXRmY3BCM1pLMEdqWnd5VWdsYWw4VGdJclpiczZ6M0NxWnBNRkc3UGJ3M2N4aU12U1dlVS01NGttWTI3TmhoQnNSSW55OTllaUtVTEhpeDJET3RwYkcxdnhLRlEzdVRTdmVVeEhqUExsUzcyMjRYeXZjZVRWMUlrRDJyUGVRNW1Bdmo?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVE83dmxtUi1qRTJ3LV9aYVdVa3gwRHFlWUVDaVdJX3FSSzViUHNoNXYtYnNLU2ttYng3Z0ZFVHZmMjBxRjBVcnNGa2ZrZ2ZFRFlpN3lLN29pc0c4dHlacUYzY1NTcU9LTlhYVklzOVhBOGJ1NnRZN1Znaksxb1pwMXBWRQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OdjNrV0JvU00waHFkMl9QcS0ta3p5ZDBrZE02UHYtOFpqVmNWanhvQjBKWXpEc3ByUVpqeENLdnItN2pucTJUMEdtaXEtRXBmamxzSU43QjFJa3lDcHJn?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUExZMDl3TVpubnN0R3kwRXVHNG4yaWczUW5kcnBLTFQtNVFmWVdaaktlOHRuLW5ZYjJQcWZGRXBQRkJrZEdoVklhSE8yYndfcXNSRi1kN0N2dmZSeDJPdnBLWE5kSDVYaVp2TnBVZFRibVgtVTlTN1VrTUV2RFhxX2k3MUN2Ym1RWnJZc1dVMmRwTEIzcHd1OVQxSQ?oc=5"
    ],
    "captions": {
-    "tiktok": "Joe Burrow just dropped 410 yards to win the AFC North. Is this our year? #bengals #joeburrow #afcnorth #nfl",
-    "youtube_title": "Bengals Clinch AFC North After OT Thriller",
-    "instagram": "Joe Burrow is playing out of his mind. Are the Bengals going all the way? #bengals #joeburrow #afcnorth #nfl",
-    "facebook": "Joe Burrow just dropped 410 yards to win the AFC North in overtime."
+    "tiktok": "Are the Bengals true contenders or what? Drop your grade in the comments. #bengals #ravens #afcnorth #nfl #football",
+    "youtube_title": "Bengals AFC North Title: Grade It",
+    "instagram": "Are the Bengals true contenders or what? Drop your grade in the comments. #bengals #ravens #afcnorth #nfl #football",
+    "facebook": "Are the Bengals true contenders or what? Drop your grade in the comments."
    }
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "run": "morning",
-   "title": "Is Joe Brady actually Coach of the Year?",
-   "script": "Is Joe Brady actually Coach of the Year in his very first season in Buffalo?\nAt thirteen and two heading into Week seventeen,\nBrady is already tied for the most wins by a head coach in franchise history.\nJosh Allen and the Bills certainly think he deserves it.\nThink about that.\nA first-year head coach stepping in\nand instantly matching the franchise win record.\nIs he locking up the award right now,\nor are we moving way too fast?\nTell me what you think in the comments.",
+   "title": "Georgia Just Sent A Message To Everybody",
+   "script": "Are we seriously doubting Georgia again after what just happened?\nThe Bulldogs just rolled into the Cotton Bowl\nand handled the BYU Cougars 31 to 15.\nPeople spent all year acting like they fell off.\nThis sixteen-point win on the big stage tells a completely different story.\nGrab your team gear through our link before the postseason rush hits.\nIs this dominance enough to put the rest of college football on notice,\nor was BYU just outmatched?",
    "cards": [
     {
      "type": "card",
-     "when": "At thirteen and two",
-     "text": "13-2",
-     "label": "RECORD"
+     "when": "handled the BYU Cougars",
+     "text": "31-15",
+     "label": "COTTON BOWL"
     },
     {
-     "type": "card",
-     "when": "most wins by a head coach",
-     "text": "TIED RECORD",
-     "label": "HISTORY"
+     "type": "vs",
+     "when": "31 to 15",
+     "text": "31, GEORGIA ; 15, BYU",
+     "label": "FINAL SCORE"
     }
    ],
    "desk": "national_sports",
    "sources": [
-    "https://www.espn.com/nfl/story/_/id/50924441/bills-joe-brady-coach-year-josh-allen"
+    "https://www.espn.com/college-football/game/_/gameId/401874342/byu-georgia"
    ],
    "captions": {
-    "tiktok": "Is Joe Brady actually Coach of the Year? #JoeBrady #BuffaloBills #JoshAllen #NFL #Football",
-    "youtube_title": "Is Joe Brady Locking Up Coach of the Year?",
-    "instagram": "Is Joe Brady actually Coach of the Year? #JoeBrady #BuffaloBills #JoshAllen #NFL #Football",
-    "facebook": "Is Joe Brady actually Coach of the Year in his very first season in Buffalo?"
+    "tiktok": "Georgia took care of business against BYU. Are they back on top? #collegefootball #georgiabulldogs #byucougars #bowlseason #sports",
+    "youtube_title": "Georgia Just Sent A Message To Everybody",
+    "instagram": "Georgia took care of business against BYU. Are they back on top? #collegefootball #georgiabulldogs #byucougars #bowlseason #sports",
+    "facebook": "Georgia took care of business against BYU. Are they back on top?"
    }
   }
  ],
  "film_this": {
-  "date": "2027-01-01",
-  "run": "afternoon",
-  "title": "Ohio Sports Round-Up: Bengals, Cavs, and Jackets",
-  "script": "Thursday night in Ohio was pure fireworks and absolute heartbreak.\nThree games. Two massive wins. One total disaster.\nStart in Cincinnati.\nThe Bengals took down Baltimore thirty-seven to thirty in overtime.\nThey are now eleven and five and officially AFC North champions.\nI called that one on my picks record, and Joe Burrow delivered.\nThen roll up to Cleveland.\nThe Cavaliers dropped one hundred thirty-five on the LA Clippers, winning one hundred thirty-five to one hundred twenty-three.\nCleveland pushes to sixteen and eighteen, and that offense looked completely unstoppable.\nI called that one too.\nNow for the ugly part.\nThe Columbus Blue Jackets went into Washington and got smoked eight to three.\nEight goals allowed.\nColumbus drops to nineteen, nineteen, and two on the year.\nMy picks missed that one, and honestly, the defense never showed up.\nTwo electric wins, one terrible beatdown.\nWhich Ohio squad showed you the most Thursday night?\nDrop your answer below.",
+  "date": "2027-01-02",
+  "run": "morning",
+  "title": "Bengals AFC North title: Grade it",
+  "script": "Are we really pumping the brakes on the Bengals already?\nThey just beat the Ravens 37 to 30 in an overtime thriller.\nJoe Burrow says winning the AFC North isn't their ultimate goal.\nCalais Campbell called it an interesting year after another fourth quarter collapse.\nBrissett had a late fumble that handed us the game.\nI am giving this team an A minus for the grit.\nDonte Whitner wants everybody to slow down.\nI say let us celebrate.\nIs this team going all the way or heading for a first round exit?",
   "cards": [
    {
+    "type": "vs",
+    "when": "beat the Ravens 37 to 30",
+    "text": "37, BENGALS ; 30, RAVENS",
+    "label": "OT THRILLER"
+   },
+   {
+    "type": "card",
+    "when": "giving this team an A minus",
+    "text": "A-",
+    "label": "TEAM GRADE"
+   },
+   {
     "type": "list",
-    "when": "Two massive wins. One total",
-    "text": "Bengals Win (11-5);Cavs Win (16-18);Jackets Fall (19-19-2)",
-    "label": "OHIO RECAP"
-   },
-   {
-    "type": "card",
-    "when": "thirty-seven to thirty in overtime",
-    "text": "CIN 37, BAL 30 (OT)",
-    "label": "FINAL"
-   },
-   {
-    "type": "card",
-    "when": "winning one hundred thirty-five to",
-    "text": "CLE 135, LAC 123",
-    "label": "FINAL"
-   },
-   {
-    "type": "card",
-    "when": "smoked eight to three",
-    "text": "CBJ 3, WSH 8",
-    "label": "FINAL"
+    "when": "Brissett had a late fumble",
+    "text": "BRISSETT FUMBLE ; OT COLLAPSE ; DIVISION CROWN",
+    "label": "KEY MOMENTS"
    }
   ],
   "desk": "ohio_sports",
   "sources": [
-   "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
-   "https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers",
-   "https://www.espn.com/nhl/game/_/gameId/401893038/capitals-blue-jackets"
+   "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTzNmVWZkam43TEU4d1FDVlFsaDBWeXJQNFV4WG5tWkYxd2xfellxRnZhbVRYWHBjZnlIYVNoOGx4SGx3eDZfNDJpa01tZHZRcDJwcURTLUtMbGRuRlRUMGxvLUdEeEhiTDc3UC1FRldHUm9XYTNkRW1EVnJjcmh6Y20yWk1rcmZieTVZeUk0S1c1Y2V0ekFmVGdmSDJYamdkOHgtMGo1LWliRklqV0VKTHFQelM4eHAyS0xJM1dTMG1ZN2ZucjI1Xzhadw?oc=5",
+   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcklKdDhrMjFXRHJkRjh0cDZEUExhVVphNFcxT2JpZ1kxSlRGdndmVjZ2RER3aUc5RWZwR3EyZ2pzUFYySm1wM0s5TUhfWlY1OGhaM3kxQ3NrdWJqTHRPTEs0LXRwdzc1SWFMUTdSZzZaUEFoelphb1FLdHBaRWZVaTU2VFNNR3F6SDhTY3pYZ0FhUHRaRERObm9tTklKU0o4dHVpcERIQzJuVVYyT05SSjhFRDhKcXNfZlBlRGxLTTVPUl9SY2sxRFNlUVF4VnFJTFBINDFB?oc=5",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTTZ2YmZoaE1OWHUzeHdpbm9OeXRmY3BCM1pLMEdqWnd5VWdsYWw4VGdJclpiczZ6M0NxWnBNRkc3UGJ3M2N4aU12U1dlVS01NGttWTI3TmhoQnNSSW55OTllaUtVTEhpeDJET3RwYkcxdnhLRlEzdVRTdmVVeEhqUExsUzcyMjRYeXZjZVRWMUlrRDJyUGVRNW1Bdmo?oc=5",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVE83dmxtUi1qRTJ3LV9aYVdVa3gwRHFlWUVDaVdJX3FSSzViUHNoNXYtYnNLU2ttYng3Z0ZFVHZmMjBxRjBVcnNGa2ZrZ2ZFRFlpN3lLN29pc0c4dHlacUYzY1NTcU9LTlhYVklzOVhBOGJ1NnRZN1Znaksxb1pwMXBWRQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OdjNrV0JvU00waHFkMl9QcS0ta3p5ZDBrZE02UHYtOFpqVmNWanhvQjBKWXpEc3ByUVpqeENLdnItN2pucTJUMEdtaXEtRXBmamxzSU43QjFJa3lDcHJn?oc=5",
+   "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUExZMDl3TVpubnN0R3kwRXVHNG4yaWczUW5kcnBLTFQtNVFmWVdaaktlOHRuLW5ZYjJQcWZGRXBQRkJrZEdoVklhSE8yYndfcXNSRi1kN0N2dmZSeDJPdnBLWE5kSDVYaVp2TnBVZFRibVgtVTlTN1VrTUV2RFhxX2k3MUN2Ym1RWnJZc1dVMmRwTEIzcHd1OVQxSQ?oc=5"
   ],
   "captions": {
-   "tiktok": "Thursday night Ohio sports recap: Bengals clinch the North, Cavs put up 135, and Jackets fall hard. Which game shocked you? #Bengals #Cavs #CBJ #OhioSports",
-   "youtube_title": "Bengals Clinch, Cavs Drop 135, Jackets Stumble",
-   "instagram": "Two big wins and one tough beatdown for Ohio on Thursday night. Who impressed you most? #Bengals #Cavaliers #BlueJackets #Ohio #Sports",
-   "facebook": "A wild Thursday for Ohio sports: Bengals take the AFC North in OT, Cavs drop 135, and the Blue Jackets struggle in Washington. What stood out to you?"
+   "tiktok": "Are the Bengals true contenders or what? Drop your grade in the comments. #bengals #ravens #afcnorth #nfl #football",
+   "youtube_title": "Bengals AFC North Title: Grade It",
+   "instagram": "Are the Bengals true contenders or what? Drop your grade in the comments. #bengals #ravens #afcnorth #nfl #football",
+   "facebook": "Are the Bengals true contenders or what? Drop your grade in the comments."
   }
  },
  "hooks": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "outliers": [
    {
     "title": "Mirko Cro Cop vs Fedor Emelianenko PRIDE FC | 2026 MOST WATCHED \ud83c\udfc6",
-    "views": 1820390,
+    "views": 1830668,
     "link": "https://www.youtube.com/shorts/X7_jV4fXKaY",
     "published": "2026-12-20",
     "channel": "UFC FIGHT PASS",
@@ -8065,11 +8139,11 @@
    },
    {
     "title": "Baltimore Ravens vs Cincinnati Bengals Game Highlights | 2026 NFL Season Week 17",
-    "views": 1004777,
+    "views": 2313588,
     "link": "https://www.youtube.com/watch?v=gHRX_kkJCtE",
     "published": "2027-01-01",
     "channel": "NFL",
-    "ratio": 35.6
+    "ratio": 54.0
    },
    {
     "title": "Kawhi Leonard wouldn\u2019t mesh with LeBron on the Lakers \u2013 Stephen A    First Take",
@@ -8081,75 +8155,75 @@
    },
    {
     "title": "Jay Cinco is NASTY \ud83e\udd2f",
-    "views": 1003251,
+    "views": 1003275,
     "link": "https://www.youtube.com/shorts/rKyIee1JzNI",
     "published": "2026-09-11",
     "channel": "Creator League",
     "ratio": 15.3
    },
    {
-    "title": "Reacting to Jerry Jones applauding Brian Schottenheimer for his coaching this season \ud83d\udc40 | First Take",
-    "views": 54420,
-    "link": "https://www.youtube.com/watch?v=VKUub3tTBUo",
-    "published": "2026-12-31",
+    "title": "that laugh from Ja'Marr \ud83d\ude2d",
+    "views": 558658,
+    "link": "https://www.youtube.com/shorts/Mw19YmUv5eM",
+    "published": "2027-01-01",
+    "channel": "NFL",
+    "ratio": 13.0
+   },
+   {
+    "title": "REACTION to Bengals clinching AFC North \ud83d\udd25 + Can Cincinnati avoid a FIRST-ROUND EXIT? \ud83d\udc40 | Get Up",
+    "views": 137170,
+    "link": "https://www.youtube.com/watch?v=5IuGYEeoXlc",
+    "published": "2027-01-01",
     "channel": "NFL on ESPN",
-    "ratio": 13.8
+    "ratio": 11.5
    },
    {
     "title": "Any minute now #goldenstatewarriors #washingtonwizards #nba #basketball",
-    "views": 147849,
+    "views": 157874,
     "link": "https://www.youtube.com/shorts/4qHpiY3R7Iw",
     "published": "2026-12-29",
     "channel": "B/R Cartoons",
-    "ratio": 11.6
+    "ratio": 11.5
    },
    {
     "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
-    "views": 494924,
+    "views": 497068,
     "link": "https://www.youtube.com/watch?v=KI8TazY9YVw",
     "published": "2026-12-01",
     "channel": "MLB",
     "ratio": 11.3
    },
    {
-    "title": "LAKERS at PELICANS | FULL GAME HIGHLIGHTS | December 31, 2026",
-    "views": 687390,
-    "link": "https://www.youtube.com/watch?v=tA9avSXDVsw",
-    "published": "2027-01-01",
+    "title": "76ERS at BUCKS | FULL GAME HIGHLIGHTS | January 1, 2027",
+    "views": 661575,
+    "link": "https://www.youtube.com/watch?v=-1zQTCTua4U",
+    "published": "2027-01-02",
     "channel": "NBA",
-    "ratio": 10.5
+    "ratio": 10.3
    },
    {
     "title": "Japanese superstar Teruaki Sato signs with the Cubs! (World Baseball Classic highlights) | \u4f50\u85e4\u8f1d\u660e\u30cf\u30a4\u30e9\u30a4\u30c8",
-    "views": 439764,
+    "views": 440509,
     "link": "https://www.youtube.com/watch?v=3U9EM7ewB88",
     "published": "2026-11-28",
     "channel": "MLB",
-    "ratio": 10.1
+    "ratio": 10.0
+   },
+   {
+    "title": "Utah Mammoth owners Ryan and Ashley Smith join NHL Tonight",
+    "views": 27218,
+    "link": "https://www.youtube.com/watch?v=9P9oIDa-Yyg",
+    "published": "2026-12-31",
+    "channel": "NHL Media",
+    "ratio": 9.9
    },
    {
     "title": "Alistair Overeem vs Vitor Belfort PRIDE: Total Elimination 2005 | Full Fight",
-    "views": 257655,
+    "views": 264868,
     "link": "https://www.youtube.com/watch?v=yUlVMxOsqvA",
     "published": "2026-12-24",
     "channel": "UFC FIGHT PASS",
-    "ratio": 9.4
-   },
-   {
-    "title": "Who Is the Best Golfer in MLB?",
-    "views": 369533,
-    "link": "https://www.youtube.com/watch?v=B76vYHy1-Yw",
-    "published": "2026-11-30",
-    "channel": "MLB",
-    "ratio": 8.5
-   },
-   {
-    "title": "Maple Leafs name Gerard Gallant interim head coach",
-    "views": 10999,
-    "link": "https://www.youtube.com/watch?v=MPl0i8Dwodg",
-    "published": "2026-12-29",
-    "channel": "NHL Media",
-    "ratio": 7.2
+    "ratio": 9.6
    }
   ],
   "channels_checked": 11
@@ -8875,9 +8949,9 @@
   }
  ],
  "doitall_desk": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "alerts": [],
-  "forecast": "New Year's Day: Mostly Cloudy, 44\u00b0F; Tonight: Mostly Cloudy, 31\u00b0F; Saturday: Mostly Sunny, 43\u00b0F; Saturday Night: Partly Cloudy, 27\u00b0F; Sunday: Sunny, 44\u00b0F; Sunday Night: Partly Cloudy, 31\u00b0F",
+  "forecast": "Today: Mostly Sunny, 42\u00b0F; Tonight: Mostly Clear, 27\u00b0F; Sunday: Sunny, 43\u00b0F; Sunday Night: Partly Cloudy, 29\u00b0F; Monday: Partly Sunny, 47\u00b0F; Monday Night: Mostly Cloudy, 34\u00b0F",
   "push": [
    {
     "job": "Snow removal",
@@ -9008,9 +9082,22 @@
   ]
  },
  "inspections": {
-  "date": "2027-01-01",
-  "run": "afternoon",
-  "findings": []
+  "date": "2027-01-02",
+  "run": "morning",
+  "findings": [
+   {
+    "district": "Game Day",
+    "item": "TODAY 12:00 PM ET: Ohio State Buckeyes (9-6) at Iowa Hawkeyes (10-4).",
+    "problem": "LIVE plan mentions showing the game broadcast",
+    "severity": "hard"
+   },
+   {
+    "district": "Game Day",
+    "item": "TODAY 01:00 PM ET: Cleveland Cavaliers (16-18) at Charlotte Hornets (14-19).",
+    "problem": "LIVE plan mentions showing the game broadcast",
+    "severity": "hard"
+   }
+  ]
  },
  "media": {
   "followers": 24400,
@@ -9021,7 +9108,7 @@
    "name": "Piano",
    "who": "daughter",
    "start": "2026-12-25",
-   "day": 8,
+   "day": 9,
    "next": 14,
    "next_date": "2027-01-07",
    "video": "Piano Day 14: show how far she's come since day 1"
@@ -9030,7 +9117,7 @@
    "name": "Dirt bikes",
    "who": "both",
    "start": "2026-12-25",
-   "day": 8,
+   "day": 9,
    "next": 14,
    "next_date": "2027-01-07",
    "video": "Dirt Bike Day 14: first ride vs now"
@@ -9919,127 +10006,126 @@
  ],
  "live_kits": [
   {
-   "game": "TODAY 02:00 PM ET: Columbus Blue Jackets (19-18-2) vs Washington Capitals (22-15-0).",
-   "game_id": "401893038",
-   "title": "CBJ vs Capitals NYE Matinee Live Reaction",
-   "stakes": "The Blue Jackets hit the ice at 2 PM ET today against the Washington Capitals to close out the year.",
+   "game": "TODAY 12:00 PM ET: Ohio State Buckeyes (9-6) at Iowa Hawkeyes (10-4).",
+   "game_id": "401921893",
+   "title": "Buckeyes at Hawkeyes LIVE Hangout",
+   "stakes": "Ohio State hits the road to take on Iowa in a crucial conference matchup. Time to see how the Buckeyes handle a tough away atmosphere.",
    "run_of_show": [
     {
      "when": "30 min before",
-     "what": "Check the starting goalies and run through the Jackets 19-18-2 record."
+     "what": "Check records, chat with early viewers about starting lineups and expectations."
     },
     {
      "when": "kickoff / tip-off",
-     "what": "Puck drop reaction and chat check-in on the 2 PM start."
+     "what": "Turn camera to Dev, track the action using live stat sheets only, no broadcast visuals."
     },
     {
      "when": "halftime / intermission",
-     "what": "Break down period stats and read chat hot takes."
+     "what": "Break down first half numbers and run chat poll."
     },
     {
      "when": "final",
-     "what": "Final score recap and win-loss tally."
+     "what": "Post-game reaction and final score recap."
     }
    ],
    "talking_points": [
-    "Columbus comes in with a 19-18-2 record for this matchup.",
-    "Washington enters the game sitting at 22-15-0.",
-    "This is a New Year's Eve matinee matchup starting at 2 PM ET.",
-    "Dev is rolling with the Blue Jackets after nailing his last pick on them against Montreal."
+    "Ohio State comes into the game with a 9-6 record.",
+    "Iowa enters the matchup sitting at 10-4.",
+    "Dev reacting live to the official game stats as they drop on the scoreboard feed.",
+    "Discussing how crucial early momentum is in this matchup."
    ],
    "polls": [
-    "Who scores the first goal? Type 1 for CBJ, 2 for Capitals",
-    "Will this game go to overtime? Type 1 for Yes, 2 for No",
-    "Are you watching from home or work? Type 1 for Home, 2 for Work"
+    "Who leads at the half? Type 1 for Buckeyes, 2 for Hawkeyes",
+    "Will Ohio State hit 70 plus points? Type Yes or No",
+    "Game MVP? Type 1 for OSU player, 2 for Iowa player"
    ],
-   "date": "2026-12-31",
+   "date": "2027-01-02",
+   "pick": {
+    "team": "Ohio State Buckeyes",
+    "score": "74-71",
+    "why": "Buckeyes find a way to edge out a tough road win."
+   }
+  },
+  {
+   "game": "TODAY 01:00 PM ET: Cleveland Cavaliers (16-18) at Charlotte Hornets (14-19).",
+   "game_id": "401910241",
+   "title": "Cavaliers at Hornets LIVE Reaction",
+   "stakes": "The Cavaliers look to add another win against the Hornets on the road. Dev breaks down every quarter live with chat.",
+   "run_of_show": [
+    {
+     "when": "30 min before",
+     "what": "Talk recent Cavs stats and chat predictions."
+    },
+    {
+     "when": "kickoff / tip-off",
+     "what": "Camera on Dev, tracking play-by-play text and stats without any game footage."
+    },
+    {
+     "when": "halftime / intermission",
+     "what": "Review team shooting percentages and run poll."
+    },
+    {
+     "when": "final",
+     "what": "Final score reaction and wrap-up."
+    }
+   ],
+   "talking_points": [
+    "Cleveland enters the day with a 16-18 record.",
+    "Charlotte holds a 14-19 record coming into this matchup.",
+    "Looking back at recent team performance and player stats from the 2026-27 regular season.",
+    "Focusing purely on the box score and individual numbers."
+   ],
+   "polls": [
+    "Who has more points at the half? Type 1 for Cavs, 2 for Hornets",
+    "Will the Cavs hit 120 points? Type Yes or No",
+    "Player of the game? Type 1 for Cleveland, 2 for Charlotte"
+   ],
+   "date": "2027-01-02",
+   "pick": {
+    "team": "Cleveland Cavaliers",
+    "score": "118-112",
+    "why": "Cleveland's offense steps up on the road to secure the win."
+   }
+  },
+  {
+   "game": "TODAY 07:00 PM ET: Columbus Blue Jackets (19-19-2) vs Boston Bruins (21-19-1).",
+   "game_id": "401893052",
+   "title": "Blue Jackets vs Bruins LIVE Den",
+   "stakes": "Columbus faces off against Boston at home in an important test. Dev reacts live to all the goals and penalties.",
+   "run_of_show": [
+    {
+     "when": "30 min before",
+     "what": "Go over the Blue Jackets' recent roster transactions and pregame notes."
+    },
+    {
+     "when": "kickoff / tip-off",
+     "what": "Live reactions from Dev using official stat trackers and score updates only."
+    },
+    {
+     "when": "halftime / intermission",
+     "what": "Period one and two breakdown plus chat poll."
+    },
+    {
+     "when": "final",
+     "what": "Post-game breakdown of goals and final stats."
+    }
+   ],
+   "talking_points": [
+    "Columbus comes into the game with a 19-19-2 record.",
+    "Boston enters the matchup sitting at 21-19-1.",
+    "Reviewing recent roster moves for the Columbus Blue Jackets.",
+    "Keeping track of shots on goal and special teams stats live."
+   ],
+   "polls": [
+    "Who scores the first goal? Type 1 for Blue Jackets, 2 for Bruins",
+    "Will this game go to overtime? Type Yes or No",
+    "Who wins the faceoff battle? Type 1 for Columbus, 2 for Boston"
+   ],
+   "date": "2027-01-02",
    "pick": {
     "team": "Columbus Blue Jackets",
     "score": "4-3",
-    "why": "I trust the Jackets to pull it off at home just like they did against Montreal."
-   }
-  },
-  {
-   "game": "TODAY 03:00 PM ET: Cleveland Cavaliers (15-18) vs LA Clippers (6-26).",
-   "game_id": "401910228",
-   "title": "Cavaliers vs Clippers 3PM Live Chat",
-   "stakes": "The Cleveland Cavaliers look to bounce back at home against the LA Clippers this afternoon.",
-   "run_of_show": [
-    {
-     "when": "30 min before",
-     "what": "Review the 15-18 Cavs record and the 6-26 Clippers."
-    },
-    {
-     "when": "kickoff / tip-off",
-     "what": "Watch the opening tip stats and chat predictions."
-    },
-    {
-     "when": "halftime / intermission",
-     "what": "Halftime score check and adjustments breakdown."
-    },
-    {
-     "when": "final",
-     "what": "Final score wrap up and season record update."
-    }
-   ],
-   "talking_points": [
-    "Cleveland hosts the Clippers with a 15-18 record on the season.",
-    "LA comes into the game with a 6-26 record.",
-    "Tip-off is set for 3 PM ET today.",
-    "Dev is looking to bounce back after the recent miss against Boston."
-   ],
-   "polls": [
-    "Who leads at the half? Type 1 for Cavs, 2 for Clippers",
-    "Will the Cavs score 100 plus? Type 1 for Yes, 2 for No",
-    "Best player on the floor today? Type 1 for Cavs, 2 for Clippers"
-   ],
-   "date": "2026-12-31",
-   "pick": {
-    "team": "Cleveland Cavaliers",
-    "score": "115-102",
-    "why": "Cleveland takes care of business at home against a struggling Clippers squad."
-   }
-  },
-  {
-   "game": "TODAY 08:15 PM ET: Cincinnati Bengals (10-5) vs Baltimore Ravens (5-9-1).",
-   "game_id": "401873156",
-   "title": "Bengals vs Ravens NYE Primetime Live",
-   "stakes": "The Cincinnati Bengals can clinch the AFC North and snap a three-year playoff drought tonight at home.",
-   "run_of_show": [
-    {
-     "when": "30 min before",
-     "what": "Discuss Chase Brown returning to the lineup and the division stakes."
-    },
-    {
-     "when": "kickoff / tip-off",
-     "what": "Opening kickoff reaction and crowd energy check."
-    },
-    {
-     "when": "halftime / intermission",
-     "what": "First half stats and playoff projection talk."
-    },
-    {
-     "when": "final",
-     "what": "Post-game celebration or reaction to the division clincher."
-    }
-   ],
-   "talking_points": [
-    "The Bengals host the Ravens tonight with a 10-5 record.",
-    "Baltimore enters the matchup with a 5-9-1 record.",
-    "A win tonight means the Bengals clinch the AFC North and snap a three-year playoff drought.",
-    "Running back Chase Brown is set to return for this huge primetime game.",
-    "Kickoff is scheduled for 8:15 PM ET on New Year's Eve."
-   ],
-   "polls": [
-    "Will Chase Brown score a touchdown? Type 1 for Yes, 2 for No",
-    "Do the Bengals clinch tonight? Type 1 for Yes, 2 for No",
-    "Who wins the turnover battle? Type 1 for Bengals, 2 for Ravens"
-   ],
-   "date": "2026-12-31",
-   "pick": {
-    "team": "Cincinnati Bengals",
-    "score": "27-20",
-    "why": "With Chase Brown back and the division title right there, the Bengals get it done under the lights."
+    "why": "Blue Jackets bounce back at home with a tight win."
    }
   }
  ],
